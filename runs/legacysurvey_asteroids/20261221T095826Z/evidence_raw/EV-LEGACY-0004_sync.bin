@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="xmlns:http://www.ivoa.net/xml/VOTable-1.2.xsd" version="1.2">
+<RESOURCE type="results">
+<DESCRIPTION>DALServer TAP Query</DESCRIPTION>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="select brickname, brickid, ra, dec, ra1, ra2, dec1, dec2 from ls_dr10.bricks where brickname='2174m035'"/>
+<INFO name="TableRows" value="1"/>
+<TABLE>
+<FIELD ID="brickname" name="brickname" datatype="char" arraysize="8">
+<DESCRIPTION>Name of the brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="brickid" name="brickid" datatype="int">
+<DESCRIPTION>A unique integer with 1-to-1 mapping to brickname</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra" name="ra" datatype="double" ucd="pos.eq.ra;meta.main">
+<DESCRIPTION>RA of the center of the brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec" name="dec" datatype="double" ucd="pos.eq.dec;meta.main">
+<DESCRIPTION>Dec of the center of the brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra1" name="ra1" datatype="double" ucd="pos.eq.ra;meta.main">
+<DESCRIPTION>Lower RA boundary</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra2" name="ra2" datatype="double" ucd="pos.eq.ra;meta.main">
+<DESCRIPTION>Upper RA boundary</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec1" name="dec1" datatype="double" ucd="pos.eq.dec;meta.main">
+<DESCRIPTION>Lower Dec boundary</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec2" name="dec2" datatype="double" ucd="pos.eq.dec;meta.main">
+<DESCRIPTION>Upper Dec boundary</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+<TR><TD>2174m035</TD><TD>311080</TD><TD>217.4269819193324</TD><TD>-3.5</TD><TD>217.30180806675935</TD><TD>217.5521557719054</TD><TD>-3.625</TD><TD>-3.375</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

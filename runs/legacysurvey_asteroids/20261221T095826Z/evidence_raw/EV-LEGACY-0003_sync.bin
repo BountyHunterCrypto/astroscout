@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="xmlns:http://www.ivoa.net/xml/VOTable-1.2.xsd" version="1.2">
+<RESOURCE type="results">
+<DESCRIPTION>DALServer TAP Query</DESCRIPTION>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="select top 50 * from ls_dr10.tractor where ra between 217.3216477 and 217.3316477 and dec between -3.4494994 and -3.4394994000000003"/>
+<INFO name="TableRows" value="15"/>
+<TABLE>
+<FIELD ID="release" name="release" datatype="short">
+<DESCRIPTION>Integer denoting the camera and filter set used, which will be unique for a given processing run of the data (as documented here_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="brickid" name="brickid" datatype="int">
+<DESCRIPTION>Brick ID [1,662174]</DESCRIPTION>
+</FIELD>
+<FIELD ID="brickname" name="brickname" datatype="char" arraysize="8">
+<DESCRIPTION>Name of brick, encoding the brick sky position, eg 1126p222 near RA=112.6, Dec=+22.2</DESCRIPTION>
+</FIELD>
+<FIELD ID="objid" name="objid" datatype="int">
+<DESCRIPTION>Catalog object number within this brick; a unique identifier hash is release,brickid,objid;  objid spans [0,N-1] and is contiguously enumerated within each brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="brick_primary" name="brick_primary" datatype="short">
+<DESCRIPTION>True if the object is within the brick boundary</DESCRIPTION>
+</FIELD>
+<FIELD ID="maskbits" name="maskbits" datatype="int">
+<DESCRIPTION>Bitwise mask indicating that an object touches a pixel in the coadd/*/*/*maskbits* maps, as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="fitbits" name="fitbits" datatype="short">
+<DESCRIPTION>Bitwise mask detailing pecularities of how an object was fit, as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="type" name="type" datatype="char" arraysize="3">
+<DESCRIPTION>Morphological model: PSF=stellar, REX=round exponential galaxy, DEV=deVauc, EXP=exponential, SER=Sersic, DUP=Gaia source fit by different model. See also the larger description_.</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra" name="ra" datatype="double" ucd="pos.eq.ra;meta.main" unit="deg">
+<DESCRIPTION>Right ascension at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec" name="dec" datatype="double" ucd="pos.eq.dec;meta.main" unit="deg">
+<DESCRIPTION>Declination at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra_ivar" name="ra_ivar" datatype="float" unit="1/deg^2">
+<DESCRIPTION>Inverse variance of RA (no cosine term!), excluding astrometric calibration errors</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec_ivar" name="dec_ivar" datatype="float" unit="1/deg^2">
+<DESCRIPTION>Inverse variance of DEC, excluding astrometric calibration errors</DESCRIPTION>
+</FIELD>
+<FIELD ID="bx" name="bx" datatype="float" unit="pix">
+<DESCRIPTION>X position (0-indexed) of coordinates in the brick image stack (*i.e.* in the *e.g.* legacysurvey-&lt;brick&gt;-image-g.fits.fz coadd file_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="by" name="by" datatype="float" unit="pix">
+<DESCRIPTION>Y position (0-indexed) of coordinates in brick image stack</DESCRIPTION>
+</FIELD>
+<FIELD ID="dchisq_1" name="dchisq_1" datatype="float">
+<DESCRIPTION>Difference in |chi|^2 between successively more-complex model fits: PSF, REX, DEV, EXP, SER.  The difference is versus no source.</DESCRIPTION>
+</FIELD>
+<FIELD ID="dchisq_2" name="dchisq_2" datatype="float">
+<DESCRIPTION>Difference in |chi|^2 between successively more-complex model fits: PSF, REX, DEV, EXP, SER.  The difference is versus no source.</DESCRIPTION>
+</FIELD>
+<FIELD ID="dchisq_3" name="dchisq_3" datatype="float">
+<DESCRIPTION>Difference in |chi|^2 between successively more-complex model fits: PSF, REX, DEV, EXP, SER.  The difference is versus no source.</DESCRIPTION>
+</FIELD>
+<FIELD ID="dchisq_4" name="dchisq_4" datatype="float">
+<DESCRIPTION>Difference in |chi|^2 between successively more-complex model fits: PSF, REX, DEV, EXP, SER.  The difference is versus no source.</DESCRIPTION>
+</FIELD>
+<FIELD ID="dchisq_5" name="dchisq_5" datatype="float">
+<DESCRIPTION>Difference in |chi|^2 between successively more-complex model fits: PSF, REX, DEV, EXP, SER.  The difference is versus no source.</DESCRIPTION>
+</FIELD>
+<FIELD ID="ebv" name="ebv" datatype="float" unit="mag">
+<DESCRIPTION>Galactic extinction E(B-V) reddening from SFD98_, used to compute the mw_transmission_ columns</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_min" name="mjd_min" datatype="double" unit="days">
+<DESCRIPTION>Minimum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_max" name="mjd_max" datatype="double" unit="days">
+<DESCRIPTION>Maximum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<FIELD ID="ref_cat" name="ref_cat" datatype="char" arraysize="2">
+<DESCRIPTION>Reference catalog source for this star: T2 for Tycho-2_, GE for Gaia EDR3_, L3 for the SGA_, empty otherwise</DESCRIPTION>
+</FIELD>
+<FIELD ID="ref_id" name="ref_id" datatype="long">
+<DESCRIPTION>Reference catalog identifier for this star; Tyc1*1,000,000+Tyc2*10+Tyc3 for Tycho2; sourceid for Gaia EDR3_ and SGA</DESCRIPTION>
+</FIELD>
+<FIELD ID="pmra" name="pmra" datatype="float" unit="mas/yr">
+<DESCRIPTION>Reference catalog proper motion in the RA direction</DESCRIPTION>
+</FIELD>
+<FIELD ID="pmdec" name="pmdec" datatype="float" unit="mas/yr">
+<DESCRIPTION>Reference catalog proper motion in the Dec direction</DESCRIPTION>
+</FIELD>
+<FIELD ID="parallax" name="parallax" datatype="float" unit="mas">
+<DESCRIPTION>Reference catalog parallax</DESCRIPTION>
+</FIELD>
+<FIELD ID="pmra_ivar" name="pmra_ivar" datatype="float" unit="1/(mas/yr)^2">
+<DESCRIPTION>Reference catalog inverse-variance on pmra</DESCRIPTION>
+</FIELD>
+<FIELD ID="pmdec_ivar" name="pmdec_ivar" datatype="float" unit="1/(mas/yr)^2">
+<DESCRIPTION>Reference catalog inverse-variance on pmdec</DESCRIPTION>
+</FIELD>
+<FIELD ID="parallax_ivar" name="parallax_ivar" datatype="float" unit="1/mas^2">
+<DESCRIPTION>Reference catalog inverse-variance on parallax</DESCRIPTION>
+</FIELD>
+<FIELD ID="ref_epoch" name="ref_epoch" datatype="float" unit="yr">
+<DESCRIPTION>Reference catalog reference epoch (eg, 2015.5 for Gaia EDR3_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_g_mean_mag" name="gaia_phot_g_mean_mag" datatype="float" unit="mag">
+<DESCRIPTION>Gaia EDR3_ G band mag</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_g_mean_flux_over_error" name="gaia_phot_g_mean_flux_over_error" datatype="float">
+<DESCRIPTION>Gaia EDR3_ G band signal-to-noise</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_g_n_obs" name="gaia_phot_g_n_obs" datatype="int">
+<DESCRIPTION>Gaia EDR3_ G band number of observations</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_bp_mean_mag" name="gaia_phot_bp_mean_mag" datatype="float" unit="mag">
+<DESCRIPTION>Gaia EDR3_ BP mag</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_bp_mean_flux_over_error" name="gaia_phot_bp_mean_flux_over_error" datatype="float">
+<DESCRIPTION>Gaia EDR3_ BP signal-to-noise</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_bp_n_obs" name="gaia_phot_bp_n_obs" datatype="short">
+<DESCRIPTION>Gaia EDR3_ BP number of observations</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_rp_mean_mag" name="gaia_phot_rp_mean_mag" datatype="float" unit="mag">
+<DESCRIPTION>Gaia EDR3_ RP mag</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_rp_mean_flux_over_error" name="gaia_phot_rp_mean_flux_over_error" datatype="float">
+<DESCRIPTION>Gaia EDR3_ RP signal-to-noise</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_rp_n_obs" name="gaia_phot_rp_n_obs" datatype="short">
+<DESCRIPTION>Gaia EDR3_ RP number of observations</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_variable_flag" name="gaia_phot_variable_flag" datatype="short">
+<DESCRIPTION>Gaia EDR3_ photometric variable flag</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_excess_noise" name="gaia_astrometric_excess_noise" datatype="float">
+<DESCRIPTION>Gaia EDR3_ astrometric excess noise</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_excess_noise_sig" name="gaia_astrometric_excess_noise_sig" datatype="float">
+<DESCRIPTION>Gaia EDR3_ astrometric excess noise uncertainty</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_n_obs_al" name="gaia_astrometric_n_obs_al" datatype="short">
+<DESCRIPTION>Gaia EDR3_ number of astrometric observations along scan direction</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_n_good_obs_al" name="gaia_astrometric_n_good_obs_al" datatype="short">
+<DESCRIPTION>Gaia EDR3_ number of good astrometric observations along scan direction</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_weight_al" name="gaia_astrometric_weight_al" datatype="float">
+<DESCRIPTION>Gaia EDR3_ astrometric weight along scan direction</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_duplicated_source" name="gaia_duplicated_source" datatype="short">
+<DESCRIPTION>Gaia EDR3_ duplicated source flag</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_a_g_val" name="gaia_a_g_val" datatype="float" unit="magnitudes">
+<DESCRIPTION>Gaia EDR3_ line-of-sight extinction in the G band</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_e_bp_min_rp_val" name="gaia_e_bp_min_rp_val" datatype="float" unit="magnitudes">
+<DESCRIPTION>Gaia EDR3_ line-of-sight reddening E(BP-RP)</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_phot_bp_rp_excess_factor" name="gaia_phot_bp_rp_excess_factor" datatype="float">
+<DESCRIPTION>Gaia EDR3_ BP/RP excess factor</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_sigma5d_max" name="gaia_astrometric_sigma5d_max" datatype="float" unit="mas">
+<DESCRIPTION>Gaia EDR3_ longest semi-major axis of the 5-d error ellipsoid</DESCRIPTION>
+</FIELD>
+<FIELD ID="gaia_astrometric_params_solved" name="gaia_astrometric_params_solved" datatype="short">
+<DESCRIPTION>Which astrometric parameters were estimated for a Gaia EDR3_ source</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_g" name="flux_g" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in g</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_r" name="flux_r" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_i" name="flux_i" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in i</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_z" name="flux_z" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in z</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_w1" name="flux_w1" datatype="float" unit="nanomaggy">
+<DESCRIPTION>WISE model flux in W1 (AB system)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_w2" name="flux_w2" datatype="float" unit="nanomaggy">
+<DESCRIPTION>WISE model flux in W2 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_w3" name="flux_w3" datatype="float" unit="nanomaggy">
+<DESCRIPTION>WISE model flux in W3 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_w4" name="flux_w4" datatype="float" unit="nanomaggy">
+<DESCRIPTION>WISE model flux in W4 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_g" name="flux_ivar_g" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_g</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_r" name="flux_ivar_r" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_r</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_i" name="flux_ivar_i" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_i</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_z" name="flux_ivar_z" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_z</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_w1" name="flux_ivar_w1" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_w1 (AB system)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_w2" name="flux_ivar_w2" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_w2 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_w3" name="flux_ivar_w3" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_w3 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_ivar_w4" name="flux_ivar_w4" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>Inverse variance of flux_w4 (AB)</DESCRIPTION>
+</FIELD>
+<FIELD ID="fiberflux_g" name="fiberflux_g" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted g-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fiberflux_r" name="fiberflux_r" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted r-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fiberflux_i" name="fiberflux_i" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted i-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fiberflux_z" name="fiberflux_z" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted z-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fibertotflux_g" name="fibertotflux_g" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted g-band flux within a fiber of diameter 1.5 arcsec from all sources at this location in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fibertotflux_r" name="fibertotflux_r" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted r-band flux within a fiber of diameter 1.5 arcsec from all sources at this location in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fibertotflux_i" name="fibertotflux_i" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted i-band flux within a fiber of diameter 1.5 arcsec from all sources at this location in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="fibertotflux_z" name="fibertotflux_z" datatype="float" unit="nanomaggy">
+<DESCRIPTION>Predicted z-band flux within a fiber of diameter 1.5 arcsec from all sources at this location in 1 arcsec Gaussian seeing</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_g" name="mw_transmission_g" datatype="float">
+<DESCRIPTION>Galactic transmission in g filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_r" name="mw_transmission_r" datatype="float">
+<DESCRIPTION>Galactic transmission in r filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_i" name="mw_transmission_i" datatype="float">
+<DESCRIPTION>Galactic transmission in i filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_z" name="mw_transmission_z" datatype="float">
+<DESCRIPTION>Galactic transmission in z filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_w1" name="mw_transmission_w1" datatype="float">
+<DESCRIPTION>Galactic transmission in W1 filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_w2" name="mw_transmission_w2" datatype="float">
+<DESCRIPTION>Galactic transmission in W2 filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_w3" name="mw_transmission_w3" datatype="float">
+<DESCRIPTION>Galactic transmission in W3 filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="mw_transmission_w4" name="mw_transmission_w4" datatype="float">
+<DESCRIPTION>Galactic transmission in W4 filter in linear units [0, 1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_g" name="nobs_g" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in g filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_r" name="nobs_r" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in r filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_i" name="nobs_i" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in i filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_z" name="nobs_z" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in z filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_w1" name="nobs_w1" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in W1 filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_w2" name="nobs_w2" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in W2 filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_w3" name="nobs_w3" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in W3 filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nobs_w4" name="nobs_w4" datatype="short">
+<DESCRIPTION>Number of images that contribute to the central pixel in W4 filter for this object (not profile-weighted)</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_g" name="rchisq_g" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in g</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_r" name="rchisq_r" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_i" name="rchisq_i" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in i</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_z" name="rchisq_z" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in z</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_w1" name="rchisq_w1" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in W1</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_w2" name="rchisq_w2" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in W2</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_w3" name="rchisq_w3" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in W3</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_w4" name="rchisq_w4" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in W4</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_g" name="fracflux_g" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in g (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_r" name="fracflux_r" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in r (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_i" name="fracflux_i" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in i (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_z" name="fracflux_z" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in z (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_w1" name="fracflux_w1" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in W1 (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_w2" name="fracflux_w2" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in W2 (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_w3" name="fracflux_w3" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in W3 (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracflux_w4" name="fracflux_w4" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of the flux from other sources divided by the total flux in W4 (typically [0,1])</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracmasked_g" name="fracmasked_g" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of pixels masked from all observations of this object in g, strictly between [0,1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracmasked_r" name="fracmasked_r" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of pixels masked from all observations of this object in r, strictly between [0,1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracmasked_i" name="fracmasked_i" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of pixels masked from all observations of this object in i, strictly between [0,1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracmasked_z" name="fracmasked_z" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of pixels masked from all observations of this object in z, strictly between [0,1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracin_g" name="fracin_g" datatype="float">
+<DESCRIPTION>Fraction of a source flux within the blob in g, near unity for real sources</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracin_r" name="fracin_r" datatype="float">
+<DESCRIPTION>Fraction of a source flux within the blob in r, near unity for real sources</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracin_i" name="fracin_i" datatype="float">
+<DESCRIPTION>Fraction of a source flux within the blob in i, near unity for real sources</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracin_z" name="fracin_z" datatype="float">
+<DESCRIPTION>Fraction of a source flux within the blob in z, near unity for real sources</DESCRIPTION>
+</FIELD>
+<FIELD ID="ngood_g" name="ngood_g" datatype="short">
+<DESCRIPTION>Number of good (unmasked) images that contribute in g (this quantity is consistent with the nexp maps in the image stacks_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="ngood_r" name="ngood_r" datatype="short">
+<DESCRIPTION>Number of good (unmasked) images that contribute in r (this quantity is consistent with the nexp maps in the image stacks_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="ngood_i" name="ngood_i" datatype="short">
+<DESCRIPTION>Number of good (unmasked) images that contribute in i (this quantity is consistent with the nexp maps in the image stacks_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="ngood_z" name="ngood_z" datatype="short">
+<DESCRIPTION>Number of good (unmasked) images that contribute in z (this quantity is consistent with the nexp maps in the image stacks_)</DESCRIPTION>
+</FIELD>
+<FIELD ID="anymask_g" name="anymask_g" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from any image satisfies each condition in g as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="anymask_r" name="anymask_r" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from any image satisfies each condition in r as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="anymask_i" name="anymask_i" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from any image satisfies each condition in i as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="anymask_z" name="anymask_z" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from any image satisfies each condition in z as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="allmask_g" name="allmask_g" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from all images satisfy each condition in g as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="allmask_r" name="allmask_r" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from all images satisfy each condition in r as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="allmask_i" name="allmask_i" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from all images satisfy each condition in i as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="allmask_z" name="allmask_z" datatype="short">
+<DESCRIPTION>Bitwise mask set if the central pixel from all images satisfy each condition in z as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="wisemask_w1" name="wisemask_w1" datatype="short">
+<DESCRIPTION>W1 bitmask as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="wisemask_w2" name="wisemask_w2" datatype="short">
+<DESCRIPTION>W2 bitmask as cataloged on the DR10 bitmasks page</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfsize_g" name="psfsize_g" datatype="float" unit="arcsec">
+<DESCRIPTION>Weighted average PSF FWHM in the g band</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfsize_r" name="psfsize_r" datatype="float" unit="arcsec">
+<DESCRIPTION>Weighted average PSF FWHM in the r band</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfsize_i" name="psfsize_i" datatype="float" unit="arcsec">
+<DESCRIPTION>Weighted average PSF FWHM in the i band</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfsize_z" name="psfsize_z" datatype="float" unit="arcsec">
+<DESCRIPTION>Weighted average PSF FWHM in the z band</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_g" name="psfdepth_g" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>For a 5-sigma point source detection limit in g, 5/(sqrt psfdepth_g) gives flux in nanomaggies and -2.5[log10(5 / (sqrt psfdepth_g)) - 9] gives corresponding AB magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_r" name="psfdepth_r" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>For a 5-sigma point source detection limit in r, 5/(sqrt psfdepth_r) gives flux in nanomaggies and -2.5[log10(5 / (sqrt psfdepth_r)) - 9] gives corresponding AB magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_i" name="psfdepth_i" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>For a 5-sigma point source detection limit in i, 5/(sqrt psfdepth_i) gives flux in nanomaggies and -2.5[log10(5 / (sqrt psfdepth_i)) - 9] gives corresponding AB magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_z" name="psfdepth_z" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>For a 5-sigma point source detection limit in z, 5/(sqrt psfdepth_z) gives flux in nanomaggies and -2.5[log10(5 / (sqrt psfdepth_z)) - 9] gives corresponding AB magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="galdepth_g" name="galdepth_g" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_g but for a galaxy (0.45s exp, round) detection sensitivity</DESCRIPTION>
+</FIELD>
+<FIELD ID="galdepth_r" name="galdepth_r" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_r but for a galaxy (0.45s exp, round) detection sensitivity</DESCRIPTION>
+</FIELD>
+<FIELD ID="galdepth_i" name="galdepth_i" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_i but for a galaxy (0.45s exp, round) detection sensitivity</DESCRIPTION>
+</FIELD>
+<FIELD ID="galdepth_z" name="galdepth_z" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_z but for a galaxy (0.45s exp, round) detection sensitivity</DESCRIPTION>
+</FIELD>
+<FIELD ID="nea_g" name="nea_g" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Noise equivalent area_ in g.</DESCRIPTION>
+</FIELD>
+<FIELD ID="nea_r" name="nea_r" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Noise equivalent area_ in r.</DESCRIPTION>
+</FIELD>
+<FIELD ID="nea_i" name="nea_i" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Noise equivalent area_ in i.</DESCRIPTION>
+</FIELD>
+<FIELD ID="nea_z" name="nea_z" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Noise equivalent area_ in z.</DESCRIPTION>
+</FIELD>
+<FIELD ID="blob_nea_g" name="blob_nea_g" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Blob-masked noise equivalent area_ in g.</DESCRIPTION>
+</FIELD>
+<FIELD ID="blob_nea_r" name="blob_nea_r" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Blob-masked noise equivalent area_ in r.</DESCRIPTION>
+</FIELD>
+<FIELD ID="blob_nea_i" name="blob_nea_i" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Blob-masked noise equivalent area_ in i.</DESCRIPTION>
+</FIELD>
+<FIELD ID="blob_nea_z" name="blob_nea_z" datatype="float" unit="arcsec^2">
+<DESCRIPTION>Blob-masked noise equivalent area_ in z.</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_w1" name="psfdepth_w1" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_g (and also on the AB system) but for WISE W1</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_w2" name="psfdepth_w2" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_g (and also on the AB system) but for WISE W2</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_w3" name="psfdepth_w3" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_g (and also on the AB system) but for WISE W3</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_w4" name="psfdepth_w4" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>As for psfdepth_g (and also on the AB system) but for WISE W4</DESCRIPTION>
+</FIELD>
+<FIELD ID="wise_coadd_id" name="wise_coadd_id" datatype="char" arraysize="8">
+<DESCRIPTION>unWISE coadd brick name (corresponding to the, *e.g.*, legacysurvey-&lt;brick&gt;-image-W1.fits.fz coadd file_) for the center of each object</DESCRIPTION>
+</FIELD>
+<FIELD ID="wise_x" name="wise_x" datatype="float" unit="pix">
+<DESCRIPTION>X position of coordinates in the brick image stack that corresponds to wise_coadd_id (see the DR9 updates page_ for transformations between wise_x and bx)</DESCRIPTION>
+</FIELD>
+<FIELD ID="wise_y" name="wise_y" datatype="float" unit="pix">
+<DESCRIPTION>Y position of coordinates in the brick image stack that corresponds to wise_coadd_id (see the DR9 updates page_ for transformations between wise_y and by)</DESCRIPTION>
+</FIELD>
+<FIELD ID="sersic" name="sersic" datatype="float">
+<DESCRIPTION>Power-law index for the Sersic profile model (type=SER)</DESCRIPTION>
+</FIELD>
+<FIELD ID="sersic_ivar" name="sersic_ivar" datatype="float">
+<DESCRIPTION>Inverse variance of sersic</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_r" name="shape_r" datatype="float" unit="arcsec">
+<DESCRIPTION>Half-light radius of galaxy model for galaxy type type (&gt;0)</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_r_ivar" name="shape_r_ivar" datatype="float" unit="1/arcsec^2">
+<DESCRIPTION>Inverse variance of shape_r</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_e1" name="shape_e1" datatype="float">
+<DESCRIPTION>Ellipticity component 1 of galaxy model for galaxy type type</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_e1_ivar" name="shape_e1_ivar" datatype="float">
+<DESCRIPTION>Inverse variance of shape_e1</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_e2" name="shape_e2" datatype="float">
+<DESCRIPTION>Ellipticity component 2 of galaxy model for galaxy type type</DESCRIPTION>
+</FIELD>
+<FIELD ID="shape_e2_ivar" name="shape_e2_ivar" datatype="float">
+<DESCRIPTION>Inverse variance of shape_e2</DESCRIPTION>
+</FIELD>
+<FIELD ID="ls_id" name="ls_id" datatype="long" ucd="meta.id;meta.main">
+<DESCRIPTION>Unique LS object ID</DESCRIPTION>
+</FIELD>
+<FIELD ID="htm9" name="htm9" datatype="int">
+<DESCRIPTION>HTM index (order 9 =&gt; ~10 arcmin size)</DESCRIPTION>
+</FIELD>
+<FIELD ID="ring256" name="ring256" datatype="int">
+<DESCRIPTION>HEALPIX index (Nsides 256, Ring scheme =&gt; ~14 arcmin size)</DESCRIPTION>
+</FIELD>
+<FIELD ID="nest4096" name="nest4096" datatype="int">
+<DESCRIPTION>HEALPIX index (Nsides 4096, Nest scheme =&gt; ~52 arcsec size)</DESCRIPTION>
+</FIELD>
+<FIELD ID="elat" name="elat" datatype="double">
+<DESCRIPTION>Ecliptic Latitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="elon" name="elon" datatype="double">
+<DESCRIPTION>Ecliptic Longitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="glat" name="glat" datatype="double">
+<DESCRIPTION>Galactic Latitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="glon" name="glon" datatype="double">
+<DESCRIPTION>Galactic Longitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_g" name="mag_g" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_r" name="mag_r" datatype="float">
+<DESCRIPTION>Converted r magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_i" name="mag_i" datatype="float">
+<DESCRIPTION>Converted i magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_z" name="mag_z" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_w1" name="mag_w1" datatype="float">
+<DESCRIPTION>Converted W1 magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_w2" name="mag_w2" datatype="float">
+<DESCRIPTION>Converted W2 magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_w3" name="mag_w3" datatype="float">
+<DESCRIPTION>Converted W3 magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_w4" name="mag_w4" datatype="float">
+<DESCRIPTION>Converted W4 magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_g" name="dered_flux_g" datatype="float">
+<DESCRIPTION>Dereddened g band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_r" name="dered_flux_r" datatype="float">
+<DESCRIPTION>Dereddened r band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_i" name="dered_flux_i" datatype="float">
+<DESCRIPTION>Dereddened i band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_w1" name="dered_flux_w1" datatype="float">
+<DESCRIPTION>Dereddened w1 band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_w2" name="dered_flux_w2" datatype="float">
+<DESCRIPTION>Dereddened w2 band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_w3" name="dered_flux_w3" datatype="float">
+<DESCRIPTION>Dereddened w3 band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_w4" name="dered_flux_w4" datatype="float">
+<DESCRIPTION>Dereddened w4 band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_flux_z" name="dered_flux_z" datatype="float">
+<DESCRIPTION>Dereddened z band flux</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_g" name="dered_mag_g" datatype="float">
+<DESCRIPTION>Dereddened g-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_r" name="dered_mag_r" datatype="float">
+<DESCRIPTION>Dereddened r-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_i" name="dered_mag_i" datatype="float">
+<DESCRIPTION>Dereddened i-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_w1" name="dered_mag_w1" datatype="float">
+<DESCRIPTION>Dereddened w1-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_w2" name="dered_mag_w2" datatype="float">
+<DESCRIPTION>Dereddened w2-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_w3" name="dered_mag_w3" datatype="float">
+<DESCRIPTION>Dereddened w3-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_w4" name="dered_mag_w4" datatype="float">
+<DESCRIPTION>Dereddened w4-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="dered_mag_z" name="dered_mag_z" datatype="float">
+<DESCRIPTION>Dereddened z-band magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_g" name="snr_g" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in g</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_r" name="snr_r" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_i" name="snr_i" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in i</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_w1" name="snr_w1" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in W1</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_w2" name="snr_w2" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in W2</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_w3" name="snr_w3" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in W3</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_w4" name="snr_w4" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in W4</DESCRIPTION>
+</FIELD>
+<FIELD ID="snr_z" name="snr_z" datatype="float">
+<DESCRIPTION>Signal-to-Noise ratio in z</DESCRIPTION>
+</FIELD>
+<FIELD ID="g_r" name="g_r" datatype="float">
+<DESCRIPTION>Computed (g-r) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="r_i" name="r_i" datatype="float">
+<DESCRIPTION>Computed (r-i) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="r_z" name="r_z" datatype="float">
+<DESCRIPTION>Computed (r-z) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="i_z" name="i_z" datatype="float">
+<DESCRIPTION>Computed (i-z) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="z_w1" name="z_w1" datatype="float">
+<DESCRIPTION>Computed (z-w1) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="w1_w2" name="w1_w2" datatype="float">
+<DESCRIPTION>Computed (w1-w2) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="w2_w3" name="w2_w3" datatype="float">
+<DESCRIPTION>Computed (w2-w3) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="w3_w4" name="w3_w4" datatype="float">
+<DESCRIPTION>Computed (w3-w4) color</DESCRIPTION>
+</FIELD>
+<FIELD ID="random_id" name="random_id" datatype="double">
+<DESCRIPTION>Random ID in the range 0.0 =&gt; 100.0</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1250</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>REX</TD><TD>217.3224662021577</TD><TD>-3.449483095988331</TD><TD>7.328189e+09</TD><TD>7.381482e+09</TD><TD>3232.9941</TD><TD>2493.5469</TD><TD>193.29198</TD><TD>197.99606</TD><TD>202.09009</TD><TD>201.76953</TD><TD>0</TD><TD>0.07900819</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.16260144</TD><TD>0.25778714</TD><TD>0.22163393</TD><TD>0.17670284</TD><TD>1.7818502</TD><TD>-1.89262</TD><TD>-5.266993</TD><TD>891.52686</TD><TD>4246.034</TD><TD>2649.8074</TD><TD>272.59247</TD><TD>753.7056</TD><TD>3.6496046</TD><TD>0.7047806</TD><TD>0.0014510542</TD><TD>4.8459315e-06</TD><TD>0.1136902</TD><TD>0.18024361</TD><TD>0.15496546</TD><TD>0.12354984</TD><TD>0.11376722</TD><TD>0.18158068</TD><TD>0.1556244</TD><TD>0.12521881</TD><TD>0.7914565</TD><TD>0.85423803</TD><TD>0.89061004</TD><TD>0.91564775</TD><TD>0.9866997</TD><TD>0.9918108</TD><TD>0.9982478</TD><TD>0.99933803</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>208</TD><TD>207</TD><TD>24</TD><TD>24</TD><TD>1.0255764</TD><TD>1.029236</TD><TD>1.1166279</TD><TD>0.9812929</TD><TD>3.8749669</TD><TD>0.5969651</TD><TD>0.5175124</TD><TD>0.06329547</TD><TD>0.052562777</TD><TD>0.032220166</TD><TD>0.04316087</TD><TD>0.08934207</TD><TD>14.248189</TD><TD>7.4880204</TD><TD>10.467782</TD><TD>0.9503904</TD><TD>0.036779407</TD><TD>0.020930044</TD><TD>0.024646074</TD><TD>0.026053244</TD><TD>0.9999905</TD><TD>0.9523817</TD><TD>1</TD><TD>0.9524231</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4789566</TD><TD>1.2999538</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>5201.776</TD><TD>3363.9788</TD><TD>343.56036</TD><TD>968.4405</TD><TD>3173.0007</TD><TD>1861.5723</TD><TD>180.69621</TD><TD>496.10156</TD><TD>5.883324</TD><TD>4.748069</TD><TD>4.393033</TD><TD>4.1867332</TD><TD>5.885344</TD><TD>4.748656</TD><TD>4.393574</TD><TD>4.187406</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>308.54004</TD><TD>237.73286</TD><TD>1</TD><TD>0</TD><TD>0.22564223</TD><TD>406.96503</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783330</TD><TD>2658118</TD><TD>416874</TD><TD>106028129</TD><TD>10.69215137957683</TD><TD>216.1165021515284</TD><TD>51.36960206754701</TD><TD>344.3933696442051</TD><TD>24.472189</TD><TD>23.971848</TD><TD>24.13591</TD><TD>24.381891</TD><TD>21.872822</TD><TD>NaN</TD><TD>NaN</TD><TD>15.124664</TD><TD>0.20544583</TD><TD>0.30177435</TD><TD>0.2488563</TD><TD>1.8058689</TD><TD>-1.908247</TD><TD>-5.276238</TD><TD>892.11743</TD><TD>0.19298124</TD><TD>24.218256</TD><TD>23.800795</TD><TD>24.010128</TD><TD>21.858284</TD><TD>NaN</TD><TD>NaN</TD><TD>15.123945</TD><TD>24.286213</TD><TD>10.59537</TD><TD>13.269923</TD><TD>3.659259</TD><TD>3.4040356</TD><TD>-1.5888773</TD><TD>-0.20063402</TD><TD>1.9625605</TD><TD>4.8511467</TD><TD>0.5003414</TD><TD>-0.1640625</TD><TD>-0.41004372</TD><TD>-0.24598122</TD><TD>2.5090694</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>63.699509</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1253</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>REX</TD><TD>217.3224728402546</TD><TD>-3.448707414010528</TD><TD>5.9366385e+09</TD><TD>6.0254925e+09</TD><TD>3232.9043</TD><TD>2504.205</TD><TD>176.21469</TD><TD>189.40091</TD><TD>194.58545</TD><TD>199.04367</TD><TD>0</TD><TD>0.07899444</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.16125724</TD><TD>0.23461285</TD><TD>0.25475493</TD><TD>0.4112253</TD><TD>-3.7704554</TD><TD>-4.0868497</TD><TD>48.941017</TD><TD>-659.1533</TD><TD>3275.2231</TD><TD>2154.4138</TD><TD>216.52797</TD><TD>592.39233</TD><TD>3.5404193</TD><TD>0.69155014</TD><TD>0.0014418599</TD><TD>4.8534953e-06</TD><TD>0.09903615</TD><TD>0.14408751</TD><TD>0.15645777</TD><TD>0.25255406</TD><TD>0.09904092</TD><TD>0.14414205</TD><TD>0.1564878</TD><TD>0.25262174</TD><TD>0.79148877</TD><TD>0.85426146</TD><TD>0.890628</TD><TD>0.9156618</TD><TD>0.986702</TD><TD>0.9918122</TD><TD>0.9982481</TD><TD>0.99933815</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>209</TD><TD>206</TD><TD>24</TD><TD>24</TD><TD>1.0075663</TD><TD>0.94853646</TD><TD>1.1415354</TD><TD>1.0547277</TD><TD>6.1935253</TD><TD>0.6076295</TD><TD>0.45031402</TD><TD>0.0682451</TD><TD>0.07326167</TD><TD>0.053360455</TD><TD>0.05853884</TD><TD>0.033094764</TD><TD>10.953066</TD><TD>5.695953</TD><TD>1.5540018</TD><TD>1.8562799</TD><TD>0.054197486</TD><TD>0.0061205206</TD><TD>0.007857074</TD><TD>0.008700925</TD><TD>0.99981403</TD><TD>0.9524033</TD><TD>1.0000001</TD><TD>0.9523812</TD><TD>24</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>2049</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4789566</TD><TD>1.2999538</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>4690.2173</TD><TD>3363.9788</TD><TD>343.56036</TD><TD>968.4405</TD><TD>2779.381</TD><TD>1861.5723</TD><TD>180.69621</TD><TD>496.10156</TD><TD>7.0208297</TD><TD>5.8543005</TD><TD>5.517304</TD><TD>5.304174</TD><TD>6.3358307</TD><TD>5.8546753</TD><TD>5.5174446</TD><TD>5.3043065</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>308.53183</TD><TD>238.7484</TD><TD>1</TD><TD>0</TD><TD>0.35187346</TD><TD>475.46237</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783333</TD><TD>2658118</TD><TD>416874</TD><TD>106028129</TD><TD>10.69288790364326</TD><TD>216.1162544189841</TD><TD>51.37022424613615</TD><TD>344.394111721304</TD><TD>24.481201</TD><TD>24.07412</TD><TD>23.984694</TD><TD>23.4648</TD><TD>NaN</TD><TD>NaN</TD><TD>18.275818</TD><TD>NaN</TD><TD>0.20373914</TD><TD>0.27463824</TD><TD>0.28603968</TD><TD>-3.8212705</TD><TD>-4.1205883</TD><TD>49.02691</TD><TD>-659.58984</TD><TD>0.44910172</TD><TD>24.227314</TD><TD>23.903097</TD><TD>23.858934</TD><TD>NaN</TD><TD>NaN</TD><TD>18.273914</TD><TD>NaN</TD><TD>23.369139</TD><TD>9.228682</TD><TD>10.889711</TD><TD>3.7486906</TD><TD>-7.0944896</TD><TD>-3.3986034</TD><TD>1.85838</TD><TD>-1.4521576</TD><TD>10.008858</TD><TD>0.4070816</TD><TD>0.08942604</TD><TD>0.6093197</TD><TD>0.51989365</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>68.160202</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1526</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>PSF</TD><TD>217.3276518440388</TD><TD>-3.44920854450254</TD><TD>6.6024704e+09</TD><TD>6.6317604e+09</TD><TD>3161.8704</TD><TD>2497.327</TD><TD>184.91037</TD><TD>184.06604</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.079108335</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.09262835</TD><TD>0.17353699</TD><TD>0.262583</TD><TD>0.21128179</TD><TD>7.774295</TD><TD>4.1303205</TD><TD>96.14386</TD><TD>1423.5007</TD><TD>5059.6123</TD><TD>3258.2341</TD><TD>344.21017</TD><TD>961.401</TD><TD>3.270362</TD><TD>0.6635796</TD><TD>0.0013896937</TD><TD>4.732928e-06</TD><TD>0.07211452</TD><TD>0.13510482</TD><TD>0.20443036</TD><TD>0.1644905</TD><TD>0.07211454</TD><TD>0.13510485</TD><TD>0.20443039</TD><TD>0.16449054</TD><TD>0.7912219</TD><TD>0.85406744</TD><TD>0.89047927</TD><TD>0.91554546</TD><TD>0.98668295</TD><TD>0.9918004</TD><TD>0.9982456</TD><TD>0.9993372</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>211</TD><TD>207</TD><TD>23</TD><TD>24</TD><TD>1.1187268</TD><TD>1.0184313</TD><TD>0.9713049</TD><TD>1.0014569</TD><TD>21.553125</TD><TD>1.2889774</TD><TD>0.7496451</TD><TD>0.1480164</TD><TD>0.03780791</TD><TD>0.016688986</TD><TD>0.01006157</TD><TD>0.025247758</TD><TD>8.985129</TD><TD>11.123555</TD><TD>1.1710926</TD><TD>1.0106148</TD><TD>0.0066298773</TD><TD>0.0012236522</TD><TD>0.0009179429</TD><TD>0.0010944039</TD><TD>0.9999704</TD><TD>0.9523873</TD><TD>0.99999994</TD><TD>0.95239675</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4789566</TD><TD>1.2999538</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>5201.776</TD><TD>3363.9788</TD><TD>343.56036</TD><TD>968.4405</TD><TD>3173.0007</TD><TD>1861.5723</TD><TD>180.69621</TD><TD>496.10156</TD><TD>4.960649</TD><TD>3.8315291</TD><TD>3.455372</TD><TD>3.263953</TD><TD>4.9613624</TD><TD>3.8315682</TD><TD>3.4554305</TD><TD>3.2639868</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>301.76334</TD><TD>238.09581</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783606</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.6940775804744</TD><TD>216.121399539387</TD><TD>51.36676768367706</TD><TD>344.4003212036288</TD><TD>25.08314</TD><TD>24.40152</TD><TD>23.951834</TD><TD>24.187845</TD><TD>20.273348</TD><TD>20.960041</TD><TD>17.542696</TD><TD>14.616606</TD><TD>0.11707</TD><TD>0.20318885</TD><TD>0.29487827</TD><TD>7.879223</TD><TD>4.1644673</TD><TD>96.31283</TD><TD>1424.4448</TD><TD>0.2307715</TD><TD>24.828886</TD><TD>24.23025</TD><TD>23.825893</TD><TD>20.258791</TD><TD>20.951101</TD><TD>17.54079</TD><TD>14.615886</TD><TD>24.092045</TD><TD>6.5887427</TD><TD>9.905655</TD><TD>4.8716764</TD><TD>14.059145</TD><TD>3.3645754</TD><TD>3.584108</TD><TD>3.0968676</TD><TD>6.5511017</TD><TD>0.68161964</TD><TD>0.44968605</TD><TD>0.21367455</TD><TD>-0.2360115</TD><TD>3.9144974</TD><TD>-0.6866932</TD><TD>3.417345</TD><TD>2.9260902</TD><TD>59.519737</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1519</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3275047710403</TD><TD>-3.448414619964075</TD><TD>2.7171735e+09</TD><TD>2.7434941e+09</TD><TD>3163.8887</TD><TD>2508.2356</TD><TD>49.550774</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.079091094</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.09110676</TD><TD>0.11159243</TD><TD>0.10086229</TD><TD>0.11053799</TD><TD>-20.994154</TD><TD>-9.0607395</TD><TD>-88.836494</TD><TD>-502.58463</TD><TD>5025.5894</TD><TD>2852.3757</TD><TD>343.66992</TD><TD>963.93036</TD><TD>2.780685</TD><TD>0.62412167</TD><TD>0.0013881833</TD><TD>4.7646404e-06</TD><TD>0.070952885</TD><TD>0.08690689</TD><TD>0.07855038</TD><TD>0.0860857</TD><TD>0.070952885</TD><TD>0.086906895</TD><TD>0.078550406</TD><TD>0.08608572</TD><TD>0.7912623</TD><TD>0.85409683</TD><TD>0.8905018</TD><TD>0.9155631</TD><TD>0.9866858</TD><TD>0.9918022</TD><TD>0.99824595</TD><TD>0.9993373</TD><TD>26</TD><TD>20</TD><TD>3</TD><TD>20</TD><TD>210</TD><TD>207</TD><TD>23</TD><TD>24</TD><TD>1.1917804</TD><TD>1.0637505</TD><TD>0.855038</TD><TD>1.010871</TD><TD>44.439255</TD><TD>2.4338415</TD><TD>0.7219039</TD><TD>0.13985807</TD><TD>0.041163392</TD><TD>0.0426547</TD><TD>0.058768567</TD><TD>0.057040874</TD><TD>7.575064</TD><TD>11.651728</TD><TD>1.7139056</TD><TD>1.7069427</TD><TD>0.006103493</TD><TD>0.040597543</TD><TD>0.00022091647</TD><TD>0.00039076025</TD><TD>0.9993811</TD><TD>0.95246434</TD><TD>0.9999999</TD><TD>1</TD><TD>26</TD><TD>19</TD><TD>3</TD><TD>20</TD><TD>0</TD><TD>16</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4789566</TD><TD>1.2999538</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>5201.776</TD><TD>2927.4402</TD><TD>343.56036</TD><TD>968.4405</TD><TD>3173.0007</TD><TD>1626.7656</TD><TD>180.69621</TD><TD>496.10156</TD><TD>4.949709</TD><TD>3.8277192</TD><TD>3.4519672</TD><TD>3.2630737</TD><TD>4.9628997</TD><TD>3.3315833</TD><TD>3.4520254</TD><TD>3.263131</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>301.956</TD><TD>239.13512</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783599</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.6947819918306</TD><TD>216.1209980109934</TD><TD>51.36749513091052</TD><TD>344.4008822385815</TD><TD>25.101124</TD><TD>24.880913</TD><TD>24.990679</TD><TD>24.891222</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>0.11514103</TD><TD>0.13065547</TD><TD>0.11326456</TD><TD>-21.277447</TD><TD>-9.135632</TD><TD>-88.99259</TD><TD>-502.9179</TD><TD>0.12073225</TD><TD>24.846924</TD><TD>24.70968</TD><TD>24.864765</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>24.795443</TD><TD>6.458685</TD><TD>5.959888</TD><TD>1.8698192</TD><TD>-35.00856</TD><TD>-7.158108</TD><TD>-3.3098996</TD><TD>-1.0970446</TD><TD>3.431898</TD><TD>0.22021103</TD><TD>-0.10976601</TD><TD>-0.010309219</TD><TD>0.09945679</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>49.279518</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1554</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3281523205152</TD><TD>-3.445812140242245</TD><TD>6.231494e+12</TD><TD>6.226454e+12</TD><TD>3155.0107</TD><TD>2543.9958</TD><TD>152275.77</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07905753</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.9025045</TD><TD>1.9396948</TD><TD>7.3448496</TD><TD>13.706457</TD><TD>4.4966574</TD><TD>0.1237195</TD><TD>27.083897</TD><TD>-16.10927</TD><TD>3673.0498</TD><TD>2773.2722</TD><TD>272.3987</TD><TD>699.1019</TD><TD>0.7984474</TD><TD>0.29658625</TD><TD>0.0013948897</TD><TD>4.834141e-06</TD><TD>0.70316696</TD><TD>1.5112715</TD><TD>5.7225814</TD><TD>10.679091</TD><TD>0.703167</TD><TD>1.5112715</TD><TD>5.7225814</TD><TD>10.679091</TD><TD>0.79134095</TD><TD>0.854154</TD><TD>0.8905456</TD><TD>0.9155974</TD><TD>0.9866915</TD><TD>0.9918057</TD><TD>0.9982467</TD><TD>0.9993376</TD><TD>25</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>211</TD><TD>206</TD><TD>23</TD><TD>24</TD><TD>5.484851</TD><TD>8.7542925</TD><TD>13.046781</TD><TD>7.877223</TD><TD>92.425385</TD><TD>12.92654</TD><TD>0.4125359</TD><TD>0.11120379</TD><TD>6.059709</TD><TD>2.1377456</TD><TD>0.86807513</TD><TD>0.67121357</TD><TD>320.23886</TD><TD>7615.6895</TD><TD>11.83771</TD><TD>31.812286</TD><TD>0.044875704</TD><TD>0.0054540494</TD><TD>0.009619756</TD><TD>0.050553232</TD><TD>0.96153986</TD><TD>0.99999034</TD><TD>0.9996978</TD><TD>1</TD><TD>24</TD><TD>21</TD><TD>3</TD><TD>19</TD><TD>2048</TD><TD>0</TD><TD>0</TD><TD>2048</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>4862.026</TD><TD>3663.228</TD><TD>343.56036</TD><TD>948.04376</TD><TD>2911.8591</TD><TD>2049.0356</TD><TD>180.69621</TD><TD>479.46854</TD><TD>4.7226605</TD><TD>3.8796082</TD><TD>3.4677858</TD><TD>3.2644038</TD><TD>4.6840425</TD><TD>3.8798118</TD><TD>3.4693744</TD><TD>3.1957066</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>301.1113</TD><TD>242.54274</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783634</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.6974540208799</TD><TD>216.1207682630917</TD><TD>51.36921387091623</TD><TD>344.4041791674738</TD><TD>22.611376</TD><TD>21.780666</TD><TD>20.335043</TD><TD>19.657686</TD><TD>20.867775</TD><TD>24.768904</TD><TD>18.918222</TD><TD>NaN</TD><TD>1.1404749</TD><TD>2.270896</TD><TD>8.247584</TD><TD>4.557308</TD><TD>0.12474167</TD><TD>27.131466</TD><TD>-16.119947</TD><TD>14.969961</TD><TD>22.357286</TD><TD>21.609507</TD><TD>20.209183</TD><TD>20.85323</TD><TD>24.759972</TD><TD>18.916317</TD><TD>NaN</TD><TD>19.561949</TD><TD>54.69691</TD><TD>102.14795</TD><TD>121.22311</TD><TD>4.018028</TD><TD>0.06737731</TD><TD>1.0115354</TD><TD>-0.035418935</TD><TD>362.40607</TD><TD>0.83070946</TD><TD>1.4456234</TD><TD>2.12298</TD><TD>0.6773567</TD><TD>-1.2100887</TD><TD>-3.9011288</TD><TD>5.8506813</TD><TD>NaN</TD><TD>92.243347</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1469</TD><TD>1</TD><TD>51422</TD><TD>4323</TD><TD>PSF</TD><TD>217.326645091873</TD><TD>-3.444499301214581</TD><TD>7.232522e+16</TD><TD>1.0368243e+17</TD><TD>3175.6853</TD><TD>2562.033</TD><TD>7.9993176e+07</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07900463</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD>GE</TD><TD>3643098875168270592</TD><TD>-19.04086</TD><TD>0.43725395</TD><TD>4.643469</TD><TD>3485.5208</TD><TD>4858.776</TD><TD>4854.261</TD><TD>2016</TD><TD>11.880778</TD><TD>4748.6387</TD><TD>233</TD><TD>12.280017</TD><TD>1025.8438</TD><TD>0</TD><TD>11.315771</TD><TD>2549.5552</TD><TD>0</TD><TD>0</TD><TD>0.08476414</TD><TD>11.210432</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.2103775</TD><TD>0.025195949</TD><TD>31</TD><TD>10099.707</TD><TD>15704.567</TD><TD>17548.57</TD><TD>17580.166</TD><TD>7136.6284</TD><TD>3805.6145</TD><TD>777.7429</TD><TD>-204.1042</TD><TD>0.41871116</TD><TD>0.11967854</TD><TD>0.013756637</TD><TD>0.07006401</TD><TD>0.06610815</TD><TD>0.048366006</TD><TD>0.0014094646</TD><TD>4.8789702e-06</TD><TD>7868.6504</TD><TD>12235.381</TD><TD>13672.038</TD><TD>13696.654</TD><TD>7821.387</TD><TD>12161.889</TD><TD>13589.916</TD><TD>13614.385</TD><TD>0.79146487</TD><TD>0.8542441</TD><TD>0.8906147</TD><TD>0.9156514</TD><TD>0.9867003</TD><TD>0.99181116</TD><TD>0.99824786</TD><TD>0.99933803</TD><TD>25</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>210</TD><TD>205</TD><TD>23</TD><TD>24</TD><TD>121.02</TD><TD>28.740168</TD><TD>27.624128</TD><TD>23.58551</TD><TD>101.41298</TD><TD>16.860231</TD><TD>0.41182482</TD><TD>0.08277306</TD><TD>4.282375e-08</TD><TD>2.580247e-08</TD><TD>1.4787854e-07</TD><TD>4.0493654e-07</TD><TD>0.00023264404</TD><TD>0.00023333661</TD><TD>0.025358787</TD><TD>2.5184484</TD><TD>0.9046024</TD><TD>0.9582771</TD><TD>0.9691439</TD><TD>0.96093595</TD><TD>1</TD><TD>1</TD><TD>0.9438613</TD><TD>0.9999998</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>66</TD><TD>2</TD><TD>2</TD><TD>2</TD><TD>0</TD><TD>2</TD><TD>2</TD><TD>2</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>4.7225423</TD><TD>3.8827472</TD><TD>3.207445</TD><TD>3.2643983</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>303.0818</TD><TD>244.26051</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783549</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.69821268099538</TD><TD>216.1188885647137</TD><TD>51.37116177194294</TD><TD>344.403475888727</TD><TD>12.489228</TD><TD>12.009935</TD><TD>11.889396</TD><TD>11.887443</TD><TD>12.866267</TD><TD>13.548938</TD><TD>15.27291</TD><TD>NaN</TD><TD>12760.777</TD><TD>18384.168</TD><TD>19703.887</TD><TD>7232.8228</TD><TD>3837.0354</TD><TD>779.10803</TD><TD>-204.2394</TD><TD>19199.629</TD><TD>12.235307</TD><TD>11.83889</TD><TD>11.76362</TD><TD>12.85173</TD><TD>13.54001</TD><TD>15.271006</TD><TD>NaN</TD><TD>11.791768</TD><TD>6535.3076</TD><TD>5432.93</TD><TD>2058.2488</TD><TD>1834.9346</TD><TD>836.9411</TD><TD>29.198675</TD><TD>-0.45083335</TD><TD>4653.401</TD><TD>0.47929287</TD><TD>0.12053967</TD><TD>0.12249279</TD><TD>0.001953125</TD><TD>-0.9788246</TD><TD>-0.6826706</TD><TD>-1.7239723</TD><TD>NaN</TD><TD>80.70929</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1660</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3299140343489</TD><TD>-3.44676876225981</TD><TD>4.719801e+09</TD><TD>4.731827e+09</TD><TD>3130.8464</TD><TD>2530.854</TD><TD>91.96081</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07910905</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.038942948</TD><TD>0.08641198</TD><TD>0.19793992</TD><TD>0.301804</TD><TD>-2.347802</TD><TD>-1.8538907</TD><TD>-43.141376</TD><TD>921.37683</TD><TD>4580.4976</TD><TD>3590.283</TD><TD>341.83447</TD><TD>954.88446</TD><TD>2.7156146</TD><TD>0.6098706</TD><TD>0.0013925525</TD><TD>4.7037e-06</TD><TD>0.030332293</TD><TD>0.06730547</TD><TD>0.15417351</TD><TD>0.23507227</TD><TD>0.030332291</TD><TD>0.06730547</TD><TD>0.15417351</TD><TD>0.23507227</TD><TD>0.7912203</TD><TD>0.85406625</TD><TD>0.8904783</TD><TD>0.91554475</TD><TD>0.98668283</TD><TD>0.99180037</TD><TD>0.99824554</TD><TD>0.9993372</TD><TD>25</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>212</TD><TD>206</TD><TD>23</TD><TD>23</TD><TD>1.0878139</TD><TD>0.9300788</TD><TD>0.8930022</TD><TD>1.030194</TD><TD>15.880259</TD><TD>1.8424327</TD><TD>0.7247391</TD><TD>0.12703976</TD><TD>0.07263307</TD><TD>0.029628899</TD><TD>0.026169078</TD><TD>0.03838597</TD><TD>67.69833</TD><TD>58.978603</TD><TD>2.4540253</TD><TD>1.0785029</TD><TD>0.050270133</TD><TD>0.0095107285</TD><TD>0.008907374</TD><TD>0.010992108</TD><TD>0.9616926</TD><TD>0.99969023</TD><TD>1</TD><TD>0.99999994</TD><TD>24</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>2048</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>4690.2173</TD><TD>3663.228</TD><TD>343.56036</TD><TD>968.4405</TD><TD>2779.381</TD><TD>2049.0356</TD><TD>180.69621</TD><TD>496.10156</TD><TD>4.722904</TD><TD>3.8748481</TD><TD>3.4671123</TD><TD>3.2642276</TD><TD>4.5177374</TD><TD>3.8795125</TD><TD>3.467254</TD><TD>3.2644467</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>298.80844</TD><TD>241.2915</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783740</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.69711437199266</TD><TD>216.1227760167267</TD><TD>51.36740345468385</TD><TD>344.4055476580933</TD><TD>26.023928</TD><TD>25.158566</TD><TD>24.258667</TD><TD>23.800688</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>15.088907</TD><TD>0.049218845</TD><TD>0.10117714</TD><TD>0.22228494</TD><TD>-2.37949</TD><TD>-1.8692175</TD><TD>-43.2172</TD><TD>921.9879</TD><TD>0.3296442</TD><TD>25.769672</TD><TD>24.987293</TD><TD>24.132725</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>15.088187</TD><TD>23.704885</TD><TD>2.6356344</TD><TD>5.177717</TD><TD>3.6596649</TD><TD>-3.8689713</TD><TD>-1.4477813</TD><TD>-1.6099033</TD><TD>1.9982835</TD><TD>9.326107</TD><TD>0.86536217</TD><TD>0.8998985</TD><TD>1.3578777</TD><TD>0.4579792</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>35.447422</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1674</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3301909766832</TD><TD>-3.445829085421829</TD><TD>8.967824e+09</TD><TD>9.018526e+09</TD><TD>3127.0493</TD><TD>2543.766</TD><TD>184.63205</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07909771</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.11436151</TD><TD>0.20282207</TD><TD>0.19631645</TD><TD>0.26185924</TD><TD>-8.334323</TD><TD>1.7766412</TD><TD>3.8715286</TD><TD>-604.87695</TD><TD>4727.582</TD><TD>3545.5105</TD><TD>341.2685</TD><TD>955.39496</TD><TD>2.5520492</TD><TD>0.58766043</TD><TD>0.0013984102</TD><TD>4.7058397e-06</TD><TD>0.08906164</TD><TD>0.15795232</TD><TD>0.15288591</TD><TD>0.20392886</TD><TD>0.08906165</TD><TD>0.15795234</TD><TD>0.15288593</TD><TD>0.20392887</TD><TD>0.79124683</TD><TD>0.85408556</TD><TD>0.89049315</TD><TD>0.9155563</TD><TD>0.98668474</TD><TD>0.99180156</TD><TD>0.99824584</TD><TD>0.99933726</TD><TD>25</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>212</TD><TD>205</TD><TD>23</TD><TD>23</TD><TD>1.0715187</TD><TD>1.0364423</TD><TD>0.9898959</TD><TD>0.94731075</TD><TD>23.916315</TD><TD>3.0738015</TD><TD>0.62638885</TD><TD>0.11780149</TD><TD>0.026703304</TD><TD>0.008958089</TD><TD>0.030324094</TD><TD>0.052261807</TD><TD>22.26563</TD><TD>66.70307</TD><TD>26.384035</TD><TD>1.3081478</TD><TD>0.017914865</TD><TD>0.010293301</TD><TD>0.012957488</TD><TD>0.01568094</TD><TD>0.96154016</TD><TD>0.9999903</TD><TD>0.99971503</TD><TD>1</TD><TD>25</TD><TD>21</TD><TD>3</TD><TD>20</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.2405916</TD><TD>1.2013028</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>343.56036</TD><TD>968.4405</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>180.69621</TD><TD>496.10156</TD><TD>4.7195673</TD><TD>3.8818264</TD><TD>3.4710517</TD><TD>3.2625995</TD><TD>4.7204614</TD><TD>3.8822653</TD><TD>3.4727087</TD><TD>3.2629352</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>298.44705</TD><TD>242.52193</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783754</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.69809302027832</TD><TD>216.1227345530259</TD><TD>51.36799857814717</TD><TD>344.4067937690435</TD><TD>24.8543</TD><TD>24.232212</TD><TD>24.267609</TD><TD>23.95483</TD><TD>NaN</TD><TD>21.876001</TD><TD>21.030294</TD><TD>NaN</TD><TD>0.14453329</TD><TD>0.23747279</TD><TD>0.22045812</TD><TD>-8.4467945</TD><TD>1.7913274</TD><TD>3.878332</TD><TD>-605.2781</TD><TD>0.28601107</TD><TD>24.60008</TD><TD>24.060965</TD><TD>24.141685</TD><TD>NaN</TD><TD>21.867064</TD><TD>21.028387</TD><TD>NaN</TD><TD>23.859043</TD><TD>7.8632016</TD><TD>12.076876</TD><TD>3.626643</TD><TD>-13.314193</TD><TD>1.3619556</TD><TD>0.14477706</TD><TD>-1.3121564</TD><TD>8.093928</TD><TD>0.6220875</TD><TD>-0.035396576</TD><TD>0.2773819</TD><TD>0.31277847</TD><TD>NaN</TD><TD>NaN</TD><TD>0.84570694</TD><TD>NaN</TD><TD>83.820076</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1273</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>PSF</TD><TD>217.3230381997234</TD><TD>-3.441555466422864</TD><TD>5.7595514e+11</TD><TD>5.7412826e+11</TD><TD>3225.161</TD><TD>2602.4773</TD><TD>13403.241</TD><TD>13401.957</TD><TD>13402.646</TD><TD>13402.633</TD><TD>0</TD><TD>0.078881495</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.099832304</TD><TD>0.3817233</TD><TD>2.0254755</TD><TD>3.9912112</TD><TD>1.428224</TD><TD>3.9518688</TD><TD>5.436673</TD><TD>43.69916</TD><TD>4544.7266</TD><TD>3468.2979</TD><TD>269.46622</TD><TD>842.115</TD><TD>2.9674206</TD><TD>0.6278325</TD><TD>0.0014514577</TD><TD>4.813492e-06</TD><TD>0.07760465</TD><TD>0.29673266</TD><TD>1.5745037</TD><TD>3.1025684</TD><TD>0.07760466</TD><TD>0.2967327</TD><TD>1.5745038</TD><TD>3.1025686</TD><TD>0.7917534</TD><TD>0.85445386</TD><TD>0.8907755</TD><TD>0.91577715</TD><TD>0.98672086</TD><TD>0.99182385</TD><TD>0.9982506</TD><TD>0.9993391</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>209</TD><TD>205</TD><TD>24</TD><TD>24</TD><TD>0.9571505</TD><TD>0.9655054</TD><TD>0.96036285</TD><TD>0.99666846</TD><TD>8.522224</TD><TD>1.1179898</TD><TD>0.46435016</TD><TD>0.06615782</TD><TD>0.0007815887</TD><TD>0.00020519661</TD><TD>7.985761e-05</TD><TD>0.00025678176</TD><TD>65.2325</TD><TD>16.067247</TD><TD>15.907771</TD><TD>16.513792</TD><TD>0.04402511</TD><TD>0.007979567</TD><TD>0.009363854</TD><TD>0.010667476</TD><TD>0.96153855</TD><TD>0.95454556</TD><TD>1</TD><TD>0.95030564</TD><TD>24</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>2048</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4688.5947</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2777.461</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>4.7234097</TD><TD>3.8809836</TD><TD>2.8083408</TD><TD>3.2557976</TD><TD>4.5177298</TD><TD>3.8810828</TD><TD>2.808414</TD><TD>3.2559018</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>307.79724</TD><TD>248.11217</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783353</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.69984080424302</TD><TD>216.1144551040357</TD><TD>51.37566350727983</TD><TD>344.4016054600215</TD><TD>25.001822</TD><TD>23.545628</TD><TD>21.733683</TD><TD>20.997238</TD><TD>22.113008</TD><TD>21.007994</TD><TD>20.661667</TD><TD>18.398817</TD><TD>0.12609015</TD><TD>0.44674537</TD><TD>2.2738338</TD><TD>1.4474448</TD><TD>3.9844463</TD><TD>5.446201</TD><TD>43.72806</TD><TD>4.358278</TD><TD>24.748297</TD><TD>23.37485</TD><TD>21.608103</TD><TD>22.098495</TD><TD>20.99908</TD><TD>20.659765</TD><TD>18.3981</TD><TD>20.901712</TD><TD>6.7301536</TD><TD>22.480547</TD><TD>33.249043</TD><TD>2.4602876</TD><TD>3.131298</TD><TD>0.20712638</TD><TD>0.095874526</TD><TD>115.82182</TD><TD>1.4561939</TD><TD>1.811945</TD><TD>2.5483894</TD><TD>0.7364445</TD><TD>-1.1157703</TD><TD>1.1050148</TD><TD>0.34632683</TD><TD>2.2628498</TD><TD>90.444283</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1424</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>REX</TD><TD>217.325784929884</TD><TD>-3.440128115986607</TD><TD>8.587106e+09</TD><TD>8.4793e+09</TD><TD>3187.4895</TD><TD>2622.0938</TD><TD>268.0334</TD><TD>308.31982</TD><TD>308.79468</TD><TD>309.59387</TD><TD>0</TD><TD>0.078918934</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.06601088</TD><TD>0.15465946</TD><TD>0.38058478</TD><TD>0.92035</TD><TD>4.872125</TD><TD>6.665607</TD><TD>71.00847</TD><TD>1367.9626</TD><TD>2945.8958</TD><TD>2059.4648</TD><TD>144.41068</TD><TD>481.39288</TD><TD>2.4268231</TD><TD>0.5785953</TD><TD>0.0014256309</TD><TD>4.853939e-06</TD><TD>0.036659807</TD><TD>0.085891694</TD><TD>0.21136162</TD><TD>0.5111257</TD><TD>0.036661055</TD><TD>0.085894994</TD><TD>0.21136998</TD><TD>0.5111412</TD><TD>0.7916657</TD><TD>0.8543901</TD><TD>0.89072657</TD><TD>0.91573894</TD><TD>0.9867146</TD><TD>0.99182</TD><TD>0.99824977</TD><TD>0.99933875</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>207</TD><TD>204</TD><TD>24</TD><TD>24</TD><TD>1.1024543</TD><TD>1.0212616</TD><TD>0.8127904</TD><TD>0.970119</TD><TD>18.518696</TD><TD>1.320943</TD><TD>0.55564</TD><TD>0.073460616</TD><TD>0.24018425</TD><TD>0.22814515</TD><TD>0.08429409</TD><TD>0.21922638</TD><TD>25.859602</TD><TD>12.368475</TD><TD>1.6359215</TD><TD>0.87109613</TD><TD>0.0002626146</TD><TD>0.0003370319</TD><TD>0.00013895963</TD><TD>0.00022336199</TD><TD>0.96187305</TD><TD>0.95485514</TD><TD>1</TD><TD>0.95000035</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>7.6747813</TD><TD>6.7724495</TD><TD>5.5456595</TD><TD>6.2049413</TD><TD>7.674615</TD><TD>6.7718096</TD><TD>5.545776</TD><TD>6.2050076</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>304.2085</TD><TD>249.98273</TD><TD>1</TD><TD>0</TD><TD>0.43481714</TD><TD>785.37036</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783504</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.70207479839126</TD><TD>216.116629253363</TD><TD>51.37519654865757</TD><TD>344.4065005544584</TD><TD>25.450962</TD><TD>24.526558</TD><TD>23.548872</TD><TD>22.590117</TD><TD>20.780704</TD><TD>20.440401</TD><TD>17.871725</TD><TD>14.659815</TD><TD>0.083382264</TD><TD>0.1810174</TD><TD>0.42727453</TD><TD>4.9377246</TD><TD>6.7205815</TD><TD>71.132965</TD><TD>1368.8678</TD><TD>1.0050354</TD><TD>25.197315</TD><TD>24.3557</TD><TD>23.423233</TD><TD>20.766182</TD><TD>20.431482</TD><TD>17.869823</TD><TD>14.659096</TD><TD>22.494547</TD><TD>3.5828135</TD><TD>7.018652</TD><TD>4.573525</TD><TD>7.5899253</TD><TD>5.070224</TD><TD>2.6811042</TD><TD>3.0138483</TD><TD>20.193094</TD><TD>0.92440414</TD><TD>0.9776859</TD><TD>1.9364414</TD><TD>0.9587555</TD><TD>1.809412</TD><TD>0.34030342</TD><TD>2.568676</TD><TD>3.2119102</TD><TD>87.944885</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1323</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>REX</TD><TD>217.3240752245223</TD><TD>-3.440034230473258</TD><TD>1.3792324e+10</TD><TD>1.3618375e+10</TD><TD>3210.9397</TD><TD>2623.3813</TD><TD>343.68094</TD><TD>357.4256</TD><TD>363.51428</TD><TD>362.58533</TD><TD>0</TD><TD>0.07887675</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.04798733</TD><TD>0.11858515</TD><TD>0.23165117</TD><TD>0.89128464</TD><TD>-0.34574565</TD><TD>4.150647</TD><TD>-77.60418</TD><TD>3153.6213</TD><TD>3777.4531</TD><TD>2687.1047</TD><TD>197.92575</TD><TD>645.35394</TD><TD>2.6867535</TD><TD>0.6078565</TD><TD>0.001444075</TD><TD>4.866577e-06</TD><TD>0.03186313</TD><TD>0.07873942</TD><TD>0.15381418</TD><TD>0.59180456</TD><TD>0.0318847</TD><TD>0.07878714</TD><TD>0.15389943</TD><TD>0.59198684</TD><TD>0.79176456</TD><TD>0.85446197</TD><TD>0.8907817</TD><TD>0.915782</TD><TD>0.9867217</TD><TD>0.9918244</TD><TD>0.9982507</TD><TD>0.9993391</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>207</TD><TD>204</TD><TD>24</TD><TD>24</TD><TD>1.1052824</TD><TD>0.99274915</TD><TD>0.9894686</TD><TD>0.9906056</TD><TD>5.871266</TD><TD>0.8167268</TD><TD>0.46542388</TD><TD>0.06497295</TD><TD>0.3413714</TD><TD>0.23624557</TD><TD>0.14270262</TD><TD>0.13262323</TD><TD>297.52908</TD><TD>14.207047</TD><TD>2.1675804</TD><TD>0.9481415</TD><TD>0.009652729</TD><TD>0.0067891004</TD><TD>0.00808216</TD><TD>0.008890848</TD><TD>0.961996</TD><TD>0.9549744</TD><TD>1.0000001</TD><TD>0.95</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>6.068204</TD><TD>5.216552</TD><TD>4.062954</TD><TD>4.6214833</TD><TD>6.0680175</TD><TD>5.215703</TD><TD>4.063097</TD><TD>4.6217227</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>306.4429</TD><TD>250.10449</TD><TD>1</TD><TD>0</TD><TD>0.2801461</TD><TD>1012.2228</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783403</TD><TD>2658118</TD><TD>416874</TD><TD>106028134</TD><TD>10.70161429736112</TD><TD>216.1149541158923</TD><TD>51.37628004650431</TD><TD>344.404382842331</TD><TD>25.797184</TD><TD>24.814924</TD><TD>24.087914</TD><TD>22.624958</TD><TD>NaN</TD><TD>20.95471</TD><TD>NaN</TD><TD>13.752976</TD><TD>0.06060808</TD><TD>0.13878343</TD><TD>0.2600538</TD><TD>-0.35039836</TD><TD>4.184861</TD><TD>-77.740166</TD><TD>3155.707</TD><TD>0.9732498</TD><TD>25.543674</TD><TD>24.644156</TD><TD>23.962341</TD><TD>NaN</TD><TD>20.945797</TD><TD>NaN</TD><TD>13.752258</TD><TD>22.52944</TD><TD>2.9493487</TD><TD>6.1471334</TD><TD>3.2590096</TD><TD>-0.56672275</TD><TD>3.2360585</TD><TD>-2.9490354</TD><TD>6.9569893</TD><TD>22.642033</TD><TD>0.98225975</TD><TD>0.7270107</TD><TD>2.1899662</TD><TD>1.4629555</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>75.410904</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1359</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>REX</TD><TD>217.3247533457332</TD><TD>-3.439873903745176</TD><TD>6.778541e+10</TD><TD>6.7672e+10</TD><TD>3201.639</TD><TD>2625.5854</TD><TD>1778.3308</TD><TD>1825.2191</TD><TD>1829.929</TD><TD>1830.2845</TD><TD>0</TD><TD>0.07888911</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.19121335</TD><TD>0.42413744</TD><TD>0.75789255</TD><TD>1.6214068</TD><TD>7.1121073</TD><TD>0.81807595</TD><TD>116.32204</TD><TD>-3985.5305</TD><TD>3925.1736</TD><TD>2820.57</TD><TD>213.51886</TD><TD>694.0745</TD><TD>2.450485</TD><TD>0.59349704</TD><TD>0.0014513783</TD><TD>4.8814804e-06</TD><TD>0.13292123</TD><TD>0.2948375</TD><TD>0.5268461</TD><TD>1.1271148</TD><TD>0.13296151</TD><TD>0.29494226</TD><TD>0.5270984</TD><TD>1.1276706</TD><TD>0.7917356</TD><TD>0.8544409</TD><TD>0.89076555</TD><TD>0.9157694</TD><TD>0.9867196</TD><TD>0.9918231</TD><TD>0.9982504</TD><TD>0.99933904</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>207</TD><TD>204</TD><TD>24</TD><TD>24</TD><TD>1.067135</TD><TD>1.0061811</TD><TD>0.976549</TD><TD>0.9204986</TD><TD>7.153139</TD><TD>0.8707647</TD><TD>0.4751647</TD><TD>0.067030005</TD><TD>0.10250269</TD><TD>0.09451948</TD><TD>0.06706546</TD><TD>0.11949188</TD><TD>15.571082</TD><TD>88.437096</TD><TD>0.8685171</TD><TD>1.1199336</TD><TD>0.0023187962</TD><TD>0.0018378663</TD><TD>0.0025289438</TD><TD>0.0025571075</TD><TD>0.96276516</TD><TD>0.95560616</TD><TD>1.0000001</TD><TD>0.94999987</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>5.6716986</TD><TD>4.831358</TD><TD>3.7017345</TD><TD>4.227141</TD><TD>5.6763487</TD><TD>4.831056</TD><TD>3.70181</TD><TD>4.2272096</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>305.55676</TD><TD>250.31485</TD><TD>1</TD><TD>0</TD><TD>0.2322444</TD><TD>4234.424</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783439</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.70198399537315</TD><TD>216.1155538006971</TD><TD>51.37600974830181</TD><TD>344.4054096928476</TD><TD>24.296204</TD><TD>23.431234</TD><TD>22.800982</TD><TD>21.97527</TD><TD>20.370005</TD><TD>22.718016</TD><TD>17.335846</TD><TD>NaN</TD><TD>0.24151163</TD><TD>0.49639177</TD><TD>0.8508328</TD><TD>7.20783</TD><TD>0.82482046</TD><TD>116.52591</TD><TD>-3988.1665</TD><TD>1.7705405</TD><TD>24.042654</TD><TD>23.260439</TD><TD>22.67539</TD><TD>20.355488</TD><TD>22.7091</TD><TD>17.333944</TD><TD>NaN</TD><TD>21.879736</TD><TD>11.979747</TD><TD>22.525532</TD><TD>11.074542</TD><TD>11.13331</TD><TD>0.63023555</TD><TD>4.431516</TD><TD>-8.80566</TD><TD>42.71644</TD><TD>0.86496925</TD><TD>0.63025284</TD><TD>1.455965</TD><TD>0.8257122</TD><TD>1.6052647</TD><TD>-2.348011</TD><TD>5.3821697</TD><TD>NaN</TD><TD>80.663155</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1691</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3304033358044</TD><TD>-3.442562724793041</TD><TD>8.779783e+09</TD><TD>8.732599e+09</TD><TD>3124.1414</TD><TD>2588.6477</TD><TD>191.07191</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07906522</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.08595743</TD><TD>0.16739227</TD><TD>0.22154965</TD><TD>0.34514976</TD><TD>-5.505301</TD><TD>2.2272346</TD><TD>35.337845</TD><TD>-474.6789</TD><TD>4777.8706</TD><TD>3562.642</TD><TD>286.48956</TD><TD>955.2318</TD><TD>2.8829403</TD><TD>0.62490726</TD><TD>0.0013906889</TD><TD>4.6922437e-06</TD><TD>0.066907786</TD><TD>0.13029528</TD><TD>0.17245044</TD><TD>0.26865864</TD><TD>0.06693088</TD><TD>0.13038719</TD><TD>0.17253247</TD><TD>0.26881164</TD><TD>0.79132295</TD><TD>0.8541409</TD><TD>0.8905356</TD><TD>0.9155895</TD><TD>0.98669016</TD><TD>0.9918049</TD><TD>0.99824655</TD><TD>0.99933755</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>20</TD><TD>209</TD><TD>204</TD><TD>23</TD><TD>23</TD><TD>1.0006473</TD><TD>0.97254914</TD><TD>1.1028177</TD><TD>0.92891425</TD><TD>9.387482</TD><TD>1.9779298</TD><TD>0.70447135</TD><TD>0.10072456</TD><TD>0.009924359</TD><TD>0.012146203</TD><TD>0.0072203786</TD><TD>0.012685773</TD><TD>19.694967</TD><TD>31.092049</TD><TD>2.264015</TD><TD>1.8042852</TD><TD>0.013882638</TD><TD>0.012172279</TD><TD>0.010988025</TD><TD>0.022445643</TD><TD>1</TD><TD>0.99999994</TD><TD>0.6667727</TD><TD>0.9957954</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>20</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2013028</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>289.16058</TD><TD>968.4405</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>496.10156</TD><TD>4.716164</TD><TD>3.8814008</TD><TD>2.7976093</TD><TD>3.234465</TD><TD>4.716675</TD><TD>3.8816357</TD><TD>2.7974412</TD><TD>3.2567353</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>298.17145</TD><TD>246.7984</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783771</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.70125376829645</TD><TD>216.1218687848627</TD><TD>51.37050943652697</TD><TD>344.4101574034881</TD><TD>25.164291</TD><TD>24.440662</TD><TD>24.136322</TD><TD>23.654982</TD><TD>NaN</TD><TD>21.630585</TD><TD>18.6294</TD><TD>NaN</TD><TD>0.10862497</TD><TD>0.19597736</TD><TD>0.24878247</TD><TD>-5.579564</TD><TD>2.245638</TD><TD>35.399918</TD><TD>-474.99356</TD><TD>0.37696996</TD><TD>24.910175</TD><TD>24.269485</TD><TD>24.01045</TD><TD>NaN</TD><TD>21.62165</TD><TD>18.627495</TD><TD>NaN</TD><TD>23.559233</TD><TD>5.9415617</TD><TD>9.991288</TD><TD>3.74995</TD><TD>-9.347573</TD><TD>1.7606529</TD><TD>1.3178169</TD><TD>-1.0282298</TD><TD>10.667483</TD><TD>0.723629</TD><TD>0.30434036</TD><TD>0.7856808</TD><TD>0.4813404</TD><TD>NaN</TD><TD>NaN</TD><TD>3.0011845</TD><TD>NaN</TD><TD>37.596546</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1568</TD><TD>1</TD><TD>2050</TD><TD>3</TD><TD>PSF</TD><TD>217.3284476010911</TD><TD>-3.440724834514148</TD><TD>2.5881168e+10</TD><TD>2.5876744e+10</TD><TD>3150.9683</TD><TD>2613.8984</TD><TD>649.4966</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.07899613</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.10948347</TD><TD>0.254058</TD><TD>0.560496</TD><TD>0.6383266</TD><TD>-2.1117496</TD><TD>1.8778275</TD><TD>3.1313095</TD><TD>-1078.8878</TD><TD>4737.7646</TD><TD>3509.4897</TD><TD>282.13794</TD><TD>912.45953</TD><TD>2.924731</TD><TD>0.6121506</TD><TD>0.0013988087</TD><TD>4.846853e-06</TD><TD>0.08528872</TD><TD>0.19791374</TD><TD>0.43663198</TD><TD>0.4972628</TD><TD>0.08529016</TD><TD>0.19791946</TD><TD>0.43663707</TD><TD>0.4972723</TD><TD>0.79148483</TD><TD>0.8542586</TD><TD>0.8906258</TD><TD>0.9156601</TD><TD>0.9867017</TD><TD>0.99181205</TD><TD>0.99824804</TD><TD>0.99933815</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>208</TD><TD>203</TD><TD>23</TD><TD>24</TD><TD>1.1189121</TD><TD>1.0658396</TD><TD>1.1036571</TD><TD>1.0111421</TD><TD>13.096079</TD><TD>1.7795293</TD><TD>0.5035411</TD><TD>0.08970471</TD><TD>0.01581433</TD><TD>0.0071935803</TD><TD>0.0021940568</TD><TD>0.017289795</TD><TD>52.65903</TD><TD>46.166336</TD><TD>36.128834</TD><TD>1.6044317</TD><TD>0.0022696513</TD><TD>0.0017211307</TD><TD>0.0016194812</TD><TD>0.0027961174</TD><TD>0.96157515</TD><TD>0.9545661</TD><TD>1</TD><TD>0.9500218</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4902.2104</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2944.3723</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>4.7140636</TD><TD>3.877494</TD><TD>2.80165</TD><TD>3.2495968</TD><TD>4.7149644</TD><TD>3.8787975</TD><TD>2.8017</TD><TD>3.2496245</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>300.7284</TD><TD>249.20328</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>10995442468783648</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.70236542871094</TD><TD>216.1193856851193</TD><TD>51.37314548057811</TD><TD>344.4093722722797</TD><TD>24.901628</TD><TD>23.987667</TD><TD>23.128569</TD><TD>22.987392</TD><TD>NaN</TD><TD>21.81586</TD><TD>21.260685</TD><TD>NaN</TD><TD>0.13832669</TD><TD>0.29740176</TD><TD>0.62932825</TD><TD>-2.1402109</TD><TD>1.89333</TD><TD>3.136805</TD><TD>-1079.6023</TD><TD>0.6971218</TD><TD>24.647736</TD><TD>23.81664</TD><TD>23.002808</TD><TD>NaN</TD><TD>21.806934</TD><TD>21.258781</TD><TD>NaN</TD><TD>22.891727</TD><TD>7.535903</TD><TD>15.050636</TD><TD>9.41463</TD><TD>-3.6114814</TD><TD>1.4692132</TD><TD>0.11711302</TD><TD>-2.375233</TD><TD>19.281897</TD><TD>0.9139614</TD><TD>0.85909843</TD><TD>1.0002747</TD><TD>0.14117622</TD><TD>NaN</TD><TD>NaN</TD><TD>0.5551758</TD><TD>NaN</TD><TD>26.998306</TD></TR>
+<TR><TD>10000</TD><TD>311080</TD><TD>2174m035</TD><TD>1698</TD><TD>1</TD><TD>2048</TD><TD>2</TD><TD>EXP</TD><TD>217.3304727567662</TD><TD>-3.440737716340687</TD><TD>1.986183e+09</TD><TD>1.7561335e+09</TD><TD>3123.1917</TD><TD>2613.7244</TD><TD>71.15162</TD><TD>75.41618</TD><TD>75.13124</TD><TD>113.55371</TD><TD>-4.959984</TD><TD>0.07905181</TD><TD>57123.24507838259</TD><TD>59352.28944749074</TD><TD></TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0.2529615</TD><TD>1.0069711</TD><TD>0.8984805</TD><TD>1.6759744</TD><TD>-4.705023</TD><TD>-3.0259957</TD><TD>-67.38924</TD><TD>1405.0878</TD><TD>401.43588</TD><TD>278.9662</TD><TD>16.998125</TD><TD>60.46638</TD><TD>1.9173657</TD><TD>0.39418364</TD><TD>0.0009516783</TD><TD>4.0005107e-06</TD><TD>0.025044197</TD><TD>0.099694155</TD><TD>0.08895315</TD><TD>0.16592814</TD><TD>0.025044193</TD><TD>0.09969415</TD><TD>0.088953145</TD><TD>0.16592813</TD><TD>0.79135436</TD><TD>0.85416377</TD><TD>0.89055306</TD><TD>0.9156032</TD><TD>0.9866924</TD><TD>0.99180627</TD><TD>0.99824685</TD><TD>0.9993377</TD><TD>25</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>209</TD><TD>204</TD><TD>23</TD><TD>24</TD><TD>1.078436</TD><TD>1.2653217</TD><TD>1.350861</TD><TD>1.1930591</TD><TD>6.3789086</TD><TD>1.0529174</TD><TD>0.6144963</TD><TD>0.10158016</TD><TD>11.92711</TD><TD>4.173271</TD><TD>3410.187</TD><TD>4.868189</TD><TD>29.044447</TD><TD>30.229317</TD><TD>1.6074327</TD><TD>0.8972623</TD><TD>0.0995488</TD><TD>0.07058954</TD><TD>0.06786886</TD><TD>0.074600115</TD><TD>0.9283631</TD><TD>0.95735025</TD><TD>0.66674036</TD><TD>0.90637517</TD><TD>24</TD><TD>21</TD><TD>2</TD><TD>19</TD><TD>2048</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>0</TD><TD>1.4415268</TD><TD>1.3086475</TD><TD>1.1126664</TD><TD>1.2000285</TD><TD>4688.5947</TD><TD>3663.228</TD><TD>289.16058</TD><TD>932.2245</TD><TD>2777.461</TD><TD>2049.0356</TD><TD>142.22157</TD><TD>475.88907</TD><TD>52.505352</TD><TD>49.921608</TD><TD>47.369827</TD><TD>49.618637</TD><TD>50.79557</TD><TD>50.35464</TD><TD>47.568985</TD><TD>49.948948</TD><TD>4.536778</TD><TD>0.7903335</TD><TD>0.0013928269</TD><TD>1.8764773e-05</TD><TD>2178m031</TD><TD>298.0818</TD><TD>249.18776</TD><TD>1</TD><TD>0</TD><TD>3.9815993</TD><TD>31.588528</TD><TD>0.043544404</TD><TD>525.7021</TD><TD>0.592929</TD><TD>1154.5549</TD><TD>10995442468783778</TD><TD>2658118</TD><TD>416874</TD><TD>106028132</TD><TD>10.70300394887315</TD><TD>216.1213376987446</TD><TD>51.37194130285071</TD><TD>344.4119733970284</TD><TD>23.992365</TD><TD>22.492458</TD><TD>22.616228</TD><TD>21.939331</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>14.630741</TD><TD>0.3196564</TD><TD>1.178897</TD><TD>1.0089017</TD><TD>-4.76848</TD><TD>-3.0509949</TD><TD>-67.50759</TD><TD>1406.019</TD><TD>1.8304592</TD><TD>23.73829</TD><TD>22.32131</TD><TD>22.490377</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>14.630022</TD><TD>21.8436</TD><TD>5.068302</TD><TD>16.818714</TD><TD>3.7043257</TD><TD>-6.514997</TD><TD>-1.8998425</TD><TD>-2.0789096</TD><TD>2.810355</TD><TD>13.032399</TD><TD>1.4999065</TD><TD>-0.12376976</TD><TD>0.5531273</TD><TD>0.67689705</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>NaN</TD><TD>10.789386</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

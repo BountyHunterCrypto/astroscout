@@ -1,0 +1,1867 @@
+{
+  "project": "jwst_followup",
+  "title": "JWST exoplanet atmosphere follow-up — the 4.3 μm CO2 band in the transmission spectrum of WASP-39 b (ERS programme 1366, NIRSpec PRISM)",
+  "run_dir": "runs/jwst_followup/20261221T095750Z",
+  "generated_at_utc": "2026-12-21T09:57:56Z",
+  "summary": "Four published reductions of the JWST NIRSpec PRISM transmission spectrum of the known hot Jupiter **WASP-39 b** (Zenodo 6959427; ERS programme 1366) all show a ~1,000 ppm absorption bump at **4.2-4.4 μm**. In the combined spectrum the CO2 band depth is **1,035 ± 61 ppm** above the adjacent continuum (3.9-4.1 + 4.5-4.7 μm), a **17.0σ** excess with the conservative correlated-reduction error; the individual reductions give 920-1052 ppm (14.3-19.7σ). A published remove-one-gas model comparison on the FIREFLY reduction over 3.7-4.9 μm gives **χ² = 85.02** for the full ScCHIMERA model versus **χ² = 873.24** for the same model without CO2 (N = 51): **Δχ² = 788.2 (≈28.1σ), ΔBIC = 788.2**, strongly preferring the model that contains CO2. Over the full PRISM range the full model has χ²/N = 1.29 (reproducing the published header value 1.29) versus χ² = 911.7 for no-CO2 (Δχ² = 789.1). Two negative-control windows show no comparable excess (-91 ± 98 ppm, -0.9σ at 4.95-5.15 μm; +62 ± 44 ppm, +1.4σ at 3.50-3.70 μm). This is **atmospheric characterisation of a known planet** (discovered by SuperWASP), not a planet discovery, and the band-depth/model-comparison diagnostic is **not a full atmospheric retrieval**.",
+  "sections": [
+    {
+      "title": "Target and archive parameters",
+      "markdown": "| Field | Value (NASA Exoplanet Archive pscomppars) |\n| --- | --- |\n| Planet / host | WASP-39 b / WASP-39 |\n| RA, Dec (deg) | 217.3266477, -3.4444994 |\n| Orbital period P (d) | 4.0552941 |\n| Transit depth pl_trandep | 2.34348052 % = 23,434.8 ppm |\n| Radius ratio pl_ratror | 0.1457 -> (Rp/Rs)^2 = 0.021228 = 21,228 ppm |\n| Transit duration (h) | 2.8032 |\n| Planet radius (R_earth) | 14.336311 |\n| Stellar radius (R_sun) / Teff (K) | 0.939 / 5485.0 |\n| V magnitude | 12.095 |\n| Discovery facility / method | SuperWASP / Transit |\n| Known planets in system (sy_pnum) | 1 |\n\nEvidence: [EV-JWST-0001](https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json) (pscomppars, queried via TAP). The archive transit depth (23,435 ppm) and the squared radius ratio (21,228 ppm) are literature composites from different fits; the NIRSpec PRISM spectrum's continuum (~21,200-21,400 ppm) lies between them. **WASP-39 b was discovered by SuperWASP from the ground**; JWST's role is follow-up atmospheric characterisation, not planet discovery.",
+      "level": 2
+    },
+    {
+      "title": "JWST programme 1366 observations from MAST",
+      "markdown": "MAST CAOM (`Mast.Caom.Filtered`, obs_collection=JWST, proposal_id=1366) returns **20 observations**: MIRI/SLITLESS (1), NIRCAM/GRISM (1), NIRCAM/IMAGE (8), NIRISS/SOSS (4), NIRSPEC/SLIT (6); targets WASP-18 (2), WASP-39 (17), WASP-43 (1).\n\n| obs_id | Target | Instrument | t_exptime (s) | Type | dataURL |\n| --- | --- | --- | --- | --- | --- |\n| jw01366-o002_t001_nircam_f322w2-grismr-subgrism256 | WASP-39 | NIRCAM/GRISM | 29080.424 | timeseries | mast:JWST/product/jw01366-o002_t001_nircam_f322w2-grismr-subgrism256_x1dints.fits |\n| jw01366021001_04102_00001-seg001_nis | WASP-18 | NIRISS/SOSS | 99.63 | timeseries | mast:JWST/product/jw01366021001_04102_00001-seg001_nis_rateints.fits |\n| jw01366001001_04102_00001-seg001_nis | WASP-39 | NIRISS/SOSS | 494.46 | timeseries | mast:JWST/product/jw01366001001_04102_00001-seg001_nis_rateints.fits |\n| jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048 | WASP-39 | NIRSPEC/SLIT | 176160.6 | timeseries | mast:JWST/product/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits |\n| jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512 | WASP-39 | NIRSPEC/SLIT | 97248.8 | timeseries | mast:JWST/product/jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits |\n| jw01366004001_04101_00001-seg002_nrs2 | WASP-39 | NIRSPEC/SLIT | 24312.2 | timeseries | mast:JWST/product/jw01366004001_04101_00001-seg002_nrs2_rateints.fits |\n| jw01366004001_04101_00001-seg001_nrs2 | WASP-39 | NIRSPEC/SLIT | 24312.2 | timeseries | mast:JWST/product/jw01366004001_04101_00001-seg001_nrs2_rateints.fits |\n| jw01366004001_04101_00001-seg003_nrs2 | WASP-39 | NIRSPEC/SLIT | 24312.2 | timeseries | mast:JWST/product/jw01366004001_04101_00001-seg003_nrs2_rateints.fits |\n| jw01366004001_04101_00001-seg004_nrs2 | WASP-39 | NIRSPEC/SLIT | 24312.2 | timeseries | mast:JWST/product/jw01366004001_04101_00001-seg004_nrs2_rateints.fits |\n| jw01366-o001_t001_niriss_clear-gr700xd-substrip256 | WASP-39 | NIRISS/SOSS | 106210.008 | timeseries | mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits |\n| jw01366-o021_t003_niriss_clear-gr700xd-substrip96 | WASP-18 | NIRISS/SOSS | 108397.44 | timeseries | mast:JWST/product/jw01366-o021_t003_niriss_clear-gr700xd-substrip96_x1dints.fits |\n| jw01366-o011_t002_miri_p750l-slitlessprism | WASP-43 | MIRI/SLITLESS | 952708.4399999998 | timeseries | mast:JWST/product/jw01366-o011_t002_miri_p750l-slitlessprism_x1dints.fits |\n| jw01366002001_04103_00001-seg003_nrca1 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg003_nrca1_rateints.fits |\n| jw01366002001_04103_00001-seg002_nrca1 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg002_nrca1_rateints.fits |\n| jw01366002001_04103_00001-seg001_nrca1 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg001_nrca1_rateints.fits |\n| jw01366002001_04103_00001-seg004_nrca1 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg004_nrca1_rateints.fits |\n| jw01366002001_04103_00001-seg002_nrca3 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg002_nrca3_rateints.fits |\n| jw01366002001_04103_00001-seg001_nrca3 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg001_nrca3_rateints.fits |\n| jw01366002001_04103_00001-seg003_nrca3 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg003_nrca3_rateints.fits |\n| jw01366002001_04103_00001-seg004_nrca3 | WASP-39 | NIRCAM/IMAGE | 29080.424 | timeseries | mast:JWST/product/jw01366002001_04103_00001-seg004_nrca3_rateints.fits |\n\nThe WASP-39 b NIRSpec PRISM observation is `jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512` (t_exptime = 97248.8 s total, delivered as four segment files of 24,312.2 s each). These are level-2 rateints products; the large `*_x1dints.fits` files (100+ MB) were **not** downloaded. The reduced spectra analysed here come from the compact Zenodo 6959427 archive. Evidence: [EV-JWST-0002](https://mast.stsci.edu/api/v0/invoke) (CAOM response), [EV-JWST-0024](https://www.stsci.edu/jwst/science-execution/program-information?id=1366) (programme citation).",
+      "level": 2
+    },
+    {
+      "title": "Data provenance and checksums (Zenodo 6959427)",
+      "markdown": "- **Record:** [Data & model products from \"Identification of carbon dioxide in an exoplanet atmosphere\"](https://zenodo.org/records/6959427) — DOI [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427) — evidence [EV-JWST-0003](https://zenodo.org/api/records/6959427)\n- **Archive file:** `JWST_ERS_1st_LOOK_PAPER_DATA.zip`, 375,091 bytes\n- **MD5:** `578368eb0c86014462f109d1e8699693` (verified against the Zenodo record checksum `578368eb0c86014462f109d1e8699693` and the expected size 375,091 bytes) — evidence [EV-JWST-0004](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content)\n- **SHA-256 (computed here):** `5f69e0279885104b49593aea7523903118895a0dadaaff47a5f6a1beda82f7fb`\n- **README units:** *\"Wavelength units for the above files are in microns, transit depth is in \\\"absolute\\\" (Rp/Rs)^2 (e.g., not ppm nor percent).\"* — evidence [EV-JWST-0005](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content)\n\nThe archive also contains `data-behind-figure1.csv` (light curves behind the paper's Figure 1), which is not used here. macOS resource-fork (`__MACOSX/`, `._*`) and `.DS_Store` entries are ignored. Each file used is extracted to `artifacts/extracted/` and stored byte-exact in the evidence register:\n\n| Extracted file (in artifacts/extracted/) | Kind | Points | Bytes | SHA-256 (short) | Evidence |\n| --- | --- | --- | --- | --- | --- |\n| TRANSMISSION_SPECTRA_DATA/EUREKA_REDUCTION.txt | transmission spectrum | 94 | 10,653 | 18ab790d131d28f4 | EV-JWST-0006 |\n| TRANSMISSION_SPECTRA_DATA/FIREFLY_REDUCTION.txt | transmission spectrum | 95 | 7,833 | 83e5e45d5867f1ab | EV-JWST-0007 |\n| TRANSMISSION_SPECTRA_DATA/TIBERIUS_REDUCTION.txt | transmission spectrum | 225 | 7,357 | 1025b98443d870a7 | EV-JWST-0008 |\n| TRANSMISSION_SPECTRA_DATA/TSHIRT_REDUCTION.txt | transmission spectrum | 67 | 2,015 | 5b789c6558209ca9 | EV-JWST-0009 |\n| MODEL_FITS/ScCHIMERA_MODEL.txt | model spectrum | 217 | 10,985 | 45d014400577a520 | EV-JWST-0010 |\n| MODEL_FITS/ScCHIMERA_MODEL_noCO2.txt | model spectrum | 95 | 4,778 | 7d41ab15efb4350e | EV-JWST-0011 |\n| MODEL_FITS/ScCHIMERA_MODEL_noH2O.txt | model spectrum | 95 | 4,778 | 759c9bf54f5a6dd3 | EV-JWST-0012 |\n| MODEL_FITS/ScCHIMERA_MODEL_noCO.txt | model spectrum | 95 | 4,778 | 7185d9a6cdad35fc | EV-JWST-0013 |\n| MODEL_FITS/ScCHIMERA_MODEL_noCH4.txt | model spectrum | 95 | 4,778 | 881b0ed401f714c1 | EV-JWST-0014 |\n| MODEL_FITS/ScCHIMERA_MODEL_noH2S.txt | model spectrum | 95 | 4,778 | e384f355bf77b2f3 | EV-JWST-0015 |\n| MODEL_FITS/ScCHIMERA_MODEL_noCloud.txt | model spectrum | 95 | 4,778 | f0542e25f98a643f | EV-JWST-0016 |\n| MODEL_FITS/PICASO_MODEL.txt | model spectrum | 95 | 4,901 | b24416fdef57135a | EV-JWST-0017 |\n| MODEL_FITS/ATMO_MODEL.txt | model spectrum | 95 | 3,451 | d35313f3f3cc8136 | EV-JWST-0018 |\n| MODEL_FITS/PHOENIX_MODEL.txt | model spectrum | 93 | 4,151 | 7dbb7b3c1057259e | EV-JWST-0019 |\n\nThe archive checksum, the extracted-file hashes and the evidence-register hashes can be re-verified from `evidence.json` without network access.",
+      "level": 2
+    },
+    {
+      "title": "Methods",
+      "markdown": "**Transmission spectroscopy.** During a transit, starlight filters through the planet's terminator atmosphere. At wavelengths where atmospheric gases absorb, the planet appears slightly larger and the transit is deeper. Plotting the measured transit depth (often expressed as (Rp/R*)^2 or transit depth in ppm) against wavelength yields a transmission spectrum whose peaks are absorption features of H2O, CO2, CO, SO2, Na, K and CH4. JWST's infrared sensitivity and stability make it the premier facility for this measurement, but interpreting abundances requires atmospheric retrievals and careful treatment of stellar contamination and clouds.\n\n**Units: (Rp/Rs)^2 and ppm.** Transmission spectra are commonly tabulated as (Rp/R*)^2, the wavelength-dependent ratio of planet to stellar area, or equivalently as transit depth in parts per million (1% = 10,000 ppm). For WASP-39 b, (Rp/R*)^2 is ~0.014 (1.4%, 14,000 ppm) in the optical and varies by hundreds of ppm across infrared absorption bands. The absolute level is set by the planet's radius at the reference pressure; the wavelength-dependent shape carries the atmospheric information. All spectra in the Zenodo archive are tabulated as absolute (Rp/Rs)^2; we multiply by 10^6 to quote ppm and never mix in the archive's percent-valued transit depth.\n\n**The 4.3 μm CO2 band and the band-depth metric.** CO2 has a strong fundamental asymmetric-stretch absorption band centred near 4.3 micron. In WASP-39 b's JWST NIRSpec PRISM spectrum the 4.3 micron region shows a clear bump in transit depth of several hundred ppm above the surrounding continuum, which is the basis of the 2023 Nature paper reporting the first unambiguous detection of CO2 in an exoplanet atmosphere. A 'remove-one-gas' model spectrum computed without CO2 (included in the Zenodo archive) provides a direct visual and statistical comparison. For a spectrum with depths y_i and errors σ_i, the mean depth in a window is the inverse-variance weighted mean Σ(y_i/σ_i²)/Σ(1/σ_i²) with error (Σ 1/σ_i²)^(-1/2). The CO2 band metric is Δ = <y>_[4.20,4.40] − <y>_continuum, where the continuum is the inverse-variance weighted combination of the blue window [3.90,4.10] μm and the red window [4.50,4.70] μm. The uncertainty is the quadrature sum of the band and continuum errors and σ = Δ/σ_Δ. All three CO2 windows are covered by every reduction. Two negative controls use the same recipe: a smooth long-wavelength region (band [4.95,5.15], continuum [4.75,4.90] + [5.18,5.28] μm) and a featureless short-wavelength window (band [3.50,3.70], continuum [3.30,3.45] + [3.75,3.90] μm).\n\n**Common grid and combination.** The four reductions are on different wavelength grids. Because the remove-one-gas models are tabulated on the 95-point FIREFLY grid (3.014-5.548 μm), we adopt that grid for the combined spectrum and the model comparison; EUREKA, TIBERIUS and TSHIRT are linearly interpolated onto it (no extrapolation; points outside a reduction's coverage are dropped). The combined depth is the inverse-variance weighted mean of the available reductions. Because the four reductions reduce the *same* JWST observation, their errors are correlated; the headline combined error is therefore the weighted mean of the individual sigmas (no 1/√N improvement). The textbook formal error (Σ1/σ_i²)^(-1/2) is also reported to show how optimistic it would be. Band metrics for individual reductions are computed on their native grids.\n\n**Model comparison: χ², Δχ² and BIC.** Given data points y_i with uncertainties sigma_i and a model m_i, chi-square = sum((y_i - m_i)^2 / sigma_i^2). The Bayesian Information Criterion BIC = chi-square + k ln(N) penalises model complexity (k parameters, N points). When comparing a full model with a model in which one gas has been removed (same number of parameters), a lower chi-square for the full model is evidence that the gas is required; AstroScout reports Delta chi-square = chi2(no-gas) - chi2(full) and the corresponding significance. This is a model-comparison diagnostic, not a full Bayesian retrieval. Here the published model spectra are used as fixed predictions (k = 0 free parameters fitted to the data). χ² = Σ((y_i − m_i)/σ_i)² is evaluated on the FIREFLY reduction in the CO2 window 3.7-4.9 μm (N = 51) and over the full PRISM range 3.0-5.6 μm (N = 95, except PHOENIX N = 93). The full ScCHIMERA model (native grid 2.805-6.643 μm) is linearly interpolated onto the data wavelengths. Δχ² = χ²(no-CO2) − χ²(full); with equal k, ΔBIC = Δχ², and √Δχ² is quoted as the equivalent Gaussian significance. The same comparison is repeated for each reduction and the combined spectrum as a cross-check.\n\n**JWST's role.** JWST has a small field of view and is heavily oversubscribed; it is not used to blindly search for transiting planets. Its exoplanet role is to characterise planets already found by surveys such as TESS, Kepler, WASP and K2 -- measuring transmission/emission spectra, phase curves and eclipse mapping. The AstroScout JWST pipeline therefore cross-matches a known planet and analyses its public JWST spectra rather than claiming new planet discoveries.",
+      "level": 2
+    },
+    {
+      "title": "Results — transmission spectra parsed",
+      "markdown": "| Reduction | Format | Coverage (μm) | Points used | Bad-pixel flags excluded | SHA-256 (short) | Evidence |\n| --- | --- | --- | --- | --- | --- | --- |\n| EUREKA | eureka_ecsv | 3.0085-5.2880 | 94 | 0 | 18ab790d131d | EV-JWST-0006 |\n| FIREFLY | firefly | 3.0139-5.5476 | 95 | 0 | 83e5e45d5867 | EV-JWST-0007 |\n| TIBERIUS | tiberius | 3.0007-5.3405 | 225 | 18 | 1025b98443d8 | EV-JWST-0008 |\n| TSHIRT | tshirt | 3.0170-5.4650 | 67 | 0 | 5b789c655820 | EV-JWST-0009 |\n\nAll four reductions span the CO2 band and both continuum windows (3.9-4.7 μm). TIBERIUS has 18 points flagged as bad pixel columns, which are excluded; EUREKA's asymmetric errors are symmetrised. On the 95-point FIREFLY grid, EUREKA covers 92 points, TIBERIUS and TSHIRT 93 points and FIREFLY all 95 (the last FIREFLY bin at 5.548 μm is 0.327 μm wide).",
+      "level": 2
+    },
+    {
+      "title": "Results — CO2 band depth (4.20-4.40 μm vs 3.90-4.10 + 4.50-4.70 μm)",
+      "markdown": "| Dataset | Band mean (ppm) | Continuum (ppm) | Δ depth (ppm) | Δ err (ppm) | Significance σ | N band/cont |\n| --- | --- | --- | --- | --- | --- | --- |\n| EUREKA | 22,344 | 21,320 | 1,024 | 52 | +19.68 | 9/17 |\n| FIREFLY | 22,400 | 21,369 | 1,032 | 57 | +17.98 | 7/18 |\n| TIBERIUS | 22,376 | 21,325 | 1,052 | 67 | +15.78 | 19/36 |\n| TSHIRT | 22,276 | 21,356 | 920 | 64 | +14.27 | 6/11 |\n| Combined (conservative correlated error) | 22,365 | 21,331 | 1,035 | 61 | +17.04 | 7/18 |\n| Combined (formal independent-reduction error) | 22,365 | 21,329 | 1,036 | 31 | +33.25 | 7/18 |\n\nThe band mean depth is 22,365 ppm versus a continuum of 21,331 ppm in the combined spectrum, an excess of **+1035 ± 61 ppm (17.0σ)** using the conservative correlated-reduction error. Each reduction on its native grid gives a consistent excess between 920 and 1052 ppm (14.3-19.7σ): EUREKA +1024 ± 52 ppm (19.7σ); FIREFLY +1032 ± 57 ppm (18.0σ); TIBERIUS +1052 ± 67 ppm (15.8σ); TSHIRT +920 ± 64 ppm (14.3σ). Treating the four reductions as independent measurements would shrink the combined error to 31 ppm (33.3σ), which is optimistic because they share the same JWST data. The red continuum window is ~430 ppm deeper than the blue window (CO absorption at 4.6 μm and a rising continuum), which raises the baseline and makes the CO2 excess estimate conservative. Evidence: [EV-JWST-0004](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content) (archive), [EV-JWST-0006](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content) (EUREKA), [EV-JWST-0007](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content) (FIREFLY), [EV-JWST-0008](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content) (TIBERIUS), [EV-JWST-0009](https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content) (TSHIRT).",
+      "level": 2
+    },
+    {
+      "title": "Results — negative control windows",
+      "markdown": "| Dataset | Control 4.95-5.15 μm Δ (ppm) | σ | Control 3.50-3.70 μm Δ (ppm) | σ |\n| --- | --- | --- | --- | --- |\n| EUREKA | -68.3 +/- 78.7 | -0.87 | +33.4 +/- 44.0 | +0.76 |\n| FIREFLY | -65.2 +/- 87.4 | -0.75 | +20.2 +/- 44.0 | +0.46 |\n| TIBERIUS | -22.5 +/- 103.2 | -0.22 | +70.5 +/- 44.3 | +1.59 |\n| TSHIRT | -166.8 +/- 98.4 | -1.70 | +92.1 +/- 56.4 | +1.63 |\n| Combined (conservative) | -90.7 +/- 97.6 | -0.93 | +61.7 +/- 43.9 | +1.41 |\n\nNeither control window shows a significant excess in any reduction: for the long-wavelength control (4.95-5.15 μm) the combined value is -91 ± 98 ppm (-0.93σ) and every reduction lies within ±1.7σ; for the featureless short-wavelength control (3.50-3.70 μm) the combined value is +62 ± 44 ppm (+1.41σ). The same estimator that returns ~15-20σ at 4.3 μm returns values consistent with zero elsewhere, so the detection is not an artefact of a trivially positive method. (The long-wavelength region is dominated by smooth H2O absorption that varies slowly with wavelength, so it has little band-vs-adjacent-continuum contrast even though H2O is present.)",
+      "level": 2
+    },
+    {
+      "title": "Results — model comparison (χ², Δχ², BIC)",
+      "markdown": "**CO2 window 3.7-4.9 μm, FIREFLY reduction, N = 51.**\n\n| Model | χ² | χ²/N | Δχ² vs full | √Δχ² (σ) | ΔBIC vs full | N |\n| --- | --- | --- | --- | --- | --- | --- |\n| ScCHIMERA full | 85.02 | 1.67 | +0.00 | 0.00 | +0.00 | 51 |\n| ScCHIMERA no-CO2 | 873.24 | 17.12 | +788.22 | 28.08 | +788.22 | 51 |\n| ScCHIMERA no-H2O | 141.70 | 2.78 | +56.68 | 7.53 | +56.68 | 51 |\n| ScCHIMERA no-CO | 99.71 | 1.96 | +14.69 | 3.83 | +14.69 | 51 |\n| ScCHIMERA no-CH4 | 90.99 | 1.78 | +5.96 | 2.44 | +5.96 | 51 |\n| ScCHIMERA no-H2S | 112.64 | 2.21 | +27.61 | 5.25 | +27.61 | 51 |\n| ScCHIMERA no-cloud | 343.63 | 6.74 | +258.60 | 16.08 | +258.60 | 51 |\n| PICASO | 85.28 | 1.67 | +0.26 | 0.51 | +0.26 | 51 |\n| ATMO | 85.38 | 1.67 | +0.36 | 0.60 | +0.36 | 51 |\n| PHOENIX | 962.19 | 18.87 | +877.17 | 29.62 | +877.17 | 51 |\n\n**Full PRISM range 3.01-5.55 μm, FIREFLY reduction.**\n\n| Model | χ² | χ²/N | Δχ² vs full | N |\n| --- | --- | --- | --- | --- |\n| ScCHIMERA full | 122.60 | 1.29 | +0.00 | 95 |\n| ScCHIMERA no-CO2 | 911.66 | 9.60 | +789.05 | 95 |\n| ScCHIMERA no-H2O | 927.43 | 9.76 | +804.82 | 95 |\n| ScCHIMERA no-CO | 140.07 | 1.47 | +17.46 | 95 |\n| ScCHIMERA no-CH4 | 128.88 | 1.36 | +6.27 | 95 |\n| ScCHIMERA no-H2S | 164.96 | 1.74 | +42.35 | 95 |\n| ScCHIMERA no-cloud | 599.35 | 6.31 | +476.75 | 95 |\n| PICASO | 126.18 | 1.33 | +3.58 | 95 |\n| ATMO | 130.44 | 1.39 | +7.84 | 94 |\n| PHOENIX | 2440.94 | 26.25 | +2318.34 | 93 |\n\nThe full ScCHIMERA model is strongly preferred over the no-CO2 model: **Δχ² = 788.22 (≈28.08σ) and ΔBIC = 788.22** in the CO2 window, and Δχ² = 789.05 over the full range. With k = 0 for both fixed models, ΔBIC = Δχ²; assigning the same non-zero k to both would not change ΔBIC. Removing H2O barely changes the fit inside the CO2 window (χ² = 141.70, Δχ² = 56.68) but is catastrophic over the full range (χ² = 927.43, Δχ² = 804.82), which is exactly the signature expected if the 4.3 μm bump is CO2 while H2O shapes the rest of the PRISM spectrum. Removing clouds gives χ² = 343.63 (Δχ² = 258.60) in the window; removing CO, CH4 and H2S costs much less (Δχ² = 14.69, 5.96, 27.61). PICASO (χ² = 85.28) and ATMO (χ² = 85.38) fit the window as well as the full ScCHIMERA model (χ² = 85.02), so the CO2 detection is robust to the model grid.\n\n**Cross-check across reductions (3.7-4.9 μm, models interpolated to the FIREFLY grid):**\n\n| Dataset (3.7-4.9 μm) | N | χ² full | χ² no-CO2 | Δχ² | √Δχ² (σ) |\n| --- | --- | --- | --- | --- | --- |\n| EUREKA | 51 | 99.96 | 793.13 | 693.17 | 26.33 |\n| FIREFLY | 51 | 85.02 | 873.24 | 788.22 | 28.08 |\n| TIBERIUS | 51 | 51.24 | 265.01 | 213.76 | 14.62 |\n| TSHIRT | 51 | 124.14 | 797.09 | 672.95 | 25.94 |\n| Combined (conservative correlated error) | 51 | 73.80 | 699.21 | 625.41 | 25.01 |\n| Combined (formal independent-reduction error) | 51 | 281.07 | 2649.18 | 2368.11 | 48.66 |\n\n**Validation against published model headers (full range):**\n\n| Model | Header χ²/N (published) | Recomputed χ²/N (full range) | N |\n| --- | --- | --- | --- |\n| ScCHIMERA full | 1.29 | 1.291 | 95 |\n| PICASO | 1.34 | 1.328 | 95 |\n| ATMO | 1.39 | 1.388 | 94 |\n\nThe recomputed full-range χ²/N of the full ScCHIMERA model (1.2906) reproduces the value quoted in the model header (1.29), confirming that the parsing and interpolation are faithful. The PHOENIX model is tabulated -572 ppm above the FIREFLY data (raw χ² = 2440.9); after a single constant offset its χ² is 122.35 (χ²/N = 1.316, matching its header 1.316), so it is not ranked without a zero-point correction. Note that the full model's χ²/N inside the narrow window is 1.67, indicating that the formal FIREFLY errors are slightly optimistic or that ~100 ppm of model mismatch remains.\n\n![WASP-39 b NIRSpec PRISM transmission spectrum with full and no-CO2 models](artifacts/wasp39b_transmission_co2.png)\n\n*Figure: `artifacts/wasp39b_transmission_co2.png` — individual reductions (faint), combined spectrum with conservative error bars (black), full ScCHIMERA model (red), no-CO2 model (blue dashed), shaded 4.2-4.4 μm band; lower panel: residuals relative to the full and no-CO2 models.*",
+      "level": 2
+    },
+    {
+      "title": "Interpretation for astronomers",
+      "markdown": "- **A coherent ~1,000 ppm bump at 4.3 μm.** All four published reductions of the JWST NIRSpec PRISM spectrum of WASP-39 b show a band depth excess of 920-1,052 ppm at 14.3-19.7σ (native grids); the combined spectrum gives 1035 ± 61 ppm (17.0σ) with the conservative correlated-reduction error. This is the 4.3 μm CO2 absorption band.\n- **The bump requires CO2 in the model comparison.** On the FIREFLY reduction in 3.7-4.9 μm, the full ScCHIMERA model fits with χ² = 85.0 (N = 51) while the same model without CO2 gives χ² = 873.2: Δχ² = 788.2 (≈28.1σ), ΔBIC = 788.2. The full-range comparison agrees (Δχ² = 789.1), and every reduction individually prefers the full model (Δχ² = 214-788).\n- **The signal is specific, not generic.** Removing H2O is nearly harmless inside the CO2 window (Δχ² = 56.7) but catastrophic across the full PRISM range (Δχ² = 804.8), so the 4.3 μm feature is not an H2O artefact. Removing clouds costs Δχ² = 258.6; removing CO, CH4 or H2S costs much less. PICASO and ATMO reproduce the window as well as ScCHIMERA, so the conclusion does not hinge on one model grid. The two negative-control windows are null (-0.9σ and +1.4σ).\n- **Consistency with the literature.** These numbers independently reproduce, with a transparent and much simpler diagnostic, the 2023 Nature result that WASP-39 b's transmission spectrum contains a CO2 absorption band at 4.3 μm. The published ScCHIMERA header χ²/N = 1.29 is recovered exactly from the archived files.\n- **What this is not.** It is not a retrieval: no abundances, temperature-pressure profile, cloud properties or stellar-contamination parameters are inferred, and no new planet or new atmospheric species is claimed. The current best combined four-instrument (0.5-5.2 μm) spectrum is the 2024 Carter et al. benchmark, which is cited here but not downloaded or analysed.",
+      "level": 2
+    }
+  ],
+  "findings": {
+    "headers": [
+      "Quantity",
+      "Result",
+      "Reference / comparison",
+      "Notes"
+    ],
+    "rows": [
+      [
+        "Spectra analysed",
+        "4 reductions: EUREKA (94), FIREFLY (95), TIBERIUS (225 good of 243), TSHIRT (67)",
+        "Zenodo 6959427; common grid 95 points, 3.014-5.548 μm",
+        "3.0-5.3 μm NIRSpec PRISM; TIBERIUS bad-pixel flags excluded"
+      ],
+      [
+        "CO2 band excess depth (4.20-4.40 μm vs 3.90-4.10 + 4.50-4.70 μm)",
+        "1,035 ± 61 ppm (17.0σ), combined conservative error",
+        "per reduction: 920-1052 ppm (14.3-19.7σ)",
+        "band mean 22,365 ppm vs continuum 21,331 ppm"
+      ],
+      [
+        "Model comparison in 3.7-4.9 μm (FIREFLY, N=51)",
+        "χ²(full) = 85.02 vs χ²(no-CO2) = 873.24",
+        "Δχ² = 788.2 (≈28.1σ); ΔBIC = 788.2",
+        "fixed published models, k = 0; full model preferred"
+      ],
+      [
+        "Full-range model comparison (3.01-5.55 μm, N=95)",
+        "χ²(full) = 122.60 (χ²/N = 1.29) vs χ²(no-CO2) = 911.66",
+        "Δχ² = 789.1; header χ²/N = 1.29",
+        "χ²/N reproduces the published ScCHIMERA header"
+      ],
+      [
+        "Negative control: 4.95-5.15 μm vs 4.75-4.90 + 5.18-5.28 μm",
+        "-91 ± 98 ppm (-0.93σ)",
+        "all reductions within ±1.7σ",
+        "no excess: method not trivially positive"
+      ],
+      [
+        "Negative control: 3.50-3.70 μm vs 3.30-3.45 + 3.75-3.90 μm",
+        "+62 ± 44 ppm (+1.41σ)",
+        "all reductions within ±1.7σ",
+        "featureless window; consistent with zero"
+      ],
+      [
+        "Verdict",
+        "CO2 4.3 μm band detected in WASP-39 b's NIRSpec PRISM transmission spectrum; full model strongly preferred over no-CO2",
+        "Consistent with the 2023 Nature CO2 paper; 2024 benchmark only cited",
+        "Atmospheric characterisation of a known planet, not a new planet discovery; not a full retrieval"
+      ]
+    ]
+  },
+  "limitations": [
+    "**Not a retrieval.** The analysis is a band-depth diagnostic plus a comparison of fixed published model spectra. It does not fit abundances, a temperature-pressure profile, clouds or stellar contamination; the equivalent Gaussian √Δχ² is an effect size, not a calibrated Bayesian evidence.",
+    "**Fixed models, not fits.** The ScCHIMERA/PICASO/ATMO/PHOENIX spectra are published best fits used as-is (k = 0). Remove-one-gas spectra are self-consistent recomputations, not linear subtractions. The full model has χ²/N = 1.67 inside 3.7-4.9 μm, so the formal FIREFLY errors are slightly optimistic or ~100 ppm of model mismatch remains.",
+    "**Correlated reductions.** All four reductions analyse the same JWST NIRSpec PRISM observation and share photon noise and systematics. The combined formal error (65 ppm per point; 33σ on the band) is optimistic; the headline uses the conservative correlated-reduction error (17σ on the band). Either way, the reductions are not four independent detections.",
+    "**Interpolation and grid choices.** EUREKA, TIBERIUS and TSHIRT are linearly interpolated onto the 95-point FIREFLY grid for the combined spectrum and cross-checks (92, 93 and 93 of 95 points in range). The full ScCHIMERA model is interpolated from its native 217-point grid. The last FIREFLY bin is very wide (0.327 μm).",
+    "**Window choice.** The 4.2-4.4 μm band and the 3.9-4.1 / 4.5-4.7 μm continuum windows were fixed a priori and not optimised. The red continuum contains CO absorption at ~4.6 μm, which raises the baseline and makes the CO2 excess estimate conservative.",
+    "**No stellar or instrumental modelling here.** Stellar limb darkening, unocculted starspots/faculae (stellar contamination), clouds/hazes, spot-crossing and instrument systematics are treated only as far as the published reductions and models handle them; stellar contamination can dilute or mimic features in transmission spectra.",
+    "**TIBERIUS flags and EUREKA errors.** 18 TIBERIUS points flagged as bad pixel columns are excluded; EUREKA's asymmetric errors are symmetrised. Different treatments could shift individual reduction metrics slightly.",
+    "**PHOENIX model caveat.** The PHOENIX file labels its wavelength column 'Angstrom' although the values are microns, and its tabulated spectrum sits ~572 ppm above the FIREFLY data; it only matches its published χ² after a constant offset and is not directly ranked.",
+    "**Only the PRISM archive is analysed.** NIRISS/SOSS, NIRCam/GRISM and NIRSpec/G395H spectra of WASP-39 b exist (and appear in the MAST listing) but are not analysed. The 2024 benchmark reanalysis (Carter et al. 2024; Zenodo 10161743, ~1.7 GB) is the current best combined spectrum and is cited only, not downloaded.",
+    "**Archive and literature limits.** NASA Exoplanet Archive parameters are literature composites; MAST CAOM lists observations only and no large x1dints FITS files were downloaded; literature citations were not downloaded as full texts.",
+    "**Characterisation, not discovery.** WASP-39 b was discovered by SuperWASP. This run reproduces and diagnoses a known atmospheric feature in public JWST data; it is not a planet or atmosphere discovery claim."
+  ],
+  "sources": [
+    {
+      "key": "exoplanet_archive",
+      "name": "NASA Exoplanet Archive",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "description": "NASA's authoritative archive of confirmed exoplanets, candidates (TESS TOI, Kepler KOI) and host-star properties. The `ps` table is the confirmed-planet table; `toi` is the TESS Project Candidates table; `CUMULATIVE` is the cumulative Kepler KOI table.",
+      "api": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "citation": "NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)",
+      "doi": null,
+      "notes": "TAP queries use ?query=<ADQL>&format=json. The archive is updated continuously; record retrieval timestamps with every result."
+    },
+    {
+      "key": "jwst_ers_1366",
+      "name": "JWST Transiting Exoplanet Community ERS programme 1366",
+      "url": "https://www.stsci.edu/jwst/science-execution/program-information?id=1366",
+      "description": "JWST Early Release Science programme 1366: panchromatic transmission spectroscopy of WASP-39 b with NIRISS/SOSS, NIRCam/GRISM, NIRSpec/PRISM and NIRSpec/G395H, plus other transiting planets.",
+      "api": "https://mast.stsci.edu/api/v0/invoke",
+      "citation": "JWST Transiting Exoplanet Community Early Release Science Team; STScI program 1366",
+      "doi": null,
+      "notes": "MAST products for program 1366 are public immediately (ERS data have no proprietary period)."
+    },
+    {
+      "key": "jwst_mission",
+      "name": "James Webb Space Telescope mission overview (Gardner et al. 2006)",
+      "url": "https://doi.org/10.1007/s11214-006-8315-7",
+      "description": "6.5 m infrared space observatory; for exoplanets it is primarily a follow-up and atmospheric-characterisation facility rather than a wide-field transit discovery survey.",
+      "api": null,
+      "citation": "Gardner, J. P. et al. 2006, Space Science Reviews 123, 485",
+      "doi": "10.1007/s11214-006-8315-7",
+      "notes": null
+    },
+    {
+      "key": "mast",
+      "name": "Mikulski Archive for Space Telescopes (MAST)",
+      "url": "https://mast.stsci.edu/",
+      "description": "STScI archive hosting TESS, Kepler, JWST and Hubble data products. The CAOM API (Mast.Caom.Filtered) lists observations and the Download API returns FITS products.",
+      "api": "https://mast.stsci.edu/api/v0/invoke",
+      "citation": "Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute",
+      "doi": null,
+      "notes": "API requests are JSON POSTs to /api/v0/invoke with {'request': <json string>}. Product files are fetched from https://mast.stsci.edu/api/v0.1/Download/file?uri=<dataURL>."
+    },
+    {
+      "key": "nature_benchmark_2024",
+      "name": "'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b' (Nature Astronomy, 2024)",
+      "url": "https://www.nature.com/articles/s41550-024-02292-x",
+      "description": "Combined four-instrument JWST transmission spectrum of WASP-39 b spanning 0.5-5.2 micron.",
+      "api": null,
+      "citation": "Carter, A. L. et al. 2024, Nature Astronomy 8, 1008",
+      "doi": "10.1038/s41550-024-02292-x",
+      "notes": null
+    },
+    {
+      "key": "nature_co2_2022",
+      "name": "'Identification of carbon dioxide in an exoplanet atmosphere' (Nature, 2023)",
+      "url": "https://www.nature.com/articles/s41586-022-05269-w",
+      "description": "JWST NIRSpec PRISM detection of CO2 (4.3 micron absorption) in the transmission spectrum of WASP-39 b.",
+      "api": null,
+      "citation": "JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649",
+      "doi": "10.1038/s41586-022-05269-w",
+      "notes": null
+    },
+    {
+      "key": "zenodo_10161743",
+      "name": "Products and models for 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b'",
+      "url": "https://zenodo.org/records/10161743",
+      "description": "Uniform four-instrument (0.5-5.2 micron) re-analysis of the WASP-39 b JWST transmission spectrum (Carter et al. 2024). The archive is 1.7 GB; AstroScout cites it but does not download it.",
+      "api": null,
+      "citation": "Carter, A. L. et al. 2024, Nature Astronomy 8, 1008 -- data via Zenodo",
+      "doi": "10.5281/zenodo.10161743",
+      "notes": null
+    },
+    {
+      "key": "zenodo_6959427",
+      "name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
+      "url": "https://zenodo.org/records/6959427",
+      "description": "Zenodo archive (375,091 bytes, MD5 578368eb0c86014462f109d1e8699693) containing four independent reductions of the JWST NIRSpec PRISM transmission spectrum of WASP-39 b (EUREKA, FIREFLY, TIBERIUS, ...), the underlying light-curve data and atmospheric model spectra including a 'no-CO2' model.",
+      "api": "https://zenodo.org/api/records/6959427",
+      "citation": "JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo",
+      "doi": "10.5281/zenodo.6959427",
+      "notes": null
+    }
+  ],
+  "evidence_count": 24,
+  "results": {
+    "project": "jwst_followup",
+    "run_id": "20261221T095750Z",
+    "target": {
+      "planet": "WASP-39 b",
+      "host": "WASP-39",
+      "programme": "JWST ERS 1366",
+      "instrument": "NIRSpec PRISM",
+      "zenodo_record": "6959427"
+    },
+    "archive": {
+      "planet": {
+        "pl_name": "WASP-39 b",
+        "hostname": "WASP-39",
+        "ra": 217.3266477,
+        "dec": -3.4444994,
+        "pl_orbper": 4.0552941,
+        "pl_trandep": 2.34348052,
+        "pl_trandur": 2.8032,
+        "pl_rade": 14.336311,
+        "pl_ratror": 0.1457,
+        "pl_tranmid": 2455342.96913,
+        "sy_pnum": 1,
+        "st_rad": 0.939,
+        "st_teff": 5485.0,
+        "disc_facility": "SuperWASP",
+        "discoverymethod": "Transit",
+        "sy_vmag": 12.095
+      },
+      "derived": {
+        "rp_over_rs": 0.1457,
+        "(Rp/Rs)^2_from_pl_ratror": 0.02122849,
+        "pl_trandep_ppm": 23434.8052
+      }
+    },
+    "mast": {
+      "n_observations": 20,
+      "by_instrument": {
+        "NIRCAM/GRISM": 1,
+        "NIRISS/SOSS": 4,
+        "NIRSPEC/SLIT": 6,
+        "MIRI/SLITLESS": 1,
+        "NIRCAM/IMAGE": 8
+      },
+      "by_target": {
+        "WASP-39": 17,
+        "WASP-18": 2,
+        "WASP-43": 1
+      },
+      "wasp39_nirspec_prism": [
+        {
+          "proposal_id": "1366",
+          "obs_collection": "JWST",
+          "dataproduct_type": "timeseries",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime": 97248.8,
+          "dataURL": "mast:JWST/product/jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+          "target_name": "WASP-39",
+          "obs_id": "jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512"
+        }
+      ],
+      "observations": [
+        {
+          "obs_id": "jw01366-o002_t001_nircam_f322w2-grismr-subgrism256",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/GRISM",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o002_t001_nircam_f322w2-grismr-subgrism256_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366021001_04102_00001-seg001_nis",
+          "target_name": "WASP-18",
+          "instrument_name": "NIRISS/SOSS",
+          "t_exptime_s": 99.63,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366021001_04102_00001-seg001_nis_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366001001_04102_00001-seg001_nis",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRISS/SOSS",
+          "t_exptime_s": 494.46,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366001001_04102_00001-seg001_nis_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 176160.6,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 97248.8,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366004001_04101_00001-seg002_nrs2",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 24312.2,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366004001_04101_00001-seg002_nrs2_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366004001_04101_00001-seg001_nrs2",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 24312.2,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366004001_04101_00001-seg001_nrs2_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366004001_04101_00001-seg003_nrs2",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 24312.2,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366004001_04101_00001-seg003_nrs2_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366004001_04101_00001-seg004_nrs2",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRSPEC/SLIT",
+          "t_exptime_s": 24312.2,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366004001_04101_00001-seg004_nrs2_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366-o001_t001_niriss_clear-gr700xd-substrip256",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRISS/SOSS",
+          "t_exptime_s": 106210.008,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366-o021_t003_niriss_clear-gr700xd-substrip96",
+          "target_name": "WASP-18",
+          "instrument_name": "NIRISS/SOSS",
+          "t_exptime_s": 108397.44,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o021_t003_niriss_clear-gr700xd-substrip96_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366-o011_t002_miri_p750l-slitlessprism",
+          "target_name": "WASP-43",
+          "instrument_name": "MIRI/SLITLESS",
+          "t_exptime_s": 952708.4399999998,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366-o011_t002_miri_p750l-slitlessprism_x1dints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg003_nrca1",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg003_nrca1_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg002_nrca1",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg002_nrca1_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg001_nrca1",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg001_nrca1_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg004_nrca1",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg004_nrca1_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg002_nrca3",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg002_nrca3_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg001_nrca3",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg001_nrca3_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg003_nrca3",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg003_nrca3_rateints.fits"
+        },
+        {
+          "obs_id": "jw01366002001_04103_00001-seg004_nrca3",
+          "target_name": "WASP-39",
+          "instrument_name": "NIRCAM/IMAGE",
+          "t_exptime_s": 29080.424,
+          "dataproduct_type": "timeseries",
+          "dataURL": "mast:JWST/product/jw01366002001_04103_00001-seg004_nrca3_rateints.fits"
+        }
+      ]
+    },
+    "zenodo": {
+      "record_url": "https://zenodo.org/api/records/6959427",
+      "record_page": "https://zenodo.org/records/6959427",
+      "title": "Data & model products from \"Identification of carbon dioxide in an exoplanet atmosphere\"",
+      "doi": "10.5281/zenodo.6959427",
+      "file": "JWST_ERS_1st_LOOK_PAPER_DATA.zip",
+      "size_bytes": 375091,
+      "md5": "578368eb0c86014462f109d1e8699693",
+      "md5_expected": "578368eb0c86014462f109d1e8699693",
+      "md5_verified": true,
+      "sha256": "5f69e0279885104b49593aea7523903118895a0dadaaff47a5f6a1beda82f7fb",
+      "n_entries_total": 42,
+      "n_entries_real": 16,
+      "extracted_files": [
+        {
+          "file": "ZENODO/TRANSMISSION_SPECTRA_DATA/EUREKA_REDUCTION.txt",
+          "extracted_as": "artifacts/extracted/TRANSMISSION_SPECTRA_DATA/EUREKA_REDUCTION.txt",
+          "bytes": 10653,
+          "sha256": "18ab790d131d28f4ad97d5a19dc3c5787ecc12269685823bbfd0d38dfe8619a8",
+          "evidence_id": "EV-JWST-0006",
+          "kind": "transmission spectrum",
+          "n_points": 94
+        },
+        {
+          "file": "ZENODO/TRANSMISSION_SPECTRA_DATA/FIREFLY_REDUCTION.txt",
+          "extracted_as": "artifacts/extracted/TRANSMISSION_SPECTRA_DATA/FIREFLY_REDUCTION.txt",
+          "bytes": 7833,
+          "sha256": "83e5e45d5867f1abe6a8776469d4284daf2630f66b7f67736453d912a6bfdd27",
+          "evidence_id": "EV-JWST-0007",
+          "kind": "transmission spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/TRANSMISSION_SPECTRA_DATA/TIBERIUS_REDUCTION.txt",
+          "extracted_as": "artifacts/extracted/TRANSMISSION_SPECTRA_DATA/TIBERIUS_REDUCTION.txt",
+          "bytes": 7357,
+          "sha256": "1025b98443d870a7c99e944d03a7e33f50c79ac0274c50c63aef9fdd6b679e5d",
+          "evidence_id": "EV-JWST-0008",
+          "kind": "transmission spectrum",
+          "n_points": 225
+        },
+        {
+          "file": "ZENODO/TRANSMISSION_SPECTRA_DATA/TSHIRT_REDUCTION.txt",
+          "extracted_as": "artifacts/extracted/TRANSMISSION_SPECTRA_DATA/TSHIRT_REDUCTION.txt",
+          "bytes": 2015,
+          "sha256": "5b789c6558209ca99e43896726771f9cd9a6779b4b44f945be9035f6f2334b12",
+          "evidence_id": "EV-JWST-0009",
+          "kind": "transmission spectrum",
+          "n_points": 67
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL.txt",
+          "bytes": 10985,
+          "sha256": "45d014400577a5208f9f699a7811c0cc95aeb2c4f308583db9e90297f35cca1d",
+          "evidence_id": "EV-JWST-0010",
+          "kind": "model spectrum",
+          "n_points": 217
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO2.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noCO2.txt",
+          "bytes": 4778,
+          "sha256": "7d41ab15efb4350ecce93f7e646d86cf4bd0fdab559f567d8e3dac51374ff004",
+          "evidence_id": "EV-JWST-0011",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2O.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noH2O.txt",
+          "bytes": 4778,
+          "sha256": "759c9bf54f5a6dd368411d6d8b54de87c00b77c1d806d51eda2a4f900ea60f04",
+          "evidence_id": "EV-JWST-0012",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noCO.txt",
+          "bytes": 4778,
+          "sha256": "7185d9a6cdad35fc24a044d9be346f435dba484739dda31d04dcc1ea4333f191",
+          "evidence_id": "EV-JWST-0013",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCH4.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noCH4.txt",
+          "bytes": 4778,
+          "sha256": "881b0ed401f714c141ac048bde8875a627239fcf8615c74fc6a9cac1c9ea730f",
+          "evidence_id": "EV-JWST-0014",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2S.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noH2S.txt",
+          "bytes": 4778,
+          "sha256": "e384f355bf77b2f3f1935ed37032576d32c7f41e375ab5552ca3c58ca2e57034",
+          "evidence_id": "EV-JWST-0015",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCloud.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ScCHIMERA_MODEL_noCloud.txt",
+          "bytes": 4778,
+          "sha256": "f0542e25f98a643f7119b700c8c32dccaaad1fd2422e80f7b0778faa56688b86",
+          "evidence_id": "EV-JWST-0016",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/PICASO_MODEL.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/PICASO_MODEL.txt",
+          "bytes": 4901,
+          "sha256": "b24416fdef57135a3d7a4c209c0d7b2dd8e5abcf377d24b4ea13cfd5967d959e",
+          "evidence_id": "EV-JWST-0017",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/ATMO_MODEL.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/ATMO_MODEL.txt",
+          "bytes": 3451,
+          "sha256": "d35313f3f3cc8136c649bda882121fb8bdf5ec4233710280f4df8b69a5b0c115",
+          "evidence_id": "EV-JWST-0018",
+          "kind": "model spectrum",
+          "n_points": 95
+        },
+        {
+          "file": "ZENODO/MODEL_FITS/PHOENIX_MODEL.txt",
+          "extracted_as": "artifacts/extracted/MODEL_FITS/PHOENIX_MODEL.txt",
+          "bytes": 4151,
+          "sha256": "7dbb7b3c1057259ef98ce074b4dcabbd442ea998104b0ec010759f2e85b4a83f",
+          "evidence_id": "EV-JWST-0019",
+          "kind": "model spectrum",
+          "n_points": 93
+        }
+      ],
+      "readme": "Contains the files to recreate the main text figures. \n\nTRANSMISSION_SPECTRA_DATA contains the data from each reduction.  \n\nMODEL_FITS contains the best fitting model spectra from each of the four model grids described in the manuscript.\nIt also contains the \"remove one gas at a time\" spectra to recreate the top panel of Figure 3.\n\nWavelength units for the above files are in microns, transit depth is in \"absolute\" (Rp/Rs)^2 (e.g., not ppm nor percent).\n\nThe CSV file contains the data necessary to reproduce the lightcurves shown in Figure 1."
+    },
+    "spectra": {
+      "EUREKA": {
+        "format": "eureka_ecsv",
+        "n_points": 94,
+        "n_rows": 94,
+        "n_bad_flagged": 0,
+        "n_nonfinite_dropped": 0,
+        "wave_min": 3.0084999999999997,
+        "wave_max": 5.288,
+        "bytes": 10653,
+        "sha256": "18ab790d131d28f4ad97d5a19dc3c5787ecc12269685823bbfd0d38dfe8619a8",
+        "evidence_id": "EV-JWST-0006"
+      },
+      "FIREFLY": {
+        "format": "firefly",
+        "n_points": 95,
+        "n_rows": 95,
+        "n_bad_flagged": 0,
+        "n_nonfinite_dropped": 0,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 7833,
+        "sha256": "83e5e45d5867f1abe6a8776469d4284daf2630f66b7f67736453d912a6bfdd27",
+        "evidence_id": "EV-JWST-0007"
+      },
+      "TIBERIUS": {
+        "format": "tiberius",
+        "n_points": 225,
+        "n_rows": 243,
+        "n_bad_flagged": 18,
+        "n_nonfinite_dropped": 0,
+        "wave_min": 3.000667,
+        "wave_max": 5.340497,
+        "bytes": 7357,
+        "sha256": "1025b98443d870a7c99e944d03a7e33f50c79ac0274c50c63aef9fdd6b679e5d",
+        "evidence_id": "EV-JWST-0008"
+      },
+      "TSHIRT": {
+        "format": "tshirt",
+        "n_points": 67,
+        "n_rows": 67,
+        "n_bad_flagged": 0,
+        "n_nonfinite_dropped": 0,
+        "wave_min": 3.017,
+        "wave_max": 5.465,
+        "bytes": 2015,
+        "sha256": "5b789c6558209ca99e43896726771f9cd9a6779b4b44f945be9035f6f2334b12",
+        "evidence_id": "EV-JWST-0009"
+      }
+    },
+    "models": {
+      "ScCHIMERA_MODEL": {
+        "n_points": 217,
+        "wave_min": 2.804725268539094,
+        "wave_max": 6.643123004488199,
+        "bytes": 10985,
+        "sha256": "45d014400577a5208f9f699a7811c0cc95aeb2c4f308583db9e90297f35cca1d",
+        "meta": {
+          "chi2_per_point": 1.29,
+          "unit_label": "micron",
+          "description": "redist=full, Metallicity = 10 solar ([M/H]=+1 dex) , C/O= 0.35, log(K_cld)=-2.15 cm2/g , Chi_sq/N = 1.29"
+        },
+        "evidence_id": "EV-JWST-0010"
+      },
+      "ScCHIMERA_MODEL_noCO2": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "7d41ab15efb4350ecce93f7e646d86cf4bd0fdab559f567d8e3dac51374ff004",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0011"
+      },
+      "ScCHIMERA_MODEL_noH2O": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "759c9bf54f5a6dd368411d6d8b54de87c00b77c1d806d51eda2a4f900ea60f04",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0012"
+      },
+      "ScCHIMERA_MODEL_noCO": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "7185d9a6cdad35fc24a044d9be346f435dba484739dda31d04dcc1ea4333f191",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0013"
+      },
+      "ScCHIMERA_MODEL_noCH4": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "881b0ed401f714c141ac048bde8875a627239fcf8615c74fc6a9cac1c9ea730f",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0014"
+      },
+      "ScCHIMERA_MODEL_noH2S": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "e384f355bf77b2f3f1935ed37032576d32c7f41e375ab5552ca3c58ca2e57034",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0015"
+      },
+      "ScCHIMERA_MODEL_noCloud": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4778,
+        "sha256": "f0542e25f98a643f7119b700c8c32dccaaad1fd2422e80f7b0778faa56688b86",
+        "meta": {
+          "unit_label": "micron",
+          "description": "wl [um]           Depth"
+        },
+        "evidence_id": "EV-JWST-0016"
+      },
+      "PICASO_MODEL": {
+        "n_points": 95,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.547618029611288,
+        "bytes": 4901,
+        "sha256": "b24416fdef57135a3d7a4c209c0d7b2dd8e5abcf377d24b4ea13cfd5967d959e",
+        "meta": {
+          "chi2_per_point": 1.34,
+          "chi2_per_dof": 1.44,
+          "unit_label": "micron",
+          "description": "redist=full, Metallicity = 10 solar , C/O= 0.5xsolar, fsed=0.6, log(kzz) = 9 (cgs) , Chi_sq/N = 1.34, Chi_sq/(N-#) = 1.44"
+        },
+        "evidence_id": "EV-JWST-0017"
+      },
+      "ATMO_MODEL": {
+        "n_points": 95,
+        "wave_min": 3.013862133,
+        "wave_max": 5.5476179123,
+        "bytes": 3451,
+        "sha256": "d35313f3f3cc8136c649bda882121fb8bdf5ec4233710280f4df8b69a5b0c115",
+        "meta": {
+          "chi2_per_point": 1.39,
+          "unit_label": "micron",
+          "description": "redist=0.75, Metallicity = 10 solar , C/O= 0.7, haze factor=10, cloud factor=5 , Chi_sq/N = 1.39"
+        },
+        "evidence_id": "EV-JWST-0018"
+      },
+      "PHOENIX_MODEL": {
+        "n_points": 93,
+        "wave_min": 3.0138621609024936,
+        "wave_max": 5.322248541156684,
+        "bytes": 4151,
+        "sha256": "7dbb7b3c1057259ef98ce074b4dcabbd442ea998104b0ec010759f2e85b4a83f",
+        "meta": {
+          "chi2_per_point": 1.3158494393693982,
+          "total_chi2": 122.37399786135404,
+          "unit_label": "Angstrom (label only; values are on the micron grid)",
+          "description": "Transit Spectrum (binned to PRISM Firefly obs, trimmed at 3.0 microns and last two data points (model only calulated to 5.35 um)"
+        },
+        "evidence_id": "EV-JWST-0019"
+      }
+    },
+    "common_grid": {
+      "source": "FIREFLY",
+      "n_points": 95,
+      "wave_min": 3.0138621609024936,
+      "wave_max": 5.547618029611288,
+      "combined_error": "conservative: inverse-variance weighted mean of individual sigmas (correlated reductions)",
+      "median_err_formal_ppm": 65.45193240013117,
+      "median_err_correlated_ppm": 127.92176574141935,
+      "median_scatter_ppm": 115.16219316502477
+    },
+    "band_metrics": {
+      "co2": {
+        "per_reduction": {
+          "EUREKA": {
+            "band_window": [
+              4.2,
+              4.4
+            ],
+            "blue_window": [
+              3.9,
+              4.1
+            ],
+            "red_window": [
+              4.5,
+              4.7
+            ],
+            "band_depth": 0.022343916689462496,
+            "band_err": 4.213784140277069e-05,
+            "n_band": 9,
+            "blue_depth": 0.021168711866072915,
+            "blue_err": 3.810472434295519e-05,
+            "n_blue": 9,
+            "red_depth": 0.021589886321556038,
+            "red_err": 5.0846496817068904e-05,
+            "n_red": 8,
+            "continuum_depth": 0.021320181211860627,
+            "continuum_err": 3.0492455584982434e-05,
+            "delta": 0.001023735477601869,
+            "delta_err": 5.20133398820647e-05,
+            "delta_ppm": 1023.7354776018691,
+            "delta_err_ppm": 52.0133398820647,
+            "band_depth_ppm": 22343.916689462494,
+            "continuum_depth_ppm": 21320.18121186063,
+            "sigma": 19.682171533746764,
+            "n_points_used": 26
+          },
+          "FIREFLY": {
+            "band_window": [
+              4.2,
+              4.4
+            ],
+            "blue_window": [
+              3.9,
+              4.1
+            ],
+            "red_window": [
+              4.5,
+              4.7
+            ],
+            "band_depth": 0.02240026911686982,
+            "band_err": 4.723254733190315e-05,
+            "n_band": 7,
+            "blue_depth": 0.021221745490863943,
+            "blue_err": 4.0981028690750296e-05,
+            "n_blue": 10,
+            "red_depth": 0.021620716129903277,
+            "red_err": 5.365958280546614e-05,
+            "n_red": 8,
+            "continuum_depth": 0.02136872491216193,
+            "continuum_err": 3.25690499436744e-05,
+            "delta": 0.0010315442047078884,
+            "delta_err": 5.737296002206988e-05,
+            "delta_ppm": 1031.5442047078884,
+            "delta_err_ppm": 57.37296002206988,
+            "band_depth_ppm": 22400.26911686982,
+            "continuum_depth_ppm": 21368.72491216193,
+            "sigma": 17.979623228626867,
+            "n_points_used": 25
+          },
+          "TIBERIUS": {
+            "band_window": [
+              4.2,
+              4.4
+            ],
+            "blue_window": [
+              3.9,
+              4.1
+            ],
+            "red_window": [
+              4.5,
+              4.7
+            ],
+            "band_depth": 0.022376183588526447,
+            "band_err": 5.4671061494181463e-05,
+            "n_band": 19,
+            "blue_depth": 0.021158555057360702,
+            "blue_err": 4.548829856213285e-05,
+            "n_blue": 19,
+            "red_depth": 0.021717820277097635,
+            "red_err": 7.00225185524547e-05,
+            "n_red": 17,
+            "continuum_depth": 0.021324528552441803,
+            "continuum_err": 3.8145928568078794e-05,
+            "delta": 0.0010516550360846443,
+            "delta_err": 6.666360949739776e-05,
+            "delta_ppm": 1051.6550360846443,
+            "delta_err_ppm": 66.66360949739777,
+            "band_depth_ppm": 22376.183588526448,
+            "continuum_depth_ppm": 21324.528552441803,
+            "sigma": 15.77554896912229,
+            "n_points_used": 55
+          },
+          "TSHIRT": {
+            "band_window": [
+              4.2,
+              4.4
+            ],
+            "blue_window": [
+              3.9,
+              4.1
+            ],
+            "red_window": [
+              4.5,
+              4.7
+            ],
+            "band_depth": 0.022275826882986058,
+            "band_err": 5.152285755996276e-05,
+            "n_band": 6,
+            "blue_depth": 0.021185833537997415,
+            "blue_err": 4.965831681230972e-05,
+            "n_blue": 5,
+            "red_depth": 0.021620031497758804,
+            "red_err": 6.18628423067952e-05,
+            "n_red": 6,
+            "continuum_depth": 0.021355977608491998,
+            "continuum_err": 3.872526425399526e-05,
+            "delta": 0.0009198492744940598,
+            "delta_err": 6.445347890289534e-05,
+            "delta_ppm": 919.8492744940598,
+            "delta_err_ppm": 64.45347890289534,
+            "band_depth_ppm": 22275.826882986057,
+            "continuum_depth_ppm": 21355.977608491998,
+            "sigma": 14.271522501987691,
+            "n_points_used": 17
+          }
+        },
+        "combined": {
+          "band_window": [
+            4.2,
+            4.4
+          ],
+          "blue_window": [
+            3.9,
+            4.1
+          ],
+          "red_window": [
+            4.5,
+            4.7
+          ],
+          "band_depth": 0.02236540232417428,
+          "band_err": 5.1274356828157446e-05,
+          "n_band": 7,
+          "blue_depth": 0.02118977015182115,
+          "blue_err": 3.966736202725064e-05,
+          "n_blue": 10,
+          "red_depth": 0.021618689535779726,
+          "red_err": 5.6751131011661446e-05,
+          "n_red": 8,
+          "continuum_depth": 0.02133054563541915,
+          "continuum_err": 3.251248750737732e-05,
+          "delta": 0.00103485668875513,
+          "delta_err": 6.071343765640834e-05,
+          "delta_ppm": 1034.8566887551299,
+          "delta_err_ppm": 60.71343765640834,
+          "band_depth_ppm": 22365.40232417428,
+          "continuum_depth_ppm": 21330.545635419152,
+          "sigma": 17.044936486904728,
+          "n_points_used": 25
+        },
+        "combined_formal": {
+          "band_window": [
+            4.2,
+            4.4
+          ],
+          "blue_window": [
+            3.9,
+            4.1
+          ],
+          "red_window": [
+            4.5,
+            4.7
+          ],
+          "band_depth": 0.022364959681467424,
+          "band_err": 2.633420094388467e-05,
+          "n_band": 7,
+          "blue_depth": 0.021189358247384694,
+          "blue_err": 2.026676915607238e-05,
+          "n_blue": 10,
+          "red_depth": 0.02161862437253561,
+          "red_err": 2.9195125614712467e-05,
+          "n_red": 8,
+          "continuum_depth": 0.02132894970938718,
+          "continuum_err": 1.6648552003250872e-05,
+          "delta": 0.0010360099720802436,
+          "delta_err": 3.115548784978089e-05,
+          "delta_ppm": 1036.0099720802436,
+          "delta_err_ppm": 31.155487849780894,
+          "band_depth_ppm": 22364.959681467426,
+          "continuum_depth_ppm": 21328.94970938718,
+          "sigma": 33.25288877116811,
+          "n_points_used": 25
+        }
+      },
+      "control_long_wavelength": {
+        "windows": {
+          "band": [
+            4.95,
+            5.15
+          ],
+          "blue": [
+            4.75,
+            4.9
+          ],
+          "red": [
+            5.18,
+            5.28
+          ]
+        },
+        "per_reduction": {
+          "EUREKA": {
+            "band_window": [
+              4.95,
+              5.15
+            ],
+            "blue_window": [
+              4.75,
+              4.9
+            ],
+            "red_window": [
+              5.18,
+              5.28
+            ],
+            "band_depth": 0.021365440489579307,
+            "band_err": 5.924071891210911e-05,
+            "n_band": 8,
+            "blue_depth": 0.021440802284668523,
+            "blue_err": 6.337983391657123e-05,
+            "n_blue": 6,
+            "red_depth": 0.021419476559297396,
+            "red_err": 8.976051923747243e-05,
+            "n_red": 4,
+            "continuum_depth": 0.02143370721796076,
+            "continuum_err": 5.177399669318112e-05,
+            "delta": -6.826672838145323e-05,
+            "delta_err": 7.867661349352202e-05,
+            "delta_ppm": -68.26672838145323,
+            "delta_err_ppm": 78.67661349352201,
+            "band_depth_ppm": 21365.44048957931,
+            "continuum_depth_ppm": 21433.70721796076,
+            "sigma": -0.867687681893859,
+            "n_points_used": 18
+          },
+          "FIREFLY": {
+            "band_window": [
+              4.95,
+              5.15
+            ],
+            "blue_window": [
+              4.75,
+              4.9
+            ],
+            "red_window": [
+              5.18,
+              5.28
+            ],
+            "band_depth": 0.02146536322606095,
+            "band_err": 6.315711137819385e-05,
+            "n_band": 7,
+            "blue_depth": 0.02155066357499436,
+            "blue_err": 6.973025923290107e-05,
+            "n_blue": 5,
+            "red_depth": 0.02146978703890038,
+            "red_err": 0.00012141612289201954,
+            "n_red": 2,
+            "continuum_depth": 0.021530604249159303,
+            "continuum_err": 6.0467673023929186e-05,
+            "delta": -6.52410230983537e-05,
+            "delta_err": 8.743660674206426e-05,
+            "delta_ppm": -65.2410230983537,
+            "delta_err_ppm": 87.43660674206426,
+            "band_depth_ppm": 21465.36322606095,
+            "continuum_depth_ppm": 21530.604249159303,
+            "sigma": -0.7461522756802884,
+            "n_points_used": 14
+          },
+          "TIBERIUS": {
+            "band_window": [
+              4.95,
+              5.15
+            ],
+            "blue_window": [
+              4.75,
+              4.9
+            ],
+            "red_window": [
+              5.18,
+              5.28
+            ],
+            "band_depth": 0.021633523732759456,
+            "band_err": 7.920507411924907e-05,
+            "n_band": 23,
+            "blue_depth": 0.02164341593804702,
+            "blue_err": 7.536359706003075e-05,
+            "n_blue": 19,
+            "red_depth": 0.02169829364119229,
+            "red_err": 0.0001376562826512865,
+            "n_red": 10,
+            "continuum_depth": 0.02165607127540489,
+            "continuum_err": 6.610509562373645e-05,
+            "delta": -2.2547542645433294e-05,
+            "delta_err": 0.00010316650344786857,
+            "delta_ppm": -22.547542645433293,
+            "delta_err_ppm": 103.16650344786856,
+            "band_depth_ppm": 21633.523732759455,
+            "continuum_depth_ppm": 21656.071275404887,
+            "sigma": -0.21855487868527862,
+            "n_points_used": 52
+          },
+          "TSHIRT": {
+            "band_window": [
+              4.95,
+              5.15
+            ],
+            "blue_window": [
+              4.75,
+              4.9
+            ],
+            "red_window": [
+              5.18,
+              5.28
+            ],
+            "band_depth": 0.02127687749371487,
+            "band_err": 7.698425495261979e-05,
+            "n_band": 6,
+            "blue_depth": 0.021453041656977163,
+            "blue_err": 7.503802180711431e-05,
+            "n_blue": 5,
+            "red_depth": 0.021424902628203856,
+            "red_err": 0.00010595982463717752,
+            "n_red": 4,
+            "continuum_depth": 0.021443643105294546,
+            "continuum_err": 6.123745679659271e-05,
+            "delta": -0.00016676561157967507,
+            "delta_err": 9.836971904770554e-05,
+            "delta_ppm": -166.76561157967507,
+            "delta_err_ppm": 98.36971904770554,
+            "band_depth_ppm": 21276.87749371487,
+            "continuum_depth_ppm": 21443.643105294545,
+            "sigma": -1.6952941737975296,
+            "n_points_used": 15
+          }
+        },
+        "combined": {
+          "band_window": [
+            4.95,
+            5.15
+          ],
+          "blue_window": [
+            4.75,
+            4.9
+          ],
+          "red_window": [
+            5.18,
+            5.28
+          ],
+          "band_depth": 0.021406013589077986,
+          "band_err": 7.065299495685001e-05,
+          "n_band": 7,
+          "blue_depth": 0.021497353354508024,
+          "blue_err": 7.694016516518333e-05,
+          "n_blue": 5,
+          "red_depth": 0.02149464840809506,
+          "red_err": 0.00013961418114706632,
+          "n_red": 2,
+          "continuum_depth": 0.021496723228203077,
+          "continuum_err": 6.738511990520025e-05,
+          "delta": -9.070963912509097e-05,
+          "delta_err": 9.763503511040946e-05,
+          "delta_ppm": -90.70963912509097,
+          "delta_err_ppm": 97.63503511040946,
+          "band_depth_ppm": 21406.013589077986,
+          "continuum_depth_ppm": 21496.723228203078,
+          "sigma": -0.9290685359257874,
+          "n_points_used": 14
+        }
+      },
+      "control_flat_window": {
+        "windows": {
+          "band": [
+            3.5,
+            3.7
+          ],
+          "blue": [
+            3.3,
+            3.45
+          ],
+          "red": [
+            3.75,
+            3.9
+          ]
+        },
+        "per_reduction": {
+          "EUREKA": {
+            "band_window": [
+              3.5,
+              3.7
+            ],
+            "blue_window": [
+              3.3,
+              3.45
+            ],
+            "red_window": [
+              3.75,
+              3.9
+            ],
+            "band_depth": 0.02116632086475625,
+            "band_err": 3.4042461470997656e-05,
+            "n_band": 8,
+            "blue_depth": 0.021228308478164423,
+            "blue_err": 3.6643294083915445e-05,
+            "n_blue": 6,
+            "red_depth": 0.021003038241751763,
+            "red_err": 4.276383111886435e-05,
+            "n_red": 6,
+            "continuum_depth": 0.021132934177381654,
+            "continuum_err": 2.7825333731865387e-05,
+            "delta": 3.3386687374598045e-05,
+            "delta_err": 4.396746956892159e-05,
+            "delta_ppm": 33.38668737459805,
+            "delta_err_ppm": 43.96746956892159,
+            "band_depth_ppm": 21166.320864756253,
+            "continuum_depth_ppm": 21132.934177381652,
+            "sigma": 0.7593497579446198,
+            "n_points_used": 20
+          },
+          "FIREFLY": {
+            "band_window": [
+              3.5,
+              3.7
+            ],
+            "blue_window": [
+              3.3,
+              3.45
+            ],
+            "red_window": [
+              3.75,
+              3.9
+            ],
+            "band_depth": 0.021232546309217556,
+            "band_err": 3.371251876331043e-05,
+            "n_band": 9,
+            "blue_depth": 0.021287435215992676,
+            "blue_err": 3.672457163040832e-05,
+            "n_blue": 6,
+            "red_depth": 0.021103388294686703,
+            "red_err": 4.4214797890288996e-05,
+            "n_red": 7,
+            "continuum_depth": 0.02121229905729808,
+            "continuum_err": 2.8250611949368138e-05,
+            "delta": 2.0247251919475878e-05,
+            "delta_err": 4.398444039521635e-05,
+            "delta_ppm": 20.24725191947588,
+            "delta_err_ppm": 43.98444039521635,
+            "band_depth_ppm": 21232.546309217556,
+            "continuum_depth_ppm": 21212.29905729808,
+            "sigma": 0.4603276007958015,
+            "n_points_used": 22
+          },
+          "TIBERIUS": {
+            "band_window": [
+              3.5,
+              3.7
+            ],
+            "blue_window": [
+              3.3,
+              3.45
+            ],
+            "red_window": [
+              3.75,
+              3.9
+            ],
+            "band_depth": 0.0210584261255414,
+            "band_err": 3.523849413693463e-05,
+            "n_band": 16,
+            "blue_depth": 0.021027214905380114,
+            "blue_err": 3.343747149082196e-05,
+            "n_blue": 13,
+            "red_depth": 0.020915683597180115,
+            "red_err": 4.536206806971744e-05,
+            "n_red": 14,
+            "continuum_depth": 0.020987949235593318,
+            "continuum_err": 2.691540708900037e-05,
+            "delta": 7.047688994808038e-05,
+            "delta_err": 4.434174791103061e-05,
+            "delta_ppm": 70.47688994808038,
+            "delta_err_ppm": 44.34174791103061,
+            "band_depth_ppm": 21058.4261255414,
+            "continuum_depth_ppm": 20987.949235593318,
+            "sigma": 1.5894026119468398,
+            "n_points_used": 43
+          },
+          "TSHIRT": {
+            "band_window": [
+              3.5,
+              3.7
+            ],
+            "blue_window": [
+              3.3,
+              3.45
+            ],
+            "red_window": [
+              3.75,
+              3.9
+            ],
+            "band_depth": 0.02117059082736865,
+            "band_err": 4.505110852014208e-05,
+            "n_band": 4,
+            "blue_depth": 0.021223967525995067,
+            "blue_err": 4.738891488494872e-05,
+            "n_blue": 3,
+            "red_depth": 0.02092624759186,
+            "red_err": 4.848927394130093e-05,
+            "n_red": 4,
+            "continuum_depth": 0.02107852393220695,
+            "continuum_err": 3.389136202682637e-05,
+            "delta": 9.20668951617e-05,
+            "delta_err": 5.637576428685492e-05,
+            "delta_ppm": 92.0668951617,
+            "delta_err_ppm": 56.375764286854924,
+            "band_depth_ppm": 21170.590827368647,
+            "continuum_depth_ppm": 21078.52393220695,
+            "sigma": 1.6330935168034102,
+            "n_points_used": 11
+          }
+        },
+        "combined": {
+          "band_window": [
+            3.5,
+            3.7
+          ],
+          "blue_window": [
+            3.3,
+            3.45
+          ],
+          "red_window": [
+            3.75,
+            3.9
+          ],
+          "band_depth": 0.021172672709564584,
+          "band_err": 3.373192523627861e-05,
+          "n_band": 9,
+          "blue_depth": 0.021206449315524012,
+          "blue_err": 3.7499707068390005e-05,
+          "n_blue": 6,
+          "red_depth": 0.020987641681314655,
+          "red_err": 4.260045105240829e-05,
+          "n_red": 7,
+          "continuum_depth": 0.0211109228017672,
+          "continuum_err": 2.814783045255683e-05,
+          "delta": 6.17499077973857e-05,
+          "delta_err": 4.393339435249427e-05,
+          "delta_ppm": 61.7499077973857,
+          "delta_err_ppm": 43.93339435249427,
+          "band_depth_ppm": 21172.672709564584,
+          "continuum_depth_ppm": 21110.9228017672,
+          "sigma": 1.4055346441466097,
+          "n_points_used": 22
+        }
+      }
+    },
+    "model_comparison": {
+      "window_3.7_4.9": {
+        "reference": "ScCHIMERA_MODEL",
+        "window": [
+          3.7,
+          4.9
+        ],
+        "n_points": 51,
+        "k": 0,
+        "models": {
+          "ScCHIMERA_MODEL": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 85.02463980489001,
+            "chi2_red": 1.6671498000958827,
+            "bic": 85.02463980489001,
+            "rms_ppm": 174.83241723773037,
+            "mean_resid_ppm": 8.521784794380522,
+            "delta_chi2_vs_ref": 0.0,
+            "delta_bic_vs_ref": 0.0,
+            "sigma_equiv_vs_ref": 0.0,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCO2": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 873.244856479,
+            "chi2_red": 17.1224481662549,
+            "bic": 873.244856479,
+            "rms_ppm": 536.8905454697787,
+            "mean_resid_ppm": 280.01299686139356,
+            "delta_chi2_vs_ref": 788.2202166741099,
+            "delta_bic_vs_ref": 788.2202166741099,
+            "sigma_equiv_vs_ref": 28.075259868327308,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noH2O": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 141.70184593756443,
+            "chi2_red": 2.778467567403224,
+            "bic": 141.70184593756443,
+            "rms_ppm": 230.16859191016306,
+            "mean_resid_ppm": 121.5188832210045,
+            "delta_chi2_vs_ref": 56.677206132674414,
+            "delta_bic_vs_ref": 56.677206132674414,
+            "sigma_equiv_vs_ref": 7.528426537642139,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCO": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 99.71378514145931,
+            "chi2_red": 1.9551722576756727,
+            "bic": 99.71378514145931,
+            "rms_ppm": 193.04335852304348,
+            "mean_resid_ppm": 50.772385870419896,
+            "delta_chi2_vs_ref": 14.689145336569297,
+            "delta_bic_vs_ref": 14.689145336569297,
+            "sigma_equiv_vs_ref": 3.832642083024359,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCH4": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 90.98636859438884,
+            "chi2_red": 1.784046443027232,
+            "bic": 90.98636859438884,
+            "rms_ppm": 180.47703855192722,
+            "mean_resid_ppm": 9.3209605986745,
+            "delta_chi2_vs_ref": 5.961728789498821,
+            "delta_bic_vs_ref": 5.961728789498821,
+            "sigma_equiv_vs_ref": 2.441665167359935,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noH2S": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 112.63667534234656,
+            "chi2_red": 2.2085622616146385,
+            "bic": 112.63667534234656,
+            "rms_ppm": 198.64011928058576,
+            "mean_resid_ppm": 63.952533069888766,
+            "delta_chi2_vs_ref": 27.61203553745655,
+            "delta_bic_vs_ref": 27.61203553745655,
+            "sigma_equiv_vs_ref": 5.254715552478226,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCloud": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 343.6274938103609,
+            "chi2_red": 6.737793996281586,
+            "bic": 343.6274938103609,
+            "rms_ppm": 334.6517920252269,
+            "mean_resid_ppm": 224.1073170749463,
+            "delta_chi2_vs_ref": 258.6028540054709,
+            "delta_bic_vs_ref": 258.6028540054709,
+            "sigma_equiv_vs_ref": 16.08113348012107,
+            "preferred_over_ref": false
+          },
+          "PICASO_MODEL": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 85.28315856700696,
+            "chi2_red": 1.672218795431509,
+            "bic": 85.28315856700696,
+            "rms_ppm": 177.0741117445456,
+            "mean_resid_ppm": 8.40395894435356,
+            "delta_chi2_vs_ref": 0.2585187621169496,
+            "delta_bic_vs_ref": 0.2585187621169496,
+            "sigma_equiv_vs_ref": 0.5084474034912063,
+            "preferred_over_ref": false
+          },
+          "ATMO_MODEL": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 85.38042094941633,
+            "chi2_red": 1.6741259009689478,
+            "bic": 85.38042094941633,
+            "rms_ppm": 177.37247114589263,
+            "mean_resid_ppm": -15.234218262241477,
+            "delta_chi2_vs_ref": 0.35578114452631837,
+            "delta_bic_vs_ref": 0.35578114452631837,
+            "sigma_equiv_vs_ref": 0.5964739261076869,
+            "preferred_over_ref": false
+          },
+          "PHOENIX_MODEL": {
+            "n_points": 51,
+            "k": 0,
+            "window": [
+              3.7,
+              4.9
+            ],
+            "chi2": 962.1916239022306,
+            "chi2_red": 18.8665024294555,
+            "bic": 962.1916239022306,
+            "rms_ppm": 567.6024145523867,
+            "mean_resid_ppm": -541.520011066794,
+            "delta_chi2_vs_ref": 877.1669840973406,
+            "delta_bic_vs_ref": 877.1669840973406,
+            "sigma_equiv_vs_ref": 29.617004981890734,
+            "preferred_over_ref": false
+          }
+        }
+      },
+      "full_range_3.0_5.6": {
+        "reference": "ScCHIMERA_MODEL",
+        "window": [
+          3.0,
+          5.6
+        ],
+        "n_points": 95,
+        "k": 0,
+        "models": {
+          "ScCHIMERA_MODEL": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 122.60343012733236,
+            "chi2_red": 1.2905624223929721,
+            "bic": 122.60343012733236,
+            "rms_ppm": 149.26252204795392,
+            "mean_resid_ppm": -4.350102936341509,
+            "delta_chi2_vs_ref": 0.0,
+            "delta_bic_vs_ref": 0.0,
+            "sigma_equiv_vs_ref": 0.0,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCO2": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 911.6575937775975,
+            "chi2_red": 9.59639572397471,
+            "bic": 911.6575937775975,
+            "rms_ppm": 400.7458977029182,
+            "mean_resid_ppm": 143.62782426100637,
+            "delta_chi2_vs_ref": 789.0541636502652,
+            "delta_bic_vs_ref": 789.0541636502652,
+            "sigma_equiv_vs_ref": 28.09010793233563,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noH2O": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 927.4274138869688,
+            "chi2_red": 9.762393830389145,
+            "bic": 927.4274138869688,
+            "rms_ppm": 323.72381382316746,
+            "mean_resid_ppm": 233.01693397216226,
+            "delta_chi2_vs_ref": 804.8239837596365,
+            "delta_bic_vs_ref": 804.8239837596365,
+            "sigma_equiv_vs_ref": 28.36941986998741,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCO": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 140.06630494571803,
+            "chi2_red": 1.4743821573233478,
+            "bic": 140.06630494571803,
+            "rms_ppm": 162.23154672834056,
+            "mean_resid_ppm": 30.20946915865112,
+            "delta_chi2_vs_ref": 17.46287481838567,
+            "delta_bic_vs_ref": 17.46287481838567,
+            "sigma_equiv_vs_ref": 4.178860468882117,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCH4": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 128.87558817099037,
+            "chi2_red": 1.3565851386420038,
+            "bic": 128.87558817099037,
+            "rms_ppm": 152.71148763511246,
+            "mean_resid_ppm": -0.8344967628674596,
+            "delta_chi2_vs_ref": 6.27215804365801,
+            "delta_bic_vs_ref": 6.27215804365801,
+            "sigma_equiv_vs_ref": 2.5044276878476666,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noH2S": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 164.95671341056544,
+            "chi2_red": 1.7363864569533205,
+            "bic": 164.95671341056544,
+            "rms_ppm": 169.19909699550772,
+            "mean_resid_ppm": 38.85115161686583,
+            "delta_chi2_vs_ref": 42.35328328323308,
+            "delta_bic_vs_ref": 42.35328328323308,
+            "sigma_equiv_vs_ref": 6.5079400184108245,
+            "preferred_over_ref": false
+          },
+          "ScCHIMERA_MODEL_noCloud": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 599.3528708523164,
+            "chi2_red": 6.30897758791912,
+            "bic": 599.3528708523164,
+            "rms_ppm": 296.1127935174173,
+            "mean_resid_ppm": 214.8109702035534,
+            "delta_chi2_vs_ref": 476.7494407249841,
+            "delta_bic_vs_ref": 476.7494407249841,
+            "sigma_equiv_vs_ref": 21.83459275381577,
+            "preferred_over_ref": false
+          },
+          "PICASO_MODEL": {
+            "n_points": 95,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 126.18337774820726,
+            "chi2_red": 1.3282460815600765,
+            "bic": 126.18337774820726,
+            "rms_ppm": 150.1839448870633,
+            "mean_resid_ppm": -1.902717749439824e-11,
+            "delta_chi2_vs_ref": 3.579947620874904,
+            "delta_bic_vs_ref": 3.579947620874904,
+            "sigma_equiv_vs_ref": 1.8920749511779136,
+            "preferred_over_ref": false
+          },
+          "ATMO_MODEL": {
+            "n_points": 94,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 130.44210377592532,
+            "chi2_red": 1.3876819550630353,
+            "bic": 130.44210377592532,
+            "rms_ppm": 154.61328057181228,
+            "mean_resid_ppm": -7.599427898043402,
+            "delta_chi2_vs_ref": 7.838673648592959,
+            "delta_bic_vs_ref": 7.838673648592959,
+            "sigma_equiv_vs_ref": 2.799763141516253,
+            "preferred_over_ref": false
+          },
+          "PHOENIX_MODEL": {
+            "n_points": 93,
+            "k": 0,
+            "window": [
+              3.0,
+              5.6
+            ],
+            "chi2": 2440.943566827773,
+            "chi2_red": 26.246705019653472,
+            "bic": 2440.943566827773,
+            "rms_ppm": 588.7777967798323,
+            "mean_resid_ppm": -569.6568560682977,
+            "delta_chi2_vs_ref": 2318.3401367004403,
+            "delta_bic_vs_ref": 2318.3401367004403,
+            "sigma_equiv_vs_ref": 48.14914471411139,
+            "preferred_over_ref": false
+          }
+        }
+      },
+      "headline": {
+        "chi2_full": 85.02463980489001,
+        "chi2_noCO2": 873.244856479,
+        "delta_chi2": 788.2202166741099,
+        "sigma_equiv": 28.075259868327308,
+        "delta_bic": 788.2202166741099,
+        "n_points": 51,
+        "chi2_full_fullrange": 122.60343012733236,
+        "chi2_noCO2_fullrange": 911.6575937775975,
+        "delta_chi2_fullrange": 789.0541636502652
+      },
+      "cross_check_reductions": [
+        {
+          "dataset": "EUREKA",
+          "n_points": 51,
+          "chi2_full": 99.96492478841616,
+          "chi2_noCO2": 793.1346081162347,
+          "delta_chi2": 693.1696833278186,
+          "sigma_equiv": 26.328115833227006
+        },
+        {
+          "dataset": "FIREFLY",
+          "n_points": 51,
+          "chi2_full": 85.02463980489001,
+          "chi2_noCO2": 873.244856479,
+          "delta_chi2": 788.2202166741099,
+          "sigma_equiv": 28.075259868327308
+        },
+        {
+          "dataset": "TIBERIUS",
+          "n_points": 51,
+          "chi2_full": 51.244214094284104,
+          "chi2_noCO2": 265.0077586419589,
+          "delta_chi2": 213.7635445476748,
+          "sigma_equiv": 14.620654723632413
+        },
+        {
+          "dataset": "TSHIRT",
+          "n_points": 51,
+          "chi2_full": 124.14062580144228,
+          "chi2_noCO2": 797.0921882557667,
+          "delta_chi2": 672.9515624543244,
+          "sigma_equiv": 25.941309960260767
+        },
+        {
+          "dataset": "Combined (conservative correlated error)",
+          "n_points": 51,
+          "chi2_full": 73.79756266403324,
+          "chi2_noCO2": 699.2121233664536,
+          "delta_chi2": 625.4145607024204,
+          "sigma_equiv": 25.00828983961959
+        },
+        {
+          "dataset": "Combined (formal independent-reduction error)",
+          "n_points": 51,
+          "chi2_full": 281.0748840734947,
+          "chi2_noCO2": 2649.1798910774273,
+          "delta_chi2": 2368.1050070039328,
+          "sigma_equiv": 48.663179170744
+        }
+      ],
+      "phoenix_offset_check": {
+        "n_points": 93,
+        "offset": -0.0005716617761864061,
+        "offset_ppm": -571.6617761864061,
+        "chi2_raw": 2440.943566827773,
+        "chi2_red_raw": 26.246705019653472,
+        "chi2_offset_corrected": 122.34547846251705,
+        "chi2_red_offset_corrected": 1.31554277916685
+      },
+      "header_validation": [
+        {
+          "model": "ScCHIMERA full",
+          "header_chi2_per_point": 1.29,
+          "recomputed_chi2_per_point": 1.2905624223929721,
+          "n_points": 95
+        },
+        {
+          "model": "PICASO",
+          "header_chi2_per_point": 1.34,
+          "recomputed_chi2_per_point": 1.3282460815600765,
+          "n_points": 95
+        },
+        {
+          "model": "ATMO",
+          "header_chi2_per_point": 1.39,
+          "recomputed_chi2_per_point": 1.3876819550630353,
+          "n_points": 94
+        }
+      ]
+    },
+    "plot": "artifacts/wasp39b_transmission_co2.png",
+    "verdict": "co2_band_detected_characterisation_of_known_planet",
+    "evidence_ids": [
+      "EV-JWST-0001",
+      "EV-JWST-0002",
+      "EV-JWST-0003",
+      "EV-JWST-0004",
+      "EV-JWST-0005",
+      "EV-JWST-0006",
+      "EV-JWST-0007",
+      "EV-JWST-0008",
+      "EV-JWST-0009",
+      "EV-JWST-0010",
+      "EV-JWST-0011",
+      "EV-JWST-0012",
+      "EV-JWST-0013",
+      "EV-JWST-0014",
+      "EV-JWST-0015",
+      "EV-JWST-0016",
+      "EV-JWST-0017",
+      "EV-JWST-0018",
+      "EV-JWST-0019",
+      "EV-JWST-0020",
+      "EV-JWST-0021",
+      "EV-JWST-0022",
+      "EV-JWST-0023",
+      "EV-JWST-0024"
+    ],
+    "source_keys": [
+      "exoplanet_archive",
+      "mast",
+      "jwst_ers_1366",
+      "jwst_mission",
+      "zenodo_6959427",
+      "nature_co2_2022",
+      "zenodo_10161743",
+      "nature_benchmark_2024"
+    ]
+  },
+  "extra": {
+    "verdict": "co2_band_detected_characterisation_of_known_planet",
+    "headline": {
+      "chi2_full": 85.02463980489001,
+      "chi2_noCO2": 873.244856479,
+      "delta_chi2": 788.2202166741099,
+      "sigma_equiv": 28.075259868327308,
+      "delta_bic": 788.2202166741099,
+      "n_points": 51,
+      "chi2_full_fullrange": 122.60343012733236,
+      "chi2_noCO2_fullrange": 911.6575937775975,
+      "delta_chi2_fullrange": 789.0541636502652
+    },
+    "band_metric_co2_combined": {
+      "band_window": [
+        4.2,
+        4.4
+      ],
+      "blue_window": [
+        3.9,
+        4.1
+      ],
+      "red_window": [
+        4.5,
+        4.7
+      ],
+      "band_depth": 0.02236540232417428,
+      "band_err": 5.1274356828157446e-05,
+      "n_band": 7,
+      "blue_depth": 0.02118977015182115,
+      "blue_err": 3.966736202725064e-05,
+      "n_blue": 10,
+      "red_depth": 0.021618689535779726,
+      "red_err": 5.6751131011661446e-05,
+      "n_red": 8,
+      "continuum_depth": 0.02133054563541915,
+      "continuum_err": 3.251248750737732e-05,
+      "delta": 0.00103485668875513,
+      "delta_err": 6.071343765640834e-05,
+      "delta_ppm": 1034.8566887551299,
+      "delta_err_ppm": 60.71343765640834,
+      "band_depth_ppm": 22365.40232417428,
+      "continuum_depth_ppm": 21330.545635419152,
+      "sigma": 17.044936486904728,
+      "n_points_used": 25
+    }
+  }
+}

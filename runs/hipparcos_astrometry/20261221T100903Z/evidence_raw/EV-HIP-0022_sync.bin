@@ -1,0 +1,35 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Unique source identifier (unique within a particular Data Release)", "unit": null, "ucd": "meta.id", "utype": null},
+{"name": "ra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Right ascension", "unit": "deg", "ucd": "pos.eq.ra;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C1"},
+{"name": "dec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Declination", "unit": "deg", "ucd": "pos.eq.dec;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C2"},
+{"name": "ra_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of right ascension", "unit": "mas", "ucd": "stat.error;pos.eq.ra", "utype": "stc:AstroCoords.Position3D.Error3.C1"},
+{"name": "dec_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of declination", "unit": "mas", "ucd": "stat.error;pos.eq.dec", "utype": "stc:AstroCoords.Position3D.Error3.C2"},
+{"name": "parallax", "datatype": "double", "xtype": null, "arraysize": null, "description": "Parallax", "unit": "mas", "ucd": "pos.parallax.trig", "utype": null},
+{"name": "parallax_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of parallax", "unit": "mas", "ucd": "stat.error;pos.parallax.trig", "utype": null},
+{"name": "pmra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Value3.C1"},
+{"name": "pmra_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Error3.C1"},
+{"name": "pmdec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Value3.C2"},
+{"name": "pmdec_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Error3.C2"},
+{"name": "ruwe", "datatype": "float", "xtype": null, "arraysize": null, "description": "Renormalised unit weight error", "unit": null, "ucd": "stat.error", "utype": null},
+{"name": "phot_g_mean_mag", "datatype": "float", "xtype": null, "arraysize": null, "description": "G-band mean magnitude", "unit": "mag", "ucd": "phot.mag;em.opt", "utype": null},
+{"name": "radial_velocity", "datatype": "float", "xtype": null, "arraysize": null, "description": "Radial velocity", "unit": "km.s**-1", "ucd": "spect.dopplerVeloc.opt;em.opt.I", "utype": "stc:AstroCoords.Velocity3D.Value3.C3"}
+],
+"data":
+[
+[1614731957531452544,231.23232031030997,58.966142735645974,0.142813,0.1336478,32.52388531619131,0.13097586,-8.182586516680766,0.1658386,17.296024945644415,0.16731367,2.676171,2.9729202,null],
+[1779546757669063552,330.79502626424147,18.88423938290383,0.021287126,0.02266579,20.76938988528237,0.02657181,29.76638948770287,0.027650503,-17.976036440051033,0.024745557,0.9842082,7.5212455,-14.7757635],
+[704967037090946688,133.146760620834,28.329783000362703,0.02994385,0.01983439,79.44818375718161,0.042877857,-485.6808133468651,0.040257532,-233.51700529342878,0.03707892,0.8584381,5.732681,27.187504],
+[2281778105594488192,354.83578083298244,77.63312481414683,0.124728195,0.12490085,72.51669209892496,0.14698927,-64.86017762406422,0.14331752,171.15860250258777,0.14084655,3.2124221,2.9429574,null],
+[6843672087120107264,326.3417007918157,-12.783352283336647,0.026804391,0.022640178,24.527534260182925,0.035447113,94.11170797027064,0.035470434,-0.4633855782241898,0.025660403,1.1235642,6.585952,-11.798612],
+[2835207319109249920,344.3675708158258,20.769104345387106,0.05346421,0.054332424,64.40477219179482,0.07709389,207.32768225871274,0.08836089,61.16421533774069,0.07475816,1.0572765,5.283212,-33.331707],
+[4623036865373793408,84.29954054316471,-80.46445831742687,0.040871415,0.033992033,54.682509087903306,0.03544243,310.9088263686165,0.046725154,1049.0604902495015,0.0601278,0.81413287,5.5115805,10.706408],
+[1244571953471006720,206.8133909945028,17.457173637726076,0.068929896,0.06427766,64.04697623237095,0.10931693,-468.9225601068748,0.09482802,63.46858141462215,0.07354936,0.86741585,4.356021,-16.750475],
+[2832463659640297472,346.87016480276117,21.134030591019936,0.037015878,0.039597515,24.461951706516086,0.045453273,108.28364808923558,0.05632681,-50.04016524335864,0.059085667,1.4741439,5.910741,-10.412238],
+[5164707970261890560,53.22829341517546,-9.458168216292322,0.12144193,0.09303789,310.5772928005821,0.13549915,-974.758145249517,0.15972257,20.875840089774208,0.120366044,2.7166147,3.465752,null],
+[4792774797545800832,86.82123452009108,-51.066136257823345,0.13713108,0.13109376,50.930690628822894,0.14821085,5.160196860824648,0.20174596,84.0405295978282,0.18706723,3.0716627,3.8232422,16.84059],
+[1019003226022657920,140.65696231986905,50.60377794926782,0.012740567,0.011434339,15.14390290928666,0.016966274,56.022466253969014,0.015299719,10.330507964953004,0.014519787,0.9273632,8.828991,3.7869616],
+[348020482735930112,24.198321215249642,41.4037617615712,0.18556432,0.11893508,74.19396780666189,0.2082973,-171.89184082707104,0.27009702,-381.8151588992299,0.13014849,7.246776,3.966133,-28.74587],
+[1827242816201846144,300.1821218062407,22.709741105168273,0.009658503,0.011860526,50.56684941372739,0.016198024,-3.208339784864691,0.011052146,-250.32333085817578,0.0139544625,0.95120126,7.428371,-2.531722]
+]
+}

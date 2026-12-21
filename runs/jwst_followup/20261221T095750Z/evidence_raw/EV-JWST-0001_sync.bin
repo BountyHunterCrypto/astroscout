@@ -1,0 +1,18 @@
+[
+{"pl_name": "WASP-39 b",
+"hostname": "WASP-39",
+"ra": 217.3266477,
+"dec": -3.4444994,
+"pl_orbper": 4.05529410000,
+"pl_trandep": 2.34348052,
+"pl_trandur": 2.8032000,
+"pl_rade": 14.33631100,
+"pl_ratror": 0.14570000,
+"pl_tranmid": 2455342.96913000,
+"sy_pnum": 1,
+"st_rad": 0.939000,
+"st_teff": 5485.00,
+"disc_facility": "SuperWASP",
+"discoverymethod": "Transit",
+"sy_vmag": 12.0950000}
+]

@@ -1,0 +1,57 @@
+#!/usr/bin/env python
+"""Generate docs/GLOSSARY.md and docs/SOURCES.md from the shared core registries.
+
+Run from anywhere:
+    python scripts/build_docs.py
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from astroscout_core.config import DOCS_DIR, ensure_dir  # noqa: E402
+from astroscout_core.glossary import glossary_markdown  # noqa: E402
+from astroscout_core.provenance import SOURCES  # noqa: E402
+
+
+def sources_markdown() -> str:
+    lines = [
+        "# AstroScout source registry",
+        "",
+        "Every evidence record cites one of these sources. The registry is defined in "
+        "`astroscout_core/provenance.py`; DOIs are included only where a stable DOI was verified "
+        "(mission/catalogue papers and data archives). Where no DOI is listed, the canonical archive "
+        "URL is the citation.",
+        "",
+    ]
+    for key, s in SOURCES.items():
+        lines.append(f"## `{key}` — {s.name}")
+        lines.append("")
+        lines.append(f"- **Landing page:** <{s.url}>")
+        if s.api and s.api != s.url:
+            lines.append(f"- **API endpoint used:** `{s.api}`")
+        if s.citation:
+            lines.append(f"- **Citation:** {s.citation}")
+        if s.doi:
+            lines.append(f"- **DOI:** [{s.doi}](https://doi.org/{s.doi})")
+        lines.append(f"- **What it is:** {s.description}")
+        if s.notes:
+            lines.append(f"- **Access notes:** {s.notes}")
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def main() -> int:
+    ensure_dir(DOCS_DIR)
+    (DOCS_DIR / "GLOSSARY.md").write_text(glossary_markdown(), encoding="utf-8")
+    (DOCS_DIR / "SOURCES.md").write_text(sources_markdown(), encoding="utf-8")
+    print(f"Wrote {DOCS_DIR / 'GLOSSARY.md'} and {DOCS_DIR / 'SOURCES.md'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,287 @@
+{
+ "enabled": true,
+ "tiles": {
+  "26245": {
+   "tileid": "26245",
+   "night": "20211217",
+   "program": "bright",
+   "faprgrm": "bright",
+   "tile_ra": 156.522,
+   "tile_dec": -1.038,
+   "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/",
+   "hosts": [
+    "24 Sex"
+   ],
+   "sep_to_center_arcsec": {
+    "24 Sex": 2402.4
+   },
+   "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/coadd-<petal>-26245-thru20211217.fits",
+   "hdu": "FIBERMAP",
+   "columns": [
+    "TARGETID",
+    "TARGET_RA",
+    "TARGET_DEC",
+    "OBJTYPE"
+   ],
+   "rows_per_petal": "0..499 (all 500 rows)",
+   "n_petals_ok": 10,
+   "petal_errors": {},
+   "host_results": [
+    {
+     "hostname": "24 Sex",
+     "ra": 155.8684866,
+     "dec": -0.9023998,
+     "sep_to_tile_center_arcsec": 2402.4,
+     "n_fibers_checked": 5000,
+     "n_within_2arcsec": 0,
+     "nearest_target_arcsec": 108.42,
+     "nearest_target": {
+      "petal": 3,
+      "row": 215,
+      "TARGETID": 39627763182734333,
+      "TARGET_RA": 155.89735813324393,
+      "TARGET_DEC": -0.9109837138114716,
+      "OBJTYPE": "TGT"
+     },
+     "nearest_any_arcsec": 88.12,
+     "nearest_any": {
+      "petal": 3,
+      "row": 329,
+      "TARGETID": 616088515486155817,
+      "TARGET_RA": 155.89272354216337,
+      "TARGET_DEC": -0.8989481173306769,
+      "OBJTYPE": "SKY"
+     }
+    }
+   ],
+   "evidence_directory": "EV-DESI-0013",
+   "from_local_cache": true
+  },
+  "11918": {
+   "tileid": "11918",
+   "night": "20220226",
+   "program": "dark",
+   "faprgrm": "dark",
+   "tile_ra": 151.989,
+   "tile_dec": 2.233,
+   "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/",
+   "hosts": [
+    "HD 88072"
+   ],
+   "sep_to_center_arcsec": {
+    "HD 88072": 1379.5
+   },
+   "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/coadd-<petal>-11918-thru20220226.fits",
+   "hdu": "FIBERMAP",
+   "columns": [
+    "TARGETID",
+    "TARGET_RA",
+    "TARGET_DEC",
+    "OBJTYPE"
+   ],
+   "rows_per_petal": "0..499 (all 500 rows)",
+   "n_petals_ok": 10,
+   "petal_errors": {},
+   "host_results": [
+    {
+     "hostname": "HD 88072",
+     "ra": 152.3467466,
+     "dec": 2.371054,
+     "sep_to_tile_center_arcsec": 1379.5,
+     "n_fibers_checked": 5000,
+     "n_within_2arcsec": 0,
+     "nearest_target_arcsec": 73.68,
+     "nearest_target": {
+      "petal": 7,
+      "row": 477,
+      "TARGETID": 39627847681181742,
+      "TARGET_RA": 152.3629263101924,
+      "TARGET_DEC": 2.383603785734161,
+      "OBJTYPE": "TGT"
+     },
+     "nearest_any_arcsec": 73.68,
+     "nearest_any": {
+      "petal": 7,
+      "row": 477,
+      "TARGETID": 39627847681181742,
+      "TARGET_RA": 152.3629263101924,
+      "TARGET_DEC": 2.383603785734161,
+      "OBJTYPE": "TGT"
+     }
+    }
+   ],
+   "evidence_directory": "EV-DESI-0014",
+   "from_local_cache": true
+  },
+  "24634": {
+   "tileid": "24634",
+   "night": "20211219",
+   "program": "bright",
+   "faprgrm": "bright",
+   "tile_ra": 151.112,
+   "tile_dec": 1.448,
+   "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/",
+   "hosts": [
+    "HD 88072"
+   ],
+   "sep_to_center_arcsec": {
+    "HD 88072": 5547.9
+   },
+   "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/coadd-<petal>-24634-thru20211219.fits",
+   "hdu": "FIBERMAP",
+   "columns": [
+    "TARGETID",
+    "TARGET_RA",
+    "TARGET_DEC",
+    "OBJTYPE"
+   ],
+   "rows_per_petal": "0..499 (all 500 rows)",
+   "n_petals_ok": 10,
+   "petal_errors": {},
+   "host_results": [
+    {
+     "hostname": "HD 88072",
+     "ra": 152.3467466,
+     "dec": 2.371054,
+     "sep_to_tile_center_arcsec": 5547.9,
+     "n_fibers_checked": 5000,
+     "n_within_2arcsec": 0,
+     "nearest_target_arcsec": 126.62,
+     "nearest_target": {
+      "petal": 7,
+      "row": 275,
+      "TARGETID": 39627841641384085,
+      "TARGET_RA": 152.35155485541048,
+      "TARGET_DEC": 2.3362117026213585,
+      "OBJTYPE": "TGT"
+     },
+     "nearest_any_arcsec": 126.62,
+     "nearest_any": {
+      "petal": 7,
+      "row": 275,
+      "TARGETID": 39627841641384085,
+      "TARGET_RA": 152.35155485541048,
+      "TARGET_DEC": 2.3362117026213585,
+      "OBJTYPE": "TGT"
+     }
+    }
+   ],
+   "evidence_directory": "EV-DESI-0015",
+   "from_local_cache": true
+  },
+  "8778": {
+   "tileid": "8778",
+   "night": "20220103",
+   "program": "dark",
+   "faprgrm": "dark",
+   "tile_ra": 148.909,
+   "tile_dec": -3.596,
+   "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/",
+   "hosts": [
+    "HD 86081"
+   ],
+   "sep_to_center_arcsec": {
+    "HD 86081": 869.6
+   },
+   "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/coadd-<petal>-8778-thru20220103.fits",
+   "hdu": "FIBERMAP",
+   "columns": [
+    "TARGETID",
+    "TARGET_RA",
+    "TARGET_DEC",
+    "OBJTYPE"
+   ],
+   "rows_per_petal": "0..499 (all 500 rows)",
+   "n_petals_ok": 10,
+   "petal_errors": {},
+   "host_results": [
+    {
+     "hostname": "HD 86081",
+     "ra": 149.0243714,
+     "dec": -3.8083543,
+     "sep_to_tile_center_arcsec": 869.6,
+     "n_fibers_checked": 5000,
+     "n_within_2arcsec": 0,
+     "nearest_target_arcsec": 143.7,
+     "nearest_target": {
+      "petal": 9,
+      "row": 359,
+      "TARGETID": 39627696652682230,
+      "TARGET_RA": 149.00623578419962,
+      "TARGET_DEC": -3.7727764890102486,
+      "OBJTYPE": "TGT"
+     },
+     "nearest_any_arcsec": 90.93,
+     "nearest_any": {
+      "petal": 9,
+      "row": 390,
+      "TARGETID": -87789010,
+      "TARGET_RA": 149.04598835142045,
+      "TARGET_DEC": -3.821496386181019,
+      "OBJTYPE": "SKY"
+     }
+    }
+   ],
+   "evidence_directory": "EV-DESI-0016",
+   "from_local_cache": true
+  },
+  "21558": {
+   "tileid": "21558",
+   "night": "20220311",
+   "program": "bright",
+   "faprgrm": "bright",
+   "tile_ra": 148.344,
+   "tile_dec": -4.333,
+   "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/",
+   "hosts": [
+    "HD 86081"
+   ],
+   "sep_to_center_arcsec": {
+    "HD 86081": 3088.1
+   },
+   "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/coadd-<petal>-21558-thru20220311.fits",
+   "hdu": "FIBERMAP",
+   "columns": [
+    "TARGETID",
+    "TARGET_RA",
+    "TARGET_DEC",
+    "OBJTYPE"
+   ],
+   "rows_per_petal": "0..499 (all 500 rows)",
+   "n_petals_ok": 10,
+   "petal_errors": {},
+   "host_results": [
+    {
+     "hostname": "HD 86081",
+     "ra": 149.0243714,
+     "dec": -3.8083543,
+     "sep_to_tile_center_arcsec": 3088.1,
+     "n_fibers_checked": 5000,
+     "n_within_2arcsec": 0,
+     "nearest_target_arcsec": 78.45,
+     "nearest_target": {
+      "petal": 6,
+      "row": 338,
+      "TARGETID": 39627696652682381,
+      "TARGET_RA": 149.01347077647017,
+      "TARGET_DEC": -3.7894706430516965,
+      "OBJTYPE": "TGT"
+     },
+     "nearest_any_arcsec": 78.45,
+     "nearest_any": {
+      "petal": 6,
+      "row": 338,
+      "TARGETID": 39627696652682381,
+      "TARGET_RA": 149.01347077647017,
+      "TARGET_DEC": -3.7894706430516965,
+      "OBJTYPE": "TGT"
+     }
+    }
+   ],
+   "evidence_directory": "EV-DESI-0017",
+   "from_local_cache": true
+  }
+ },
+ "note": "",
+ "any_match_within_2arcsec": false
+}

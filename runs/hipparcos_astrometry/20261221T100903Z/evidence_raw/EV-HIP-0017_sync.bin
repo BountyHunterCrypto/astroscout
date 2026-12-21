@@ -1,0 +1,23 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Unique Gaia source identifier", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "original_ext_source_id", "datatype": "int", "xtype": null, "arraysize": null, "description": "Original External Catalogue source identifier", "unit": null, "ucd": "meta.id.cross", "utype": null},
+{"name": "angular_distance", "datatype": "float", "xtype": null, "arraysize": null, "description": "Angular Distance between the two sources", "unit": "arcsec", "ucd": "pos.angDistance", "utype": null},
+{"name": "number_of_neighbours", "datatype": "short", "xtype": null, "arraysize": null, "description": "Number of neighbours in Gaia Catalogue", "unit": null, "ucd": "meta.number", "utype": null},
+{"name": "xm_flag", "datatype": "short", "xtype": null, "arraysize": null, "description": "Cross-match algorithm flag", "unit": null, "ucd": "meta.code.status", "utype": null}
+],
+"data":
+[
+[1614731957531452544,75458,0.007948959,1,8],
+[704967037090946688,43587,0.0016249513,1,8],
+[1779546757669063552,108859,0.001324887,1,8],
+[6843672087120107264,107412,0.015375857,1,72],
+[2835207319109249920,113357,0.005703827,1,8],
+[1827242816201846144,98505,0.0022196425,1,8],
+[1244571953471006720,67275,0.21404132,1,72],
+[4623036865373793408,26394,0.015282367,1,72],
+[348020482735930112,7513,0.020784643,1,8],
+[1019003226022657920,45982,0.009854088,1,8],
+[4792774797545800832,27321,0.006426579,1,8]
+]
+}

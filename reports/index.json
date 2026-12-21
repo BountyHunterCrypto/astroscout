@@ -1,0 +1,1704 @@
+{
+  "generated_at_utc": "2026-12-21T10:18:58Z",
+  "orchestrator_run": "20261221T101857Z",
+  "offline": false,
+  "projects": [
+    {
+      "project": "tess_exoplanets",
+      "run_dir": "runs/tess_exoplanets/20261221T095710Z",
+      "verdict": "recovered_known_planet",
+      "summary": "A blind Box Least Squares search of the public TESS SPOC 2-minute light curve for TIC 261136679 (sector 89, 20250 clean cadences) recovers a periodic transit signal at **P = 6.268315 d** with depth **270.9 +/- 4.3 ppm** and duration **2.88 h**. This matches the NASA Exoplanet Archive entry for the confirmed planet **pi Men c** (P = 6.267823 d, depth = 267.6 ppm, TOI 144.01, disposition CP) to +79 ppm in period and the mid-transit epoch matches the archive ephemeris to +0.01 h. The odd-even depth difference is 2.18 sigma (no evidence for alternating depths), and the phase-0.5 secondary check gives 14.7 ppm at 3.08 sigma — marginal shallow dip (5.4% of primary, 3.08 sigma), i.e. no stellar-companion signature. This is a **validated recovery of a known planet**, not a new discovery.",
+      "evidence_count": 4,
+      "artifacts": [
+        "runs/tess_exoplanets/20261221T095710Z/artifacts/lightcurve_folded.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "tess_exoplanets",
+        "run": "20261221T095710Z",
+        "run_dir": "runs/tess_exoplanets/20261221T095710Z",
+        "evidence_json": "runs/tess_exoplanets/20261221T095710Z/evidence.json",
+        "records": 4,
+        "verified_ok": 4,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-TESS-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/tess_exoplanets/20261221T095710Z/evidence_raw/EV-TESS-0001_sync.bin",
+            "expected": "b92df1c67b9d2476b52b94ec38f80caa5027920453da3f3ff42b85994976e416",
+            "actual": "b92df1c67b9d2476b52b94ec38f80caa5027920453da3f3ff42b85994976e416"
+          },
+          {
+            "id": "EV-TESS-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/tess_exoplanets/20261221T095710Z/evidence_raw/EV-TESS-0002_sync.bin",
+            "expected": "da7f8df3be5e3bcd5116dbe4b2e76ccdeaf4f0529e4336bde8091e1e472b2b7a",
+            "actual": "da7f8df3be5e3bcd5116dbe4b2e76ccdeaf4f0529e4336bde8091e1e472b2b7a"
+          },
+          {
+            "id": "EV-TESS-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/tess_exoplanets/20261221T095710Z/evidence_raw/EV-TESS-0003_invoke.bin",
+            "expected": "45f100037f8fe75004d8db93818a9ae23bedf60f9e864db4c366d55f9ec5f9c2",
+            "actual": "45f100037f8fe75004d8db93818a9ae23bedf60f9e864db4c366d55f9ec5f9c2"
+          },
+          {
+            "id": "EV-TESS-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/tess_exoplanets/20261221T095710Z/evidence_raw/EV-TESS-0004_tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
+            "expected": "a0689ac12981247a4a33f98fc791fbdd0e599f6acda9277a841bb3a4d06ab08e",
+            "actual": "a0689ac12981247a4a33f98fc791fbdd0e599f6acda9277a841bb3a4d06ab08e"
+          }
+        ]
+      }
+    },
+    {
+      "project": "kepler_exoplanets",
+      "run_dir": "runs/kepler_exoplanets/20261221T095732Z",
+      "verdict": "recovered_known_planet",
+      "summary": "A blind Box Least Squares search of the public Kepler long-cadence PDCSAP light curve for KIC 10666592 (Quarter 2, 2037 clean cadences, baseline 84.2 d) recovers a periodic transit signal at **P = 2.204604 d** with a BLS box depth of **5902.9 ppm** (mean in-transit depth 5947.5 +/- 2.1 ppm), duration **3.60 h** and depth SNR **2729**. This matches the NASA Exoplanet Archive entry for the confirmed planet **HAT-P-7 b** (= Kepler-2 b, KOI K00002.01; P = 2.204740 d, depth = 6000.0 ppm, duration = 3.882 h): the period agrees to **-62 ppm**, the depth to **99.1%** of the archive value, the radius to **16.82 R_earth** (archive 16.92559 R_earth) and the mid-transit epoch matches the archive ephemeris extrapolated to this quarter to **-0.02 h**. Odd and even transits have consistent depths (difference -15.2 ppm, 2.55 sigma) and the phase-0.5 secondary check gives 50.3 +/- 2.0 ppm (24.6 sigma, 0.8% of the primary depth) — shallow dip (0.8% of primary, 24.56 sigma): not a stellar eclipsing binary. This is a **validated recovery of a known planet**, not a new discovery.",
+      "evidence_count": 6,
+      "artifacts": [
+        "runs/kepler_exoplanets/20261221T095732Z/artifacts/lightcurve_folded.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "kepler_exoplanets",
+        "run": "20261221T095732Z",
+        "run_dir": "runs/kepler_exoplanets/20261221T095732Z",
+        "evidence_json": "runs/kepler_exoplanets/20261221T095732Z/evidence.json",
+        "records": 6,
+        "verified_ok": 6,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-KEPLER-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0001_sync.bin",
+            "expected": "2e41a237510af5cf0e18d3850799ea31cf7cc9f6dbfcb9326d17e15a1eee7bf5",
+            "actual": "2e41a237510af5cf0e18d3850799ea31cf7cc9f6dbfcb9326d17e15a1eee7bf5"
+          },
+          {
+            "id": "EV-KEPLER-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0002_sync.bin",
+            "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
+            "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+          },
+          {
+            "id": "EV-KEPLER-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0003_sync.bin",
+            "expected": "3e0d990ef4f4503276cc99a4f9a9aac37b2a5022b02934bad8a737a4d3ac8c8a",
+            "actual": "3e0d990ef4f4503276cc99a4f9a9aac37b2a5022b02934bad8a737a4d3ac8c8a"
+          },
+          {
+            "id": "EV-KEPLER-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0004_sync.bin",
+            "expected": "47d6fb9fd74bc9aee6231a69165be298eb09a990de55b46e16b8a7c08c48c2aa",
+            "actual": "47d6fb9fd74bc9aee6231a69165be298eb09a990de55b46e16b8a7c08c48c2aa"
+          },
+          {
+            "id": "EV-KEPLER-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0005_invoke.bin",
+            "expected": "fbc03cafc6ebb2f3e890cca5d14a410a1c5ec26a5c90644d2037e42b8058ebba",
+            "actual": "fbc03cafc6ebb2f3e890cca5d14a410a1c5ec26a5c90644d2037e42b8058ebba"
+          },
+          {
+            "id": "EV-KEPLER-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/kepler_exoplanets/20261221T095732Z/evidence_raw/EV-KEPLER-0006_file.bin",
+            "expected": "2a10ce0fa87e8a757e6d66a740669bcf94a704eecf0646bbf898ad91b402fc08",
+            "actual": "2a10ce0fa87e8a757e6d66a740669bcf94a704eecf0646bbf898ad91b402fc08"
+          }
+        ]
+      }
+    },
+    {
+      "project": "jwst_followup",
+      "run_dir": "runs/jwst_followup/20261221T095750Z",
+      "verdict": "co2_band_detected_characterisation_of_known_planet",
+      "summary": "Four published reductions of the JWST NIRSpec PRISM transmission spectrum of the known hot Jupiter **WASP-39 b** (Zenodo 6959427; ERS programme 1366) all show a ~1,000 ppm absorption bump at **4.2-4.4 μm**. In the combined spectrum the CO2 band depth is **1,035 ± 61 ppm** above the adjacent continuum (3.9-4.1 + 4.5-4.7 μm), a **17.0σ** excess with the conservative correlated-reduction error; the individual reductions give 920-1052 ppm (14.3-19.7σ). A published remove-one-gas model comparison on the FIREFLY reduction over 3.7-4.9 μm gives **χ² = 85.02** for the full ScCHIMERA model versus **χ² = 873.24** for the same model without CO2 (N = 51): **Δχ² = 788.2 (≈28.1σ), ΔBIC = 788.2**, strongly preferring the model that contains CO2. Over the full PRISM range the full model has χ²/N = 1.29 (reproducing the published header value 1.29) versus χ² = 911.7 for no-CO2 (Δχ² = 789.1). Two negative-control windows show no comparable excess (-91 ± 98 ppm, -0.9σ at 4.95-5.15 μm; +62 ± 44 ppm, +1.4σ at 3.50-3.70 μm). This is **atmospheric characterisation of a known planet** (discovered by SuperWASP), not a planet discovery, and the band-depth/model-comparison diagnostic is **not a full atmospheric retrieval**.",
+      "evidence_count": 24,
+      "artifacts": [],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "jwst_followup",
+        "run": "20261221T095750Z",
+        "run_dir": "runs/jwst_followup/20261221T095750Z",
+        "evidence_json": "runs/jwst_followup/20261221T095750Z/evidence.json",
+        "records": 24,
+        "verified_ok": 19,
+        "failed": 0,
+        "no_raw_file": 5,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-JWST-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0001_sync.bin",
+            "expected": "d9ff26874cf66a27808d522428f54a2abee5bc00686a745cffc31b32ee2fc0b3",
+            "actual": "d9ff26874cf66a27808d522428f54a2abee5bc00686a745cffc31b32ee2fc0b3"
+          },
+          {
+            "id": "EV-JWST-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0002_invoke.bin",
+            "expected": "b3992d132de58a6749af1328d35305cff083f6a0f6d0c7d7dada49f256d4ff8a",
+            "actual": "b3992d132de58a6749af1328d35305cff083f6a0f6d0c7d7dada49f256d4ff8a"
+          },
+          {
+            "id": "EV-JWST-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0003_6959427.json",
+            "expected": "60fbe969e7f67cc0d99e47a47c9906aca78330af8b1053bd45006b5b62ba30d0",
+            "actual": "60fbe969e7f67cc0d99e47a47c9906aca78330af8b1053bd45006b5b62ba30d0"
+          },
+          {
+            "id": "EV-JWST-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0004_content.bin",
+            "expected": "5f69e0279885104b49593aea7523903118895a0dadaaff47a5f6a1beda82f7fb",
+            "actual": "5f69e0279885104b49593aea7523903118895a0dadaaff47a5f6a1beda82f7fb"
+          },
+          {
+            "id": "EV-JWST-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0005_README.bin",
+            "expected": "563b0359d82b57f07bed82c278195348ed7dac203aef736d272b4d07e6e2be31",
+            "actual": "563b0359d82b57f07bed82c278195348ed7dac203aef736d272b4d07e6e2be31"
+          },
+          {
+            "id": "EV-JWST-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0006_EUREKA_REDUCTION.txt",
+            "expected": "18ab790d131d28f4ad97d5a19dc3c5787ecc12269685823bbfd0d38dfe8619a8",
+            "actual": "18ab790d131d28f4ad97d5a19dc3c5787ecc12269685823bbfd0d38dfe8619a8"
+          },
+          {
+            "id": "EV-JWST-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0007_FIREFLY_REDUCTION.txt",
+            "expected": "83e5e45d5867f1abe6a8776469d4284daf2630f66b7f67736453d912a6bfdd27",
+            "actual": "83e5e45d5867f1abe6a8776469d4284daf2630f66b7f67736453d912a6bfdd27"
+          },
+          {
+            "id": "EV-JWST-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0008_TIBERIUS_REDUCTION.txt",
+            "expected": "1025b98443d870a7c99e944d03a7e33f50c79ac0274c50c63aef9fdd6b679e5d",
+            "actual": "1025b98443d870a7c99e944d03a7e33f50c79ac0274c50c63aef9fdd6b679e5d"
+          },
+          {
+            "id": "EV-JWST-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0009_TSHIRT_REDUCTION.txt",
+            "expected": "5b789c6558209ca99e43896726771f9cd9a6779b4b44f945be9035f6f2334b12",
+            "actual": "5b789c6558209ca99e43896726771f9cd9a6779b4b44f945be9035f6f2334b12"
+          },
+          {
+            "id": "EV-JWST-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0010_ScCHIMERA_MODEL.txt",
+            "expected": "45d014400577a5208f9f699a7811c0cc95aeb2c4f308583db9e90297f35cca1d",
+            "actual": "45d014400577a5208f9f699a7811c0cc95aeb2c4f308583db9e90297f35cca1d"
+          },
+          {
+            "id": "EV-JWST-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0011_ScCHIMERA_MODEL_noCO2.txt",
+            "expected": "7d41ab15efb4350ecce93f7e646d86cf4bd0fdab559f567d8e3dac51374ff004",
+            "actual": "7d41ab15efb4350ecce93f7e646d86cf4bd0fdab559f567d8e3dac51374ff004"
+          },
+          {
+            "id": "EV-JWST-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0012_ScCHIMERA_MODEL_noH2O.txt",
+            "expected": "759c9bf54f5a6dd368411d6d8b54de87c00b77c1d806d51eda2a4f900ea60f04",
+            "actual": "759c9bf54f5a6dd368411d6d8b54de87c00b77c1d806d51eda2a4f900ea60f04"
+          },
+          {
+            "id": "EV-JWST-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0013_ScCHIMERA_MODEL_noCO.txt",
+            "expected": "7185d9a6cdad35fc24a044d9be346f435dba484739dda31d04dcc1ea4333f191",
+            "actual": "7185d9a6cdad35fc24a044d9be346f435dba484739dda31d04dcc1ea4333f191"
+          },
+          {
+            "id": "EV-JWST-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0014_ScCHIMERA_MODEL_noCH4.txt",
+            "expected": "881b0ed401f714c141ac048bde8875a627239fcf8615c74fc6a9cac1c9ea730f",
+            "actual": "881b0ed401f714c141ac048bde8875a627239fcf8615c74fc6a9cac1c9ea730f"
+          },
+          {
+            "id": "EV-JWST-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0015_ScCHIMERA_MODEL_noH2S.txt",
+            "expected": "e384f355bf77b2f3f1935ed37032576d32c7f41e375ab5552ca3c58ca2e57034",
+            "actual": "e384f355bf77b2f3f1935ed37032576d32c7f41e375ab5552ca3c58ca2e57034"
+          },
+          {
+            "id": "EV-JWST-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0016_ScCHIMERA_MODEL_noCloud.txt",
+            "expected": "f0542e25f98a643f7119b700c8c32dccaaad1fd2422e80f7b0778faa56688b86",
+            "actual": "f0542e25f98a643f7119b700c8c32dccaaad1fd2422e80f7b0778faa56688b86"
+          },
+          {
+            "id": "EV-JWST-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0017_PICASO_MODEL.txt",
+            "expected": "b24416fdef57135a3d7a4c209c0d7b2dd8e5abcf377d24b4ea13cfd5967d959e",
+            "actual": "b24416fdef57135a3d7a4c209c0d7b2dd8e5abcf377d24b4ea13cfd5967d959e"
+          },
+          {
+            "id": "EV-JWST-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0018_ATMO_MODEL.txt",
+            "expected": "d35313f3f3cc8136c649bda882121fb8bdf5ec4233710280f4df8b69a5b0c115",
+            "actual": "d35313f3f3cc8136c649bda882121fb8bdf5ec4233710280f4df8b69a5b0c115"
+          },
+          {
+            "id": "EV-JWST-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/jwst_followup/20261221T095750Z/evidence_raw/EV-JWST-0019_PHOENIX_MODEL.txt",
+            "expected": "7dbb7b3c1057259ef98ce074b4dcabbd442ea998104b0ec010759f2e85b4a83f",
+            "actual": "7dbb7b3c1057259ef98ce074b4dcabbd442ea998104b0ec010759f2e85b4a83f"
+          },
+          {
+            "id": "EV-JWST-0020",
+            "status": "no-raw-file",
+            "ok": true
+          },
+          {
+            "id": "EV-JWST-0021",
+            "status": "no-raw-file",
+            "ok": true
+          },
+          {
+            "id": "EV-JWST-0022",
+            "status": "no-raw-file",
+            "ok": true
+          },
+          {
+            "id": "EV-JWST-0023",
+            "status": "no-raw-file",
+            "ok": true
+          },
+          {
+            "id": "EV-JWST-0024",
+            "status": "no-raw-file",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "project": "rubin_asteroids",
+      "run_dir": "runs/rubin_asteroids/20261221T095757Z",
+      "verdict": "verified_known_solar_system_objects",
+      "summary": "We analysed **5 known Solar System objects** selected deterministically from the Fink/LSST SSoFT table (79,027 rows, SSoFT version 202612) using **437 real Rubin difference-image detections** from the public Fink SSO endpoint. Every object's identity was independently confirmed against JPL SBDB and the MPC archive (**5/5 fully verified**). Compared with JPL Horizons topocentric ephemerides at the exact exposure epochs (TAI→UTC 37 s applied), the astrometric O−C residuals have median separations of **0.051–0.084 arcsec** (per-target RMS 0.060–0.095 arcsec, worst single detection 0.269 arcsec). H-G phase curves were fitted for **5/5** targets. In each target's reference band (r, or the best-sampled band where r has too few points: i, r), the fitted LSST absolute magnitude agrees with Fink's SSoFT value within **0.037 mag** (joint multi-band fits with a shared G: within 0.330 mag; the largest joint-fit offsets occur where the shared G differs from the per-band G or the photometric scatter is large). JPL SBDB V-band H differs from the fitted H_ref by -0.80 to -0.21 mag, which includes the V−r colour term. **These are known objects already associated by Rubin Solar System Processing; no new object or discovery is claimed.**",
+      "evidence_count": 32,
+      "artifacts": [
+        "runs/rubin_asteroids/20261221T095757Z/artifacts/lightcurve_phase_residuals.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "rubin_asteroids",
+        "run": "20261221T095757Z",
+        "run_dir": "runs/rubin_asteroids/20261221T095757Z",
+        "evidence_json": "runs/rubin_asteroids/20261221T095757Z/evidence.json",
+        "records": 32,
+        "verified_ok": 32,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-RUBIN-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0001_ssoft.bin",
+            "expected": "59548b499b6650090fdc765cd71c9023cfa39f4d80ec8537f5b2ee07a1432243",
+            "actual": "59548b499b6650090fdc765cd71c9023cfa39f4d80ec8537f5b2ee07a1432243"
+          },
+          {
+            "id": "EV-RUBIN-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0002_ssoft.bin",
+            "expected": "7e4be10d8570cec5d902466d65f811b34c2c411f1a3dd8271038818b11249c3f",
+            "actual": "7e4be10d8570cec5d902466d65f811b34c2c411f1a3dd8271038818b11249c3f"
+          },
+          {
+            "id": "EV-RUBIN-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0003_ssoft.bin",
+            "expected": "9d432ce539d8fb309c3ee7d676084781e7263197b4f84e61b9c6241aceae0284",
+            "actual": "9d432ce539d8fb309c3ee7d676084781e7263197b4f84e61b9c6241aceae0284"
+          },
+          {
+            "id": "EV-RUBIN-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0004_sso.bin",
+            "expected": "16b96467705a48b405cfa5b6942386f5b34ee5edab625c3d9a61c23c439de384",
+            "actual": "16b96467705a48b405cfa5b6942386f5b34ee5edab625c3d9a61c23c439de384"
+          },
+          {
+            "id": "EV-RUBIN-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0005_sbdb.api",
+            "expected": "d1e81e5dea825e685d0cd944cbbb35cfd7ad04e3daa209c40516d3f16d852062",
+            "actual": "d1e81e5dea825e685d0cd944cbbb35cfd7ad04e3daa209c40516d3f16d852062"
+          },
+          {
+            "id": "EV-RUBIN-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0006_get-obs.bin",
+            "expected": "2deba1c34f82aacf276f0d7ae3271b98122d366c0892f589b1e90f3def44f3be",
+            "actual": "2deba1c34f82aacf276f0d7ae3271b98122d366c0892f589b1e90f3def44f3be"
+          },
+          {
+            "id": "EV-RUBIN-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0007_horizons.api",
+            "expected": "9fa09757ef52e61537d1ec1e2d92332b2601de302015de2a27f89eae115c73ca",
+            "actual": "9fa09757ef52e61537d1ec1e2d92332b2601de302015de2a27f89eae115c73ca"
+          },
+          {
+            "id": "EV-RUBIN-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0008_horizons.api",
+            "expected": "6d78605b9da7d56aa978a244ea3e372854309931924dea3057342a79e35cfb18",
+            "actual": "6d78605b9da7d56aa978a244ea3e372854309931924dea3057342a79e35cfb18"
+          },
+          {
+            "id": "EV-RUBIN-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0009_ssoft.bin",
+            "expected": "f88734ada0f18810f45baf8667566e8cab7f340c9f9802066fc460b6b58c87de",
+            "actual": "f88734ada0f18810f45baf8667566e8cab7f340c9f9802066fc460b6b58c87de"
+          },
+          {
+            "id": "EV-RUBIN-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0010_sso.bin",
+            "expected": "48c6f868171382c6314e718126e840174a8692f68bbc1ec823918edb56816908",
+            "actual": "48c6f868171382c6314e718126e840174a8692f68bbc1ec823918edb56816908"
+          },
+          {
+            "id": "EV-RUBIN-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0011_sbdb.api",
+            "expected": "d244c3e310eeb634cfad09586f5f22b6a83179560957411db66462af888e2588",
+            "actual": "d244c3e310eeb634cfad09586f5f22b6a83179560957411db66462af888e2588"
+          },
+          {
+            "id": "EV-RUBIN-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0012_get-obs.bin",
+            "expected": "e587e0381c7d33d70865bfaa8bd6b8e5215e8ac7c36e196493b559e58f7b11d7",
+            "actual": "e587e0381c7d33d70865bfaa8bd6b8e5215e8ac7c36e196493b559e58f7b11d7"
+          },
+          {
+            "id": "EV-RUBIN-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0013_horizons.api",
+            "expected": "24ba11380dc55db0ac7c40cec7f600b915bd4f396c0f910db3c5c2998c10fcfd",
+            "actual": "24ba11380dc55db0ac7c40cec7f600b915bd4f396c0f910db3c5c2998c10fcfd"
+          },
+          {
+            "id": "EV-RUBIN-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0014_horizons.api",
+            "expected": "5a89e399150543282b6ad55881656119578921c998178845f20395e55960a0e9",
+            "actual": "5a89e399150543282b6ad55881656119578921c998178845f20395e55960a0e9"
+          },
+          {
+            "id": "EV-RUBIN-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0015_ssoft.bin",
+            "expected": "db0003e0fbece6431d85b5cb704936cc521ed4b70b4930388e1f1f1432c44db6",
+            "actual": "db0003e0fbece6431d85b5cb704936cc521ed4b70b4930388e1f1f1432c44db6"
+          },
+          {
+            "id": "EV-RUBIN-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0016_sso.bin",
+            "expected": "0ee2f107d7d5e4e1fff9242a3c4721541363ed64a380b974f81f4da41a4264f7",
+            "actual": "0ee2f107d7d5e4e1fff9242a3c4721541363ed64a380b974f81f4da41a4264f7"
+          },
+          {
+            "id": "EV-RUBIN-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0017_sbdb.api",
+            "expected": "78c9d83f6bf9b4ed211f52d65c4f5b6cbe7cf7d0bcafd03261ddba215a9f680c",
+            "actual": "78c9d83f6bf9b4ed211f52d65c4f5b6cbe7cf7d0bcafd03261ddba215a9f680c"
+          },
+          {
+            "id": "EV-RUBIN-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0018_get-obs.bin",
+            "expected": "ad0fa7c53cf317a3f9fcb91c6fa0fc22942fe72ac4c754e0571afd906e7a7112",
+            "actual": "ad0fa7c53cf317a3f9fcb91c6fa0fc22942fe72ac4c754e0571afd906e7a7112"
+          },
+          {
+            "id": "EV-RUBIN-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0019_horizons.api",
+            "expected": "bddec10ce9761d95579b65a657d6259914d204952ec11abaf6db0922f6802268",
+            "actual": "bddec10ce9761d95579b65a657d6259914d204952ec11abaf6db0922f6802268"
+          },
+          {
+            "id": "EV-RUBIN-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0020_horizons.api",
+            "expected": "9ba67e12773b80e32011c74a12f48860ac04556865a4ed6cdb1bbf93405e8e2a",
+            "actual": "9ba67e12773b80e32011c74a12f48860ac04556865a4ed6cdb1bbf93405e8e2a"
+          },
+          {
+            "id": "EV-RUBIN-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0021_ssoft.bin",
+            "expected": "b1bbaa0215b5b08eb5831e26e72223cd02dc5c9a03f049e0f0c1021026a34621",
+            "actual": "b1bbaa0215b5b08eb5831e26e72223cd02dc5c9a03f049e0f0c1021026a34621"
+          },
+          {
+            "id": "EV-RUBIN-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0022_sso.bin",
+            "expected": "8a33113f6da1d88e0cb6b443cbfd17fa939814426cc1af3f1a85b40a76516860",
+            "actual": "8a33113f6da1d88e0cb6b443cbfd17fa939814426cc1af3f1a85b40a76516860"
+          },
+          {
+            "id": "EV-RUBIN-0023",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0023_sbdb.api",
+            "expected": "4a70e8a5c8827d47addeb025929cd0a3fc0bc5f9fe7e09b3a827a403bf8057c8",
+            "actual": "4a70e8a5c8827d47addeb025929cd0a3fc0bc5f9fe7e09b3a827a403bf8057c8"
+          },
+          {
+            "id": "EV-RUBIN-0024",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0024_get-obs.bin",
+            "expected": "f9a55cb420c7d983245b97633828588ec73db32b353d1a17cfedcbb55718b4ac",
+            "actual": "f9a55cb420c7d983245b97633828588ec73db32b353d1a17cfedcbb55718b4ac"
+          },
+          {
+            "id": "EV-RUBIN-0025",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0025_horizons.api",
+            "expected": "f234519a5f39fd3757bc3674a5352d682474301343ad8e8df56ec62e0c0225f3",
+            "actual": "f234519a5f39fd3757bc3674a5352d682474301343ad8e8df56ec62e0c0225f3"
+          },
+          {
+            "id": "EV-RUBIN-0026",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0026_horizons.api",
+            "expected": "c876621f76a8fceeea1809ad64792dade5096bf43ccf517df94d43fd6445fd18",
+            "actual": "c876621f76a8fceeea1809ad64792dade5096bf43ccf517df94d43fd6445fd18"
+          },
+          {
+            "id": "EV-RUBIN-0027",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0027_ssoft.bin",
+            "expected": "9ad6797d008d794593ef8ee91d8931855e9a13a05f4b4bad04343966ea827ef1",
+            "actual": "9ad6797d008d794593ef8ee91d8931855e9a13a05f4b4bad04343966ea827ef1"
+          },
+          {
+            "id": "EV-RUBIN-0028",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0028_sso.bin",
+            "expected": "625ae7516d7f6c505c0d079e040c0a96ee8ce27fd96b0e1da332d290d5a0ea49",
+            "actual": "625ae7516d7f6c505c0d079e040c0a96ee8ce27fd96b0e1da332d290d5a0ea49"
+          },
+          {
+            "id": "EV-RUBIN-0029",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0029_sbdb.api",
+            "expected": "e47e1f2ca082c1d5f09ede00a06d755db4e2e8a68437593194f99da575067696",
+            "actual": "e47e1f2ca082c1d5f09ede00a06d755db4e2e8a68437593194f99da575067696"
+          },
+          {
+            "id": "EV-RUBIN-0030",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0030_get-obs.bin",
+            "expected": "97fda3c6acdf0a8b99b6fbcc698c59091168059dc07435fb9774f03c9e8aeed2",
+            "actual": "97fda3c6acdf0a8b99b6fbcc698c59091168059dc07435fb9774f03c9e8aeed2"
+          },
+          {
+            "id": "EV-RUBIN-0031",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0031_horizons.api",
+            "expected": "b7d8f3c9325ba25e3073fb4e6a3a36a6f9c75e1f766ddd28c021e4571e9759a5",
+            "actual": "b7d8f3c9325ba25e3073fb4e6a3a36a6f9c75e1f766ddd28c021e4571e9759a5"
+          },
+          {
+            "id": "EV-RUBIN-0032",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/rubin_asteroids/20261221T095757Z/evidence_raw/EV-RUBIN-0032_horizons.api",
+            "expected": "5d561506f71a3cb902a727a72920b394db440832da89cbdc8b06af273af3c626",
+            "actual": "5d561506f71a3cb902a727a72920b394db440832da89cbdc8b06af273af3c626"
+          }
+        ]
+      }
+    },
+    {
+      "project": "legacysurvey_asteroids",
+      "run_dir": "runs/legacysurvey_asteroids/20261221T095826Z",
+      "verdict": "host_identified_in_dr10_saturated_photometry_approximate_dilution_negligible; non_detection_below_expected_brightness; cutout_unavailable_outside_dr10; non_detection_e…",
+      "summary": "**Part A - WASP-39.** The Legacy Survey DR10 Tractor catalog contains the host of WASP-39 b as ls_id 10995442468783549 in brick 2174m035, 0.009 arcsec from the NASA Exoplanet Archive position, with Tractor mag_g/r/i/z = 12.489/12.010/11.889/11.887. It is exactly Gaia DR3 source 3643098875168270592 (separation ~1e-10 arcsec in the x1p5 table; the Tractor row carries Gaia astrometry), Gaia G = 11.881, parallax 4.643 +/- 0.014 mas, RUWE 1.059. The host is saturated and mostly masked in the DR10 coadds (fracmasked_r = 0.96, rchisq_r = 28.7; the cutout's masked core is filled with 10 nanomaggies), so its Tractor magnitudes are approximate. Only 4 Tractor neighbours lie within 15 arcsec (closest at 7.18 arcsec, r = 21.78); their combined r-band flux is 1.49e-04 of the host's, so blend dilution of the 2.3435 % transit depth is negligible (correction factor 1.000149).  **Part B - (433) Eros.** Horizons predicts that Eros crossed 30 DR10 bricks during the compact 2016-Jan-01 00:00 to 2016-Mar-11 00:00 window. Four crossed bricks with Tractor data were tested (0169m290, 0182m295, 0190m280, 0198m262): all four had coadd coverage bracketing the 2016 crossings, but reconstructing the actual contributing-exposure epochs from Tractor mjd_min/mjd_max values shows that the nearest visit was 145-547 days away from each crossing. Eros was predicted at V = 13.75-13.98 mag there, about 11.2 mag brighter than the DR10 r-band 5-sigma point-source depth (25.15-25.53 mag). Cutouts at all crossing positions show no source consistent with Eros (the nearest detections are faint background objects or none); the result is a **non-detection explained by the absence of contemporaneous exposures**. This is a known-object triage, not a discovery claim.",
+      "evidence_count": 36,
+      "artifacts": [
+        "runs/legacysurvey_asteroids/20261221T095826Z/artifacts/wasp39_cutout.png",
+        "runs/legacysurvey_asteroids/20261221T095826Z/artifacts/eros_track_and_cutouts.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "legacysurvey_asteroids",
+        "run": "20261221T095826Z",
+        "run_dir": "runs/legacysurvey_asteroids/20261221T095826Z",
+        "evidence_json": "runs/legacysurvey_asteroids/20261221T095826Z/evidence.json",
+        "records": 36,
+        "verified_ok": 36,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-LEGACY-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0001_sync.bin",
+            "expected": "72642f46c1575d3f1429c2eefc5a5ecbcdbac223c1b2b8a08ac70418cdcd4802",
+            "actual": "72642f46c1575d3f1429c2eefc5a5ecbcdbac223c1b2b8a08ac70418cdcd4802"
+          },
+          {
+            "id": "EV-LEGACY-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0002_sync.bin",
+            "expected": "8f219e7e961295fcf346bea871d622dd300d6e94fb565f0a37cae579a134be0a",
+            "actual": "8f219e7e961295fcf346bea871d622dd300d6e94fb565f0a37cae579a134be0a"
+          },
+          {
+            "id": "EV-LEGACY-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0003_sync.bin",
+            "expected": "009e03ebec7de1c6d4bb9d9eef510a76d97f04d9eb82aba0aafd65c9e4c9c2e6",
+            "actual": "009e03ebec7de1c6d4bb9d9eef510a76d97f04d9eb82aba0aafd65c9e4c9c2e6"
+          },
+          {
+            "id": "EV-LEGACY-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0004_sync.bin",
+            "expected": "a10e8b281cedd6be296bed4c34e80b57a1731d6cdf39da590fd622cb27c43119",
+            "actual": "a10e8b281cedd6be296bed4c34e80b57a1731d6cdf39da590fd622cb27c43119"
+          },
+          {
+            "id": "EV-LEGACY-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0005_sync.bin",
+            "expected": "2463c1bade193e60a1ee9828f55a0afa33c24631ac18e6567f5394f0753df1c4",
+            "actual": "2463c1bade193e60a1ee9828f55a0afa33c24631ac18e6567f5394f0753df1c4"
+          },
+          {
+            "id": "EV-LEGACY-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0006_sync.bin",
+            "expected": "c316fc3cbf007d594ee028ceff65e528cf93149be112cab27dd6241f32588bc7",
+            "actual": "c316fc3cbf007d594ee028ceff65e528cf93149be112cab27dd6241f32588bc7"
+          },
+          {
+            "id": "EV-LEGACY-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0007_cutout.fits",
+            "expected": "d3d4a77f7a8950634624d68d5d421bb4d8f1c19e51a256596ed25ff548218ed2",
+            "actual": "d3d4a77f7a8950634624d68d5d421bb4d8f1c19e51a256596ed25ff548218ed2"
+          },
+          {
+            "id": "EV-LEGACY-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0008_sbdb.api",
+            "expected": "5d7c8cb848eb3a18509a3fcfcbea811d9c7affc4312ad7d06f3a7831b2cd5f0a",
+            "actual": "5d7c8cb848eb3a18509a3fcfcbea811d9c7affc4312ad7d06f3a7831b2cd5f0a"
+          },
+          {
+            "id": "EV-LEGACY-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0009_horizons.api",
+            "expected": "7e448d72c1c2c3da71ff57cd6e46c9fedd79e45af58c9eb5ef50200cc8d38e18",
+            "actual": "7e448d72c1c2c3da71ff57cd6e46c9fedd79e45af58c9eb5ef50200cc8d38e18"
+          },
+          {
+            "id": "EV-LEGACY-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0010_sync.bin",
+            "expected": "1af3db9aa4d396bf165e7a6a38e768a82870601206f8481b9c9035bf7729e2ca",
+            "actual": "1af3db9aa4d396bf165e7a6a38e768a82870601206f8481b9c9035bf7729e2ca"
+          },
+          {
+            "id": "EV-LEGACY-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0011_sync.bin",
+            "expected": "9b6a62edba25b4069a8fda628cbd9b2f3a6f9d24f9fa45c3463af4128d7dcc2b",
+            "actual": "9b6a62edba25b4069a8fda628cbd9b2f3a6f9d24f9fa45c3463af4128d7dcc2b"
+          },
+          {
+            "id": "EV-LEGACY-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0012_sync.bin",
+            "expected": "9a90ac2a1894f198a68a286be1459a03b1ecd17a632df9c7df52825009a79cb2",
+            "actual": "9a90ac2a1894f198a68a286be1459a03b1ecd17a632df9c7df52825009a79cb2"
+          },
+          {
+            "id": "EV-LEGACY-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0013_horizons.api",
+            "expected": "c40f082932668743e5badec3fb8002085696648c19f26e1fb4fa988e02bd3658",
+            "actual": "c40f082932668743e5badec3fb8002085696648c19f26e1fb4fa988e02bd3658"
+          },
+          {
+            "id": "EV-LEGACY-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0014_horizons.api",
+            "expected": "3901ac7fc18892cb657dc1f80e78a05ee2790c7e2a1e6618d04b2e2005b2ca44",
+            "actual": "3901ac7fc18892cb657dc1f80e78a05ee2790c7e2a1e6618d04b2e2005b2ca44"
+          },
+          {
+            "id": "EV-LEGACY-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0015_horizons.api",
+            "expected": "5c798094995635c80d9dbb978662a636758b3fb1016ae21ff2b940a2e7339a61",
+            "actual": "5c798094995635c80d9dbb978662a636758b3fb1016ae21ff2b940a2e7339a61"
+          },
+          {
+            "id": "EV-LEGACY-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0016_horizons.api",
+            "expected": "c40f082932668743e5badec3fb8002085696648c19f26e1fb4fa988e02bd3658",
+            "actual": "c40f082932668743e5badec3fb8002085696648c19f26e1fb4fa988e02bd3658"
+          },
+          {
+            "id": "EV-LEGACY-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0017_horizons.api",
+            "expected": "abca94ecfffaabe00b3529c718f9e2490cfcc483bb8e3f82d48549bc4388b6c9",
+            "actual": "abca94ecfffaabe00b3529c718f9e2490cfcc483bb8e3f82d48549bc4388b6c9"
+          },
+          {
+            "id": "EV-LEGACY-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0018_horizons.api",
+            "expected": "d3d9339d70446ae558920844df5a0f229bc88bb4135addd1d62730f74869aa50",
+            "actual": "d3d9339d70446ae558920844df5a0f229bc88bb4135addd1d62730f74869aa50"
+          },
+          {
+            "id": "EV-LEGACY-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0019_horizons.api",
+            "expected": "e56abfc5185962b77f41309438130d7846c04df03776249616be004164f8a85a",
+            "actual": "e56abfc5185962b77f41309438130d7846c04df03776249616be004164f8a85a"
+          },
+          {
+            "id": "EV-LEGACY-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0020_horizons.api",
+            "expected": "4e2c1aa721be7bc3eb2f9e85ef410f4b4252e0f3c8a8bfcae7052c8f3218d40a",
+            "actual": "4e2c1aa721be7bc3eb2f9e85ef410f4b4252e0f3c8a8bfcae7052c8f3218d40a"
+          },
+          {
+            "id": "EV-LEGACY-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0021_horizons.api",
+            "expected": "dd2737c649be0a46bb0fbe559535f0f92b2edd6baf880a1339a6298183ea8085",
+            "actual": "dd2737c649be0a46bb0fbe559535f0f92b2edd6baf880a1339a6298183ea8085"
+          },
+          {
+            "id": "EV-LEGACY-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0022_horizons.api",
+            "expected": "99e401450ff48448c9b1beaac696da615628d51882a124496caaa989c087ddc0",
+            "actual": "99e401450ff48448c9b1beaac696da615628d51882a124496caaa989c087ddc0"
+          },
+          {
+            "id": "EV-LEGACY-0023",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0023_horizons.api",
+            "expected": "712df5ba700f0369131d74788ab6d6a9824592e274a3805c5c4587cc75d537cf",
+            "actual": "712df5ba700f0369131d74788ab6d6a9824592e274a3805c5c4587cc75d537cf"
+          },
+          {
+            "id": "EV-LEGACY-0024",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0024_horizons.api",
+            "expected": "7adf1eb49314c8fde2bb3f436dcdba608906e909684c63fc385ea212dfc811e0",
+            "actual": "7adf1eb49314c8fde2bb3f436dcdba608906e909684c63fc385ea212dfc811e0"
+          },
+          {
+            "id": "EV-LEGACY-0025",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0025_cutout.fits",
+            "expected": "f7e7e2f98f72e7218e4e51f336e056482c1d9c53c0a442e1edb0cb06e3bceb10",
+            "actual": "f7e7e2f98f72e7218e4e51f336e056482c1d9c53c0a442e1edb0cb06e3bceb10"
+          },
+          {
+            "id": "EV-LEGACY-0026",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0026_cutout.fits",
+            "expected": "f4491744028c367f1e54f9bc9d1c1e13c5bc1a18a76bc81891a86d523eea5cc0",
+            "actual": "f4491744028c367f1e54f9bc9d1c1e13c5bc1a18a76bc81891a86d523eea5cc0"
+          },
+          {
+            "id": "EV-LEGACY-0027",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0027_cutout.fits",
+            "expected": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624",
+            "actual": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624"
+          },
+          {
+            "id": "EV-LEGACY-0028",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0028_cutout.fits",
+            "expected": "f7e7e2f98f72e7218e4e51f336e056482c1d9c53c0a442e1edb0cb06e3bceb10",
+            "actual": "f7e7e2f98f72e7218e4e51f336e056482c1d9c53c0a442e1edb0cb06e3bceb10"
+          },
+          {
+            "id": "EV-LEGACY-0029",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0029_cutout.fits",
+            "expected": "ca0843d3c46ff9eda69ca6d1b910c9d1b7063fd782780bf681e414db2bf334ce",
+            "actual": "ca0843d3c46ff9eda69ca6d1b910c9d1b7063fd782780bf681e414db2bf334ce"
+          },
+          {
+            "id": "EV-LEGACY-0030",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0030_cutout.fits",
+            "expected": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624",
+            "actual": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624"
+          },
+          {
+            "id": "EV-LEGACY-0031",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0031_cutout.fits",
+            "expected": "5356f36e029ea395161a61e1247d4ba914d962b10ea56ce86413c57d9fafeb31",
+            "actual": "5356f36e029ea395161a61e1247d4ba914d962b10ea56ce86413c57d9fafeb31"
+          },
+          {
+            "id": "EV-LEGACY-0032",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0032_cutout.fits",
+            "expected": "17dfec782a10d9b41c8c84fb72bf0b3a59a177f1ee5f5a4b5627181fab9c3b0b",
+            "actual": "17dfec782a10d9b41c8c84fb72bf0b3a59a177f1ee5f5a4b5627181fab9c3b0b"
+          },
+          {
+            "id": "EV-LEGACY-0033",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0033_cutout.fits",
+            "expected": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624",
+            "actual": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624"
+          },
+          {
+            "id": "EV-LEGACY-0034",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0034_cutout.fits",
+            "expected": "7061517caeaeab7384b90b1e106fa75c31072acc2f9571d106a0b8e4ded9a21b",
+            "actual": "7061517caeaeab7384b90b1e106fa75c31072acc2f9571d106a0b8e4ded9a21b"
+          },
+          {
+            "id": "EV-LEGACY-0035",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0035_cutout.fits",
+            "expected": "33960d557c26d019f4487c4725cb799c0408e978532c4123ee93bb305af0b9d2",
+            "actual": "33960d557c26d019f4487c4725cb799c0408e978532c4123ee93bb305af0b9d2"
+          },
+          {
+            "id": "EV-LEGACY-0036",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/legacysurvey_asteroids/20261221T095826Z/evidence_raw/EV-LEGACY-0036_cutout.fits",
+            "expected": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624",
+            "actual": "fd62a53afdd49595ccd111b6ac06466a1690e7c8da4aeb0e884b5e0f4e937624"
+          }
+        ]
+      }
+    },
+    {
+      "project": "desi_spectra",
+      "run_dir": "runs/desi_spectra/20261221T100714Z",
+      "verdict": "consistent; detected; broad (>=1000 km/s); star-forming-like (low [N II]/H-alpha); no strong emission; no_known_exoplanet_host_in_tile",
+      "summary": "Extracted and independently checked the DESI DR1 spectra of three high-confidence tile-1 targets selected from Redrock (ZWARN=0, largest DELTACHI2): a QSO, a galaxy and a star. Line verification verdicts: QSO 39627805360656681 (QSO, z=2.2524): consistent; GALAXY 39627817440251136 (GALAXY, z=0.3700): consistent; STAR 39627811400452228 (STAR, z=-0.0002): consistent. **QSO** TARGETID 39627805360656681 (z=2.2524) shows the QSO diagnostic lines Ly-alpha 1216 at 3954 Å (SNR 20.6, FWHM≈593 km/s), C IV 1549 at 5040 Å (SNR 54.4, FWHM≈3112 km/s), C III] 1909 at 6208 Å (SNR 5.9, FWHM≈169 km/s), Mg II 2798 at 9103 Å (SNR 10.5, FWHM≈136 km/s). **GALAXY** TARGETID 39627817440251136 (z=0.3700) shows [O II] 3727 (SNR 19.1), H-beta 4863 (SNR 10.7), [O III] 5008 (SNR 25.3), H-alpha 6565 (SNR 15.7) (6 emission lines at SNR≥5 in total), with fluxes matching DESI's own emlinefit table. **STAR** TARGETID 39627811400452228 (z=-0.00017) shows strong Ca II H&K, Balmer, Mg I, Na D and Ca II IR absorption (e.g. Ca II K depth SNR 88.01), no significant emission, and a matched-filter radial velocity of -18.3 km/s consistent with the Redrock redshift. Cross-match: the NASA Exoplanet Archive returns **no confirmed exoplanet host** in the tile-1 box (0 planets; nearest known host HD 88072 is 2.23 deg from the nearest fibre) and an optional probe of the nearest DESI tiles to 24 Sex, HD 88072, HD 86081 found no fibre within 2 arcsec of any of them - a negative result reported honestly. Gaia DR3 has single sub-arcsecond counterparts for the QSO and star (RUWE≈1.0) and none for the galaxy, as expected. This is an independent verification of published DESI products, not a new discovery.",
+      "evidence_count": 21,
+      "artifacts": [
+        "runs/desi_spectra/20261221T100714Z/artifacts/desi_spectra.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "desi_spectra",
+        "run": "20261221T100714Z",
+        "run_dir": "runs/desi_spectra/20261221T100714Z",
+        "evidence_json": "runs/desi_spectra/20261221T100714Z/evidence.json",
+        "records": 21,
+        "verified_ok": 21,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-DESI-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0001_redrock-0-1-thru20210406.fits",
+            "expected": "f0377aa2f039c5c67cc2b529df5a476e3dc8c1caa2051c2f2eba18a275f72058",
+            "actual": "f0377aa2f039c5c67cc2b529df5a476e3dc8c1caa2051c2f2eba18a275f72058"
+          },
+          {
+            "id": "EV-DESI-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0002_emline-0-1-thru20210406.fits",
+            "expected": "235ba20182019ceef14e52ffac3001b58020e0747c8036d5c87c04129dabdc87",
+            "actual": "235ba20182019ceef14e52ffac3001b58020e0747c8036d5c87c04129dabdc87"
+          },
+          {
+            "id": "EV-DESI-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0003_tile-qa-1-thru20210406.fits",
+            "expected": "1777826c267e68015d2ae82abd82ae463ed99909b3817520392fed39fcdf607e",
+            "actual": "1777826c267e68015d2ae82abd82ae463ed99909b3817520392fed39fcdf607e"
+          },
+          {
+            "id": "EV-DESI-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0004_tiles-iron.csv",
+            "expected": "2039434085b74c26126a01899766a7bc93a739d9e59a4f081645b8337c85a61c",
+            "actual": "2039434085b74c26126a01899766a7bc93a739d9e59a4f081645b8337c85a61c"
+          },
+          {
+            "id": "EV-DESI-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0005_fibermap_tile1_petal0.json",
+            "expected": "6e121aab5b20c7e4aded606e677e96c8842bc200f1feb1a4d220d89ef5ea6720",
+            "actual": "6e121aab5b20c7e4aded606e677e96c8842bc200f1feb1a4d220d89ef5ea6720"
+          },
+          {
+            "id": "EV-DESI-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0006_selected_target_rows_redrock_emline.json",
+            "expected": "5fd9a9680994ca670e361badec4fd0e90493a1a505e479b722d317b01dff7d0a",
+            "actual": "5fd9a9680994ca670e361badec4fd0e90493a1a505e479b722d317b01dff7d0a"
+          },
+          {
+            "id": "EV-DESI-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0007_spectrum_qso_39627805360656681.csv",
+            "expected": "68837f2afcb431d6737b712ec73afd1f63d74c03e00f6ae8226e1970dd6fe7a3",
+            "actual": "68837f2afcb431d6737b712ec73afd1f63d74c03e00f6ae8226e1970dd6fe7a3"
+          },
+          {
+            "id": "EV-DESI-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0008_spectrum_galaxy_39627817440251136.csv",
+            "expected": "9b8512c203b20ac9582bf49e98aae0beab2ad5c3acea7cc30e38598bd9e7e21e",
+            "actual": "9b8512c203b20ac9582bf49e98aae0beab2ad5c3acea7cc30e38598bd9e7e21e"
+          },
+          {
+            "id": "EV-DESI-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0009_spectrum_star_39627811400452228.csv",
+            "expected": "a413de25d1f11a7f4d4d306575bd9adf4aa15e619f2f0ed92d16973b742e5dea",
+            "actual": "a413de25d1f11a7f4d4d306575bd9adf4aa15e619f2f0ed92d16973b742e5dea"
+          },
+          {
+            "id": "EV-DESI-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0010_sync.bin",
+            "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
+            "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+          },
+          {
+            "id": "EV-DESI-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0011_sync.bin",
+            "expected": "b8c01a0ed1f8b9cbe208081910958b8630209bd01c317d5ab3c840b1f1d0771f",
+            "actual": "b8c01a0ed1f8b9cbe208081910958b8630209bd01c317d5ab3c840b1f1d0771f"
+          },
+          {
+            "id": "EV-DESI-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0012_sync.bin",
+            "expected": "43975776f63572b80149a9e6771e555310134d35c9c2e701ab8a11a2c7d7e437",
+            "actual": "43975776f63572b80149a9e6771e555310134d35c9c2e701ab8a11a2c7d7e437"
+          },
+          {
+            "id": "EV-DESI-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0013_20211217.bin",
+            "expected": "28d9ce2db45942c0142351913ce94a377cddbe88c7786eb85d0f699a8faab618",
+            "actual": "28d9ce2db45942c0142351913ce94a377cddbe88c7786eb85d0f699a8faab618"
+          },
+          {
+            "id": "EV-DESI-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0014_20220226.bin",
+            "expected": "17fa12ad9500848d56326f682c8cd9d30ea392ba7180846880236dd67920f557",
+            "actual": "17fa12ad9500848d56326f682c8cd9d30ea392ba7180846880236dd67920f557"
+          },
+          {
+            "id": "EV-DESI-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0015_20211219.bin",
+            "expected": "61432f73a175717a63a61df31c7dac4fd4690cab11a5c23a9bd86d2eb75bb8d7",
+            "actual": "61432f73a175717a63a61df31c7dac4fd4690cab11a5c23a9bd86d2eb75bb8d7"
+          },
+          {
+            "id": "EV-DESI-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0016_20220103.bin",
+            "expected": "a7035d9261ebb7ca4b59ebfdf05f77ca9ecd3e47801baa0069636ce5eb9f324c",
+            "actual": "a7035d9261ebb7ca4b59ebfdf05f77ca9ecd3e47801baa0069636ce5eb9f324c"
+          },
+          {
+            "id": "EV-DESI-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0017_20220311.bin",
+            "expected": "17b90d30ed54559b15635ab8c87018a1b0a095b0b654b6a611a910d8c8602ac9",
+            "actual": "17b90d30ed54559b15635ab8c87018a1b0a095b0b654b6a611a910d8c8602ac9"
+          },
+          {
+            "id": "EV-DESI-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0018_extratile_fibermap_probe.json",
+            "expected": "61eb00b0bf8f63ecf5032a44783e0c4ee9ed04608aa715b1d3bfadfb57997d63",
+            "actual": "61eb00b0bf8f63ecf5032a44783e0c4ee9ed04608aa715b1d3bfadfb57997d63"
+          },
+          {
+            "id": "EV-DESI-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0019_sync.bin",
+            "expected": "694328088af3dd7c8ed0caac6e90d470096265569cc360978a1a50e5eb491e57",
+            "actual": "694328088af3dd7c8ed0caac6e90d470096265569cc360978a1a50e5eb491e57"
+          },
+          {
+            "id": "EV-DESI-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0020_sync.bin",
+            "expected": "35928d2fcb8888c11c38030633fd21e580f868b77b46bd6481a182d5ddc33ec0",
+            "actual": "35928d2fcb8888c11c38030633fd21e580f868b77b46bd6481a182d5ddc33ec0"
+          },
+          {
+            "id": "EV-DESI-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/desi_spectra/20261221T100714Z/evidence_raw/EV-DESI-0021_sync.bin",
+            "expected": "ae636d6defaa43f9002f2de0da0295c19234c7d93f2615a9e8e6410fa467b194",
+            "actual": "ae636d6defaa43f9002f2de0da0295c19234c7d93f2615a9e8e6410fa467b194"
+          }
+        ]
+      }
+    },
+    {
+      "project": "gaia_astrometry",
+      "run_dir": "runs/gaia_astrometry/20261221T100743Z",
+      "verdict": null,
+      "summary": "We screened **16 of 16** bright known exoplanet hosts in Gaia DR3 and compared **128 Gaia observations of (433) Eros** with JPL Horizons. **Finding 1 (hosts):** 7 hosts have RUWE > 1.4 (HD 162020, HD 81040, HR 8799, bet Pic, gam Cep, iot Dra, ups And), 3 hosts have a Gaia DR3 non-single-star two-body solution (HD 142, HD 162020, HD 81040), and their union selects 8 hosts. All 16 hosts exceed the 5σ astrometric excess-noise threshold because bright stars have tiny formal errors; RUWE and NSS solutions are the discriminating indicators. The hot-Jupiter hosts 51 Peg, tau Boo, HD 209458 and HD 189733 have RUWE = 0.87-1.06 and no NSS solution, as expected because Gaia is insensitive to short-period low-mass planets. **Finding 2 (asteroid):** the Gaia-minus-Horizons angular separation for Eros has median **0.184 arcsec**, RMS **0.349 arcsec** and maximum **1.361 arcsec** over the 926-day baseline, confirming the cross-identification, epoch conversion and parallax correction at the sub-arcsecond level. All host indicators are screening flags on known planets, not discoveries; the asteroid residuals are a consistency check using a Horizons orbit that itself includes Gaia data.",
+      "evidence_count": 22,
+      "artifacts": [
+        "runs/gaia_astrometry/20261221T100743Z/artifacts/gaia_host_indicators.png",
+        "runs/gaia_astrometry/20261221T100743Z/artifacts/gaia_sso_residuals.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "gaia_astrometry",
+        "run": "20261221T100743Z",
+        "run_dir": "runs/gaia_astrometry/20261221T100743Z",
+        "evidence_json": "runs/gaia_astrometry/20261221T100743Z/evidence.json",
+        "records": 22,
+        "verified_ok": 22,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-GAIA-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0001_sync.bin",
+            "expected": "b508d2b44688ea70db7c3421ad56e0aafd6ad49840600b99198e5975c1bdcbbb",
+            "actual": "b508d2b44688ea70db7c3421ad56e0aafd6ad49840600b99198e5975c1bdcbbb"
+          },
+          {
+            "id": "EV-GAIA-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0002_sync.bin",
+            "expected": "9ba47a27c708f0a62c9e696c0230ce21333f3ddb26e1710c429393bc75c05930",
+            "actual": "9ba47a27c708f0a62c9e696c0230ce21333f3ddb26e1710c429393bc75c05930"
+          },
+          {
+            "id": "EV-GAIA-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0003_sync.bin",
+            "expected": "17ad9dfef3eb093417157ef12846cafadfbffd32b7ba571122098d58da23a19d",
+            "actual": "17ad9dfef3eb093417157ef12846cafadfbffd32b7ba571122098d58da23a19d"
+          },
+          {
+            "id": "EV-GAIA-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0004_sync.bin",
+            "expected": "c33dd120d37184ed83a21b4cfca4bf6e5c36f4a6d515e48d631607702eee6997",
+            "actual": "c33dd120d37184ed83a21b4cfca4bf6e5c36f4a6d515e48d631607702eee6997"
+          },
+          {
+            "id": "EV-GAIA-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0005_sync.bin",
+            "expected": "126a9cdce831faca617f84a965d3c7d5e801cf83e829b16c589ce3e0b45a8ada",
+            "actual": "126a9cdce831faca617f84a965d3c7d5e801cf83e829b16c589ce3e0b45a8ada"
+          },
+          {
+            "id": "EV-GAIA-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0006_sync.bin",
+            "expected": "6faaf309ebddc388676a657e317811c9f885f40140e503453abcf5a81d11d36d",
+            "actual": "6faaf309ebddc388676a657e317811c9f885f40140e503453abcf5a81d11d36d"
+          },
+          {
+            "id": "EV-GAIA-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0007_sync.bin",
+            "expected": "3a72db3ef10d88357655258085e3de69697bc2aa3669421c6ec48bc1b52856ed",
+            "actual": "3a72db3ef10d88357655258085e3de69697bc2aa3669421c6ec48bc1b52856ed"
+          },
+          {
+            "id": "EV-GAIA-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0008_sync.bin",
+            "expected": "ef25add328c099dad03343f7ad3eac8b9148f2e62316d9be76af524d63761393",
+            "actual": "ef25add328c099dad03343f7ad3eac8b9148f2e62316d9be76af524d63761393"
+          },
+          {
+            "id": "EV-GAIA-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0009_sync.bin",
+            "expected": "c77ada940bb21b5fd1f7de9770b47ae6d7e67580200ba90e74d4a6b3b652e111",
+            "actual": "c77ada940bb21b5fd1f7de9770b47ae6d7e67580200ba90e74d4a6b3b652e111"
+          },
+          {
+            "id": "EV-GAIA-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0010_sync.bin",
+            "expected": "35536fa6adb34fb6b4ce2df557a613a844444e716df2a80e73e66b66996cadc5",
+            "actual": "35536fa6adb34fb6b4ce2df557a613a844444e716df2a80e73e66b66996cadc5"
+          },
+          {
+            "id": "EV-GAIA-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0011_sync.bin",
+            "expected": "4f39813c31d9425e3f03e683867ee97d6709d674ba30a3c99f6e878904c26862",
+            "actual": "4f39813c31d9425e3f03e683867ee97d6709d674ba30a3c99f6e878904c26862"
+          },
+          {
+            "id": "EV-GAIA-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0012_sync.bin",
+            "expected": "236743d7c035da1f48e1bfd83de4a765b79dcd9ba5e133098e8e0c936bc06820",
+            "actual": "236743d7c035da1f48e1bfd83de4a765b79dcd9ba5e133098e8e0c936bc06820"
+          },
+          {
+            "id": "EV-GAIA-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0013_sync.bin",
+            "expected": "fd6402e002386846cd8a6ac2615f43ca7b00f432db45a8105e3621973bfa7416",
+            "actual": "fd6402e002386846cd8a6ac2615f43ca7b00f432db45a8105e3621973bfa7416"
+          },
+          {
+            "id": "EV-GAIA-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0014_sync.bin",
+            "expected": "04f0f2177a4176713129669edff9a068c48d933cb6679d223e36611539f94da7",
+            "actual": "04f0f2177a4176713129669edff9a068c48d933cb6679d223e36611539f94da7"
+          },
+          {
+            "id": "EV-GAIA-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0015_sync.bin",
+            "expected": "1399f8f4d139f78fe7c552728e56d3104544a0929693487e77947d6c6114e8c3",
+            "actual": "1399f8f4d139f78fe7c552728e56d3104544a0929693487e77947d6c6114e8c3"
+          },
+          {
+            "id": "EV-GAIA-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0016_sync.bin",
+            "expected": "f786d1eb6f60f946ac6171fd6d9aa53130c894fa633e72bdbd724f65e1d39416",
+            "actual": "f786d1eb6f60f946ac6171fd6d9aa53130c894fa633e72bdbd724f65e1d39416"
+          },
+          {
+            "id": "EV-GAIA-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0017_sync.bin",
+            "expected": "14bbef223a9a4f8a6f8e77bd7e030f7b9c916bfa360e91b61561708d37a476d9",
+            "actual": "14bbef223a9a4f8a6f8e77bd7e030f7b9c916bfa360e91b61561708d37a476d9"
+          },
+          {
+            "id": "EV-GAIA-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0018_sync.bin",
+            "expected": "6b2bf6299a5e765f94f94db7f3beb98b5ad95548d2de8813ccb0e5c1e4c947c6",
+            "actual": "6b2bf6299a5e765f94f94db7f3beb98b5ad95548d2de8813ccb0e5c1e4c947c6"
+          },
+          {
+            "id": "EV-GAIA-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0019_sync.bin",
+            "expected": "bcb86b2719b11984929c0ca26444393d4d6dd33bbdc0b2d2e5fb3dbd07abc0cc",
+            "actual": "bcb86b2719b11984929c0ca26444393d4d6dd33bbdc0b2d2e5fb3dbd07abc0cc"
+          },
+          {
+            "id": "EV-GAIA-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0020_sync.bin",
+            "expected": "a4a33b1e8b79af2c89f0945a9adcaea286d45b42ea3351f5738f1f83aa02e043",
+            "actual": "a4a33b1e8b79af2c89f0945a9adcaea286d45b42ea3351f5738f1f83aa02e043"
+          },
+          {
+            "id": "EV-GAIA-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0021_sync.bin",
+            "expected": "e0a1360f4dda8e5ede888848924aadf5a434119658ed3e722f18673617096476",
+            "actual": "e0a1360f4dda8e5ede888848924aadf5a434119658ed3e722f18673617096476"
+          },
+          {
+            "id": "EV-GAIA-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/gaia_astrometry/20261221T100743Z/evidence_raw/EV-GAIA-0022_horizons.api",
+            "expected": "cbb8d10b0ffaf6584459a701cc8233eed7f44f33e79c853e1492cb35f6e2e4fa",
+            "actual": "cbb8d10b0ffaf6584459a701cc8233eed7f44f33e79c853e1492cb35f6e2e4fa"
+          }
+        ]
+      }
+    },
+    {
+      "project": "hipparcos_astrometry",
+      "run_dir": "runs/hipparcos_astrometry/20261221T100903Z",
+      "verdict": "screening_of_known_hosts_acceleration_candidates_no_new_discoveries",
+      "summary": "We paired Hipparcos-2 (J1991.25) with Gaia DR3 (J2016.0) astrometry for **15 bright, well-known exoplanet hosts**. **15** have a Hipparcos-2 counterpart and **14** have a usable Gaia DR3 five-parameter solution, giving a **24.75-yr** baseline. Using the simplified proper-motion-anomaly statistics defined below (flag threshold: 2D chi >= 4σ or any component >= 4σ), **8 of 14 hosts are flagged as acceleration candidates**: **gam Cep** (111.0σ), **tau Boo** (101.8σ), **HD 206893** (21.3σ), **HD 39091** (9.2σ), **eps Eri** (7.4σ), **HR 8799** (7.1σ), **bet Pic** (6.2σ), **ups And** (4.3σ). 7 reach the strong tier (>= 5σ). The strongest anomalies are tau Boo (consistent with its massive hot Jupiter, K ~ 9 mas/yr) and gam Cep (far too large for its planet; a known stellar binary companion and/or bright-star systematics are more plausible). HD 206893, HD 39091/pi Men, bet Pic, eps Eri and HR 8799 show anomalies consistent in order of magnitude with their known massive long-period or imaged companions; ups And is flagged only marginally and has RUWE = 7.25. Hot-Jupiter hosts with lower-mass planets (51 Peg, HD 209458, HD 189733, 55 Cnc, HD 80606) and iot Dra are not flagged (HD 189733 is borderline at ~4.0σ). **No new planet or companion is discovered here: every flag is a screening result, and a high significance can also come from a stellar companion or catalogue systematics.**",
+      "evidence_count": 22,
+      "artifacts": [
+        "runs/hipparcos_astrometry/20261221T100903Z/artifacts/hipparcos_gaia_pma.png",
+        "runs/hipparcos_astrometry/20261221T100903Z/artifacts/hipparcos_gaia_pma.csv"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "hipparcos_astrometry",
+        "run": "20261221T100903Z",
+        "run_dir": "runs/hipparcos_astrometry/20261221T100903Z",
+        "evidence_json": "runs/hipparcos_astrometry/20261221T100903Z/evidence.json",
+        "records": 22,
+        "verified_ok": 22,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-HIP-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0001_sync.bin",
+            "expected": "174605708ecd51bc90b9d2f12735662185fb0999a6ea7842a562deb8001c810f",
+            "actual": "174605708ecd51bc90b9d2f12735662185fb0999a6ea7842a562deb8001c810f"
+          },
+          {
+            "id": "EV-HIP-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0002_asu-tsv.bin",
+            "expected": "6e0f3616225cd302ad3f23b579e365355339b9413a1854f3cab5b0a25944f03e",
+            "actual": "6e0f3616225cd302ad3f23b579e365355339b9413a1854f3cab5b0a25944f03e"
+          },
+          {
+            "id": "EV-HIP-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0003_asu-tsv.bin",
+            "expected": "3d23d001a8403adba1ca2f92bb7eec6351130fb37478e50be6d2e0e1012e8fe4",
+            "actual": "3d23d001a8403adba1ca2f92bb7eec6351130fb37478e50be6d2e0e1012e8fe4"
+          },
+          {
+            "id": "EV-HIP-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0004_asu-tsv.bin",
+            "expected": "9a2b410a0c8d834c24d9a24035918c35e35dee55a53759bfb12365223cda3ab0",
+            "actual": "9a2b410a0c8d834c24d9a24035918c35e35dee55a53759bfb12365223cda3ab0"
+          },
+          {
+            "id": "EV-HIP-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0005_asu-tsv.bin",
+            "expected": "181cdcb3fecac26af419839044c4751a20a512575587a27d1515cc57ff1612e4",
+            "actual": "181cdcb3fecac26af419839044c4751a20a512575587a27d1515cc57ff1612e4"
+          },
+          {
+            "id": "EV-HIP-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0006_asu-tsv.bin",
+            "expected": "75efeee28e78b5af33c556178fec60c60ae7145d1d9f76c38209c60bf138eba7",
+            "actual": "75efeee28e78b5af33c556178fec60c60ae7145d1d9f76c38209c60bf138eba7"
+          },
+          {
+            "id": "EV-HIP-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0007_asu-tsv.bin",
+            "expected": "e29251fd14a68d4edb00dd6db6ea00d2a80fa6f982153cb7d70a78099422e88e",
+            "actual": "e29251fd14a68d4edb00dd6db6ea00d2a80fa6f982153cb7d70a78099422e88e"
+          },
+          {
+            "id": "EV-HIP-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0008_asu-tsv.bin",
+            "expected": "f018de706924796b3c785c27c9a2fc02712c543e0059260cef2be8e71946811c",
+            "actual": "f018de706924796b3c785c27c9a2fc02712c543e0059260cef2be8e71946811c"
+          },
+          {
+            "id": "EV-HIP-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0009_asu-tsv.bin",
+            "expected": "9b56756b690ecf64b6b0d9cb55200c6aa923a2313db07e96e6f6f7c54e1f7177",
+            "actual": "9b56756b690ecf64b6b0d9cb55200c6aa923a2313db07e96e6f6f7c54e1f7177"
+          },
+          {
+            "id": "EV-HIP-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0010_asu-tsv.bin",
+            "expected": "24799088311b22abc75498fe8789bd1fab7c8e1d9f885241a742faa590d5a0d6",
+            "actual": "24799088311b22abc75498fe8789bd1fab7c8e1d9f885241a742faa590d5a0d6"
+          },
+          {
+            "id": "EV-HIP-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0011_asu-tsv.bin",
+            "expected": "b4e99079136d22101d23e11ac3daea7d513a5c2ec1a8956704dd6f3b79b2de42",
+            "actual": "b4e99079136d22101d23e11ac3daea7d513a5c2ec1a8956704dd6f3b79b2de42"
+          },
+          {
+            "id": "EV-HIP-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0012_asu-tsv.bin",
+            "expected": "0b378f3a4c468ba5881d5e367f7899f64dbf8a3805e5ea44b59ba66c0c9bac47",
+            "actual": "0b378f3a4c468ba5881d5e367f7899f64dbf8a3805e5ea44b59ba66c0c9bac47"
+          },
+          {
+            "id": "EV-HIP-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0013_asu-tsv.bin",
+            "expected": "c6729b38bc73c7960b0a970d5edb42290f04ebbdcfc6e5be48abf95ba170c26e",
+            "actual": "c6729b38bc73c7960b0a970d5edb42290f04ebbdcfc6e5be48abf95ba170c26e"
+          },
+          {
+            "id": "EV-HIP-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0014_asu-tsv.bin",
+            "expected": "8bf404a2166f04ad654d9cc60667a7348bc3bc84e6e7a0bbf272181d6f43e1b9",
+            "actual": "8bf404a2166f04ad654d9cc60667a7348bc3bc84e6e7a0bbf272181d6f43e1b9"
+          },
+          {
+            "id": "EV-HIP-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0015_asu-tsv.bin",
+            "expected": "23d350b96bf4fefbf64b2dea983953adfe8566fb5148f7a0e85df6193f09787d",
+            "actual": "23d350b96bf4fefbf64b2dea983953adfe8566fb5148f7a0e85df6193f09787d"
+          },
+          {
+            "id": "EV-HIP-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0016_asu-tsv.bin",
+            "expected": "51262bdc9607c7ce058bad9259a7d83a9fefbb5891836a3fbb81b9e2907fb1a8",
+            "actual": "51262bdc9607c7ce058bad9259a7d83a9fefbb5891836a3fbb81b9e2907fb1a8"
+          },
+          {
+            "id": "EV-HIP-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0017_sync.bin",
+            "expected": "71b3da09acd046e6eb67499d24ecf0e1a8d85695e7bbd83910d846ff5516333b",
+            "actual": "71b3da09acd046e6eb67499d24ecf0e1a8d85695e7bbd83910d846ff5516333b"
+          },
+          {
+            "id": "EV-HIP-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0018_sync.bin",
+            "expected": "24819e2b092eebfbe82de63389aef409fe49c8ffdfd88112c831e0db2c095236",
+            "actual": "24819e2b092eebfbe82de63389aef409fe49c8ffdfd88112c831e0db2c095236"
+          },
+          {
+            "id": "EV-HIP-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0019_sync.bin",
+            "expected": "6ce37ca00a40ee942815fa86f9662f74138c0a9b188018c48ef3b533dc78c958",
+            "actual": "6ce37ca00a40ee942815fa86f9662f74138c0a9b188018c48ef3b533dc78c958"
+          },
+          {
+            "id": "EV-HIP-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0020_sync.bin",
+            "expected": "73e9340aab8fd46b4b1c9259d5ebcf9e0923402576b8c06528917987c60cdfff",
+            "actual": "73e9340aab8fd46b4b1c9259d5ebcf9e0923402576b8c06528917987c60cdfff"
+          },
+          {
+            "id": "EV-HIP-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0021_sync.bin",
+            "expected": "dab0a90048a18717074031ac9f686cb5d4c855025dc0297b9243f0ad33c4dc4d",
+            "actual": "dab0a90048a18717074031ac9f686cb5d4c855025dc0297b9243f0ad33c4dc4d"
+          },
+          {
+            "id": "EV-HIP-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/hipparcos_astrometry/20261221T100903Z/evidence_raw/EV-HIP-0022_sync.bin",
+            "expected": "faaa715588d62dafde7c40f2c40d290c8201de287b7cf432e099247c9b04fd37",
+            "actual": "faaa715588d62dafde7c40f2c40d290c8201de287b7cf432e099247c9b04fd37"
+          }
+        ]
+      }
+    },
+    {
+      "project": "crossmatch_hub",
+      "run_dir": "runs/crossmatch_hub/20261221T101856Z",
+      "verdict": "dossiers_built_and_ledger_aggregated",
+      "summary": "The hub built **2 object dossiers** and the **master candidate ledger** in one run, recording **17 evidence items** across 10 sources.  **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000\"). Gaia DR3: 3643098875168270592 (0.009\"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009\"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.  **2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000\"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec cone): NASA Exoplanet Archive empty; Gaia DR3 4077169233883044864 (1.746\"); Hipparcos-2 empty; Legacy Survey DR10 empty; Fink alerts empty; MAST 9 observations (PS1 5, HLSP 2, TESS 2).  **Master candidate ledger:** 8 project(s) with results (desi_spectra, gaia_astrometry, hipparcos_astrometry, jwst_followup, kepler_exoplanets, legacysurvey_asteroids, rubin_asteroids, tess_exoplanets); 0 known project(s) without results yet (none). Written to `reports/candidate_ledger.md` and copied into this run directory.  All matches are positional cross-references with quoted separations; the hub makes no discovery claims.",
+      "evidence_count": 17,
+      "artifacts": [
+        "runs/crossmatch_hub/20261221T101856Z/report.md",
+        "runs/crossmatch_hub/20261221T101856Z/evidence.md",
+        "runs/crossmatch_hub/20261221T101856Z/log.md",
+        "runs/crossmatch_hub/20261221T101856Z/candidate_ledger.md",
+        "runs/crossmatch_hub/20261221T101856Z/reports/candidate_ledger.md"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "crossmatch_hub",
+        "run": "20261221T101856Z",
+        "run_dir": "runs/crossmatch_hub/20261221T101856Z",
+        "evidence_json": "runs/crossmatch_hub/20261221T101856Z/evidence.json",
+        "records": 17,
+        "verified_ok": 17,
+        "failed": 0,
+        "no_raw_file": 0,
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-HUB-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0001_sync.bin",
+            "expected": "1eaf2a5d0ec862c7c01cf0960e555bee7e246c73030100038fb071b94e888cc2",
+            "actual": "1eaf2a5d0ec862c7c01cf0960e555bee7e246c73030100038fb071b94e888cc2"
+          },
+          {
+            "id": "EV-HUB-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0002_sync.bin",
+            "expected": "44f5ab7a2f5597578d222f5394717fa9d2382a5a37a420cd55c990225da407fa",
+            "actual": "44f5ab7a2f5597578d222f5394717fa9d2382a5a37a420cd55c990225da407fa"
+          },
+          {
+            "id": "EV-HUB-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0003_asu-tsv.bin",
+            "expected": "1e5afadffd85cf8cbe95e9d527712d7863fd89d3844817357eca6d153ed02596",
+            "actual": "1e5afadffd85cf8cbe95e9d527712d7863fd89d3844817357eca6d153ed02596"
+          },
+          {
+            "id": "EV-HUB-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0004_sync.bin",
+            "expected": "47f48b326712b6b8edf7ca21c0bdce883673ebe624542de35e1f90b322fb648e",
+            "actual": "47f48b326712b6b8edf7ca21c0bdce883673ebe624542de35e1f90b322fb648e"
+          },
+          {
+            "id": "EV-HUB-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0005_conesearch.bin",
+            "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "id": "EV-HUB-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0006_invoke.bin",
+            "expected": "bef73ebe2b151ff03ec0b12a9317751aca630431ee50fa7a293dda77cb6a5dbf",
+            "actual": "bef73ebe2b151ff03ec0b12a9317751aca630431ee50fa7a293dda77cb6a5dbf"
+          },
+          {
+            "id": "EV-HUB-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0007_sbdb.api",
+            "expected": "5766bb53fb3c55e2110a6742a00dfaa406c278e675713e2f0c54d10a6ffd0689",
+            "actual": "5766bb53fb3c55e2110a6742a00dfaa406c278e675713e2f0c54d10a6ffd0689"
+          },
+          {
+            "id": "EV-HUB-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0008_horizons.api",
+            "expected": "de96258475b3b4b893e09615f6b70350f4fbe49d31453927ee37c9ea84e4ef33",
+            "actual": "de96258475b3b4b893e09615f6b70350f4fbe49d31453927ee37c9ea84e4ef33"
+          },
+          {
+            "id": "EV-HUB-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0009_get-obs.bin",
+            "expected": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac",
+            "actual": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac"
+          },
+          {
+            "id": "EV-HUB-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0010_sso.bin",
+            "expected": "e40e926f0dd98c5a9f61047bc731f52ddf349fc270059ad5fab3bf5c68ffdae5",
+            "actual": "e40e926f0dd98c5a9f61047bc731f52ddf349fc270059ad5fab3bf5c68ffdae5"
+          },
+          {
+            "id": "EV-HUB-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0011_sso.bin",
+            "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "id": "EV-HUB-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0012_sync.bin",
+            "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
+            "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+          },
+          {
+            "id": "EV-HUB-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0013_sync.bin",
+            "expected": "139b7882bd7641cf85c2ec5b794645c266ccc0c831d0ea050fbe0170a2900d7f",
+            "actual": "139b7882bd7641cf85c2ec5b794645c266ccc0c831d0ea050fbe0170a2900d7f"
+          },
+          {
+            "id": "EV-HUB-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0014_asu-tsv.bin",
+            "expected": "dd9e8c1efc84b75ceb025a97e1113916b481c07e511a00f60215cc2b374eac9c",
+            "actual": "dd9e8c1efc84b75ceb025a97e1113916b481c07e511a00f60215cc2b374eac9c"
+          },
+          {
+            "id": "EV-HUB-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0015_sync.bin",
+            "expected": "45908416c88e2e7d714fc8586df121e104861f7a71776a75a40ce396f1282e33",
+            "actual": "45908416c88e2e7d714fc8586df121e104861f7a71776a75a40ce396f1282e33"
+          },
+          {
+            "id": "EV-HUB-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0016_conesearch.bin",
+            "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "id": "EV-HUB-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0017_invoke.bin",
+            "expected": "3fbd68490e2965ac26f41fdedfd07655652b61fe6126abc5117c0f5d1803b89c",
+            "actual": "3fbd68490e2965ac26f41fdedfd07655652b61fe6126abc5117c0f5d1803b89c"
+          }
+        ]
+      }
+    }
+  ],
+  "run_status": {}
+}

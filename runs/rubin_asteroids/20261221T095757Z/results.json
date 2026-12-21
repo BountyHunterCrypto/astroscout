@@ -1,0 +1,2868 @@
+{
+  "project": "rubin_asteroids",
+  "run_id": "20261221T095757Z",
+  "generated_at_utc": "2026-12-21T09:58:25Z",
+  "ssoft": {
+    "columns_requested": [
+      "sso_name",
+      "sso_number",
+      "last_jd",
+      "H_r",
+      "n_obs",
+      "min_phase",
+      "max_phase"
+    ],
+    "n_rows": 79027,
+    "table_bytes": 11437087,
+    "schema_columns": [
+      "sso_name",
+      "sso_number",
+      "last_jd",
+      "H_u",
+      "H_g",
+      "H_r",
+      "H_i",
+      "H_z",
+      "H_y",
+      "err_H_u",
+      "err_H_g",
+      "err_H_r",
+      "err_H_i",
+      "err_H_z",
+      "err_H_y",
+      "min_phase_u",
+      "min_phase_g",
+      "min_phase_r",
+      "min_phase_i",
+      "min_phase_z",
+      "min_phase_y",
+      "max_phase_u",
+      "max_phase_g",
+      "max_phase_r",
+      "max_phase_i",
+      "max_phase_z",
+      "max_phase_y",
+      "rms_u",
+      "rms_g",
+      "rms_r",
+      "rms_i",
+      "rms_z",
+      "rms_y",
+      "median_error_phot_u",
+      "median_error_phot_g",
+      "median_error_phot_r",
+      "median_error_phot_i",
+      "median_error_phot_z",
+      "median_error_phot_y",
+      "n_obs_u",
+      "n_obs_g",
+      "n_obs_r",
+      "n_obs_i",
+      "n_obs_z",
+      "n_obs_y",
+      "n_days_u",
+      "n_days_g",
+      "n_days_r",
+      "n_days_i",
+      "n_days_z",
+      "n_days_y",
+      "min_phase",
+      "max_phase",
+      "chi2red",
+      "rms",
+      "median_error_phot",
+      "mean_astrometry",
+      "std_astrometry",
+      "skew_astrometry",
+      "kurt_astrometry",
+      "n_obs",
+      "n_days",
+      "fit",
+      "status",
+      "flag",
+      "version",
+      "designation",
+      "G_u",
+      "G_g",
+      "G_r",
+      "G_i",
+      "G_z",
+      "G_y",
+      "err_G_u",
+      "err_G_g",
+      "err_G_r",
+      "err_G_i",
+      "err_G_z",
+      "err_G_y"
+    ],
+    "versions_seen_sample": [
+      "202612"
+    ]
+  },
+  "selection": {
+    "criteria": {
+      "non_empty_sso_name": true,
+      "non_null_H_r": true,
+      "plausible_H_r_range": [
+        5.0,
+        25.0
+      ],
+      "numbered_object": true,
+      "min_n_obs": 50,
+      "min_phase_span_deg": 5.0,
+      "sort": "last_jd descending, then n_obs descending, then sso_name ascending",
+      "n_targets": 5
+    },
+    "counts": {
+      "n_rows": 79027,
+      "n_with_name": 78606,
+      "n_with_H_r": 23409,
+      "n_numbered": 19134,
+      "n_with_n_obs_ge_min": 244,
+      "n_with_phase_span_ge_min": 141,
+      "n_eligible": 141,
+      "n_selected": 5
+    },
+    "selected": [
+      {
+        "sso_name": "2006 KC102",
+        "sso_number": 470000,
+        "last_jd": 2461357.5292146197,
+        "H_r": 18.4552156588,
+        "n_obs": 53,
+        "min_phase": 21.2235202789,
+        "max_phase": 32.8888130188,
+        "phase_span": 11.6652927399
+      },
+      {
+        "sso_name": "2003 BU55",
+        "sso_number": 174505,
+        "last_jd": 2461189.5330484556,
+        "H_r": 13.953871944,
+        "n_obs": 104,
+        "min_phase": 12.5206651688,
+        "max_phase": 18.9856338501,
+        "phase_span": 6.4649686813
+      },
+      {
+        "sso_name": "2010 LD94",
+        "sso_number": 833837,
+        "last_jd": 2461186.4794909735,
+        "H_r": 16.2628921237,
+        "n_obs": 84,
+        "min_phase": 11.2055902481,
+        "max_phase": 16.9252967834,
+        "phase_span": 5.7197065353
+      },
+      {
+        "sso_name": "2001 ON57",
+        "sso_number": 249834,
+        "last_jd": 2461180.499207614,
+        "H_r": 15.8777554653,
+        "n_obs": 98,
+        "min_phase": 13.4825553894,
+        "max_phase": 20.0669078827,
+        "phase_span": 6.584352493300001
+      },
+      {
+        "sso_name": "2001 TB192",
+        "sso_number": 252444,
+        "last_jd": 2461180.499207614,
+        "H_r": 15.7617973884,
+        "n_obs": 98,
+        "min_phase": 12.5784063339,
+        "max_phase": 18.1629981995,
+        "phase_span": 5.584591865599998
+      }
+    ]
+  },
+  "targets": [
+    {
+      "rank": 1,
+      "sso_name": "2006 KC102",
+      "sso_number": 470000,
+      "status": "ok",
+      "ssoft_table_row": {
+        "sso_name": "2006 KC102",
+        "sso_number": 470000,
+        "last_jd": 2461357.5292146197,
+        "H_r": 18.4552156588,
+        "n_obs": 53,
+        "min_phase": 21.2235202789,
+        "max_phase": 32.8888130188,
+        "phase_span": 11.6652927399
+      },
+      "ssoft_object_row": {
+        "sso_name": "2006 KC102",
+        "sso_number": 470000.0,
+        "designation": "2006 KC102",
+        "last_jd": 2461357.5292146197,
+        "H_u": null,
+        "H_g": null,
+        "H_r": 18.4552156588,
+        "H_i": 17.9287212695,
+        "H_z": 18.1590492657,
+        "H_y": null,
+        "err_H_r": 103124.5985617125,
+        "G_r": 0.1316251303,
+        "G_g": null,
+        "err_G_r": 60767.9811568594,
+        "n_obs": 53.0,
+        "n_days": 138.6348768696,
+        "min_phase": 21.2235202789,
+        "max_phase": 32.8888130188,
+        "chi2red": 11.8373062994,
+        "rms": 0.1155929657,
+        "median_error_phot": 0.0457103401,
+        "mean_astrometry": 0.0714860871,
+        "std_astrometry": 0.037749402,
+        "fit": 0,
+        "status": 2,
+        "version": "202612"
+      },
+      "ssoft_object_error": null,
+      "lightcurve": {
+        "n_detections": 53,
+        "n_valid_photometry": 53,
+        "n_valid_astrometry": 53,
+        "n_skipped_no_time": 0,
+        "bands": {
+          "i": 46,
+          "r": 2,
+          "z": 5
+        },
+        "n_bands": 3,
+        "schema_prefix": "r:",
+        "prefixes": [
+          "f",
+          "r"
+        ],
+        "n_columns": 151,
+        "flux_kind": "psf",
+        "flux_column": "r:psfFlux",
+        "flux_err_column": "r:psfFluxErr",
+        "mjd_min": 61218.3947659909,
+        "mjd_max": 61357.0296428604,
+        "arc_days": 138.6348768694952,
+        "jd_min": 2461218.894765991,
+        "jd_max": 2461357.5296428604,
+        "has_fink_ephemeris_columns": true,
+        "designation": "2006 KC102",
+        "fink_sso_name": "2006 KC102",
+        "n_unique_visits": 53,
+        "mag_min": 21.332324236575282,
+        "mag_max": 22.16312054629414,
+        "median_mag_err": 0.04571034289998156,
+        "median_snr": 23.47365,
+        "phase_min_deg": 21.22352,
+        "phase_max_deg": 32.888813,
+        "phase_span_deg": 11.665292999999998,
+        "r_helio_range_au": [
+          1.837499,
+          2.1037965
+        ],
+        "delta_range_au": [
+          1.2295976,
+          1.4456306
+        ]
+      },
+      "sbdb": {
+        "fullname": "470000 (2006 KC102)",
+        "des": "470000",
+        "spkid": "20470000",
+        "kind": "an",
+        "orbit_class": "Main-belt Asteroid",
+        "orbit_class_code": "MBA",
+        "neo": false,
+        "pha": false,
+        "orbit_id": "21",
+        "H": 18.74,
+        "diameter_km": null,
+        "albedo": null,
+        "phys_par": {
+          "H": "18.74"
+        },
+        "a_au": 2.2,
+        "e": 0.19,
+        "i_deg": 7.02,
+        "q_au": 1.78,
+        "moid_au": 0.777,
+        "n_obs_used": 153,
+        "rms_arcsec": 0.6,
+        "data_arc_days": 6859.0,
+        "first_obs": "2006-05-23",
+        "last_obs": "2025-03-03",
+        "n_close_approaches": 0
+      },
+      "mpc": {
+        "n_lines": 191,
+        "n_parsed_dates": 191,
+        "n_X05": 0,
+        "n_observatories": 10,
+        "top_observatories": [
+          [
+            "G96",
+            46
+          ],
+          [
+            "F51",
+            44
+          ],
+          [
+            "F52",
+            44
+          ],
+          [
+            "691",
+            15
+          ],
+          [
+            "I41",
+            11
+          ]
+        ],
+        "first_date": "2006 05 23.35399",
+        "last_date": "2026 10 01.414282",
+        "first_calendar_date": "2006-05-23",
+        "last_calendar_date": "2026-10-01",
+        "first_jd": 2453878.85399,
+        "last_jd": 2461314.914282,
+        "packed_number_checked": "l0000",
+        "n_packed_number_match": 191,
+        "provisional_stem_checked": "K06K",
+        "n_provisional_stem_match": 71,
+        "n_distinct_packed_designations": 2,
+        "top_packed_designations": [
+          [
+            "l0000",
+            120
+          ],
+          [
+            "l0000K06KA2C",
+            71
+          ]
+        ],
+        "sample_first_line": "l0000K06KA2C  C2006 05 23.35399 16 33 59.55 -06 37 57.6          20.3 Vcr4004691",
+        "sample_last_line": "l0000        0C2026 10 01.41428223 31 03.260-08 26 54.60         21.04wX     F52"
+      },
+      "crossmatch": {
+        "fink_designation": "2006 KC102",
+        "fink_sso_name": "2006 KC102",
+        "ssoft_name": "2006 KC102",
+        "ssoft_number": 470000,
+        "sbdb_fullname": "470000 (2006 KC102)",
+        "sbdb_des": "470000",
+        "checks": {
+          "fink_designation_equals_ssoft_name": true,
+          "fink_sso_name_equals_ssoft_name": true,
+          "sbdb_des_equals_ssoft_number": true,
+          "sbdb_fullname_contains_ssoft_name": true,
+          "mpc_packed_number_matches": true,
+          "mpc_provisional_stem_matches": true,
+          "mpc_first_date_matches_sbdb_first_obs": true
+        },
+        "fink_ok": true,
+        "sbdb_ok": true,
+        "mpc_ok": true,
+        "no_contradiction": true,
+        "verified": true,
+        "status": "verified_known_object"
+      },
+      "residuals": {
+        "n": 53,
+        "median_arcsec": 0.08440890305566646,
+        "mean_arcsec": 0.08467156661410721,
+        "rms_arcsec": 0.09458605902875936,
+        "max_arcsec": 0.21642788926035547,
+        "min_arcsec": 0.012070639678822747,
+        "p95_arcsec": 0.15148494102564963,
+        "median_dra_cosdec_arcsec": -0.018461597346553494,
+        "rms_dra_cosdec_arcsec": 0.05645333049032552,
+        "median_ddec_arcsec": 0.06287599999694748,
+        "rms_ddec_arcsec": 0.07589166071980473,
+        "tai_minus_utc_applied_s": 37.0,
+        "horizons_center": "X05@399",
+        "horizons_quantities": "1,20,24",
+        "horizons_columns": {
+          "ra": "R.A._(ICRF)",
+          "dec": "DEC__(ICRF)",
+          "delta": "delta",
+          "alpha": "S-T-O"
+        },
+        "n_horizons_batches": 1,
+        "max_epoch_offset_s": 0.04264712333679199,
+        "fink_eph_offset": {
+          "n": 53,
+          "median_arcsec": 0.06487065,
+          "rms_arcsec": 0.08084106739753605,
+          "max_arcsec": 0.19271106
+        },
+        "median_sep_over_fink_eph_offset": 1.2658843947686154,
+        "phase_angle_max_abs_diff_deg_vs_fink": 0.007619999999999294,
+        "delta_max_abs_diff_au_vs_fink": 2.1949417017275152e-07
+      },
+      "phase_curve": {
+        "attempted": true,
+        "reason": null,
+        "coverage": {
+          "n_phot": 53,
+          "bands_valid": {
+            "i": 46,
+            "r": 2,
+            "z": 5
+          },
+          "alpha_min_deg": 21.22352,
+          "alpha_max_deg": 32.888813,
+          "alpha_span_deg": 11.665292999999998,
+          "alpha_source": "Fink r:phaseAngle",
+          "delta_source": "Fink r:topoRange",
+          "r_helio_source": "Fink r:helioRange",
+          "criterion": ">= 5 valid detections spanning > 5.0 deg in phase angle"
+        },
+        "joint": {
+          "ok": true,
+          "n": 53,
+          "G": 0.0,
+          "G_range_1sigma": [
+            0.0,
+            0.0
+          ],
+          "G_boundary": true,
+          "chi2": 390.3469742788906,
+          "dof": 49,
+          "chi2red": 7.96626478120185,
+          "rms_mag": 0.11668516043456585,
+          "alpha_min_deg": 21.22352,
+          "alpha_max_deg": 32.888813,
+          "alpha_span_deg": 11.665292999999998,
+          "bands": [
+            "i",
+            "r",
+            "z"
+          ],
+          "H_by_band": {
+            "i": {
+              "H": 17.943884059200503,
+              "H_err": 0.005755896819811131,
+              "n": 46,
+              "alpha_min_deg": 21.22352,
+              "alpha_max_deg": 32.885403,
+              "alpha_span_deg": 11.661882999999996
+            },
+            "r": {
+              "H": 18.201739051779402,
+              "H_err": 0.018966283221675723,
+              "n": 2,
+              "alpha_min_deg": 30.648457,
+              "alpha_max_deg": 30.64855,
+              "alpha_span_deg": 9.299999999967667e-05
+            },
+            "z": {
+              "H": 18.126140987650885,
+              "H_err": 0.028688042993463996,
+              "n": 5,
+              "alpha_min_deg": 24.2991,
+              "alpha_max_deg": 32.888813,
+              "alpha_span_deg": 8.589713
+            }
+          },
+          "g_step": 0.01
+        },
+        "per_band": {
+          "i": {
+            "ok": true,
+            "n": 46,
+            "alpha_min_deg": 21.22352,
+            "alpha_max_deg": 32.885403,
+            "alpha_span_deg": 11.661882999999996,
+            "H": 17.943884059200503,
+            "H_err": 0.005755896819811131,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.0
+            ],
+            "G_boundary": true,
+            "chi2": 356.26109950286065,
+            "dof": 44,
+            "chi2red": 8.096843170519561,
+            "rms_mag": 0.10440505629187422,
+            "g_step": 0.01
+          },
+          "r": {
+            "ok": false,
+            "n": 2,
+            "alpha_span_deg": 9.299999999967667e-05,
+            "reason": "band r: 2 valid detection(s) spanning 0.00 deg (needs >= 5 and > 5.0 deg)"
+          },
+          "z": {
+            "ok": true,
+            "n": 5,
+            "alpha_min_deg": 24.2991,
+            "alpha_max_deg": 32.888813,
+            "alpha_span_deg": 8.589713,
+            "H": 18.14763103080518,
+            "H_err": 0.028688042993463996,
+            "G": 0.01,
+            "G_range_1sigma": [
+              0.0,
+              0.27
+            ],
+            "G_boundary": false,
+            "chi2": 29.367706487302105,
+            "dof": 3,
+            "chi2red": 9.789235495767368,
+            "rms_mag": 0.20832454027845632,
+            "g_step": 0.01
+          }
+        },
+        "reference_band": "i",
+        "ssoft_H_ref": 17.9287212695,
+        "ssoft_G_ref": null,
+        "ssoft_err_H_ref": null,
+        "ssoft_H_r": 18.4552156588,
+        "ssoft_G_r": 0.1316251303,
+        "sbdb_H": 18.74,
+        "comparison": [
+          {
+            "band": "i",
+            "n": 46,
+            "H_joint": 17.943884059200503,
+            "H_err_joint": 0.005755896819811131,
+            "H_single": 17.943884059200503,
+            "H_err_single": 0.005755896819811131,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.0
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 8.096843170519561,
+            "rms_mag_single": 0.10440505629187422,
+            "alpha_span_single_deg": 11.661882999999996,
+            "ssoft_H": 17.9287212695,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": 0.01516278970050422,
+            "diff_single_minus_ssoft": 0.01516278970050422
+          },
+          {
+            "band": "r",
+            "n": 2,
+            "H_joint": 18.201739051779402,
+            "H_err_joint": 0.018966283221675723,
+            "H_single": null,
+            "H_err_single": null,
+            "G_single": null,
+            "G_range_single": null,
+            "G_boundary_single": null,
+            "chi2red_single": null,
+            "rms_mag_single": null,
+            "alpha_span_single_deg": null,
+            "ssoft_H": 18.4552156588,
+            "ssoft_err_H": 103124.5985617125,
+            "ssoft_G": 0.1316251303,
+            "diff_joint_minus_ssoft": -0.25347660702059827,
+            "diff_single_minus_ssoft": null
+          },
+          {
+            "band": "z",
+            "n": 5,
+            "H_joint": 18.126140987650885,
+            "H_err_joint": 0.028688042993463996,
+            "H_single": 18.14763103080518,
+            "H_err_single": 0.028688042993463996,
+            "G_single": 0.01,
+            "G_range_single": [
+              0.0,
+              0.27
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 9.789235495767368,
+            "rms_mag_single": 0.20832454027845632,
+            "alpha_span_single_deg": 8.589713,
+            "ssoft_H": 18.1590492657,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.03290827804911345,
+            "diff_single_minus_ssoft": -0.01141823489481908
+          }
+        ],
+        "primary": {
+          "band": "i",
+          "H_fit_joint": 17.943884059200503,
+          "H_fit_joint_err": 0.005755896819811131,
+          "H_fit_single": 17.943884059200503,
+          "H_fit_single_err": 0.005755896819811131,
+          "G_fit_joint": 0.0,
+          "G_fit_single": 0.0,
+          "ssoft_H": 17.9287212695,
+          "ssoft_G": null,
+          "ssoft_err_H": null,
+          "diff_joint_minus_ssoft": 0.01516278970050422,
+          "diff_single_minus_ssoft": 0.01516278970050422,
+          "sbdb_H": 18.74,
+          "diff_joint_minus_sbdb": -0.7961159407994955,
+          "note": "The fit and SSoFT H_i are LSST i-band absolute magnitudes; JPL SBDB H is the IAU V-band absolute magnitude, so a colour term (V - i) is expected and exact equality with SBDB is not required."
+        }
+      },
+      "evidence": {
+        "ssoft_object": "EV-RUBIN-0003",
+        "fink_sso": "EV-RUBIN-0004",
+        "sbdb": "EV-RUBIN-0005",
+        "mpc": "EV-RUBIN-0006",
+        "horizons": [
+          "EV-RUBIN-0007"
+        ],
+        "tai_sensitivity": "EV-RUBIN-0008"
+      }
+    },
+    {
+      "rank": 2,
+      "sso_name": "2003 BU55",
+      "sso_number": 174505,
+      "status": "ok",
+      "ssoft_table_row": {
+        "sso_name": "2003 BU55",
+        "sso_number": 174505,
+        "last_jd": 2461189.5330484556,
+        "H_r": 13.953871944,
+        "n_obs": 104,
+        "min_phase": 12.5206651688,
+        "max_phase": 18.9856338501,
+        "phase_span": 6.4649686813
+      },
+      "ssoft_object_row": {
+        "sso_name": "2003 BU55",
+        "sso_number": 174505.0,
+        "designation": "2003 BU55",
+        "last_jd": 2461189.5330484556,
+        "H_u": 16.293943094,
+        "H_g": 14.6304144161,
+        "H_r": 13.953871944,
+        "H_i": 13.7041863816,
+        "H_z": 13.6908608343,
+        "H_y": null,
+        "err_H_r": 0.1054375739,
+        "G_r": 0.0,
+        "G_g": 1.639166274e-19,
+        "err_G_r": 0.0774542764,
+        "n_obs": 104.0,
+        "n_days": 54.0339421127,
+        "min_phase": 12.5206651688,
+        "max_phase": 18.9856338501,
+        "chi2red": 4.99722518,
+        "rms": 0.0497817944,
+        "median_error_phot": 0.0091206334,
+        "mean_astrometry": 0.0303597868,
+        "std_astrometry": 0.0309322444,
+        "fit": 0,
+        "status": 2,
+        "version": "202612"
+      },
+      "ssoft_object_error": null,
+      "lightcurve": {
+        "n_detections": 104,
+        "n_valid_photometry": 104,
+        "n_valid_astrometry": 104,
+        "n_skipped_no_time": 0,
+        "bands": {
+          "g": 12,
+          "i": 18,
+          "r": 21,
+          "u": 32,
+          "z": 21
+        },
+        "n_bands": 5,
+        "schema_prefix": "r:",
+        "prefixes": [
+          "f",
+          "r"
+        ],
+        "n_columns": 151,
+        "flux_kind": "psf",
+        "flux_column": "r:psfFlux",
+        "flux_err_column": "r:psfFluxErr",
+        "mjd_min": 61134.9995345834,
+        "mjd_max": 61189.0334766965,
+        "arc_days": 54.03394211309933,
+        "jd_min": 2461135.499534583,
+        "jd_max": 2461189.5334766963,
+        "has_fink_ephemeris_columns": true,
+        "designation": "2003 BU55",
+        "fink_sso_name": "2003 BU55",
+        "n_unique_visits": 104,
+        "mag_min": 19.020147786521925,
+        "mag_max": 22.387994225092086,
+        "median_mag_err": 0.00912063398811649,
+        "median_snr": 117.93903499999999,
+        "phase_min_deg": 12.520665,
+        "phase_max_deg": 18.985634,
+        "phase_span_deg": 6.464969000000002,
+        "r_helio_range_au": [
+          3.106541,
+          3.2417443
+        ],
+        "delta_range_au": [
+          2.4528902,
+          3.012568
+        ]
+      },
+      "sbdb": {
+        "fullname": "174505 (2003 BU55)",
+        "des": "174505",
+        "spkid": "20174505",
+        "kind": "an",
+        "orbit_class": "Main-belt Asteroid",
+        "orbit_class_code": "MBA",
+        "neo": false,
+        "pha": false,
+        "orbit_id": "47",
+        "H": 14.35,
+        "diameter_km": 4.636,
+        "albedo": 0.226,
+        "phys_par": {
+          "H": "14.35",
+          "diameter": "4.636",
+          "albedo": "0.226"
+        },
+        "a_au": 3.17,
+        "e": 0.26,
+        "i_deg": 14.8,
+        "q_au": 2.35,
+        "moid_au": 1.36,
+        "n_obs_used": 1916,
+        "rms_arcsec": 0.54,
+        "data_arc_days": 9690.0,
+        "first_obs": "1999-09-08",
+        "last_obs": "2026-03-20",
+        "n_close_approaches": 7
+      },
+      "mpc": {
+        "n_lines": 1581,
+        "n_parsed_dates": 1581,
+        "n_X05": 0,
+        "n_observatories": 32,
+        "top_observatories": [
+          [
+            "T08",
+            181
+          ],
+          [
+            "G96",
+            176
+          ],
+          [
+            "F51",
+            166
+          ],
+          [
+            "T05",
+            149
+          ],
+          [
+            "703",
+            142
+          ]
+        ],
+        "first_date": "1999 09 08.34436",
+        "last_date": "2026 05 14.171763",
+        "first_calendar_date": "1999-09-08",
+        "last_calendar_date": "2026-05-14",
+        "first_jd": 2451429.84436,
+        "last_jd": 2461174.671763,
+        "packed_number_checked": "H4505",
+        "n_packed_number_match": 1581,
+        "provisional_stem_checked": "K03B",
+        "n_provisional_stem_match": 107,
+        "n_distinct_packed_designations": 3,
+        "top_packed_designations": [
+          [
+            "H4505",
+            1465
+          ],
+          [
+            "H4505K03B55U",
+            107
+          ],
+          [
+            "H4505J99TT5A",
+            9
+          ]
+        ],
+        "sample_first_line": "H4505K03B55U  C1999 09 08.34436 23 06 28.96 +04 56 25.4          17.6  ai1543704",
+        "sample_last_line": "H4505        1C2026 05 14.17176309 59 50.442+03 07 00.16         19.85GV     G96"
+      },
+      "crossmatch": {
+        "fink_designation": "2003 BU55",
+        "fink_sso_name": "2003 BU55",
+        "ssoft_name": "2003 BU55",
+        "ssoft_number": 174505,
+        "sbdb_fullname": "174505 (2003 BU55)",
+        "sbdb_des": "174505",
+        "checks": {
+          "fink_designation_equals_ssoft_name": true,
+          "fink_sso_name_equals_ssoft_name": true,
+          "sbdb_des_equals_ssoft_number": true,
+          "sbdb_fullname_contains_ssoft_name": true,
+          "mpc_packed_number_matches": true,
+          "mpc_provisional_stem_matches": true,
+          "mpc_first_date_matches_sbdb_first_obs": true
+        },
+        "fink_ok": true,
+        "sbdb_ok": true,
+        "mpc_ok": true,
+        "no_contradiction": true,
+        "verified": true,
+        "status": "verified_known_object"
+      },
+      "residuals": {
+        "n": 104,
+        "median_arcsec": 0.050949299196043824,
+        "mean_arcsec": 0.0577644128958876,
+        "rms_arcsec": 0.06728122762126017,
+        "max_arcsec": 0.2693716530487182,
+        "min_arcsec": 0.003118241103273619,
+        "p95_arcsec": 0.11469438461810089,
+        "median_dra_cosdec_arcsec": 0.019756833891441134,
+        "rms_dra_cosdec_arcsec": 0.05338097750682012,
+        "median_ddec_arcsec": -0.010380340000359922,
+        "rms_ddec_arcsec": 0.04095405780476777,
+        "tai_minus_utc_applied_s": 37.0,
+        "horizons_center": "X05@399",
+        "horizons_quantities": "1,20,24",
+        "horizons_columns": {
+          "ra": "R.A._(ICRF)",
+          "dec": "DEC__(ICRF)",
+          "delta": "delta",
+          "alpha": "S-T-O"
+        },
+        "n_horizons_batches": 2,
+        "max_epoch_offset_s": 0.04248619079589844,
+        "fink_eph_offset": {
+          "n": 104,
+          "median_arcsec": 0.018697438,
+          "rms_arcsec": 0.043341900739995436,
+          "max_arcsec": 0.20936577
+        },
+        "median_sep_over_fink_eph_offset": 2.480692292002101,
+        "phase_angle_max_abs_diff_deg_vs_fink": 0.006915000000001115,
+        "delta_max_abs_diff_au_vs_fink": 4.5130731995968176e-07
+      },
+      "phase_curve": {
+        "attempted": true,
+        "reason": null,
+        "coverage": {
+          "n_phot": 104,
+          "bands_valid": {
+            "g": 12,
+            "i": 18,
+            "r": 21,
+            "u": 32,
+            "z": 21
+          },
+          "alpha_min_deg": 12.520665,
+          "alpha_max_deg": 18.985634,
+          "alpha_span_deg": 6.464969000000002,
+          "alpha_source": "Fink r:phaseAngle",
+          "delta_source": "Fink r:topoRange",
+          "r_helio_source": "Fink r:helioRange",
+          "criterion": ">= 5 valid detections spanning > 5.0 deg in phase angle"
+        },
+        "joint": {
+          "ok": true,
+          "n": 104,
+          "G": 0.01,
+          "G_range_1sigma": [
+            0.01,
+            0.02
+          ],
+          "G_boundary": false,
+          "chi2": 499.8890815363285,
+          "dof": 98,
+          "chi2red": 5.100908995268658,
+          "rms_mag": 0.050276772200774714,
+          "alpha_min_deg": 12.520665,
+          "alpha_max_deg": 18.985634,
+          "alpha_span_deg": 6.464969000000002,
+          "bands": [
+            "g",
+            "i",
+            "r",
+            "u",
+            "z"
+          ],
+          "H_by_band": {
+            "g": {
+              "H": 14.648474122143261,
+              "H_err": 0.0025143138295631597,
+              "n": 12,
+              "alpha_min_deg": 12.521515,
+              "alpha_max_deg": 18.985634,
+              "alpha_span_deg": 6.464119
+            },
+            "i": {
+              "H": 13.72020023400893,
+              "H_err": 0.001680170896238362,
+              "n": 18,
+              "alpha_min_deg": 12.520665,
+              "alpha_max_deg": 18.978832,
+              "alpha_span_deg": 6.458167000000001
+            },
+            "r": {
+              "H": 13.967734459132595,
+              "H_err": 0.001398096490954669,
+              "n": 21,
+              "alpha_min_deg": 12.777393,
+              "alpha_max_deg": 18.978767,
+              "alpha_span_deg": 6.201374000000001
+            },
+            "u": {
+              "H": 16.30122276665914,
+              "H_err": 0.010986847722973866,
+              "n": 32,
+              "alpha_min_deg": 14.191357,
+              "alpha_max_deg": 18.83707,
+              "alpha_span_deg": 4.645713000000001
+            },
+            "z": {
+              "H": 13.64248541275881,
+              "H_err": 0.001990841046052713,
+              "n": 21,
+              "alpha_min_deg": 12.778144,
+              "alpha_max_deg": 18.969992,
+              "alpha_span_deg": 6.191848000000002
+            }
+          },
+          "g_step": 0.01
+        },
+        "per_band": {
+          "g": {
+            "ok": true,
+            "n": 12,
+            "alpha_min_deg": 12.521515,
+            "alpha_max_deg": 18.985634,
+            "alpha_span_deg": 6.464119,
+            "H": 14.635163513909182,
+            "H_err": 0.0025143138295631597,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.0
+            ],
+            "G_boundary": true,
+            "chi2": 28.118376654408806,
+            "dof": 10,
+            "chi2red": 2.8118376654408808,
+            "rms_mag": 0.012328475009100887,
+            "g_step": 0.01
+          },
+          "i": {
+            "ok": true,
+            "n": 18,
+            "alpha_min_deg": 12.520665,
+            "alpha_max_deg": 18.978832,
+            "alpha_span_deg": 6.458167000000001,
+            "H": 13.72020023400893,
+            "H_err": 0.001680170896238362,
+            "G": 0.01,
+            "G_range_1sigma": [
+              0.0,
+              0.02
+            ],
+            "G_boundary": false,
+            "chi2": 86.71583195763507,
+            "dof": 16,
+            "chi2red": 5.419739497352192,
+            "rms_mag": 0.015810247144483005,
+            "g_step": 0.01
+          },
+          "r": {
+            "ok": true,
+            "n": 21,
+            "alpha_min_deg": 12.777393,
+            "alpha_max_deg": 18.978767,
+            "alpha_span_deg": 6.201374000000001,
+            "H": 13.98050109339072,
+            "H_err": 0.001398096490954669,
+            "G": 0.02,
+            "G_range_1sigma": [
+              0.02,
+              0.03
+            ],
+            "G_boundary": false,
+            "chi2": 180.1271556819475,
+            "dof": 19,
+            "chi2red": 9.480376614839342,
+            "rms_mag": 0.02127325804949738,
+            "g_step": 0.01
+          },
+          "u": {
+            "ok": false,
+            "n": 32,
+            "alpha_span_deg": 4.645713000000001,
+            "reason": "band u: 32 valid detection(s) spanning 4.65 deg (needs >= 5 and > 5.0 deg)"
+          },
+          "z": {
+            "ok": true,
+            "n": 21,
+            "alpha_min_deg": 12.778144,
+            "alpha_max_deg": 18.969992,
+            "alpha_span_deg": 6.191848000000002,
+            "H": 13.679757290804682,
+            "H_err": 0.001990841046052713,
+            "G": 0.04,
+            "G_range_1sigma": [
+              0.03,
+              0.05
+            ],
+            "G_boundary": false,
+            "chi2": 133.79740445091073,
+            "dof": 19,
+            "chi2red": 7.041968655311091,
+            "rms_mag": 0.024435269935471016,
+            "g_step": 0.01
+          }
+        },
+        "reference_band": "r",
+        "ssoft_H_ref": 13.953871944,
+        "ssoft_G_ref": 0.0,
+        "ssoft_err_H_ref": 0.1054375739,
+        "ssoft_H_r": 13.953871944,
+        "ssoft_G_r": 0.0,
+        "sbdb_H": 14.35,
+        "comparison": [
+          {
+            "band": "g",
+            "n": 12,
+            "H_joint": 14.648474122143261,
+            "H_err_joint": 0.0025143138295631597,
+            "H_single": 14.635163513909182,
+            "H_err_single": 0.0025143138295631597,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.0
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 2.8118376654408808,
+            "rms_mag_single": 0.012328475009100887,
+            "alpha_span_single_deg": 6.464119,
+            "ssoft_H": 14.6304144161,
+            "ssoft_err_H": null,
+            "ssoft_G": 1.639166274e-19,
+            "diff_joint_minus_ssoft": 0.01805970604326035,
+            "diff_single_minus_ssoft": 0.004749097809181535
+          },
+          {
+            "band": "i",
+            "n": 18,
+            "H_joint": 13.72020023400893,
+            "H_err_joint": 0.001680170896238362,
+            "H_single": 13.72020023400893,
+            "H_err_single": 0.001680170896238362,
+            "G_single": 0.01,
+            "G_range_single": [
+              0.0,
+              0.02
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 5.419739497352192,
+            "rms_mag_single": 0.015810247144483005,
+            "alpha_span_single_deg": 6.458167000000001,
+            "ssoft_H": 13.7041863816,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": 0.016013852408930163,
+            "diff_single_minus_ssoft": 0.016013852408930163
+          },
+          {
+            "band": "r",
+            "n": 21,
+            "H_joint": 13.967734459132595,
+            "H_err_joint": 0.001398096490954669,
+            "H_single": 13.98050109339072,
+            "H_err_single": 0.001398096490954669,
+            "G_single": 0.02,
+            "G_range_single": [
+              0.02,
+              0.03
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 9.480376614839342,
+            "rms_mag_single": 0.02127325804949738,
+            "alpha_span_single_deg": 6.201374000000001,
+            "ssoft_H": 13.953871944,
+            "ssoft_err_H": 0.1054375739,
+            "ssoft_G": 0.0,
+            "diff_joint_minus_ssoft": 0.013862515132595732,
+            "diff_single_minus_ssoft": 0.02662914939072003
+          },
+          {
+            "band": "u",
+            "n": 32,
+            "H_joint": 16.30122276665914,
+            "H_err_joint": 0.010986847722973866,
+            "H_single": null,
+            "H_err_single": null,
+            "G_single": null,
+            "G_range_single": null,
+            "G_boundary_single": null,
+            "chi2red_single": null,
+            "rms_mag_single": null,
+            "alpha_span_single_deg": null,
+            "ssoft_H": 16.293943094,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": 0.007279672659141312,
+            "diff_single_minus_ssoft": null
+          },
+          {
+            "band": "z",
+            "n": 21,
+            "H_joint": 13.64248541275881,
+            "H_err_joint": 0.001990841046052713,
+            "H_single": 13.679757290804682,
+            "H_err_single": 0.001990841046052713,
+            "G_single": 0.04,
+            "G_range_single": [
+              0.03,
+              0.05
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 7.041968655311091,
+            "rms_mag_single": 0.024435269935471016,
+            "alpha_span_single_deg": 6.191848000000002,
+            "ssoft_H": 13.6908608343,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.04837542154118957,
+            "diff_single_minus_ssoft": -0.011103543495318391
+          }
+        ],
+        "primary": {
+          "band": "r",
+          "H_fit_joint": 13.967734459132595,
+          "H_fit_joint_err": 0.001398096490954669,
+          "H_fit_single": 13.98050109339072,
+          "H_fit_single_err": 0.001398096490954669,
+          "G_fit_joint": 0.01,
+          "G_fit_single": 0.02,
+          "ssoft_H": 13.953871944,
+          "ssoft_G": 0.0,
+          "ssoft_err_H": 0.1054375739,
+          "diff_joint_minus_ssoft": 0.013862515132595732,
+          "diff_single_minus_ssoft": 0.02662914939072003,
+          "sbdb_H": 14.35,
+          "diff_joint_minus_sbdb": -0.3822655408674045,
+          "note": "The fit and SSoFT H_r are LSST r-band absolute magnitudes; JPL SBDB H is the IAU V-band absolute magnitude, so a colour term (V - r) is expected and exact equality with SBDB is not required."
+        }
+      },
+      "evidence": {
+        "ssoft_object": "EV-RUBIN-0009",
+        "fink_sso": "EV-RUBIN-0010",
+        "sbdb": "EV-RUBIN-0011",
+        "mpc": "EV-RUBIN-0012",
+        "horizons": [
+          "EV-RUBIN-0013",
+          "EV-RUBIN-0014"
+        ],
+        "tai_sensitivity": null
+      }
+    },
+    {
+      "rank": 3,
+      "sso_name": "2010 LD94",
+      "sso_number": 833837,
+      "status": "ok",
+      "ssoft_table_row": {
+        "sso_name": "2010 LD94",
+        "sso_number": 833837,
+        "last_jd": 2461186.4794909735,
+        "H_r": 16.2628921237,
+        "n_obs": 84,
+        "min_phase": 11.2055902481,
+        "max_phase": 16.9252967834,
+        "phase_span": 5.7197065353
+      },
+      "ssoft_object_row": {
+        "sso_name": "2010 LD94",
+        "sso_number": 833837.0,
+        "designation": "2010 LD94",
+        "last_jd": 2461186.4794909735,
+        "H_u": null,
+        "H_g": 16.8576472972,
+        "H_r": 16.2628921237,
+        "H_i": 16.2248586082,
+        "H_z": 16.4498442012,
+        "H_y": null,
+        "err_H_r": 0.2811176042,
+        "G_r": 4.314534465e-34,
+        "G_g": 0.0738741062,
+        "err_G_r": 0.2317911023,
+        "n_obs": 84.0,
+        "n_days": 50.9803846306,
+        "min_phase": 11.2055902481,
+        "max_phase": 16.9252967834,
+        "chi2red": 4.9890766191,
+        "rms": 0.129971374,
+        "median_error_phot": 0.0678219832,
+        "mean_astrometry": 0.0621888124,
+        "std_astrometry": 0.0436663942,
+        "fit": 0,
+        "status": 2,
+        "version": "202612"
+      },
+      "ssoft_object_error": null,
+      "lightcurve": {
+        "n_detections": 84,
+        "n_valid_photometry": 84,
+        "n_valid_astrometry": 84,
+        "n_skipped_no_time": 0,
+        "bands": {
+          "g": 20,
+          "i": 25,
+          "r": 21,
+          "z": 18
+        },
+        "n_bands": 4,
+        "schema_prefix": "r:",
+        "prefixes": [
+          "f",
+          "r"
+        ],
+        "n_columns": 151,
+        "flux_kind": "psf",
+        "flux_column": "r:psfFlux",
+        "flux_err_column": "r:psfFluxErr",
+        "mjd_min": 61134.9995345834,
+        "mjd_max": 61185.9799192142,
+        "arc_days": 50.98038463079865,
+        "jd_min": 2461135.499534583,
+        "jd_max": 2461186.4799192143,
+        "has_fink_ephemeris_columns": true,
+        "designation": "2010 LD94",
+        "fink_sso_name": "2010 LD94",
+        "n_unique_visits": 84,
+        "mag_min": 21.606579987592823,
+        "mag_max": 23.42868115224872,
+        "median_mag_err": 0.06782198941840983,
+        "median_snr": 15.9558015,
+        "phase_min_deg": 11.20559,
+        "phase_max_deg": 16.925297,
+        "phase_span_deg": 5.719707,
+        "r_helio_range_au": [
+          3.47777,
+          3.5589907
+        ],
+        "delta_range_au": [
+          2.7685308,
+          3.3571644
+        ]
+      },
+      "sbdb": {
+        "fullname": "833837 (2010 LD94)",
+        "des": "833837",
+        "spkid": "20833837",
+        "kind": "an",
+        "orbit_class": "Main-belt Asteroid",
+        "orbit_class_code": "MBA",
+        "neo": false,
+        "pha": false,
+        "orbit_id": "17",
+        "H": 16.62,
+        "diameter_km": null,
+        "albedo": null,
+        "phys_par": {
+          "H": "16.62"
+        },
+        "a_au": 3.09,
+        "e": 0.231,
+        "i_deg": 13.2,
+        "q_au": 2.38,
+        "moid_au": 1.36,
+        "n_obs_used": 93,
+        "rms_arcsec": 0.51,
+        "data_arc_days": 6237.0,
+        "first_obs": "2009-01-26",
+        "last_obs": "2026-02-23",
+        "n_close_approaches": 7
+      },
+      "mpc": {
+        "n_lines": 108,
+        "n_parsed_dates": 108,
+        "n_X05": 0,
+        "n_observatories": 10,
+        "top_observatories": [
+          [
+            "C51",
+            23
+          ],
+          [
+            "G96",
+            23
+          ],
+          [
+            "F52",
+            14
+          ],
+          [
+            "F51",
+            13
+          ],
+          [
+            "O18",
+            12
+          ]
+        ],
+        "first_date": "2009 01 26.47605",
+        "last_date": "2026 03 15.583634",
+        "first_calendar_date": "2009-01-26",
+        "last_calendar_date": "2026-03-15",
+        "first_jd": 2454857.97605,
+        "last_jd": 2461115.083634,
+        "packed_number_checked": null,
+        "n_packed_number_match": 0,
+        "provisional_stem_checked": "K10L",
+        "n_provisional_stem_match": 64,
+        "n_distinct_packed_designations": 3,
+        "top_packed_designations": [
+          [
+            "~0tczK10L94D",
+            64
+          ],
+          [
+            "~0tczK17RE7O",
+            32
+          ],
+          [
+            "~0tcz",
+            12
+          ]
+        ],
+        "sample_first_line": "~0tczK10L94D *C2009 01 26.47605 08 49 09.86 +19 44 34.5          21.9 ro~5ils568",
+        "sample_last_line": "~0tcz         C2026 03 15.58363410 14 52.552+02 09 49.89         22.21gW     O18"
+      },
+      "crossmatch": {
+        "fink_designation": "2010 LD94",
+        "fink_sso_name": "2010 LD94",
+        "ssoft_name": "2010 LD94",
+        "ssoft_number": 833837,
+        "sbdb_fullname": "833837 (2010 LD94)",
+        "sbdb_des": "833837",
+        "checks": {
+          "fink_designation_equals_ssoft_name": true,
+          "fink_sso_name_equals_ssoft_name": true,
+          "sbdb_des_equals_ssoft_number": true,
+          "sbdb_fullname_contains_ssoft_name": true,
+          "mpc_provisional_stem_matches": true,
+          "mpc_first_date_matches_sbdb_first_obs": true
+        },
+        "fink_ok": true,
+        "sbdb_ok": true,
+        "mpc_ok": true,
+        "no_contradiction": true,
+        "verified": true,
+        "status": "verified_known_object"
+      },
+      "residuals": {
+        "n": 84,
+        "median_arcsec": 0.07352890007670593,
+        "mean_arcsec": 0.07918379458593663,
+        "rms_arcsec": 0.09205194601283403,
+        "max_arcsec": 0.2537861432408847,
+        "min_arcsec": 0.009670347827829938,
+        "p95_arcsec": 0.15646293443439147,
+        "median_dra_cosdec_arcsec": -0.023133351531148722,
+        "rms_dra_cosdec_arcsec": 0.06351700037937585,
+        "median_ddec_arcsec": -0.025445059999817943,
+        "rms_ddec_arcsec": 0.06662695739720625,
+        "tai_minus_utc_applied_s": 37.0,
+        "horizons_center": "X05@399",
+        "horizons_quantities": "1,20,24",
+        "horizons_columns": {
+          "ra": "R.A._(ICRF)",
+          "dec": "DEC__(ICRF)",
+          "delta": "delta",
+          "alpha": "S-T-O"
+        },
+        "n_horizons_batches": 2,
+        "max_epoch_offset_s": 0.04248619079589844,
+        "fink_eph_offset": {
+          "n": 84,
+          "median_arcsec": 0.054464330000000005,
+          "rms_arcsec": 0.07598817221928626,
+          "max_arcsec": 0.22427496
+        },
+        "median_sep_over_fink_eph_offset": 1.3214610192925529,
+        "phase_angle_max_abs_diff_deg_vs_fink": 0.006709000000000742,
+        "delta_max_abs_diff_au_vs_fink": 2.9232496956410614e-07
+      },
+      "phase_curve": {
+        "attempted": true,
+        "reason": null,
+        "coverage": {
+          "n_phot": 84,
+          "bands_valid": {
+            "g": 20,
+            "i": 25,
+            "r": 21,
+            "z": 18
+          },
+          "alpha_min_deg": 11.20559,
+          "alpha_max_deg": 16.925297,
+          "alpha_span_deg": 5.719707,
+          "alpha_source": "Fink r:phaseAngle",
+          "delta_source": "Fink r:topoRange",
+          "r_helio_source": "Fink r:helioRange",
+          "criterion": ">= 5 valid detections spanning > 5.0 deg in phase angle"
+        },
+        "joint": {
+          "ok": true,
+          "n": 84,
+          "G": 0.0,
+          "G_range_1sigma": [
+            0.0,
+            0.04
+          ],
+          "G_boundary": true,
+          "chi2": 334.5837783293804,
+          "dof": 79,
+          "chi2red": 4.235237700371903,
+          "rms_mag": 0.13546413711254784,
+          "alpha_min_deg": 11.20559,
+          "alpha_max_deg": 16.925297,
+          "alpha_span_deg": 5.719707,
+          "bands": [
+            "g",
+            "i",
+            "r",
+            "z"
+          ],
+          "H_by_band": {
+            "g": {
+              "H": 16.736312574941874,
+              "H_err": 0.012987075494843523,
+              "n": 20,
+              "alpha_min_deg": 11.206357,
+              "alpha_max_deg": 16.806765,
+              "alpha_span_deg": 5.600407999999998
+            },
+            "i": {
+              "H": 16.079218090056756,
+              "H_err": 0.012073557695931896,
+              "n": 25,
+              "alpha_min_deg": 11.20559,
+              "alpha_max_deg": 16.834637,
+              "alpha_span_deg": 5.629047
+            },
+            "r": {
+              "H": 16.27202390072371,
+              "H_err": 0.011654741190826495,
+              "n": 21,
+              "alpha_min_deg": 11.43728,
+              "alpha_max_deg": 16.8353,
+              "alpha_span_deg": 5.398020000000001
+            },
+            "z": {
+              "H": 15.938321291898221,
+              "H_err": 0.020805436830923417,
+              "n": 18,
+              "alpha_min_deg": 11.215809,
+              "alpha_max_deg": 16.925297,
+              "alpha_span_deg": 5.709488
+            }
+          },
+          "g_step": 0.01
+        },
+        "per_band": {
+          "g": {
+            "ok": true,
+            "n": 20,
+            "alpha_min_deg": 11.206357,
+            "alpha_max_deg": 16.806765,
+            "alpha_span_deg": 5.600407999999998,
+            "H": 16.882688276647723,
+            "H_err": 0.012987075494843523,
+            "G": 0.13,
+            "G_range_1sigma": [
+              0.01,
+              0.29
+            ],
+            "G_boundary": false,
+            "chi2": 77.06079696039991,
+            "dof": 18,
+            "chi2red": 4.281155386688884,
+            "rms_mag": 0.13781753975006655,
+            "g_step": 0.01
+          },
+          "i": {
+            "ok": true,
+            "n": 25,
+            "alpha_min_deg": 11.20559,
+            "alpha_max_deg": 16.834637,
+            "alpha_span_deg": 5.629047,
+            "H": 16.134801425334977,
+            "H_err": 0.012073557695931896,
+            "G": 0.05,
+            "G_range_1sigma": [
+              0.0,
+              0.18
+            ],
+            "G_boundary": false,
+            "chi2": 125.52041137642286,
+            "dof": 23,
+            "chi2red": 5.457409190279255,
+            "rms_mag": 0.14793865957374602,
+            "g_step": 0.01
+          },
+          "r": {
+            "ok": true,
+            "n": 21,
+            "alpha_min_deg": 11.43728,
+            "alpha_max_deg": 16.8353,
+            "alpha_span_deg": 5.398020000000001,
+            "H": 16.27202390072371,
+            "H_err": 0.011654741190826495,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.01
+            ],
+            "G_boundary": true,
+            "chi2": 91.20192682891671,
+            "dof": 19,
+            "chi2red": 4.800101412048248,
+            "rms_mag": 0.10252629001543274,
+            "g_step": 0.01
+          },
+          "z": {
+            "ok": true,
+            "n": 18,
+            "alpha_min_deg": 11.215809,
+            "alpha_max_deg": 16.925297,
+            "alpha_span_deg": 5.709488,
+            "H": 16.201949560793295,
+            "H_err": 0.020805436830923417,
+            "G": 0.25,
+            "G_range_1sigma": [
+              0.05,
+              0.56
+            ],
+            "G_boundary": false,
+            "chi2": 37.97258104035984,
+            "dof": 16,
+            "chi2red": 2.37328631502249,
+            "rms_mag": 0.139928509995488,
+            "g_step": 0.01
+          }
+        },
+        "reference_band": "r",
+        "ssoft_H_ref": 16.2628921237,
+        "ssoft_G_ref": 4.314534465e-34,
+        "ssoft_err_H_ref": 0.2811176042,
+        "ssoft_H_r": 16.2628921237,
+        "ssoft_G_r": 4.314534465e-34,
+        "sbdb_H": 16.62,
+        "comparison": [
+          {
+            "band": "g",
+            "n": 20,
+            "H_joint": 16.736312574941874,
+            "H_err_joint": 0.012987075494843523,
+            "H_single": 16.882688276647723,
+            "H_err_single": 0.012987075494843523,
+            "G_single": 0.13,
+            "G_range_single": [
+              0.01,
+              0.29
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 4.281155386688884,
+            "rms_mag_single": 0.13781753975006655,
+            "alpha_span_single_deg": 5.600407999999998,
+            "ssoft_H": 16.8576472972,
+            "ssoft_err_H": null,
+            "ssoft_G": 0.0738741062,
+            "diff_joint_minus_ssoft": -0.12133472225812625,
+            "diff_single_minus_ssoft": 0.025040979447723544
+          },
+          {
+            "band": "i",
+            "n": 25,
+            "H_joint": 16.079218090056756,
+            "H_err_joint": 0.012073557695931896,
+            "H_single": 16.134801425334977,
+            "H_err_single": 0.012073557695931896,
+            "G_single": 0.05,
+            "G_range_single": [
+              0.0,
+              0.18
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 5.457409190279255,
+            "rms_mag_single": 0.14793865957374602,
+            "alpha_span_single_deg": 5.629047,
+            "ssoft_H": 16.2248586082,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.14564051814324586,
+            "diff_single_minus_ssoft": -0.09005718286502429
+          },
+          {
+            "band": "r",
+            "n": 21,
+            "H_joint": 16.27202390072371,
+            "H_err_joint": 0.011654741190826495,
+            "H_single": 16.27202390072371,
+            "H_err_single": 0.011654741190826495,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.01
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 4.800101412048248,
+            "rms_mag_single": 0.10252629001543274,
+            "alpha_span_single_deg": 5.398020000000001,
+            "ssoft_H": 16.2628921237,
+            "ssoft_err_H": 0.2811176042,
+            "ssoft_G": 4.314534465e-34,
+            "diff_joint_minus_ssoft": 0.009131777023711152,
+            "diff_single_minus_ssoft": 0.009131777023711152
+          },
+          {
+            "band": "z",
+            "n": 18,
+            "H_joint": 15.938321291898221,
+            "H_err_joint": 0.020805436830923417,
+            "H_single": 16.201949560793295,
+            "H_err_single": 0.020805436830923417,
+            "G_single": 0.25,
+            "G_range_single": [
+              0.05,
+              0.56
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 2.37328631502249,
+            "rms_mag_single": 0.139928509995488,
+            "alpha_span_single_deg": 5.709488,
+            "ssoft_H": 16.4498442012,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.5115229093017799,
+            "diff_single_minus_ssoft": -0.24789464040670595
+          }
+        ],
+        "primary": {
+          "band": "r",
+          "H_fit_joint": 16.27202390072371,
+          "H_fit_joint_err": 0.011654741190826495,
+          "H_fit_single": 16.27202390072371,
+          "H_fit_single_err": 0.011654741190826495,
+          "G_fit_joint": 0.0,
+          "G_fit_single": 0.0,
+          "ssoft_H": 16.2628921237,
+          "ssoft_G": 4.314534465e-34,
+          "ssoft_err_H": 0.2811176042,
+          "diff_joint_minus_ssoft": 0.009131777023711152,
+          "diff_single_minus_ssoft": 0.009131777023711152,
+          "sbdb_H": 16.62,
+          "diff_joint_minus_sbdb": -0.34797609927629125,
+          "note": "The fit and SSoFT H_r are LSST r-band absolute magnitudes; JPL SBDB H is the IAU V-band absolute magnitude, so a colour term (V - r) is expected and exact equality with SBDB is not required."
+        }
+      },
+      "evidence": {
+        "ssoft_object": "EV-RUBIN-0015",
+        "fink_sso": "EV-RUBIN-0016",
+        "sbdb": "EV-RUBIN-0017",
+        "mpc": "EV-RUBIN-0018",
+        "horizons": [
+          "EV-RUBIN-0019",
+          "EV-RUBIN-0020"
+        ],
+        "tai_sensitivity": null
+      }
+    },
+    {
+      "rank": 4,
+      "sso_name": "2001 ON57",
+      "sso_number": 249834,
+      "status": "ok",
+      "ssoft_table_row": {
+        "sso_name": "2001 ON57",
+        "sso_number": 249834,
+        "last_jd": 2461180.499207614,
+        "H_r": 15.8777554653,
+        "n_obs": 98,
+        "min_phase": 13.4825553894,
+        "max_phase": 20.0669078827,
+        "phase_span": 6.584352493300001
+      },
+      "ssoft_object_row": {
+        "sso_name": "2001 ON57",
+        "sso_number": 249834.0,
+        "designation": "2001 ON57",
+        "last_jd": 2461180.499207614,
+        "H_u": 18.0981251351,
+        "H_g": 16.690295478,
+        "H_r": 15.8777554653,
+        "H_i": 16.1872895505,
+        "H_z": 15.7336870354,
+        "H_y": null,
+        "err_H_r": 0.1987283789,
+        "G_r": 1.333120889e-24,
+        "G_g": 0.2696482044,
+        "err_G_r": 0.1398848364,
+        "n_obs": 98.0,
+        "n_days": 45.0001012711,
+        "min_phase": 13.4825553894,
+        "max_phase": 20.0669078827,
+        "chi2red": 10.1598914447,
+        "rms": 0.0792682341,
+        "median_error_phot": 0.0265962929,
+        "mean_astrometry": 0.0329162759,
+        "std_astrometry": 0.0194050529,
+        "fit": 0,
+        "status": 2,
+        "version": "202612"
+      },
+      "ssoft_object_error": null,
+      "lightcurve": {
+        "n_detections": 98,
+        "n_valid_photometry": 98,
+        "n_valid_astrometry": 98,
+        "n_skipped_no_time": 0,
+        "bands": {
+          "g": 24,
+          "i": 28,
+          "r": 19,
+          "u": 3,
+          "z": 24
+        },
+        "n_bands": 5,
+        "schema_prefix": "r:",
+        "prefixes": [
+          "f",
+          "r"
+        ],
+        "n_columns": 151,
+        "flux_kind": "psf",
+        "flux_column": "r:psfFlux",
+        "flux_err_column": "r:psfFluxErr",
+        "mjd_min": 61134.9995345834,
+        "mjd_max": 61179.9996358547,
+        "arc_days": 45.000101271296444,
+        "jd_min": 2461135.499534583,
+        "jd_max": 2461180.4996358547,
+        "has_fink_ephemeris_columns": true,
+        "designation": "2001 ON57",
+        "fink_sso_name": "2001 ON57",
+        "n_unique_visits": 98,
+        "mag_min": 20.64320774374581,
+        "mag_max": 23.240671643542726,
+        "median_mag_err": 0.026596294445395935,
+        "median_snr": 40.580518999999995,
+        "phase_min_deg": 13.482555,
+        "phase_max_deg": 20.066908,
+        "phase_span_deg": 6.584353000000002,
+        "r_helio_range_au": [
+          2.9421082,
+          3.0025644
+        ],
+        "delta_range_au": [
+          2.2053652,
+          2.694895
+        ]
+      },
+      "sbdb": {
+        "fullname": "249834 (2001 ON57)",
+        "des": "249834",
+        "spkid": "20249834",
+        "kind": "an",
+        "orbit_class": "Main-belt Asteroid",
+        "orbit_class_code": "MBA",
+        "neo": false,
+        "pha": false,
+        "orbit_id": "29",
+        "H": 16.26,
+        "diameter_km": null,
+        "albedo": null,
+        "phys_par": {
+          "H": "16.26"
+        },
+        "a_au": 2.68,
+        "e": 0.18,
+        "i_deg": 10.3,
+        "q_au": 2.19,
+        "moid_au": 1.18,
+        "n_obs_used": 515,
+        "rms_arcsec": 0.53,
+        "data_arc_days": 9005.0,
+        "first_obs": "2001-07-16",
+        "last_obs": "2026-03-12",
+        "n_close_approaches": 0
+      },
+      "mpc": {
+        "n_lines": 518,
+        "n_parsed_dates": 518,
+        "n_X05": 0,
+        "n_observatories": 23,
+        "top_observatories": [
+          [
+            "G96",
+            143
+          ],
+          [
+            "F51",
+            98
+          ],
+          [
+            "I41",
+            62
+          ],
+          [
+            "O18",
+            48
+          ],
+          [
+            "F52",
+            36
+          ]
+        ],
+        "first_date": "2001 07 16.42925",
+        "last_date": "2026 03 12.236786",
+        "first_calendar_date": "2001-07-16",
+        "last_calendar_date": "2026-03-12",
+        "first_jd": 2452106.92925,
+        "last_jd": 2461111.736786,
+        "packed_number_checked": "O9834",
+        "n_packed_number_match": 518,
+        "provisional_stem_checked": "K01O",
+        "n_provisional_stem_match": 58,
+        "n_distinct_packed_designations": 2,
+        "top_packed_designations": [
+          [
+            "O9834",
+            460
+          ],
+          [
+            "O9834K01O57N",
+            58
+          ]
+        ],
+        "sample_first_line": "O9834K01O57N* C2001 07 16.42925 21 57 11.47 -07 29 31.6          20.0  cd2509608",
+        "sample_last_line": "O9834        1C2026 03 12.23678610 13 57.421-00 10 37.09         20.88GV~9lpZG96"
+      },
+      "crossmatch": {
+        "fink_designation": "2001 ON57",
+        "fink_sso_name": "2001 ON57",
+        "ssoft_name": "2001 ON57",
+        "ssoft_number": 249834,
+        "sbdb_fullname": "249834 (2001 ON57)",
+        "sbdb_des": "249834",
+        "checks": {
+          "fink_designation_equals_ssoft_name": true,
+          "fink_sso_name_equals_ssoft_name": true,
+          "sbdb_des_equals_ssoft_number": true,
+          "sbdb_fullname_contains_ssoft_name": true,
+          "mpc_packed_number_matches": true,
+          "mpc_provisional_stem_matches": true,
+          "mpc_first_date_matches_sbdb_first_obs": true
+        },
+        "fink_ok": true,
+        "sbdb_ok": true,
+        "mpc_ok": true,
+        "no_contradiction": true,
+        "verified": true,
+        "status": "verified_known_object"
+      },
+      "residuals": {
+        "n": 98,
+        "median_arcsec": 0.05178762159436341,
+        "mean_arcsec": 0.05369598558745853,
+        "rms_arcsec": 0.059521746937451964,
+        "max_arcsec": 0.16318401847929653,
+        "min_arcsec": 0.0022477915588059918,
+        "p95_arcsec": 0.0901491544421046,
+        "median_dra_cosdec_arcsec": 0.0060707071755054355,
+        "rms_dra_cosdec_arcsec": 0.04699634735200398,
+        "median_ddec_arcsec": 0.0012357199999257773,
+        "rms_ddec_arcsec": 0.03652645195107742,
+        "tai_minus_utc_applied_s": 37.0,
+        "horizons_center": "X05@399",
+        "horizons_quantities": "1,20,24",
+        "horizons_columns": {
+          "ra": "R.A._(ICRF)",
+          "dec": "DEC__(ICRF)",
+          "delta": "delta",
+          "alpha": "S-T-O"
+        },
+        "n_horizons_batches": 2,
+        "max_epoch_offset_s": 0.04248619079589844,
+        "fink_eph_offset": {
+          "n": 98,
+          "median_arcsec": 0.028982834,
+          "rms_arcsec": 0.03821043435506424,
+          "max_arcsec": 0.15543815
+        },
+        "median_sep_over_fink_eph_offset": 1.70562717061854,
+        "phase_angle_max_abs_diff_deg_vs_fink": 0.006979000000001179,
+        "delta_max_abs_diff_au_vs_fink": 2.0709400017082658e-07
+      },
+      "phase_curve": {
+        "attempted": true,
+        "reason": null,
+        "coverage": {
+          "n_phot": 98,
+          "bands_valid": {
+            "g": 24,
+            "i": 28,
+            "r": 19,
+            "u": 3,
+            "z": 24
+          },
+          "alpha_min_deg": 13.482555,
+          "alpha_max_deg": 20.066908,
+          "alpha_span_deg": 6.584353000000002,
+          "alpha_source": "Fink r:phaseAngle",
+          "delta_source": "Fink r:topoRange",
+          "r_helio_source": "Fink r:helioRange",
+          "criterion": ">= 5 valid detections spanning > 5.0 deg in phase angle"
+        },
+        "joint": {
+          "ok": true,
+          "n": 98,
+          "G": 0.14,
+          "G_range_1sigma": [
+            0.12,
+            0.16
+          ],
+          "G_boundary": false,
+          "chi2": 887.1070904976012,
+          "dof": 92,
+          "chi2red": 9.642468374973927,
+          "rms_mag": 0.08309336121495872,
+          "alpha_min_deg": 13.482555,
+          "alpha_max_deg": 20.066908,
+          "alpha_span_deg": 6.584353000000002,
+          "bands": [
+            "g",
+            "i",
+            "r",
+            "u",
+            "z"
+          ],
+          "H_by_band": {
+            "g": {
+              "H": 16.542670848376233,
+              "H_err": 0.00521890410022858,
+              "n": 24,
+              "alpha_min_deg": 13.483452,
+              "alpha_max_deg": 20.029842,
+              "alpha_span_deg": 6.546389999999999
+            },
+            "i": {
+              "H": 15.796305149424034,
+              "H_err": 0.004164824339397242,
+              "n": 28,
+              "alpha_min_deg": 13.482555,
+              "alpha_max_deg": 20.065758,
+              "alpha_span_deg": 6.583202999999999
+            },
+            "r": {
+              "H": 16.050521099307375,
+              "H_err": 0.0046924303719495354,
+              "n": 19,
+              "alpha_min_deg": 13.752996,
+              "alpha_max_deg": 20.066616,
+              "alpha_span_deg": 6.31362
+            },
+            "u": {
+              "H": 17.99613502669855,
+              "H_err": 0.07009967020352016,
+              "n": 3,
+              "alpha_min_deg": 17.073042,
+              "alpha_max_deg": 17.07325,
+              "alpha_span_deg": 0.0002080000000006521
+            },
+            "z": {
+              "H": 15.90118527842049,
+              "H_err": 0.007794138507507011,
+              "n": 24,
+              "alpha_min_deg": 13.494263,
+              "alpha_max_deg": 20.066908,
+              "alpha_span_deg": 6.572645000000001
+            }
+          },
+          "g_step": 0.01
+        },
+        "per_band": {
+          "g": {
+            "ok": true,
+            "n": 24,
+            "alpha_min_deg": 13.483452,
+            "alpha_max_deg": 20.029842,
+            "alpha_span_deg": 6.546389999999999,
+            "H": 16.631487984002124,
+            "H_err": 0.00521890410022858,
+            "G": 0.22,
+            "G_range_1sigma": [
+              0.17,
+              0.27
+            ],
+            "G_boundary": false,
+            "chi2": 151.8714533556905,
+            "dof": 22,
+            "chi2red": 6.9032478798041135,
+            "rms_mag": 0.07353027983240054,
+            "g_step": 0.01
+          },
+          "i": {
+            "ok": true,
+            "n": 28,
+            "alpha_min_deg": 13.482555,
+            "alpha_max_deg": 20.065758,
+            "alpha_span_deg": 6.583202999999999,
+            "H": 16.12470605299159,
+            "H_err": 0.004164824339397242,
+            "G": 0.48,
+            "G_range_1sigma": [
+              0.41,
+              0.55
+            ],
+            "G_boundary": false,
+            "chi2": 205.2567469616695,
+            "dof": 26,
+            "chi2red": 7.894490267756519,
+            "rms_mag": 0.06519100451195733,
+            "g_step": 0.01
+          },
+          "r": {
+            "ok": true,
+            "n": 19,
+            "alpha_min_deg": 13.752996,
+            "alpha_max_deg": 20.066616,
+            "alpha_span_deg": 6.31362,
+            "H": 15.872987336744995,
+            "H_err": 0.0046924303719495354,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.0
+            ],
+            "G_boundary": true,
+            "chi2": 303.2458902627178,
+            "dof": 17,
+            "chi2red": 17.837993544865753,
+            "rms_mag": 0.08804629382779104,
+            "g_step": 0.01
+          },
+          "u": {
+            "ok": false,
+            "n": 3,
+            "alpha_span_deg": 0.0002080000000006521,
+            "reason": "band u: 3 valid detection(s) spanning 0.00 deg (needs >= 5 and > 5.0 deg)"
+          },
+          "z": {
+            "ok": true,
+            "n": 24,
+            "alpha_min_deg": 13.494263,
+            "alpha_max_deg": 20.066908,
+            "alpha_span_deg": 6.572645000000001,
+            "H": 15.729940661173709,
+            "H_err": 0.007794138507507011,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.03
+            ],
+            "G_boundary": true,
+            "chi2": 148.87685067318768,
+            "dof": 22,
+            "chi2red": 6.767129576053986,
+            "rms_mag": 0.09418137738904088,
+            "g_step": 0.01
+          }
+        },
+        "reference_band": "r",
+        "ssoft_H_ref": 15.8777554653,
+        "ssoft_G_ref": 1.333120889e-24,
+        "ssoft_err_H_ref": 0.1987283789,
+        "ssoft_H_r": 15.8777554653,
+        "ssoft_G_r": 1.333120889e-24,
+        "sbdb_H": 16.26,
+        "comparison": [
+          {
+            "band": "g",
+            "n": 24,
+            "H_joint": 16.542670848376233,
+            "H_err_joint": 0.00521890410022858,
+            "H_single": 16.631487984002124,
+            "H_err_single": 0.00521890410022858,
+            "G_single": 0.22,
+            "G_range_single": [
+              0.17,
+              0.27
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 6.9032478798041135,
+            "rms_mag_single": 0.07353027983240054,
+            "alpha_span_single_deg": 6.546389999999999,
+            "ssoft_H": 16.690295478,
+            "ssoft_err_H": null,
+            "ssoft_G": 0.2696482044,
+            "diff_joint_minus_ssoft": -0.14762462962376688,
+            "diff_single_minus_ssoft": -0.058807493997875326
+          },
+          {
+            "band": "i",
+            "n": 28,
+            "H_joint": 15.796305149424034,
+            "H_err_joint": 0.004164824339397242,
+            "H_single": 16.12470605299159,
+            "H_err_single": 0.004164824339397242,
+            "G_single": 0.48,
+            "G_range_single": [
+              0.41,
+              0.55
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 7.894490267756519,
+            "rms_mag_single": 0.06519100451195733,
+            "alpha_span_single_deg": 6.583202999999999,
+            "ssoft_H": 16.1872895505,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.39098440107596666,
+            "diff_single_minus_ssoft": -0.06258349750840964
+          },
+          {
+            "band": "r",
+            "n": 19,
+            "H_joint": 16.050521099307375,
+            "H_err_joint": 0.0046924303719495354,
+            "H_single": 15.872987336744995,
+            "H_err_single": 0.0046924303719495354,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.0
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 17.837993544865753,
+            "rms_mag_single": 0.08804629382779104,
+            "alpha_span_single_deg": 6.31362,
+            "ssoft_H": 15.8777554653,
+            "ssoft_err_H": 0.1987283789,
+            "ssoft_G": 1.333120889e-24,
+            "diff_joint_minus_ssoft": 0.17276563400737466,
+            "diff_single_minus_ssoft": -0.004768128555005191
+          },
+          {
+            "band": "u",
+            "n": 3,
+            "H_joint": 17.99613502669855,
+            "H_err_joint": 0.07009967020352016,
+            "H_single": null,
+            "H_err_single": null,
+            "G_single": null,
+            "G_range_single": null,
+            "G_boundary_single": null,
+            "chi2red_single": null,
+            "rms_mag_single": null,
+            "alpha_span_single_deg": null,
+            "ssoft_H": 18.0981251351,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.10199010840144851,
+            "diff_single_minus_ssoft": null
+          },
+          {
+            "band": "z",
+            "n": 24,
+            "H_joint": 15.90118527842049,
+            "H_err_joint": 0.007794138507507011,
+            "H_single": 15.729940661173709,
+            "H_err_single": 0.007794138507507011,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.03
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 6.767129576053986,
+            "rms_mag_single": 0.09418137738904088,
+            "alpha_span_single_deg": 6.572645000000001,
+            "ssoft_H": 15.7336870354,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": 0.167498243020491,
+            "diff_single_minus_ssoft": -0.0037463742262904276
+          }
+        ],
+        "primary": {
+          "band": "r",
+          "H_fit_joint": 16.050521099307375,
+          "H_fit_joint_err": 0.0046924303719495354,
+          "H_fit_single": 15.872987336744995,
+          "H_fit_single_err": 0.0046924303719495354,
+          "G_fit_joint": 0.14,
+          "G_fit_single": 0.0,
+          "ssoft_H": 15.8777554653,
+          "ssoft_G": 1.333120889e-24,
+          "ssoft_err_H": 0.1987283789,
+          "diff_joint_minus_ssoft": 0.17276563400737466,
+          "diff_single_minus_ssoft": -0.004768128555005191,
+          "sbdb_H": 16.26,
+          "diff_joint_minus_sbdb": -0.20947890069262698,
+          "note": "The fit and SSoFT H_r are LSST r-band absolute magnitudes; JPL SBDB H is the IAU V-band absolute magnitude, so a colour term (V - r) is expected and exact equality with SBDB is not required."
+        }
+      },
+      "evidence": {
+        "ssoft_object": "EV-RUBIN-0021",
+        "fink_sso": "EV-RUBIN-0022",
+        "sbdb": "EV-RUBIN-0023",
+        "mpc": "EV-RUBIN-0024",
+        "horizons": [
+          "EV-RUBIN-0025",
+          "EV-RUBIN-0026"
+        ],
+        "tai_sensitivity": null
+      }
+    },
+    {
+      "rank": 5,
+      "sso_name": "2001 TB192",
+      "sso_number": 252444,
+      "status": "ok",
+      "ssoft_table_row": {
+        "sso_name": "2001 TB192",
+        "sso_number": 252444,
+        "last_jd": 2461180.499207614,
+        "H_r": 15.7617973884,
+        "n_obs": 98,
+        "min_phase": 12.5784063339,
+        "max_phase": 18.1629981995,
+        "phase_span": 5.584591865599998
+      },
+      "ssoft_object_row": {
+        "sso_name": "2001 TB192",
+        "sso_number": 252444.0,
+        "designation": "2001 TB192",
+        "last_jd": 2461180.499207614,
+        "H_u": 17.8067334211,
+        "H_g": 16.10336202,
+        "H_r": 15.7617973884,
+        "H_i": 15.2977476653,
+        "H_z": 15.6841561743,
+        "H_y": null,
+        "err_H_r": 0.7413972003,
+        "G_r": 0.223095365,
+        "G_g": 0.0,
+        "err_G_r": 0.7116502955,
+        "n_obs": 98.0,
+        "n_days": 45.0001012711,
+        "min_phase": 12.5784063339,
+        "max_phase": 18.1629981995,
+        "chi2red": 91.8784644633,
+        "rms": 0.2319754751,
+        "median_error_phot": 0.026981133,
+        "mean_astrometry": 0.028237326,
+        "std_astrometry": 0.0260450943,
+        "fit": 0,
+        "status": 2,
+        "version": "202612"
+      },
+      "ssoft_object_error": null,
+      "lightcurve": {
+        "n_detections": 98,
+        "n_valid_photometry": 98,
+        "n_valid_astrometry": 98,
+        "n_skipped_no_time": 0,
+        "bands": {
+          "g": 24,
+          "i": 25,
+          "r": 23,
+          "u": 2,
+          "z": 24
+        },
+        "n_bands": 5,
+        "schema_prefix": "r:",
+        "prefixes": [
+          "f",
+          "r"
+        ],
+        "n_columns": 151,
+        "flux_kind": "psf",
+        "flux_column": "r:psfFlux",
+        "flux_err_column": "r:psfFluxErr",
+        "mjd_min": 61134.9995345834,
+        "mjd_max": 61179.9996358547,
+        "arc_days": 45.000101271296444,
+        "jd_min": 2461135.499534583,
+        "jd_max": 2461180.4996358547,
+        "has_fink_ephemeris_columns": true,
+        "designation": "2001 TB192",
+        "fink_sso_name": "2001 TB192",
+        "n_unique_visits": 98,
+        "mag_min": 20.465750203161395,
+        "mag_max": 23.175679603449495,
+        "median_mag_err": 0.026981134458807867,
+        "median_snr": 39.981498,
+        "phase_min_deg": 12.578406,
+        "phase_max_deg": 18.162998,
+        "phase_span_deg": 5.584592000000002,
+        "r_helio_range_au": [
+          3.2123218,
+          3.238402
+        ],
+        "delta_range_au": [
+          2.4203002,
+          3.0083053
+        ]
+      },
+      "sbdb": {
+        "fullname": "252444 (2001 TB192)",
+        "des": "252444",
+        "spkid": "20252444",
+        "kind": "an",
+        "orbit_class": "Main-belt Asteroid",
+        "orbit_class_code": "MBA",
+        "neo": false,
+        "pha": false,
+        "orbit_id": "34",
+        "H": 15.88,
+        "diameter_km": 2.002,
+        "albedo": 0.305,
+        "phys_par": {
+          "H": "15.88",
+          "diameter": "2.002",
+          "rot_per": "36.851",
+          "albedo": "0.305"
+        },
+        "a_au": 2.76,
+        "e": 0.181,
+        "i_deg": 7.73,
+        "q_au": 2.26,
+        "moid_au": 1.27,
+        "n_obs_used": 830,
+        "rms_arcsec": 0.49,
+        "data_arc_days": 8922.0,
+        "first_obs": "2001-10-14",
+        "last_obs": "2026-03-19",
+        "n_close_approaches": 0
+      },
+      "mpc": {
+        "n_lines": 850,
+        "n_parsed_dates": 850,
+        "n_X05": 0,
+        "n_observatories": 23,
+        "top_observatories": [
+          [
+            "F51",
+            153
+          ],
+          [
+            "G96",
+            149
+          ],
+          [
+            "I41",
+            97
+          ],
+          [
+            "704",
+            79
+          ],
+          [
+            "T05",
+            74
+          ]
+        ],
+        "first_date": "2001 10 14.32841",
+        "last_date": "2026 04 19.311641",
+        "first_calendar_date": "2001-10-14",
+        "last_calendar_date": "2026-04-19",
+        "first_jd": 2452196.82841,
+        "last_jd": 2461149.811641,
+        "packed_number_checked": "P2444",
+        "n_packed_number_match": 850,
+        "provisional_stem_checked": "K01T",
+        "n_provisional_stem_match": 162,
+        "n_distinct_packed_designations": 2,
+        "top_packed_designations": [
+          [
+            "P2444",
+            688
+          ],
+          [
+            "P2444K01TJ2B",
+            162
+          ]
+        ],
+        "sample_first_line": "P2444K01TJ2B* C2001 10 14.32841 04 11 47.75 +27 49 34.9          19.4  ce0986704",
+        "sample_last_line": "P2444        0C2026 04 19.31164109 57 12.299+02 15 49.57         21.02wX     F52"
+      },
+      "crossmatch": {
+        "fink_designation": "2001 TB192",
+        "fink_sso_name": "2001 TB192",
+        "ssoft_name": "2001 TB192",
+        "ssoft_number": 252444,
+        "sbdb_fullname": "252444 (2001 TB192)",
+        "sbdb_des": "252444",
+        "checks": {
+          "fink_designation_equals_ssoft_name": true,
+          "fink_sso_name_equals_ssoft_name": true,
+          "sbdb_des_equals_ssoft_number": true,
+          "sbdb_fullname_contains_ssoft_name": true,
+          "mpc_packed_number_matches": true,
+          "mpc_provisional_stem_matches": true,
+          "mpc_first_date_matches_sbdb_first_obs": true
+        },
+        "fink_ok": true,
+        "sbdb_ok": true,
+        "mpc_ok": true,
+        "no_contradiction": true,
+        "verified": true,
+        "status": "verified_known_object"
+      },
+      "residuals": {
+        "n": 98,
+        "median_arcsec": 0.05067623946454104,
+        "mean_arcsec": 0.05633001552341153,
+        "rms_arcsec": 0.0647025713690528,
+        "max_arcsec": 0.1815615467866487,
+        "min_arcsec": 0.006508377242710035,
+        "p95_arcsec": 0.10956724271572736,
+        "median_dra_cosdec_arcsec": -0.007282824370454893,
+        "rms_dra_cosdec_arcsec": 0.05136029439912983,
+        "median_ddec_arcsec": 0.003167859999919642,
+        "rms_ddec_arcsec": 0.039351529855844794,
+        "tai_minus_utc_applied_s": 37.0,
+        "horizons_center": "X05@399",
+        "horizons_quantities": "1,20,24",
+        "horizons_columns": {
+          "ra": "R.A._(ICRF)",
+          "dec": "DEC__(ICRF)",
+          "delta": "delta",
+          "alpha": "S-T-O"
+        },
+        "n_horizons_batches": 2,
+        "max_epoch_offset_s": 0.04248619079589844,
+        "fink_eph_offset": {
+          "n": 98,
+          "median_arcsec": 0.021317711000000003,
+          "rms_arcsec": 0.03841475646358349,
+          "max_arcsec": 0.17491208
+        },
+        "median_sep_over_fink_eph_offset": 2.2156628783140118,
+        "phase_angle_max_abs_diff_deg_vs_fink": 0.006923000000000457,
+        "delta_max_abs_diff_au_vs_fink": 2.4800641984512595e-07
+      },
+      "phase_curve": {
+        "attempted": true,
+        "reason": null,
+        "coverage": {
+          "n_phot": 98,
+          "bands_valid": {
+            "g": 24,
+            "i": 25,
+            "r": 23,
+            "u": 2,
+            "z": 24
+          },
+          "alpha_min_deg": 12.578406,
+          "alpha_max_deg": 18.162998,
+          "alpha_span_deg": 5.584592000000002,
+          "alpha_source": "Fink r:phaseAngle",
+          "delta_source": "Fink r:topoRange",
+          "r_helio_source": "Fink r:helioRange",
+          "criterion": ">= 5 valid detections spanning > 5.0 deg in phase angle"
+        },
+        "joint": {
+          "ok": true,
+          "n": 98,
+          "G": 0.0,
+          "G_range_1sigma": [
+            0.0,
+            0.01
+          ],
+          "G_boundary": true,
+          "chi2": 6877.915529932379,
+          "dof": 92,
+          "chi2red": 74.75995141230847,
+          "rms_mag": 0.2436586943210432,
+          "alpha_min_deg": 12.578406,
+          "alpha_max_deg": 18.162998,
+          "alpha_span_deg": 5.584592000000002,
+          "bands": [
+            "g",
+            "i",
+            "r",
+            "u",
+            "z"
+          ],
+          "H_by_band": {
+            "g": {
+              "H": 16.050984933725417,
+              "H_err": 0.005085197295461321,
+              "n": 24,
+              "alpha_min_deg": 12.579204,
+              "alpha_max_deg": 18.141356,
+              "alpha_span_deg": 5.5621519999999975
+            },
+            "i": {
+              "H": 15.221233682601342,
+              "H_err": 0.00416157397569813,
+              "n": 25,
+              "alpha_min_deg": 12.578406,
+              "alpha_max_deg": 18.162308,
+              "alpha_span_deg": 5.583902
+            },
+            "r": {
+              "H": 15.431602138425454,
+              "H_err": 0.004076201716158703,
+              "n": 23,
+              "alpha_min_deg": 12.818799,
+              "alpha_max_deg": 18.162823,
+              "alpha_span_deg": 5.344023999999999
+            },
+            "u": {
+              "H": 17.496121019893273,
+              "H_err": 0.09254637338908847,
+              "n": 2,
+              "alpha_min_deg": 15.734454,
+              "alpha_max_deg": 15.734543,
+              "alpha_span_deg": 8.900000000089392e-05
+            },
+            "z": {
+              "H": 15.301515071186087,
+              "H_err": 0.007828882452790058,
+              "n": 24,
+              "alpha_min_deg": 12.588823,
+              "alpha_max_deg": 18.162998,
+              "alpha_span_deg": 5.574175000000002
+            }
+          },
+          "g_step": 0.01
+        },
+        "per_band": {
+          "g": {
+            "ok": true,
+            "n": 24,
+            "alpha_min_deg": 12.579204,
+            "alpha_max_deg": 18.141356,
+            "alpha_span_deg": 5.5621519999999975,
+            "H": 16.050984933725417,
+            "H_err": 0.005085197295461321,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.0
+            ],
+            "G_boundary": true,
+            "chi2": 1263.7580141662747,
+            "dof": 22,
+            "chi2red": 57.44354609846703,
+            "rms_mag": 0.20956069448985495,
+            "g_step": 0.01
+          },
+          "i": {
+            "ok": true,
+            "n": 25,
+            "alpha_min_deg": 12.578406,
+            "alpha_max_deg": 18.162308,
+            "alpha_span_deg": 5.583902,
+            "H": 15.221233682601342,
+            "H_err": 0.00416157397569813,
+            "G": 0.0,
+            "G_range_1sigma": [
+              0.0,
+              0.0
+            ],
+            "G_boundary": true,
+            "chi2": 1765.7842327240658,
+            "dof": 23,
+            "chi2red": 76.77322750974199,
+            "rms_mag": 0.21723595897950926,
+            "g_step": 0.01
+          },
+          "r": {
+            "ok": true,
+            "n": 23,
+            "alpha_min_deg": 12.818799,
+            "alpha_max_deg": 18.162823,
+            "alpha_span_deg": 5.344023999999999,
+            "H": 15.798495320038862,
+            "H_err": 0.004076201716158703,
+            "G": 0.34,
+            "G_range_1sigma": [
+              0.29,
+              0.41
+            ],
+            "G_boundary": false,
+            "chi2": 2804.163802510231,
+            "dof": 21,
+            "chi2red": 133.53160964334432,
+            "rms_mag": 0.2749446616752728,
+            "g_step": 0.01
+          },
+          "u": {
+            "ok": false,
+            "n": 2,
+            "alpha_span_deg": 8.900000000089392e-05,
+            "reason": "band u: 2 valid detection(s) spanning 0.00 deg (needs >= 5 and > 5.0 deg)"
+          },
+          "z": {
+            "ok": true,
+            "n": 24,
+            "alpha_min_deg": 12.588823,
+            "alpha_max_deg": 18.162998,
+            "alpha_span_deg": 5.574175000000002,
+            "H": 15.717806591901669,
+            "H_err": 0.007828882452790058,
+            "G": 0.4,
+            "G_range_1sigma": [
+              0.28,
+              0.56
+            ],
+            "G_boundary": false,
+            "chi2": 973.2884676706602,
+            "dof": 22,
+            "chi2red": 44.24038489412092,
+            "rms_mag": 0.28077536854194834,
+            "g_step": 0.01
+          }
+        },
+        "reference_band": "r",
+        "ssoft_H_ref": 15.7617973884,
+        "ssoft_G_ref": 0.223095365,
+        "ssoft_err_H_ref": 0.7413972003,
+        "ssoft_H_r": 15.7617973884,
+        "ssoft_G_r": 0.223095365,
+        "sbdb_H": 15.88,
+        "comparison": [
+          {
+            "band": "g",
+            "n": 24,
+            "H_joint": 16.050984933725417,
+            "H_err_joint": 0.005085197295461321,
+            "H_single": 16.050984933725417,
+            "H_err_single": 0.005085197295461321,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.0
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 57.44354609846703,
+            "rms_mag_single": 0.20956069448985495,
+            "alpha_span_single_deg": 5.5621519999999975,
+            "ssoft_H": 16.10336202,
+            "ssoft_err_H": null,
+            "ssoft_G": 0.0,
+            "diff_joint_minus_ssoft": -0.05237708627458204,
+            "diff_single_minus_ssoft": -0.05237708627458204
+          },
+          {
+            "band": "i",
+            "n": 25,
+            "H_joint": 15.221233682601342,
+            "H_err_joint": 0.00416157397569813,
+            "H_single": 15.221233682601342,
+            "H_err_single": 0.00416157397569813,
+            "G_single": 0.0,
+            "G_range_single": [
+              0.0,
+              0.0
+            ],
+            "G_boundary_single": true,
+            "chi2red_single": 76.77322750974199,
+            "rms_mag_single": 0.21723595897950926,
+            "alpha_span_single_deg": 5.583902,
+            "ssoft_H": 15.2977476653,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.07651398269865695,
+            "diff_single_minus_ssoft": -0.07651398269865695
+          },
+          {
+            "band": "r",
+            "n": 23,
+            "H_joint": 15.431602138425454,
+            "H_err_joint": 0.004076201716158703,
+            "H_single": 15.798495320038862,
+            "H_err_single": 0.004076201716158703,
+            "G_single": 0.34,
+            "G_range_single": [
+              0.29,
+              0.41
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 133.53160964334432,
+            "rms_mag_single": 0.2749446616752728,
+            "alpha_span_single_deg": 5.344023999999999,
+            "ssoft_H": 15.7617973884,
+            "ssoft_err_H": 0.7413972003,
+            "ssoft_G": 0.223095365,
+            "diff_joint_minus_ssoft": -0.33019524997454575,
+            "diff_single_minus_ssoft": 0.03669793163886226
+          },
+          {
+            "band": "u",
+            "n": 2,
+            "H_joint": 17.496121019893273,
+            "H_err_joint": 0.09254637338908847,
+            "H_single": null,
+            "H_err_single": null,
+            "G_single": null,
+            "G_range_single": null,
+            "G_boundary_single": null,
+            "chi2red_single": null,
+            "rms_mag_single": null,
+            "alpha_span_single_deg": null,
+            "ssoft_H": 17.8067334211,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.3106124012067255,
+            "diff_single_minus_ssoft": null
+          },
+          {
+            "band": "z",
+            "n": 24,
+            "H_joint": 15.301515071186087,
+            "H_err_joint": 0.007828882452790058,
+            "H_single": 15.717806591901669,
+            "H_err_single": 0.007828882452790058,
+            "G_single": 0.4,
+            "G_range_single": [
+              0.28,
+              0.56
+            ],
+            "G_boundary_single": false,
+            "chi2red_single": 44.24038489412092,
+            "rms_mag_single": 0.28077536854194834,
+            "alpha_span_single_deg": 5.574175000000002,
+            "ssoft_H": 15.6841561743,
+            "ssoft_err_H": null,
+            "ssoft_G": null,
+            "diff_joint_minus_ssoft": -0.3826411031139134,
+            "diff_single_minus_ssoft": 0.033650417601668536
+          }
+        ],
+        "primary": {
+          "band": "r",
+          "H_fit_joint": 15.431602138425454,
+          "H_fit_joint_err": 0.004076201716158703,
+          "H_fit_single": 15.798495320038862,
+          "H_fit_single_err": 0.004076201716158703,
+          "G_fit_joint": 0.0,
+          "G_fit_single": 0.34,
+          "ssoft_H": 15.7617973884,
+          "ssoft_G": 0.223095365,
+          "ssoft_err_H": 0.7413972003,
+          "diff_joint_minus_ssoft": -0.33019524997454575,
+          "diff_single_minus_ssoft": 0.03669793163886226,
+          "sbdb_H": 15.88,
+          "diff_joint_minus_sbdb": -0.44839786157454675,
+          "note": "The fit and SSoFT H_r are LSST r-band absolute magnitudes; JPL SBDB H is the IAU V-band absolute magnitude, so a colour term (V - r) is expected and exact equality with SBDB is not required."
+        }
+      },
+      "evidence": {
+        "ssoft_object": "EV-RUBIN-0027",
+        "fink_sso": "EV-RUBIN-0028",
+        "sbdb": "EV-RUBIN-0029",
+        "mpc": "EV-RUBIN-0030",
+        "horizons": [
+          "EV-RUBIN-0031",
+          "EV-RUBIN-0032"
+        ],
+        "tai_sensitivity": null
+      }
+    }
+  ],
+  "skipped_targets": [],
+  "tai_sensitivity": {
+    "target": "2006 KC102",
+    "sso_number": 470000,
+    "n_epochs": 20,
+    "median_arcsec_if_tai_treated_as_utc": 0.3028364227005647,
+    "median_arcsec_with_tai_minus_utc_37s": 0.07999832437759502,
+    "rms_arcsec_if_tai_treated_as_utc": 0.3706995985265575,
+    "rms_arcsec_with_tai_minus_utc_37s": 0.08614659977545414,
+    "max_arcsec_if_tai_treated_as_utc": 0.6225420815045412,
+    "max_arcsec_with_tai_minus_utc_37s": 0.1617628128906875
+  },
+  "aggregate": {
+    "n_targets_completed": 5,
+    "n_detections_total": 437,
+    "n_verified_known_objects": 5,
+    "n_phase_fits_attempted": 5,
+    "median_residual_arcsec_range": [
+      0.05067623946454104,
+      0.08440890305566646
+    ],
+    "rms_residual_arcsec_range": [
+      0.059521746937451964,
+      0.09458605902875936
+    ],
+    "max_residual_arcsec_worst": 0.2693716530487182,
+    "max_abs_diff_H_joint_minus_ssoft_mag": 0.33019524997454575,
+    "max_abs_diff_H_single_minus_ssoft_mag": 0.03669793163886226,
+    "max_abs_diff_H_reference_minus_ssoft_mag": 0.03669793163886226,
+    "sbdb_H_minus_H_ref_range_mag": [
+      -0.7961159407994955,
+      -0.20947890069262698
+    ]
+  },
+  "verdict": "verified_known_solar_system_objects",
+  "artifacts": {
+    "summary_plot": "artifacts/lightcurve_phase_residuals.png"
+  },
+  "evidence_ids": [
+    "EV-RUBIN-0001",
+    "EV-RUBIN-0002",
+    "EV-RUBIN-0003",
+    "EV-RUBIN-0004",
+    "EV-RUBIN-0005",
+    "EV-RUBIN-0006",
+    "EV-RUBIN-0007",
+    "EV-RUBIN-0008",
+    "EV-RUBIN-0009",
+    "EV-RUBIN-0010",
+    "EV-RUBIN-0011",
+    "EV-RUBIN-0012",
+    "EV-RUBIN-0013",
+    "EV-RUBIN-0014",
+    "EV-RUBIN-0015",
+    "EV-RUBIN-0016",
+    "EV-RUBIN-0017",
+    "EV-RUBIN-0018",
+    "EV-RUBIN-0019",
+    "EV-RUBIN-0020",
+    "EV-RUBIN-0021",
+    "EV-RUBIN-0022",
+    "EV-RUBIN-0023",
+    "EV-RUBIN-0024",
+    "EV-RUBIN-0025",
+    "EV-RUBIN-0026",
+    "EV-RUBIN-0027",
+    "EV-RUBIN-0028",
+    "EV-RUBIN-0029",
+    "EV-RUBIN-0030",
+    "EV-RUBIN-0031",
+    "EV-RUBIN-0032"
+  ],
+  "source_keys": [
+    "fink_lsst",
+    "fink_sso",
+    "fink_ssoft",
+    "rubin",
+    "rubin_alerts",
+    "jpl_sbdb",
+    "jpl_horizons",
+    "mpc",
+    "lsst_ivezic_2019"
+  ]
+}

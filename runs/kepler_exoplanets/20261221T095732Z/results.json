@@ -1,0 +1,562 @@
+{
+  "project": "kepler_exoplanets",
+  "run_id": "20261221T095732Z",
+  "target": {
+    "planet": "HAT-P-7 b",
+    "host": "HAT-P-7",
+    "kepler_name": "Kepler-2 b",
+    "koi": "K00002.01",
+    "kic": 10666592,
+    "quarter": 2,
+    "quarter_filename": "kplr010666592-2009259160929_llc.fits",
+    "quarter_timestamp": "2009259160929"
+  },
+  "archive": {
+    "planet": {
+      "pl_name": "HAT-P-7 b",
+      "hostname": "HAT-P-7",
+      "ra": 292.24719,
+      "dec": 47.9695429,
+      "pl_orbper": 2.20474,
+      "pl_trandep": 0.6,
+      "pl_trandur": 3.88216,
+      "pl_rade": 16.92559,
+      "pl_ratror": 0.075408,
+      "pl_tranmid": 2454954.358572,
+      "sy_pnum": 1,
+      "st_rad": 2.0,
+      "st_teff": 6389.0,
+      "disc_facility": "HATNet",
+      "discoverymethod": "Transit",
+      "sy_vmag": 10.481
+    },
+    "koi": {
+      "kepoi_name": "K00002.01",
+      "kepler_name": "Kepler-2 b",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": 2.204735417,
+      "koi_depth": 6674.7,
+      "koi_duration": 3.88864,
+      "koi_time0bk": 121.3585417,
+      "koi_model_snr": 5945.9,
+      "ra": 292.24728,
+      "dec": 47.969521
+    },
+    "koi_separation_arcsec": 0.2308089594536993,
+    "koi_lookup": {
+      "by_kepler_name_rows": 0,
+      "by_kepler_name_error": null,
+      "cone_rows": 1,
+      "cone_error": null,
+      "rejected_fallback_K00255_01": {
+        "kepoi_name": "K00255.01",
+        "kepler_name": "Kepler-505 b",
+        "koi_period": 27.52194772,
+        "separation_deg": 6.242271889568963,
+        "separation_arcsec": 22472.178802448267,
+        "accepted": false
+      },
+      "fallback_error": null
+    },
+    "koi_checks": [
+      {
+        "check": "KOI position vs pscomppars position",
+        "value": "separation 0.23 arcsec",
+        "verdict": "same star"
+      },
+      {
+        "check": "KOI period vs pscomppars period",
+        "value": "2.204735417 d vs 2.20474 d (-2.1 ppm)",
+        "verdict": "consistent"
+      },
+      {
+        "check": "Fallback KOI K00255.01",
+        "value": "Kepler-505 b at 6.24 deg",
+        "verdict": "rejected: different star"
+      }
+    ]
+  },
+  "mast": {
+    "n_products_total": 2,
+    "products": [
+      {
+        "t_exptime": 1800,
+        "obs_collection": "Kepler",
+        "provenance_name": "Kepler",
+        "dataURL": "http://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592_lc_Q111111111111111111.tar",
+        "dataproduct_type": "timeseries",
+        "target_name": "kplr010666592",
+        "obs_id": "kplr010666592_lc_Q111111111111111111"
+      },
+      {
+        "t_exptime": 60,
+        "obs_collection": "Kepler",
+        "provenance_name": "Kepler",
+        "dataURL": "http://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592_sc_Q113333333333333332.tar",
+        "dataproduct_type": "timeseries",
+        "target_name": "kplr010666592",
+        "obs_id": "kplr010666592_sc_Q113333333333333332"
+      }
+    ],
+    "selected_tar": {
+      "t_exptime": 1800,
+      "obs_collection": "Kepler",
+      "provenance_name": "Kepler",
+      "dataURL": "http://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592_lc_Q111111111111111111.tar",
+      "dataproduct_type": "timeseries",
+      "target_name": "kplr010666592",
+      "obs_id": "kplr010666592_lc_Q111111111111111111"
+    },
+    "download_attempts": [
+      {
+        "label": "q2",
+        "filename": "kplr010666592-2009259160929_llc.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
+        "status_code": 200,
+        "bytes": 466560,
+        "content_type": "",
+        "is_fits": true,
+        "from_cache": false,
+        "note": "Kepler Quarter 2 (2009-06-20 to 2009-09-17)"
+      }
+    ],
+    "selected": {
+      "label": "q2",
+      "timestamp": "2009259160929",
+      "note": "Kepler Quarter 2 (2009-06-20 to 2009-09-17)",
+      "filename": "kplr010666592-2009259160929_llc.fits",
+      "uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
+      "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits"
+    }
+  },
+  "lightcurve": {
+    "median_raw_flux": 1040996.9375,
+    "n_raw": 4354,
+    "n_after_quality": 2037,
+    "n_clean": 2037,
+    "n_clipped": 0,
+    "baseline_days": 84.20697479059163,
+    "cadence_minutes": 29.42471131682396,
+    "scatter_ppm_per_cadence": 93.55290490460355,
+    "rms_ppm_per_cadence": 1528.666308601328,
+    "scatter_ppm_1h_binned": 87.36648540819175,
+    "sigma_clip": 5.0,
+    "clip_positive_only": true,
+    "header": {
+      "KEPLERID": 10666592,
+      "QUARTER": 2,
+      "CHANNEL": 66,
+      "MODULE": 19,
+      "OUTPUT": 2,
+      "TEFF": 6350,
+      "LOGG": 4.021,
+      "RADIUS": 1.991,
+      "KEPMAG": 9.71,
+      "RA_OBJ": 292.24728,
+      "DEC_OBJ": 47.969519,
+      "CROWDSAP": 0.9979,
+      "FLFRCSAP": 0.993,
+      "TIMEDEL": 0.02043359821692,
+      "TSTART": 169.5095282,
+      "TSTOP": 258.47764794,
+      "EXPOSURE": 81.90715785,
+      "OBJECT": "KIC 10666592",
+      "OBSMODE": "long cadence",
+      "DATA_REL": 25,
+      "ORIGIN": "NASA/Ames",
+      "PROCVER": "svn+ssh://murzim/repo/soc/tags/release/9.3.22 r60269"
+    }
+  },
+  "bls": {
+    "period": 2.2046038534201946,
+    "transit_time": 0.075,
+    "duration_days": 0.15,
+    "depth": 0.005902862238359981,
+    "depth_err": 2.1633485457646644e-06,
+    "depth_ppm": 5902.862238359981,
+    "depth_err_ppm": 2.1633485457646646,
+    "power": 4001034.192615587,
+    "snr_depth": 2728.57660866366,
+    "n_periods_searched": 274179,
+    "period_range_days": [
+      0.5,
+      14.999738755052725
+    ],
+    "durations_days": [
+      0.05,
+      0.08,
+      0.12,
+      0.18,
+      0.25,
+      0.35
+    ],
+    "refinement": {
+      "applied": true,
+      "coarse_period_days": 2.2037388859074762,
+      "coarse_duration_days": 0.18,
+      "coarse_depth_ppm": 5338.804624373917,
+      "coarse_power": 3688581.801811256,
+      "fine_period_range_days": [
+        2.192720191477939,
+        2.214757580337013
+      ],
+      "n_fine_periods": 4001,
+      "n_fine_durations": 31,
+      "fine_duration_step_days": 0.01,
+      "fine_power": 4001034.192615587,
+      "refined_period_days": 2.2046038534201946,
+      "refined_duration_days": 0.15,
+      "refined_depth_ppm": 5902.862238359981
+    },
+    "top_peaks": [
+      {
+        "period": 2.2037388859074762,
+        "power": 3688581.801811256,
+        "duration": 0.18,
+        "transit_time": 0.09,
+        "depth": 0.005338804624373917
+      },
+      {
+        "period": 1.1025683432865032,
+        "power": 1812093.1501500953,
+        "duration": 0.12,
+        "transit_time": 0.065,
+        "depth": 0.003135060534624821
+      },
+      {
+        "period": 4.40963048030771,
+        "power": 1780178.4620371296,
+        "duration": 0.12,
+        "transit_time": 0.075,
+        "depth": 0.006085885110570082
+      },
+      {
+        "period": 6.610685741774523,
+        "power": 1393269.0700715296,
+        "duration": 0.18,
+        "transit_time": 0.09,
+        "depth": 0.005478796649735418
+      },
+      {
+        "period": 0.7347172737336717,
+        "power": 1122342.188621317,
+        "duration": 0.18,
+        "transit_time": 0.09,
+        "depth": 0.0016298768557099538
+      }
+    ],
+    "baseline_days": 84.20697479059163
+  },
+  "alias_check": {
+    "P_over_2": {
+      "period_days": 1.1023019267100973,
+      "depth_ppm": 2914.660731084151,
+      "depth_err_ppm": 1.5806655849471716,
+      "depth_snr": 1843.9452081710022,
+      "harmonic_delta_log_likelihood": -1131955.3325098222,
+      "n_transits": 76
+    },
+    "P": {
+      "period_days": 2.2046038534201946,
+      "depth_ppm": 5902.862238360007,
+      "depth_err_ppm": 2.163348545764664,
+      "depth_snr": 2728.57660866366,
+      "harmonic_delta_log_likelihood": -3093267.904648581,
+      "n_transits": 39
+    },
+    "P_times_2": {
+      "period_days": 4.409207706840389,
+      "depth_ppm": 5756.336651553173,
+      "depth_err_ppm": 3.0141034308234977,
+      "depth_snr": 1909.8006367951537,
+      "harmonic_delta_log_likelihood": -1823504.8249955005,
+      "n_transits": 19
+    }
+  },
+  "vetting": {
+    "n_in_transit": 140,
+    "n_out_of_transit": 1629,
+    "n_transits_covered": 32,
+    "depth_direct_ppm": 5947.466292549497,
+    "depth_direct_err_ppm": 2.094132445486355,
+    "depth_snr_direct": 2840.06214858498,
+    "odd_even_window_fraction": 0.5,
+    "odd": {
+      "n": 35,
+      "depth_ppm": 6619.010483743359,
+      "err_ppm": 4.186704202059281
+    },
+    "even": {
+      "n": 34,
+      "depth_ppm": 6634.244244523857,
+      "err_ppm": 4.24825847404827
+    },
+    "odd_minus_even_ppm": -15.23376078049754,
+    "odd_even_sigma": 2.5540382700204414,
+    "secondary": {
+      "n": 147,
+      "depth_ppm": 50.334811243168964,
+      "err_ppm": 2.0496265176673982,
+      "sigma": 24.558040603637924
+    },
+    "per_transit": [
+      {
+        "epoch": 2,
+        "n_points": 3,
+        "depth_ppm": 5567.719709710151
+      },
+      {
+        "epoch": 3,
+        "n_points": 3,
+        "depth_ppm": 5695.321750166182
+      },
+      {
+        "epoch": 7,
+        "n_points": 4,
+        "depth_ppm": 5754.865032924328
+      },
+      {
+        "epoch": 8,
+        "n_points": 5,
+        "depth_ppm": 5795.201967152774
+      },
+      {
+        "epoch": 9,
+        "n_points": 4,
+        "depth_ppm": 5890.717377830979
+      },
+      {
+        "epoch": 10,
+        "n_points": 6,
+        "depth_ppm": 5335.650503134448
+      },
+      {
+        "epoch": 11,
+        "n_points": 7,
+        "depth_ppm": 5503.018110463942
+      },
+      {
+        "epoch": 12,
+        "n_points": 5,
+        "depth_ppm": 5950.317697260177
+      },
+      {
+        "epoch": 13,
+        "n_points": 4,
+        "depth_ppm": 6048.453792881658
+      },
+      {
+        "epoch": 14,
+        "n_points": 4,
+        "depth_ppm": 6506.50329122604
+      },
+      {
+        "epoch": 15,
+        "n_points": 4,
+        "depth_ppm": 5823.534183067803
+      },
+      {
+        "epoch": 16,
+        "n_points": 5,
+        "depth_ppm": 6243.642287372287
+      },
+      {
+        "epoch": 17,
+        "n_points": 2,
+        "depth_ppm": 5644.318958431205
+      },
+      {
+        "epoch": 18,
+        "n_points": 3,
+        "depth_ppm": 6449.506645802905
+      },
+      {
+        "epoch": 19,
+        "n_points": 3,
+        "depth_ppm": 5668.30437961785
+      },
+      {
+        "epoch": 20,
+        "n_points": 5,
+        "depth_ppm": 6272.652939480982
+      },
+      {
+        "epoch": 21,
+        "n_points": 5,
+        "depth_ppm": 6339.668026160705
+      },
+      {
+        "epoch": 22,
+        "n_points": 2,
+        "depth_ppm": 6573.47635088501
+      },
+      {
+        "epoch": 23,
+        "n_points": 3,
+        "depth_ppm": 5671.366348280027
+      },
+      {
+        "epoch": 24,
+        "n_points": 6,
+        "depth_ppm": 5979.424411130974
+      },
+      {
+        "epoch": 25,
+        "n_points": 5,
+        "depth_ppm": 6033.399113626215
+      },
+      {
+        "epoch": 27,
+        "n_points": 6,
+        "depth_ppm": 5909.399389243397
+      },
+      {
+        "epoch": 28,
+        "n_points": 3,
+        "depth_ppm": 6442.882386801796
+      },
+      {
+        "epoch": 29,
+        "n_points": 4,
+        "depth_ppm": 5617.2865782326835
+      },
+      {
+        "epoch": 30,
+        "n_points": 7,
+        "depth_ppm": 5551.992455172128
+      },
+      {
+        "epoch": 31,
+        "n_points": 5,
+        "depth_ppm": 5946.583296264518
+      },
+      {
+        "epoch": 32,
+        "n_points": 5,
+        "depth_ppm": 5895.658554711192
+      },
+      {
+        "epoch": 33,
+        "n_points": 5,
+        "depth_ppm": 6380.530298150111
+      },
+      {
+        "epoch": 34,
+        "n_points": 4,
+        "depth_ppm": 5936.226637554442
+      },
+      {
+        "epoch": 35,
+        "n_points": 6,
+        "depth_ppm": 6159.860420658969
+      },
+      {
+        "epoch": 36,
+        "n_points": 6,
+        "depth_ppm": 6180.653789547463
+      },
+      {
+        "epoch": 38,
+        "n_points": 1,
+        "depth_ppm": 6350.763159665873
+      }
+    ]
+  },
+  "secondary_verdict": {
+    "ratio_to_primary": 0.008463236068479166,
+    "is_eb_like": false,
+    "verdict": "shallow dip (0.8% of the primary depth, 24.56 sigma): not a stellar eclipsing binary (which would show a secondary >10% of the primary depth); could be a planetary occultation or residual systematics",
+    "verdict_short": "shallow dip (0.8% of primary, 24.56 sigma): not a stellar eclipsing binary"
+  },
+  "radius": {
+    "direct_depth": {
+      "rp_over_rs": 0.07711981776787012,
+      "rp_rearth": 16.823842485696403
+    },
+    "bls_box_depth": {
+      "rp_over_rs": 0.07683008680432413,
+      "rp_rearth": 16.760637096536914
+    },
+    "archive_rp_rearth": 16.92559,
+    "st_rad_rsun": 2.0
+  },
+  "comparison_with_archive": {
+    "period_measured_d": 2.2046038534201946,
+    "period_archive_d": 2.20474,
+    "period_diff_ppm": -61.75176202433873,
+    "period_koi_d": 2.204735417,
+    "period_diff_vs_koi_ppm": -59.67318290945458,
+    "depth_measured_ppm": 5947.466292549497,
+    "depth_archive_ppm": 6000.0,
+    "depth_ratio_measured_over_archive": 0.9912443820915828,
+    "depth_koi_ppm": 6674.7,
+    "depth_ratio_measured_over_koi": 0.8910462331714529,
+    "duration_measured_h": 3.5999999999999996,
+    "duration_archive_h": 3.88216,
+    "duration_koi_h": 3.88864,
+    "t0_measured_bkjd": 174.2741571750841,
+    "t0_predicted_bkjd": 218.36713200017198,
+    "t0_archive_pl_tranmid_bjd": 2454954.358572,
+    "t0_archive_pl_tranmid_bkjd": 121.35857200017199,
+    "t0_koi_time0bk": 121.3585417,
+    "t0_cycle": 44,
+    "t0_diff_hours": -0.021546160415670812
+  },
+  "checks": [
+    {
+      "check": "Period alias (P/2 vs P vs 2P)",
+      "value": "depth SNR: P/2=1844, P=2729, 2P=1910",
+      "verdict": "P preferred (aliases have lower depth SNR)"
+    },
+    {
+      "check": "Odd vs even transit depth (central 50% flat-bottom window)",
+      "value": "odd=6619.0 +/- 4.2 ppm (n=35), even=6634.2 +/- 4.2 ppm (n=34); diff=-15.2 ppm (2.55 sigma)",
+      "verdict": "consistent with a planet-like constant depth"
+    },
+    {
+      "check": "Secondary eclipse at phase 0.5",
+      "value": "depth=50.3 +/- 2.0 ppm (24.56 sigma; 0.8% of primary depth)",
+      "verdict": "shallow dip (0.8% of the primary depth, 24.56 sigma): not a stellar eclipsing binary (which would show a secondary >10% of the primary depth); could be a planetary occultation or residual systematics"
+    },
+    {
+      "check": "Transit depth vs archive",
+      "value": "measured 5947.5 +/- 2.1 ppm (direct) / 5902.9 ppm (BLS box) vs archive 6000.0 ppm (ratio 0.991)",
+      "verdict": "consistent"
+    },
+    {
+      "check": "Period vs archive",
+      "value": "measured 2.204604 d vs archive 2.204740 d (difference -62 ppm)",
+      "verdict": "consistent"
+    },
+    {
+      "check": "Mid-transit time vs archive ephemeris",
+      "value": "measured BKJD 174.2742 vs predicted 218.3671 (cycle 44); difference -0.02 h",
+      "verdict": "consistent with archive ephemeris"
+    },
+    {
+      "check": "Planet radius from depth",
+      "value": "Rp = 16.82 R_earth (direct depth) / 16.76 R_earth (BLS box depth) vs archive 16.93 R_earth",
+      "verdict": "consistent within limb-darkening/box-depth approximations"
+    }
+  ],
+  "verdict": "recovered_known_planet",
+  "artifacts": {
+    "folded_lightcurve_plot": "artifacts/lightcurve_folded.png"
+  },
+  "evidence_ids": [
+    "EV-KEPLER-0001",
+    "EV-KEPLER-0002",
+    "EV-KEPLER-0003",
+    "EV-KEPLER-0004",
+    "EV-KEPLER-0005",
+    "EV-KEPLER-0006"
+  ],
+  "source_keys": [
+    "exoplanet_archive",
+    "exoplanet_archive_tap_docs",
+    "mast",
+    "mast_api_docs",
+    "kepler_mission",
+    "kepler_koi"
+  ]
+}

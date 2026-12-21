@@ -1,0 +1,27 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Source Identifier", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "nss_solution_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "NSS model adopted", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "period", "datatype": "double", "xtype": null, "arraysize": null, "description": "Orbital Period", "unit": "d", "ucd": "time.period", "utype": null},
+{"name": "period_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of Orbital Period", "unit": "d", "ucd": "stat.error;time.period", "utype": null},
+{"name": "eccentricity", "datatype": "double", "xtype": null, "arraysize": null, "description": "eccentricity", "unit": null, "ucd": "src.orbital.eccentricity", "utype": null},
+{"name": "eccentricity_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of eccentricity", "unit": null, "ucd": "stat.error;src.orbital.eccentricity", "utype": null},
+{"name": "semi_amplitude_primary", "datatype": "double", "xtype": null, "arraysize": null, "description": "Semi-amplitude of the center of mass", "unit": "km.s**-1", "ucd": "phys.veloc", "utype": null},
+{"name": "mass_ratio", "datatype": "double", "xtype": null, "arraysize": null, "description": "Mass ratio", "unit": null, "ucd": "phys.mass;arith.ratio", "utype": null},
+{"name": "significance", "datatype": "float", "xtype": null, "arraysize": null, "description": "The significance of the solution (i.e. how worth keeping a model is)", "unit": null, "ucd": "stat.fit.param", "utype": null},
+{"name": "flags", "datatype": "long", "xtype": null, "arraysize": null, "description": "Quality flag for the achieved NSS solution", "unit": null, "ucd": "meta.code.qual", "utype": null},
+{"name": "goodness_of_fit", "datatype": "float", "xtype": null, "arraysize": null, "description": "goodness of fit in the Hipparcos sense", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "efficiency", "datatype": "float", "xtype": null, "arraysize": null, "description": "Efficiency of the solution", "unit": null, "ucd": "stat.fit.param", "utype": null},
+{"name": "inclination", "datatype": "double", "xtype": null, "arraysize": null, "description": "Orbital inclination", "unit": "deg", "ucd": "src.orbital.inclination", "utype": null},
+{"name": "arg_periastron", "datatype": "double", "xtype": null, "arraysize": null, "description": "Argument of periastron", "unit": "deg", "ucd": "src.orbital.periastron", "utype": null},
+{"name": "astrometric_n_obs_al", "datatype": "int", "xtype": null, "arraysize": null, "description": "Total astrometric CCD observations in AL considered", "unit": null, "ucd": "meta.number", "utype": null},
+{"name": "astrometric_n_good_obs_al", "datatype": "int", "xtype": null, "arraysize": null, "description": "Total astrometric CCD observations in AL actually used", "unit": null, "ucd": "meta.number", "utype": null},
+{"name": "rv_n_obs_primary", "datatype": "int", "xtype": null, "arraysize": null, "description": "Total number of radial velocities considered for the primary", "unit": null, "ucd": "meta.number", "utype": null}
+],
+"data":
+[
+[637329067477530368,"OrbitalTargetedSearchValidated",850.837877194949,112.527145,0.36931375013866263,0.14985596,null,null,12.119544,192,-0.46266985,0.2750284,null,null,411,411,null],
+[5957920668132624256,"OrbitalTargetedSearchValidated",8.429085251959025,0.0010456067,0.23441679034229607,0.050408747,null,null,31.367323,192,1.151584,0.0,null,null,321,321,null],
+[4976894960284258048,"OrbitalTargetedSearch",318.5760310439869,6.5366364,0.25697689648847155,0.2300577,null,null,7.295927,192,1.545099,0.0,null,null,768,768,null]
+]
+}

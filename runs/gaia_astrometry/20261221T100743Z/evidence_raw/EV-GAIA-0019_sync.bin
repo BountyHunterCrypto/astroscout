@@ -1,0 +1,19 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Source Identifier", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "nss_solution_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "NSS model adopted", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "significance", "datatype": "float", "xtype": null, "arraysize": null, "description": "The significance of the solution (i.e. how worth keeping a model is)", "unit": null, "ucd": "stat.fit.param", "utype": null},
+{"name": "flags", "datatype": "long", "xtype": null, "arraysize": null, "description": "Quality flag for the achieved NSS solution", "unit": null, "ucd": "meta.code.qual", "utype": null},
+{"name": "goodness_of_fit", "datatype": "float", "xtype": null, "arraysize": null, "description": "Goodness of fit in the Hipparcos sense", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "accel_ra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Acceleration in RA", "unit": "mas.yr**-2", "ucd": "phys.acceleration", "utype": null},
+{"name": "accel_ra_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of Acceleration in RA", "unit": "mas.yr**-2", "ucd": "stat.error;phys.acceleration", "utype": null},
+{"name": "accel_dec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Acceleration in DEC", "unit": "mas.yr**-2", "ucd": "phys.acceleration", "utype": null},
+{"name": "accel_dec_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of Acceleration in DEC", "unit": "mas.yr**-2", "ucd": "stat.error;phys.acceleration", "utype": null},
+{"name": "astrometric_n_obs_al", "datatype": "int", "xtype": null, "arraysize": null, "description": "Total astrometric CCD observations in AL considered", "unit": null, "ucd": "meta.number", "utype": null},
+{"name": "astrometric_n_good_obs_al", "datatype": "int", "xtype": null, "arraysize": null, "description": "Total astrometric CCD observations in AL actually used", "unit": null, "ucd": "meta.number", "utype": null}
+],
+"data":
+[
+
+]
+}

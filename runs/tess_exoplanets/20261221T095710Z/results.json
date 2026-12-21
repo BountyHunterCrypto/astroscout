@@ -1,0 +1,458 @@
+{
+  "project": "tess_exoplanets",
+  "run_id": "20261221T095710Z",
+  "target": {
+    "planet": "pi Men c",
+    "host": "HD 39091",
+    "tic": 261136679,
+    "toi": "144.01",
+    "sector": 89
+  },
+  "archive": {
+    "planet": {
+      "pl_name": "pi Men c",
+      "hostname": "HD 39091",
+      "ra": 84.2992798,
+      "dec": -80.4646041,
+      "pl_orbper": 6.267823,
+      "pl_trandep": 0.026759,
+      "pl_trandur": 2.969,
+      "pl_rade": 2.10728837,
+      "pl_ratror": 0.0171,
+      "pl_tranmid": 2458325.5041,
+      "sy_pnum": 3,
+      "st_rad": 1.19,
+      "st_teff": 5998.0,
+      "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+      "discoverymethod": "Transit",
+      "sy_vmag": 5.65
+    },
+    "toi": {
+      "toi": "144.01",
+      "tid": 261136679,
+      "tfopwg_disp": "CP",
+      "ra": 84.29928,
+      "dec": -80.464604,
+      "pl_orbper": 6.2678139,
+      "pl_tranmid": 2460901.578202,
+      "pl_trandurh": 2.789,
+      "pl_trandep": 321.0,
+      "pl_rade": 1.99779,
+      "st_tmag": 5.1054
+    }
+  },
+  "mast": {
+    "n_products_total": 50,
+    "n_spoc_2min_lc": 24,
+    "selected": {
+      "t_exptime": 120,
+      "obs_collection": "TESS",
+      "provenance_name": "SPOC",
+      "dataURL": "mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
+      "dataproduct_type": "timeseries",
+      "t_min": 60717.63625011574,
+      "t_max": 60746.443794467596,
+      "target_name": "261136679",
+      "obs_id": "tess2025042113628-s0089-0000000261136679-0286-s"
+    },
+    "spoc_2min_products": [
+      [
+        "tess2025042113628-s0089-0000000261136679-0286-s",
+        "SPOC",
+        120,
+        "tess2025042113628-s0089-0000000261136679-0286-s_lc.fits"
+      ],
+      [
+        "tess2023153011303-s0066-0000000261136679-0260-s",
+        "SPOC",
+        120,
+        "tess2023153011303-s0066-0000000261136679-0260-s_lc.fits"
+      ],
+      [
+        "tess2019169103026-s0013-0000000261136679-0146-s",
+        "SPOC",
+        120,
+        "tess2019169103026-s0013-0000000261136679-0146-s_lc.fits"
+      ],
+      [
+        "tess2021146024351-s0039-0000000261136679-0210-s",
+        "SPOC",
+        120,
+        "tess2021146024351-s0039-0000000261136679-0210-s_lc.fits"
+      ],
+      [
+        "tess2019140104343-s0012-0000000261136679-0144-s",
+        "SPOC",
+        120,
+        "tess2019140104343-s0012-0000000261136679-0144-s_lc.fits"
+      ],
+      [
+        "tess2023124020739-s0065-0000000261136679-0259-s",
+        "SPOC",
+        120,
+        "tess2023124020739-s0065-0000000261136679-0259-s_lc.fits"
+      ],
+      [
+        "tess2018206045859-s0001-0000000261136679-0120-s",
+        "SPOC",
+        120,
+        "tess2018206045859-s0001-0000000261136679-0120-s_lc.fits"
+      ],
+      [
+        "tess2025014115807-s0088-0000000261136679-0285-s",
+        "SPOC",
+        120,
+        "tess2025014115807-s0088-0000000261136679-0285-s_lc.fits"
+      ],
+      [
+        "tess2023181235917-s0067-0000000261136679-0261-s",
+        "SPOC",
+        120,
+        "tess2023181235917-s0067-0000000261136679-0261-s_lc.fits"
+      ],
+      [
+        "tess2023209231226-s0068-0000000261136679-0262-s",
+        "SPOC",
+        120,
+        "tess2023209231226-s0068-0000000261136679-0262-s_lc.fits"
+      ],
+      [
+        "tess2019112060037-s0011-0000000261136679-0143-s",
+        "SPOC",
+        120,
+        "tess2019112060037-s0011-0000000261136679-0143-s_lc.fits"
+      ],
+      [
+        "tess2023096110322-s0064-0000000261136679-0257-s",
+        "SPOC",
+        120,
+        "tess2023096110322-s0064-0000000261136679-0257-s_lc.fits"
+      ],
+      [
+        "tess2021118034608-s0038-0000000261136679-0209-s",
+        "SPOC",
+        120,
+        "tess2021118034608-s0038-0000000261136679-0209-s_lc.fits"
+      ],
+      [
+        "tess2025154050500-s0093-0000000261136679-0290-s",
+        "SPOC",
+        120,
+        "tess2025154050500-s0093-0000000261136679-0290-s_lc.fits"
+      ],
+      [
+        "tess2018292075959-s0004-0000000261136679-0124-s",
+        "SPOC",
+        120,
+        "tess2018292075959-s0004-0000000261136679-0124-s_lc.fits"
+      ],
+      [
+        "tess2023043185947-s0062-0000000261136679-0254-s",
+        "SPOC",
+        120,
+        "tess2023043185947-s0062-0000000261136679-0254-s_lc.fits"
+      ],
+      [
+        "tess2025180145000-s0094-0000000261136679-0291-s",
+        "SPOC",
+        120,
+        "tess2025180145000-s0094-0000000261136679-0291-s_lc.fits"
+      ],
+      [
+        "tess2020294194027-s0031-0000000261136679-0198-s",
+        "SPOC",
+        120,
+        "tess2020294194027-s0031-0000000261136679-0198-s_lc.fits"
+      ],
+      [
+        "tess2023018032328-s0061-0000000261136679-0250-s",
+        "SPOC",
+        120,
+        "tess2023018032328-s0061-0000000261136679-0250-s_lc.fits"
+      ],
+      [
+        "tess2021014023720-s0034-0000000261136679-0204-s",
+        "SPOC",
+        120,
+        "tess2021014023720-s0034-0000000261136679-0204-s_lc.fits"
+      ],
+      [
+        "tess2020212050318-s0028-0000000261136679-0190-s",
+        "SPOC",
+        120,
+        "tess2020212050318-s0028-0000000261136679-0190-s_lc.fits"
+      ],
+      [
+        "tess2025206162959-s0095-0000000261136679-0292-s",
+        "SPOC",
+        120,
+        "tess2025206162959-s0095-0000000261136679-0292-s_lc.fits"
+      ],
+      [
+        "tess2019032160000-s0008-0000000261136679-0136-s",
+        "SPOC",
+        120,
+        "tess2019032160000-s0008-0000000261136679-0136-s_lc.fits"
+      ],
+      [
+        "tess2020186164531-s0027-0000000261136679-0189-s",
+        "SPOC",
+        120,
+        "tess2020186164531-s0027-0000000261136679-0189-s_lc.fits"
+      ]
+    ]
+  },
+  "lightcurve": {
+    "median_raw_flux": 1466696.25,
+    "n_raw": 20745,
+    "n_after_quality": 20251,
+    "n_clean": 20250,
+    "n_clipped": 1,
+    "baseline_days": 28.806155667630264,
+    "cadence_minutes": 2.000041291321395,
+    "scatter_ppm_per_cadence": 170.54676718734967,
+    "scatter_ppm_1h_binned": 77.94727138479317,
+    "sigma_clip": 5.0,
+    "header": {
+      "TICID": 261136679,
+      "SECTOR": 89,
+      "CAMERA": 4,
+      "CCD": 4,
+      "TESSMAG": 5.10540009,
+      "TEFF": 5992.10009766,
+      "RADIUS": 1.14889002,
+      "RA_OBJ": 84.3043197360584,
+      "DEC_OBJ": -80.4691197969941,
+      "CROWDSAP": 0.99960339,
+      "FLFRCSAP": 0.9798857,
+      "TIMEDEL": 0.0013888888888889,
+      "TSTART": 3718.137050854029,
+      "TSTOP": 3746.944595207644,
+      "EXPOSURE": 22.815575311396,
+      "OBJECT": "TIC 261136679",
+      "ORIGIN": "NASA/Ames",
+      "CREATOR": "101255 LightCurveExporterPipelineModule",
+      "PROCVER": "spoc-5.0.116-20250307",
+      "DATA_REL": 123
+    }
+  },
+  "bls": {
+    "period": 6.26831518729262,
+    "transit_time": 1.6740000000000002,
+    "duration_days": 0.12,
+    "depth": 0.0002702640537344296,
+    "depth_err": 4.343666160788405e-06,
+    "depth_ppm": 270.2640537344296,
+    "depth_err_ppm": 4.3436661607884055,
+    "power": 1977.5762171211236,
+    "snr_depth": 62.22026365057033,
+    "n_periods_searched": 53208,
+    "period_range_days": [
+      0.5,
+      13.092536518316216
+    ],
+    "durations_days": [
+      0.03,
+      0.05,
+      0.08,
+      0.12,
+      0.18,
+      0.25
+    ],
+    "top_peaks": [
+      {
+        "period": 6.26831518729262,
+        "power": 1977.5762171211236,
+        "duration": 0.12,
+        "transit_time": 1.6740000000000002,
+        "depth": 0.0002702640537344296
+      },
+      {
+        "period": 12.53481152870976,
+        "power": 1234.712337167732,
+        "duration": 0.12,
+        "transit_time": 1.6740000000000002,
+        "depth": 0.0002743719982606784
+      },
+      {
+        "period": 3.1340298535320863,
+        "power": 1210.2789781262693,
+        "duration": 0.12,
+        "transit_time": 1.6740000000000002,
+        "depth": 0.00015709178092084634
+      },
+      {
+        "period": 2.0893248505386115,
+        "power": 812.2585754310086,
+        "duration": 0.12,
+        "transit_time": 1.677,
+        "depth": 0.00010615562065480032
+      },
+      {
+        "period": 1.5670717713753972,
+        "power": 674.7196934596705,
+        "duration": 0.12,
+        "transit_time": 0.108,
+        "depth": 8.076374491543302e-05
+      }
+    ],
+    "baseline_days": 28.806155667630264
+  },
+  "alias_check": {
+    "P_over_2": {
+      "period_days": 3.13415759364631,
+      "depth_ppm": 155.72644267225488,
+      "depth_err_ppm": 3.2560679039652647,
+      "depth_snr": 47.82653410962653,
+      "harmonic_delta_log_likelihood": -1130.3935362255725,
+      "n_transits": 9
+    },
+    "P": {
+      "period_days": 6.26831518729262,
+      "depth_ppm": 270.2640537343148,
+      "depth_err_ppm": 4.343666160788399,
+      "depth_snr": 62.22026365057033,
+      "harmonic_delta_log_likelihood": -476.99900802296906,
+      "n_transits": 5
+    },
+    "P_times_2": {
+      "period_days": 12.53663037458524,
+      "depth_ppm": 275.6782672419522,
+      "depth_err_ppm": 5.578322835093308,
+      "depth_snr": 49.419561289579065,
+      "harmonic_delta_log_likelihood": -853.4891882151787,
+      "n_transits": 3
+    }
+  },
+  "vetting": {
+    "n_in_transit": 429,
+    "n_out_of_transit": 18955,
+    "depth_direct_ppm": 270.9240887391884,
+    "depth_direct_err_ppm": 4.297414857498713,
+    "depth_snr_direct": 63.04350353013819,
+    "odd": {
+      "n": 171,
+      "depth_ppm": 259.4230966641575,
+      "err_ppm": 6.8044668439836125
+    },
+    "even": {
+      "n": 258,
+      "depth_ppm": 278.5468393002866,
+      "err_ppm": 5.542699207761599
+    },
+    "odd_minus_even_ppm": -19.123742636129037,
+    "odd_even_sigma": 2.1790374546667346,
+    "secondary": {
+      "n": 348,
+      "depth_ppm": 14.68083632583106,
+      "err_ppm": 4.770697075480544,
+      "sigma": 3.0772937567729106
+    },
+    "per_transit": [
+      {
+        "epoch": 0,
+        "n_points": 86,
+        "depth_ppm": 274.013038042864
+      },
+      {
+        "epoch": 1,
+        "n_points": 86,
+        "depth_ppm": 280.2354944568819
+      },
+      {
+        "epoch": 2,
+        "n_points": 86,
+        "depth_ppm": 321.2537606520627
+      },
+      {
+        "epoch": 3,
+        "n_points": 85,
+        "depth_ppm": 238.36584713277097
+      },
+      {
+        "epoch": 4,
+        "n_points": 86,
+        "depth_ppm": 240.37371920593299
+      }
+    ]
+  },
+  "radius": {
+    "direct_depth": {
+      "rp_over_rs": 0.016459771831322217,
+      "rp_rearth": 2.1364856260052294
+    },
+    "bls_box_depth": {
+      "rp_over_rs": 0.016439709660892116,
+      "rp_rearth": 2.1338815474560473
+    },
+    "archive_rp_rearth": 2.10728837
+  },
+  "comparison_with_archive": {
+    "period_measured_d": 6.26831518729262,
+    "period_archive_d": 6.267823,
+    "period_diff_ppm": 78.52603569373554,
+    "depth_measured_ppm": 270.9240887391884,
+    "depth_archive_ppm": 267.59000000000003,
+    "depth_ratio_measured_over_archive": 1.0124596910915518,
+    "duration_measured_h": 2.88,
+    "duration_archive_h": 2.969,
+    "t0_measured_btjd": 3719.8117451949215,
+    "t0_predicted_btjd": 3732.34813200002,
+    "t0_diff_hours": 0.005845667680027589
+  },
+  "checks": [
+    {
+      "check": "Period alias (P/2 vs P vs 2P)",
+      "value": "depth SNR: P/2=47.8, P=62.2, 2P=49.4",
+      "verdict": "P preferred"
+    },
+    {
+      "check": "Odd vs even transit depth",
+      "value": "odd=259.4 +/- 6.8 ppm, even=278.5 +/- 5.5 ppm; diff=-19.1 ppm (2.18 sigma)",
+      "verdict": "consistent with a planet-like constant depth"
+    },
+    {
+      "check": "Secondary eclipse at phase 0.5",
+      "value": "depth=14.7 +/- 4.8 ppm (3.08 sigma; 5.4% of primary depth)",
+      "verdict": "marginal shallow dip (5.4% of the primary depth, 3.08 sigma): not a stellar eclipsing binary (which would show a deep secondary); could be a planetary occultation or residual systematics"
+    },
+    {
+      "check": "Transit depth vs archive",
+      "value": "measured 270.9 +/- 4.3 ppm vs archive 267.6 ppm (ratio 1.012)",
+      "verdict": "consistent"
+    },
+    {
+      "check": "Period vs archive",
+      "value": "measured 6.268315 d vs archive 6.267823 d (difference 79 ppm)",
+      "verdict": "consistent"
+    },
+    {
+      "check": "Mid-transit time vs archive ephemeris",
+      "value": "measured BTJD 3719.8117 vs predicted 3732.3481 (cycle 384); difference +0.01 h",
+      "verdict": "consistent with archive ephemeris"
+    },
+    {
+      "check": "Planet radius from depth",
+      "value": "Rp = 2.14 R_earth (direct depth) / 2.13 R_earth (BLS box depth) vs archive 2.11 R_earth",
+      "verdict": "consistent within limb-darkening/box-depth approximations"
+    }
+  ],
+  "verdict": "recovered_known_planet",
+  "artifacts": {
+    "folded_lightcurve_plot": "artifacts/lightcurve_folded.png"
+  },
+  "evidence_ids": [
+    "EV-TESS-0001",
+    "EV-TESS-0002",
+    "EV-TESS-0003",
+    "EV-TESS-0004"
+  ],
+  "source_keys": [
+    "exoplanet_archive",
+    "exoplanet_archive_tap_docs",
+    "mast",
+    "tess_spoc",
+    "tess_mission",
+    "kepler_koi"
+  ]
+}

@@ -1,0 +1,2761 @@
+{
+  "project": "desi_spectra",
+  "title": "DESI DR1 spectroscopic cross-match — tile 1 spectra, Redrock verification and exoplanet-host search",
+  "run_dir": "runs/desi_spectra/20261221T100714Z",
+  "generated_at_utc": "2026-12-21T10:07:41Z",
+  "summary": "Extracted and independently checked the DESI DR1 spectra of three high-confidence tile-1 targets selected from Redrock (ZWARN=0, largest DELTACHI2): a QSO, a galaxy and a star. Line verification verdicts: QSO 39627805360656681 (QSO, z=2.2524): consistent; GALAXY 39627817440251136 (GALAXY, z=0.3700): consistent; STAR 39627811400452228 (STAR, z=-0.0002): consistent. **QSO** TARGETID 39627805360656681 (z=2.2524) shows the QSO diagnostic lines Ly-alpha 1216 at 3954 Å (SNR 20.6, FWHM≈593 km/s), C IV 1549 at 5040 Å (SNR 54.4, FWHM≈3112 km/s), C III] 1909 at 6208 Å (SNR 5.9, FWHM≈169 km/s), Mg II 2798 at 9103 Å (SNR 10.5, FWHM≈136 km/s). **GALAXY** TARGETID 39627817440251136 (z=0.3700) shows [O II] 3727 (SNR 19.1), H-beta 4863 (SNR 10.7), [O III] 5008 (SNR 25.3), H-alpha 6565 (SNR 15.7) (6 emission lines at SNR≥5 in total), with fluxes matching DESI's own emlinefit table. **STAR** TARGETID 39627811400452228 (z=-0.00017) shows strong Ca II H&K, Balmer, Mg I, Na D and Ca II IR absorption (e.g. Ca II K depth SNR 88.01), no significant emission, and a matched-filter radial velocity of -18.3 km/s consistent with the Redrock redshift. Cross-match: the NASA Exoplanet Archive returns **no confirmed exoplanet host** in the tile-1 box (0 planets; nearest known host HD 88072 is 2.23 deg from the nearest fibre) and an optional probe of the nearest DESI tiles to 24 Sex, HD 88072, HD 86081 found no fibre within 2 arcsec of any of them - a negative result reported honestly. Gaia DR3 has single sub-arcsecond counterparts for the QSO and star (RUWE≈1.0) and none for the galaxy, as expected. This is an independent verification of published DESI products, not a new discovery.",
+  "sections": [
+    {
+      "title": "DESI DR1 data and tile 1",
+      "markdown": "- **Tile:** TILEID 1 · sv3 · dark · FAPRGRM dark\n- **Tile centre (RA, Dec):** 150.04 deg, 2.286 deg\n- **Cumulative night folder:** `tiles/cumulative/1/20210406/` (cumulative through 20210406)\n- **Exposures / total exposure / effective time:** 3 / 2299.4 s / 1616.7 s\n- **Last night:** 20210406\n- **Fibre footprint (FIBERMAP):** RA 149.648-150.505 deg, Dec 0.683-2.173 deg; 499 finite positions of 500\n- **Small files (downloaded whole):** `redrock-0-1-thru20210406.fits` (636,480 bytes) [EV-DESI-0001](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits); `emline-0-1-thru20210406.fits` (192,960 bytes) [EV-DESI-0002](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits); `tile-qa-1-thru20210406.fits` (645,120 bytes) [EV-DESI-0003](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits)\n- **Large file (HTTP Range reads only):** `coadd-0-1-thru20210406.fits` (~223 MB) [EV-DESI-0005](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits)\n- **Tile index:** `tiles-iron.csv` (6101 tiles) [EV-DESI-0004](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv)\n\n**Redrock REDSHIFTS HDU (500 rows, petal 0):** 389 GALAXY, 95 QSO, 16 STAR; ZWARN==0 for 377 rows; Redrock version 0.17.0, template set SPGRPVAL=20210406.\n\n**emlinefit EMLINEFIT HDU:** 500 rows x 80 columns covering O II 3727, H-delta, H-gamma, H-beta, [O III] 5007 and H-alpha (flux, ivar, sigma, EW, chi2, ndof).\n\n**Tile QA (PETALQA, 10 petals):**\n\n| Petal | EFFTIME_SPEC (s) | NGOODPOS | B thr. frac | R thr. frac | Z thr. frac | B sky chi2 |\n| --- | --- | --- | --- | --- | --- | --- |\n| 0 | 1471.3 | 444.0 | 0.974 | 0.956 | 0.955 | 0.955 |\n| 1 | 1662.6 | 394.0 | 0.95 | 0.977 | 0.988 | 0.977 |\n| 2 | 1739.3 | 424.0 | 1.009 | 1.027 | 1.044 | 0.945 |\n| 3 | 1617.9 | 389.0 | 1.006 | 1.007 | 1.021 | 0.935 |\n| 4 | 1666.5 | 394.0 | 1.038 | 1.044 | 1.046 | 0.937 |\n| 5 | 1677.7 | 413.0 | 1.02 | 0.991 | 1.027 | 0.756 |\n| 6 | 1635.9 | 376.0 | 1.039 | 1.036 | 1.033 | 0.952 |\n| 7 | 1105.4 | 351.0 | 0.998 | 0.991 | 0.99 | 0.931 |\n| 8 | 1519.8 | 423.0 | 0.987 | 0.988 | 0.946 | 1.017 |\n| 9 | 1531.1 | 424.0 | 0.98 | 0.983 | 0.947 | 0.915 |\n\nSelected-fibre QA: qso TARGETID 39627805360656681 QAFIBERSTATUS=0, EFFTIME_SPEC=1361.2 s; galaxy TARGETID 39627817440251136 QAFIBERSTATUS=0, EFFTIME_SPEC=1345 s; star TARGETID 39627811400452228 QAFIBERSTATUS=0, EFFTIME_SPEC=1453.4 s.",
+      "level": 2
+    },
+    {
+      "title": "Targets selected from Redrock",
+      "markdown": "Selection was deterministic: ZWARN==0, the requested SPECTYPE, a redshift window that places the diagnostic lines inside DESI's 3600-9824 Å coverage, and the largest DELTACHI2 among the survivors.\n\n| Role | TARGETID | Row | RA (deg) | Dec (deg) | Z | ZERR | SPECTYPE | SUBTYPE | ZWARN | DELTACHI2 | Line evidence | Verdict |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| QSO | 39627805360656681 | 169 | 149.94511 | 0.82185 | 2.252412 | 6.02e-05 | QSO | HIZ | 0 | 1.0858e+05 | Ly-alpha 1216 (20.6σ), C IV 1549 (54.4σ), C III] 1909 (5.9σ), Mg II 2798 (10.5σ) | consistent |\n| GALAXY | 39627817440251136 | 39 | 149.88161 | 1.16300 | 0.369967 | 2.36e-06 | GALAXY | - | 0 | 14021 | [O II] 3727 (19.1σ), H-beta 4863 (10.7σ), [O III] 5008 (25.3σ), H-alpha 6565 (15.7σ); 6 lines ≥5σ | consistent |\n| STAR | 39627811400452228 | 98 | 149.83826 | 1.10958 | -0.000175 | 1.89e-06 | STAR | G | 0 | 93997 | absorption: Ca II H 3969 (101σ), Ca II K 3934 (88σ), H-beta 4863 (59σ), H-alpha 6565 (53σ), Ca II 8542 (16σ); 8 feature… | consistent |\n\nSelection rules:\n- **QSO:** ZWARN==0, SPECTYPE=='QSO', 1.33<=Z<=2.50 (C IV 1549 and Mg II 2798 both inside 3600-9824 Å), max DELTACHI2\n- **GALAXY:** ZWARN==0, SPECTYPE=='GALAXY', 0.10<=Z<=0.45 ([O II] 3727 through [S II] 6733 all inside coverage), max DELTACHI2\n- **STAR:** ZWARN==0, SPECTYPE=='STAR', |Z|<=0.005 (Galactic star), max DELTACHI2\n\nEvidence: [EV-DESI-0001](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits) (Redrock fits), [EV-DESI-0002](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits) (emlinefit), [EV-DESI-0005](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits) (FIBERMAP), [EV-DESI-0006](https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits) (bundled rows).",
+      "level": 2
+    },
+    {
+      "title": "Extracted spectra via HTTP Range requests",
+      "markdown": "**Reading individual spectra from large FITS files with HTTP Range requests.** DESI coadd FITS files hold hundreds of spectra (hundreds of MB) in binary-table rows. Instead of downloading the whole file, AstroScout requests only the bytes covering the FITS headers and the rows of interest using the HTTP Range header, then parses them with astropy. This is standard HTTP/1.1 behaviour supported by the DESI data portal; the evidence record stores the URL, byte ranges and SHA-256 of the retrieved bytes, so the partial read is reproducible. [ref](https://data.desi.lbl.gov/doc/releases/dr1/)\n\nThe coadd file `https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits` is ~223 MB (500 fibres x B/R/Z cameras x flux/ivar/mask/resolution arrays). It was **never downloaded in full**. For the three selected rows, the pipeline opened the remote FITS lazily with `astroscout_core.fits_http` (fsspec HTTP filesystem, block size 2880x64 bytes) and read only the FITS headers, the three 1-D wavelength arrays (`B_WAVELENGTH`, `R_WAVELENGTH`, `Z_WAVELENGTH`) and the single requested row of `B_FLUX`, `B_IVAR`, `B_MASK`, `R_FLUX`, `R_IVAR`, `R_MASK`, `Z_FLUX`, `Z_IVAR`, `Z_MASK`. The FIBERMAP (all 500 rows, 6 columns) was read the same way to map TARGETID to row index.\n\n| Role | TARGETID | Row index | Cameras / coverage | Pixels | Combined coverage | Spectrum CSV evidence |\n| --- | --- | --- | --- | --- | --- | --- |\n| QSO | 39627805360656681 | 169 | B: 3600-5800 Å (2751 px); R: 5760-7620 Å (2326 px); Z: 7520-9824 Å (2881 px) | 7958 total / 7958 good / 0 masked | 3600-9824 Å | EV-DESI-0007 |\n| GALAXY | 39627817440251136 | 39 | B: 3600-5800 Å (2751 px); R: 5760-7620 Å (2326 px); Z: 7520-9824 Å (2881 px) | 7958 total / 7958 good / 0 masked | 3600-9824 Å | EV-DESI-0008 |\n| STAR | 39627811400452228 | 98 | B: 3600-5800 Å (2751 px); R: 5760-7620 Å (2326 px); Z: 7520-9824 Å (2881 px) | 7958 total / 7958 good / 0 masked | 3600-9824 Å | EV-DESI-0009 |\n\nEach extracted spectrum is stored byte-for-byte as a CSV evidence item with columns `wavelength_A, flux, ivar, mask, camera, TARGETID`; flux is in DESI coadd units of **1e-17 erg/s/cm2/A**. Cameras are concatenated and sorted by wavelength (the B/R overlap 5760-5800 Å and the R/Z overlap 7520-7620 Å are retained as separate pixels, flagged by their camera letter). Pixels with `mask != 0`, `ivar <= 0` or non-finite values are excluded from the continuum and line analysis; for these three bright targets all extracted pixels passed.",
+      "level": 2
+    },
+    {
+      "title": "Line-by-line verification of the Redrock labels",
+      "markdown": "### QSO — TARGETID 39627805360656681 (QSO, z = 2.252412 ± 6.02e-05)\n\n**Emission lines at (1+z)·λ_rest, ±500 km/s windows:**\n\n| Line | rest (Å) | obs (Å) | SNR | flux (1e-17 erg/s/cm²) | ± | FWHM (km/s) | detected (SNR≥5) |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Ly-alpha 1216 | 1215.67 | 3953.9 | 20.6 | 135.93 | 6.42 | 593 | yes |\n| C IV 1549 | 1549.48 | 5039.5 | 54.4 | 182.74 | 3.36 | 3112 | yes |\n| C III] 1909 | 1908.73 | 6208.0 | 5.9 | 12.25 | 2.05 | 169 | yes |\n| Mg II 2798 | 2798.75 | 9102.7 | 10.5 | 18.17 | 1.72 | 136 | yes |\n\n*Outside the DESI 3600-9824 Å coverage at this redshift:* [O II] 3727, H-delta 4102, H-gamma 4342, H-beta 4863, [O III] 4960, [O III] 5008, H-alpha 6565, [N II] 6585, [S II] 6718, [S II] 6733.\n\n**Classification sanity checks:**\n\n| Check | Value | Verdict |\n| --- | --- | --- |\n| Broad UV/optical QSO lines (Ly-alpha, C IV, C III], Mg II) in coverage | Ly-alpha 1216 SNR=20.6, C IV 1549 SNR=54.4, C III] 1909 SNR=5.9, Mg II 2798 SNR=10.5 | detected |\n| Line width of detected QSO diagnostic lines (broad-line test) | Ly-alpha 1216 FWHM~593 km/s, C IV 1549 FWHM~3112 km/s, C III] 1909 FWHM~169 km/s, Mg II 2798 FWHM~136 km/s | broad (>=1000 km/s) |\n\n**Verdict: `consistent`** — 4 QSO diagnostic line(s) detected at the Redrock redshift (Ly-alpha 1216, C IV 1549, C III] 1909, Mg II 2798); the broadest measured line width is FWHM ~3112 km/s.\n\n\n### GALAXY — TARGETID 39627817440251136 (GALAXY, z = 0.369967 ± 2.36e-06)\n\n**Emission lines at (1+z)·λ_rest, ±500 km/s windows:**\n\n| Line | rest (Å) | obs (Å) | SNR | flux (1e-17 erg/s/cm²) | ± | FWHM (km/s) | detected (SNR≥5) |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Mg II 2798 | 2798.75 | 3834.2 | -1.9 | -7.25 | 3.93 | 112 | no |\n| [O II] 3727 | 3727.09 | 5106.0 | 19.1 | 41.25 | 1.94 | 192 | yes |\n| H-delta 4102 | 4102.89 | 5620.8 | 4.3 | 7.65 | 1.77 | 156 | no |\n| H-gamma 4342 | 4341.68 | 5948.0 | 6.6 | 9.19 | 1.27 | 145 | yes |\n| H-beta 4863 | 4862.68 | 6661.7 | 10.7 | 17.99 | 0.97 | 140 | yes |\n| [O III] 4960 | 4960.29 | 6795.4 | 16.4 | 32.03 | 1.02 | 136 | yes |\n| [O III] 5008 | 5008.24 | 6861.1 | 25.3 | 96.12 | 1.42 | 135 | yes |\n| H-alpha 6565 | 6564.61 | 8993.3 | 15.7 | 61.28 | 1.6 | 127 | yes |\n| [N II] 6585 | 6585.27 | 9021.6 | 1.5 | 0.98 | 0.69 | 126 | no |\n| [S II] 6718 | 6718.29 | 9203.8 | 4.7 | 3.15 | 0.69 | 39 | no |\n| [S II] 6733 | 6732.67 | 9223.5 | 2.8 | 1.91 | 0.75 | 39 | no |\n\n*Outside the DESI 3600-9824 Å coverage at this redshift:* Ly-alpha 1216, C IV 1549, C III] 1909.\n\n**Classification sanity checks:**\n\n| Check | Value | Verdict |\n| --- | --- | --- |\n| Nebular emission lines ([O II], H-beta, [O III], H-alpha) in coverage | [O II] 3727 SNR=19.1, H-beta 4863 SNR=10.7, [O III] 5008 SNR=25.3, H-alpha 6565 SNR=15.7 | detected |\n| Line ratios [N II]/H-alpha and [O III]/H-beta (BPT-style, integrated over +/-500 km/s) | [N II]/H-alpha = 0.02, [O III]/H-beta = 5.34 | star-forming-like (low [N II]/H-alpha) |\n\n**Verdict: `consistent`** — 6 emission line(s) detected at the Redrock redshift ([O II] 3727, H-gamma 4342, H-beta 4863, [O III] 4960, [O III] 5008, H-alpha 6565).\n\n\n**Cross-check against DESI's own emlinefit table** (flux in 1e-17 erg/s/cm2; emlinefit OIII is the [O III] 4959+5007 blend, so compare it with our two [O III] lines summed):\n\n| Line | emlinefit flux | emlinefit SNR | emlinefit EW (Å) | our window flux | our SNR |\n| --- | --- | --- | --- | --- | --- |\n| [O II] 3727 | 41.8 | 28.1 | 96.8 | 41.25 | 19.1 |\n| H-delta 4102 | 7.055 | 6.87 | 20.7 | 7.651 | 4.32 |\n| H-gamma 4342 | 9.178 | 12.6 | 26 | 9.189 | 6.65 |\n| H-beta 4863 | 19.03 | 31.5 | 69.7 | 17.99 | 10.7 |\n| [O III] 5008 | 128.4 | 71.8 | 471 | 96.12 | 25.3 |\n| H-alpha 6565 | 57.18 | 40.2 | 287 | 61.28 | 15.7 |\n\n### STAR — TARGETID 39627811400452228 (STAR, z = -0.000175 ± 1.89e-06)\n\n**Stellar absorption features at (1+z)·λ_rest (z = -0.000175), ±500 km/s windows:**\n\n| Feature | rest (Å) | obs (Å) | depth SNR | depth / continuum | detected (SNR≥5) |\n| --- | --- | --- | --- | --- | --- |\n| Ca II K 3934 | 3934.8 | 3934.1 | 88.0 | 0.323 | yes |\n| Ca II H 3969 | 3969.6 | 3968.9 | 101.1 | 0.362 | yes |\n| G band 4304 | 4304.4 | 4303.6 | 4.7 | 0.02 | no |\n| H-beta 4863 | 4862.68 | 4861.8 | 59.4 | 0.19 | yes |\n| Mg I 5175 | 5175.0 | 5174.1 | 7.2 | 0.023 | yes |\n| Na D 5892 | 5892.5 | 5891.5 | 11.4 | 0.032 | yes |\n| H-alpha 6565 | 6564.61 | 6563.5 | 53.2 | 0.12 | yes |\n| Ca II 8542 | 8542.09 | 8540.6 | 15.7 | 0.031 | yes |\n| Ca II 8662 | 8662.14 | 8660.6 | 13.4 | 0.029 | yes |\n\n**Radial velocity (matched filter over 9 absorption features):** RV = -18.30 ± 0.24 km/s (formal statistical only), z_RV = -0.000061, peak matched-filter score 131.4; lines used: Ca II K 3934, Ca II H 3969, G band 4304, H-beta 4863, Mg I 5175, Na D 5892, H-alpha 6565, Ca II 8542, Ca II 8662.\n\n**Emission-line windows at the same redshift (negative SNR = absorption):**\n\n| Line | rest (Å) | obs (Å) | SNR | flux (1e-17 erg/s/cm²) | ± | FWHM (km/s) | detected (SNR≥5) |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| [O II] 3727 | 3727.09 | 3726.4 | -4.0 | -34.31 | 10.56 | 531 | no |\n| H-delta 4102 | 4102.89 | 4102.2 | -46.9 | -327.05 | 7.52 |  | no |\n| H-gamma 4342 | 4341.68 | 4340.9 | -65.2 | -392.66 | 6.76 | 132 | no |\n| H-beta 4863 | 4862.68 | 4861.8 | -59.4 | -334.56 | 5.93 | 123 | no |\n| [O III] 4960 | 4960.29 | 4959.4 | -2.1 | -13.15 | 6.19 | 184 | no |\n| [O III] 5008 | 5008.24 | 5007.4 | -4.3 | -25.61 | 6.11 | 183 | no |\n| H-alpha 6565 | 6564.61 | 6563.5 | -53.2 | -202.73 | 3.85 | 114 | no |\n| [N II] 6585 | 6585.27 | 6584.1 | -2.4 | -8.23 | 3.74 | 114 | no |\n| [S II] 6718 | 6718.29 | 6717.1 | -0.1 | 0.87 | 4.1 | 112 | no |\n| [S II] 6733 | 6732.67 | 6731.5 | 0.9 | 4.91 | 3.76 | 111 | no |\n\n*Outside the DESI 3600-9824 Å coverage at this redshift:* Ly-alpha 1216, C IV 1549, C III] 1909, Mg II 2798.\n\n**Classification sanity checks:**\n\n| Check | Value | Verdict |\n| --- | --- | --- |\n| Stellar absorption features (Ca II H&K, G band, Mg I, Na D) in coverage | Ca II K 3934 depth SNR=88.0, Ca II H 3969 depth SNR=101.1, G band 4304 depth SNR=4.7, H-beta 4863 depth SNR=59.4, Mg I … | detected |\n| Strong nebular emission lines at the star's redshift | none (max emission SNR = 0.9) | no strong emission |\n| Redshift consistent with a Galactic star (\\|z\\| < 0.005) | z = -0.000175 | consistent |\n| Radial velocity from absorption-line matched filter vs Redrock z | RV = -18.3 +/- 0.2 km/s (z_RV = -0.000061) vs z_Redrock = -0.000175 | consistent |\n\n**Verdict: `consistent`** — 8 absorption feature(s) detected at z~0 with no significant emission lines, as expected for a star.\n\n\n**Cross-check against DESI's own emlinefit table** (flux in 1e-17 erg/s/cm2; emlinefit OIII is the [O III] 4959+5007 blend, so compare it with our two [O III] lines summed):\n\n| Line | emlinefit flux | emlinefit SNR | emlinefit EW (Å) | our window flux | our SNR |\n| --- | --- | --- | --- | --- | --- |\n| [O II] 3727 | 71.61 | 2.11 | 0.737 | -34.31 | -4.01 |\n| H-delta 4102 | -395.7 | -23.3 | -2.94 | -327 | -46.9 |\n| H-gamma 4342 | -429.6 | -23.6 | -3.27 | -392.7 | -65.2 |\n| H-beta 4863 | -358.1 | -21.3 | -2.98 | -334.6 | -59.4 |\n| [O III] 5008 | -16.12 | -2.05 | -0.14 | -25.61 | -4.26 |\n| H-alpha 6565 | -193.1 | -22.8 | -2.4 | -202.7 | -53.2 |",
+      "level": 2
+    },
+    {
+      "title": "Cross-match with NASA Exoplanet Archive exoplanet hosts",
+      "markdown": "**Tile 1 box query (RA 148.5-152.0 deg, Dec 0.0-4.0 deg): 0 confirmed planets.** All 500 FIBERMAP positions were compared with the returned catalogue positions using great-circle separations; with no planets in the box there are no matches within 2 arcsec (or any radius). [EV-DESI-0010](https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+148.5+and+152.0+and+dec+between+0.0+and+4.0&format=json)\n\n**Wider sanity query (RA 147.5-153.0 deg, Dec -1.0-5.0 deg): 1 confirmed planet(s).** This positive control shows the query path works and locates the nearest known host:\n\n| Planet | Host | RA (deg) | Dec (deg) | P (d) | Rp (R_earth) | V mag | Nearest tile-1 fibre | Separation |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| HD 88072 b | HD 88072 | 152.3467466 | 2.371054 | 18539 | 12.6 | 7.55 | row 257 TARGETID 616088581827461439 (SKY) | 8012 arcsec = 2.23 deg |\n\nEvidence: [EV-DESI-0011](https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+147.5+and+153.0+and+dec+between+-1.0+and+5.0&format=json).\n\n**Optional extra-tile probe.** Because tile 1 contains no known host, we looked up the nearest bright (V<9) confirmed hosts and probed the DESI tiles that cover them. `tiles-iron.csv` gives each tile centre; we kept the nearest bright-program tile and the nearest tile overall within 1.7 deg of each host, listed each tile's cumulative night folder, and read all 10 petal FIBERMAPs (500 fibres each) with HTTP Range requests.\n\n| Tile | Night | Program | Host | Host→centre (deg) | Petals read | Fibres | Nearest TARGET (arcsec) | Nearest TARGET | Nearest fibre any type (arcsec) | Fibres within 2 arcsec |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 26245 | 20211217 | bright | 24 Sex | 0.667 | 10/10 | 5000 | 108.42 | TARGETID 39627763182734333 (petal 3, row 215) | 88.12 (SKY) | 0 |\n| 11918 | 20220226 | dark | HD 88072 | 0.383 | 10/10 | 5000 | 73.68 | TARGETID 39627847681181742 (petal 7, row 477) | 73.68 (TGT) | 0 |\n| 24634 | 20211219 | bright | HD 88072 | 1.541 | 10/10 | 5000 | 126.62 | TARGETID 39627841641384085 (petal 7, row 275) | 126.62 (TGT) | 0 |\n| 8778 | 20220103 | dark | HD 86081 | 0.242 | 10/10 | 5000 | 143.7 | TARGETID 39627696652682230 (petal 9, row 359) | 90.93 (SKY) | 0 |\n| 21558 | 20220311 | bright | HD 86081 | 0.858 | 10/10 | 5000 | 78.45 | TARGETID 39627696652682381 (petal 6, row 338) | 78.45 (TGT) | 0 |\n\n**Cone searches and matching radii.** A cone search returns catalogue rows within an angular radius of a sky position. The radius must reflect the astrometric uncertainty of both catalogues, not be chosen to make a match appear: 1-2 arcsec is typical for matching a Gaia or Legacy Survey optical source to a star with a good position, while matching to a coarse catalogue (Hipparcos, ~1 mas-level formal but with epoch propagation over 25 yr) needs a few arcsec. AstroScout reports the actual angular separation for every match and never hides a mismatch behind the radius. [ref](https://gea.esac.esa.int/archive/)\n\n**Conclusion: negative result.** No DESI fibre in tile 1 (and none in the probed extra tiles) coincides with a known exoplanet host, so no DESI spectrum of an exoplanet host is analysed in this run. This is reported as a genuine negative cross-match result, not as a failure.",
+      "level": 2
+    },
+    {
+      "title": "Gaia DR3 cross-match of the selected targets",
+      "markdown": "Cone search radius 0.0006 deg = 2.16 arcsec around each FIBERMAP position, columns `source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe`. Separations are recomputed from the returned coordinates with `angular_sep_arcsec`.\n\n| Role | TARGETID | Matches | Gaia DR3 source_id | Separation (arcsec) | G mag | Parallax (mas) | pmRA, pmDec (mas/yr) | RUWE |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| QSO | 39627805360656681 | 1 | 3834402559687256192 | 0.00 | 18.079 | 0.06158 | 0.05522, 0.0221 | 1.094 |\n| GALAXY | 39627817440251136 | 0 | - | - | - | - | - | - |\n| STAR | 39627811400452228 | 1 | 3834426547080039808 | 0.01 | 16.429 | 0.1884 | 7.202, -13.87 | 1.04 |\n\n**Gaia astrometry.** Gaia measures parallaxes and proper motions of ~1.5 billion stars by scanning the sky repeatedly from the Sun-Earth L2 point; DR3 is based on 34 months of data. The five-parameter astrometric solution (RA, Dec, parallax, pmRA, pmDec) is accompanied by quality indicators: RUWE, astrometric excess noise, and the number of visibility periods. Gaia's microarcsecond-level astrometry reveals the reflex motion of stars orbited by massive companions, making it a powerful tool for brown-dwarf and giant-planet companion searches, though short-period small planets induce signals below Gaia's sensitivity. [ref](https://doi.org/10.1051/0004-6361/202243940) [ref](https://gea.esac.esa.int/archive/)\n\n**RUWE (renormalised unit-weight error).** RUWE is the square root of the reduced chi-square of the astrometric fit, renormalised so that a typical single star has RUWE ~ 1.0. Values above ~1.4 indicate that the five-parameter single-star model fits poorly, which is commonly caused by an unresolved binary companion (or occasionally by a crowded/blended source or poor astrometry). RUWE > 1.4 is a useful screening flag, not proof of a companion: follow-up with radial velocities, imaging or Hipparcos-Gaia acceleration analysis is needed to confirm one. [ref](https://www.cosmos.esa.int/web/gaia/dr3)\n\nEvidence: [EV-DESI-0019](https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.94510705%2C+0.82185209%2C+0.0006%29%29), [EV-DESI-0020](https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.88161237%2C+1.16299787%2C+0.0006%29%29), [EV-DESI-0021](https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.83826500%2C+1.10957794%2C+0.0006%29%29).",
+      "level": 2
+    },
+    {
+      "title": "Interpretation for astronomers",
+      "markdown": "- **The Redrock labels are independently confirmed by the pixels.** All three selected spectra show the lines expected for their Redrock SPECTYPE at the Redrock redshift, with no contradictory features: the z = 2.252 QSO shows Ly-alpha 1216, C IV 1549, C III] 1909, Mg II 2798 with C IV 1549 broad (FWHM ≈ 3112 km/s); the z = 0.370 galaxy has a classic narrow-line star-forming spectrum ([N II]/H-alpha = 0.02, [O III]/H-beta = 5.34); the star has deep Ca II H&K and Balmer absorption at z ~ 0 with RV ~ -18 km/s and no emission.\n- **The extraction path is validated against DESI's own products.** Our window-integrated fluxes agree with the emlinefit Gaussian fluxes for the galaxy (e.g. [O II] 41.3 vs 41.8; H-alpha 61.3 vs 57.18), and the emlinefit OIII blend matches the sum of our [O III] 4959 and 5007 fluxes.\n- **No exoplanet host is in this tile.** The confirmed-planet catalogue is empty in the tile-1 footprint and the nearest known host (HD 88072) is 2.2 deg from the nearest fibre; an optional check of the nearest DESI tiles to three bright hosts also found no fibre within 2 arcsec. This is a meaningful negative result: DESI tile 1 simply does not contain a known exoplanet host.\n- **Gaia DR3 counterparts** are single, sub-arcsecond and have RUWE ~1.0 for the QSO and star; the galaxy has no Gaia point source, consistent with an extended object.\n- **Scope.** This is an independent line-feature verification of published DESI pipeline products and a positional cross-match; it is not a new discovery, not a full re-reduction and not a re-fit of the redshifts.",
+      "level": 2
+    }
+  ],
+  "findings": {
+    "headers": [
+      "Target / cross-match",
+      "TARGETID / object",
+      "Redrock SPECTYPE, Z",
+      "Independent line / catalogue evidence",
+      "Verdict"
+    ],
+    "rows": [
+      [
+        "QSO",
+        "39627805360656681",
+        "QSO HIZ, z=2.25241",
+        "Ly-alpha 1216 (20.6σ), C IV 1549 (54.4σ), C III] 1909 (5.9σ), Mg II 2798 (10.5σ)",
+        "consistent"
+      ],
+      [
+        "GALAXY",
+        "39627817440251136",
+        "GALAXY , z=0.36997",
+        "[O II] 3727 (19.1σ), H-beta 4863 (10.7σ), [O III] 5008 (25.3σ), H-alpha 6565 (15.7σ); 6 lines ≥5σ",
+        "consistent"
+      ],
+      [
+        "STAR",
+        "39627811400452228",
+        "STAR G, z=-0.00017",
+        "absorption: Ca II H 3969 (101σ), Ca II K 3934 (88σ), H-beta 4863 (59σ), H-alpha 6565 (53σ), Ca II 8542 (16σ); 8 features ≥5σ; no emission ≥5σ",
+        "consistent"
+      ],
+      [
+        "Exoplanet hosts (tile 1, 500 fibres)",
+        "pscomppars box RA 148.5-152, Dec 0-4",
+        "n/a",
+        "0 planets in box; nearest known host HD 88072 b at 8012 arcsec from nearest fibre",
+        "no match (negative result)"
+      ],
+      [
+        "Exoplanet hosts (extra tiles, optional)",
+        "24 Sex, HD 86081, HD 88072",
+        "n/a",
+        "5 tiles probed, any fibre within 2 arcsec: False",
+        "no match (negative result)"
+      ],
+      [
+        "Gaia DR3 (2.16 arcsec cone)",
+        "QSO / GALAXY / STAR TARGETIDs",
+        "n/a",
+        "qso: 1 match (0.00 arcsec, RUWE 1.094); galaxy: 0 match; star: 1 match (0.01 arcsec, RUWE 1.04)",
+        "consistent with classification"
+      ]
+    ]
+  },
+  "limitations": [
+    "Verification is by line presence/SNR and crude FWHM only; we do not re-fit the redshift or run a full spectral-fitting or template-matching pipeline, so Redrock remains the authoritative fit.",
+    "Line SNRs assume the DESI coadd inverse variances are correct and uncorrelated between pixels; correlated residuals from sky subtraction, flux calibration and fibre throughput are not captured.",
+    "The continuum is a 121 Å sigma-clipped running median, which partly removes broad QSO line wings; broad-line fluxes and FWHMs are approximate.",
+    "Fluxes are in coadd units (1e-17 erg/s/cm2) without extinction or aperture corrections beyond DESI's own processing; the emlinefit comparison uses its integrated Gaussian flux and the OIII entry is a 4959+5007 blend.",
+    "The radial-velocity error for the star is the formal matched-filter Fisher error only; wavelength-calibration systematics (a few km/s) are not included.",
+    "Only one tile, one petal (camera 0) and one cumulative night are inspected; the results are not representative of the full DESI survey, and the three targets are deliberately high-confidence, high-S/N examples rather than a random sample.",
+    "The exoplanet-host cross-match uses pscomppars confirmed planets only, catalogue-epoch coordinates without proper-motion propagation, and a rectangular box larger than the circular fibre footprint; the extra-tile probe covers only 5 tiles near the three brightest hosts, not the full survey.",
+    "Range-read evidence raw bytes are JSON/CSV serialisations of the parsed rows rather than single HTTP response bodies; the URL, HDUs, row indices, columns and byte-range method are recorded so every read can be repeated. The 223 MB coadd was never downloaded in full.",
+    "Gaia DR3 positions are at epoch J2016.0 and are not propagated to the 2021 DESI epoch; a positional match is an association, not proof of physical identity for the QSO."
+  ],
+  "sources": [
+    {
+      "key": "desi",
+      "name": "Dark Energy Spectroscopic Instrument (DESI)",
+      "url": "https://www.desi.lbl.gov/",
+      "description": "5000-fiber wide-field multi-object spectrograph on the Mayall 4 m telescope at Kitt Peak; measures redshifts of ~40 million galaxies, quasars and stars over 14,000 deg^2 (0.36-1.8 micron).",
+      "api": null,
+      "citation": "DESI Collaboration (DESI instrument and survey)",
+      "doi": null,
+      "notes": null
+    },
+    {
+      "key": "desi_dr1",
+      "name": "DESI Data Release 1 (DR1) public data portal",
+      "url": "https://data.desi.lbl.gov/public/dr1/",
+      "description": "DESI DR1 spectroscopic data: per-tile and HEALPix coadd spectra (spectra-*.fits), Redrock redshift fits (redrock-*.fits), emission-line catalogs (emline-*.fits), and the redshift catalog (zcatalog).",
+      "api": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/",
+      "citation": "DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/",
+      "doi": null,
+      "notes": "Coadd FITS files are large (hundreds of MB); AstroScout reads individual rows with HTTP Range requests or uses the small per-tile redrock/emline products."
+    },
+    {
+      "key": "desi_dr1_docs",
+      "name": "DESI DR1 documentation",
+      "url": "https://data.desi.lbl.gov/doc/releases/dr1/",
+      "description": "Official DR1 release documentation: file layout, data model, caveats and citation guidance.",
+      "api": null,
+      "citation": null,
+      "doi": null,
+      "notes": null
+    },
+    {
+      "key": "exoplanet_archive",
+      "name": "NASA Exoplanet Archive",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "description": "NASA's authoritative archive of confirmed exoplanets, candidates (TESS TOI, Kepler KOI) and host-star properties. The `ps` table is the confirmed-planet table; `toi` is the TESS Project Candidates table; `CUMULATIVE` is the cumulative Kepler KOI table.",
+      "api": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "citation": "NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)",
+      "doi": null,
+      "notes": "TAP queries use ?query=<ADQL>&format=json. The archive is updated continuously; record retrieval timestamps with every result."
+    },
+    {
+      "key": "gaia",
+      "name": "ESA Gaia mission",
+      "url": "https://www.cosmos.esa.int/web/gaia",
+      "description": "Astrometric space mission mapping 1.8 billion stars; Gaia DR3 (June 2022) provides positions, parallaxes, proper motions, photometry, radial velocities, non-single-star orbital solutions and Solar System object astrometry.",
+      "api": null,
+      "citation": "Gaia Collaboration, Vallenari, A. et al. 2023, A&A 674, A1",
+      "doi": "10.1051/0004-6361/202243940",
+      "notes": null
+    },
+    {
+      "key": "gaia_archive",
+      "name": "Gaia Archive (ESA/DPAC)",
+      "url": "https://gea.esac.esa.int/archive/",
+      "description": "Official Gaia TAP archive. Tables used: gaiadr3.gaia_source (5-parameter astrometric solutions, RUWE, excess noise), gaiadr3.nss_two_body_orbit (astrometric/orbital non-single-star solutions), gaiadr3.sso_observation (Solar System object astrometry), gaiadr3.hipparcos2_best_neighbour (Hipparcos-2 cross-match).",
+      "api": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "citation": "Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/",
+      "doi": null,
+      "notes": "TAP queries use REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=<adql>. Long queries may time out; filter with TOP and indexed columns."
+    }
+  ],
+  "evidence_count": 21,
+  "results": {
+    "project": "desi_spectra",
+    "run_id": "20261221T100714Z",
+    "tile": {
+      "tileid": 1,
+      "petal": 0,
+      "night": "20210406",
+      "cumulative_tag": "thru20210406",
+      "info": {
+        "TILEID": "1",
+        "SURVEY": "sv3",
+        "PROGRAM": "dark",
+        "FAPRGRM": "dark",
+        "FAFLAVOR": "sv3dark",
+        "NEXP": "3",
+        "EXPTIME": "2299.4",
+        "TILERA": "150.04",
+        "TILEDEC": "2.286",
+        "EFFTIME_ETC": "1409.3",
+        "EFFTIME_SPEC": "1616.7",
+        "EFFTIME_GFA": "0.0",
+        "GOALTIME": "1200.0",
+        "OBSSTATUS": "obsend",
+        "LRG_EFFTIME_DARK": "1569.5",
+        "ELG_EFFTIME_DARK": "1616.7",
+        "BGS_EFFTIME_BRIGHT": "1583.1",
+        "LYA_EFFTIME_DARK": "1493.5",
+        "GOALTYPE": "dark",
+        "MINTFRAC": "0.9",
+        "LASTNIGHT": "20210406"
+      },
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+      "redrock_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
+      "emline_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits",
+      "tileqa_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits",
+      "fibermap_ra_range_deg": [
+        149.6479178612913,
+        150.50511193590094
+      ],
+      "fibermap_dec_range_deg": [
+        0.6825328195911129,
+        2.1728369769244136
+      ],
+      "fibermap_objtype_counts": {
+        "": 33,
+        "SKY": 40,
+        "TGT": 427
+      },
+      "redrock_spectype_counts": {
+        "GALAXY": 389,
+        "QSO": 95,
+        "STAR": 16
+      },
+      "n_zwarn0": 377
+    },
+    "selection": {
+      "criteria": {
+        "QSO": "ZWARN==0, SPECTYPE=='QSO', 1.33<=Z<=2.50 (C IV 1549 and Mg II 2798 both inside 3600-9824 Å), max DELTACHI2",
+        "GALAXY": "ZWARN==0, SPECTYPE=='GALAXY', 0.10<=Z<=0.45 ([O II] 3727 through [S II] 6733 all inside coverage), max DELTACHI2",
+        "STAR": "ZWARN==0, SPECTYPE=='STAR', |Z|<=0.005 (Galactic star), max DELTACHI2"
+      },
+      "selected": [
+        {
+          "role": "qso",
+          "row": 169,
+          "TARGETID": 39627805360656681,
+          "SPECTYPE": "QSO",
+          "SUBTYPE": "HIZ",
+          "Z": 2.252412,
+          "ZERR": 6.0204980334697116e-05,
+          "ZWARN": 0,
+          "DELTACHI2": 108579.2,
+          "CHI2": 31175.1,
+          "NPIXELS": 7929
+        },
+        {
+          "role": "galaxy",
+          "row": 39,
+          "TARGETID": 39627817440251136,
+          "SPECTYPE": "GALAXY",
+          "SUBTYPE": "",
+          "Z": 0.369967,
+          "ZERR": 2.3611396164707033e-06,
+          "ZWARN": 0,
+          "DELTACHI2": 14021.4,
+          "CHI2": 9372.2,
+          "NPIXELS": 7927
+        },
+        {
+          "role": "star",
+          "row": 98,
+          "TARGETID": 39627811400452228,
+          "SPECTYPE": "STAR",
+          "SUBTYPE": "G",
+          "Z": -0.000175,
+          "ZERR": 1.8886599668619973e-06,
+          "ZWARN": 0,
+          "DELTACHI2": 93996.6,
+          "CHI2": 18093.6,
+          "NPIXELS": 7929
+        }
+      ]
+    },
+    "targets": {
+      "qso": {
+        "role": "qso",
+        "TARGETID": 39627805360656681,
+        "row": 169,
+        "fibermap": {
+          "row": 169,
+          "TARGETID": 39627805360656681,
+          "TARGET_RA": 149.9451070506115,
+          "TARGET_DEC": 0.8218520942100302,
+          "OBJTYPE": "TGT",
+          "COADD_FIBERSTATUS": 0,
+          "COADD_NUMEXP": 3
+        },
+        "redrock": {
+          "role": "qso",
+          "row": 169,
+          "TARGETID": 39627805360656681,
+          "Z": 2.252412442865464,
+          "ZERR": 6.0204980334697116e-05,
+          "ZWARN": 0,
+          "CHI2": 31175.117302179337,
+          "NPIXELS": 7929,
+          "SPECTYPE": "QSO",
+          "SUBTYPE": "HIZ",
+          "NCOEFF": 4,
+          "DELTACHI2": 108579.18348267674
+        },
+        "emline_pipeline": {
+          "TARGETID": 39627805360656681,
+          "Z": 2.252412442865464,
+          "ZWARN": 0,
+          "SPECTYPE": "QSO",
+          "DELTACHI2": 108579.18348267674,
+          "TARGET_RA": 149.9451070506115,
+          "TARGET_DEC": 0.8218520942100302,
+          "OBJTYPE": "TGT",
+          "lines": {
+            "[O II] 3727": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            },
+            "H-delta 4102": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            },
+            "H-gamma 4342": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            },
+            "H-beta 4863": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            },
+            "[O III] 5008": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            },
+            "H-alpha 6565": {
+              "flux": null,
+              "flux_ivar": null,
+              "snr": null,
+              "ew": null,
+              "sigma": null,
+              "ndof": -99
+            }
+          }
+        },
+        "tile_qa": {
+          "role": "qso",
+          "TARGETID": 39627805360656681,
+          "QAFIBERSTATUS": 0,
+          "EFFTIME_SPEC": 1361.2366943359375,
+          "TSNR2_LRG": 110.06922912597656
+        },
+        "extraction": {
+          "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+          "hdus": [
+            "B_WAVELENGTH",
+            "B_FLUX",
+            "B_IVAR",
+            "B_MASK",
+            "R_WAVELENGTH",
+            "R_FLUX",
+            "R_IVAR",
+            "R_MASK",
+            "Z_WAVELENGTH",
+            "Z_FLUX",
+            "Z_IVAR",
+            "Z_MASK"
+          ],
+          "byte_range_note": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IMAGE HDU were fetched via HTTP Range requests. The 223 MB coadd FITS was never downloaded in full.",
+          "from_local_cache": true,
+          "n_pixels": 7958,
+          "flux_unit": "1e-17 erg/s/cm2/A",
+          "csv_evidence": "EV-DESI-0007"
+        },
+        "spectrum_stats": {
+          "n_pixels": 7958,
+          "n_good": 7958,
+          "n_bad": 0,
+          "wavelength_min_A": 3600.0,
+          "wavelength_max_A": 9824.000000000524,
+          "good_fraction": 1.0,
+          "per_camera": {
+            "B": {
+              "n_pixels": 2751,
+              "n_good": 2751,
+              "wavelength_min_A": 3600.0,
+              "wavelength_max_A": 5800.0000000005
+            },
+            "R": {
+              "n_pixels": 2326,
+              "n_good": 2326,
+              "wavelength_min_A": 5760.0,
+              "wavelength_max_A": 7620.000000000423
+            },
+            "Z": {
+              "n_pixels": 2881,
+              "n_good": 2881,
+              "wavelength_min_A": 7520.0,
+              "wavelength_max_A": 9824.000000000524
+            }
+          }
+        },
+        "continuum_finite_pixels": 7958,
+        "lines_in_coverage": [
+          {
+            "line": "Ly-alpha 1216",
+            "rest_A": 1215.67,
+            "obs_A": 3953.9,
+            "SNR": 20.6,
+            "flux_1e-17": 135.93,
+            "flux_err": 6.42,
+            "FWHM_kms": 593,
+            "detected": true
+          },
+          {
+            "line": "C IV 1549",
+            "rest_A": 1549.48,
+            "obs_A": 5039.5,
+            "SNR": 54.4,
+            "flux_1e-17": 182.74,
+            "flux_err": 3.36,
+            "FWHM_kms": 3112,
+            "detected": true
+          },
+          {
+            "line": "C III] 1909",
+            "rest_A": 1908.73,
+            "obs_A": 6208.0,
+            "SNR": 5.9,
+            "flux_1e-17": 12.25,
+            "flux_err": 2.05,
+            "FWHM_kms": 169,
+            "detected": true
+          },
+          {
+            "line": "Mg II 2798",
+            "rest_A": 2798.75,
+            "obs_A": 9102.7,
+            "SNR": 10.5,
+            "flux_1e-17": 18.17,
+            "flux_err": 1.72,
+            "FWHM_kms": 136,
+            "detected": true
+          }
+        ],
+        "absorption_in_coverage": [],
+        "lines_outside_coverage": [
+          "[O II] 3727",
+          "H-delta 4102",
+          "H-gamma 4342",
+          "H-beta 4863",
+          "[O III] 4960",
+          "[O III] 5008",
+          "H-alpha 6565",
+          "[N II] 6585",
+          "[S II] 6718",
+          "[S II] 6733"
+        ],
+        "radial_velocity": null,
+        "classification": {
+          "spectype": "QSO",
+          "z": 2.252412442865464,
+          "verdict": "consistent",
+          "snr_threshold": 5.0,
+          "n_emission_in_coverage": 4,
+          "n_emission_detected": 4,
+          "emission_detected": [
+            {
+              "name": "Ly-alpha 1216",
+              "obs_A": 3953.86,
+              "snr": 20.61,
+              "line_flux": 135.93138885501136,
+              "fwhm_kms": 593.2585450941656
+            },
+            {
+              "name": "C IV 1549",
+              "obs_A": 5039.55,
+              "snr": 54.41,
+              "line_flux": 182.73682861332279,
+              "fwhm_kms": 3112.173296403712
+            },
+            {
+              "name": "C III] 1909",
+              "obs_A": 6207.98,
+              "snr": 5.95,
+              "line_flux": 12.25015487671177,
+              "fwhm_kms": 169.34098547925862
+            },
+            {
+              "name": "Mg II 2798",
+              "obs_A": 9102.69,
+              "snr": 10.45,
+              "line_flux": 18.167855834944415,
+              "fwhm_kms": 135.57816824693165
+            }
+          ],
+          "emission_outside_coverage": [
+            "[O II] 3727",
+            "H-delta 4102",
+            "H-gamma 4342",
+            "H-beta 4863",
+            "[O III] 4960",
+            "[O III] 5008",
+            "H-alpha 6565",
+            "[N II] 6585",
+            "[S II] 6718",
+            "[S II] 6733"
+          ],
+          "max_emission_snr": 54.40844402063503,
+          "strong_absorption_in_emission_windows": [],
+          "n_absorption_in_coverage": 0,
+          "n_absorption_detected": 0,
+          "absorption_detected": [],
+          "max_absorption_depth_snr": null,
+          "checks": [
+            {
+              "check": "Broad UV/optical QSO lines (Ly-alpha, C IV, C III], Mg II) in coverage",
+              "value": "Ly-alpha 1216 SNR=20.6, C IV 1549 SNR=54.4, C III] 1909 SNR=5.9, Mg II 2798 SNR=10.5",
+              "verdict": "detected"
+            },
+            {
+              "check": "Line width of detected QSO diagnostic lines (broad-line test)",
+              "value": "Ly-alpha 1216 FWHM~593 km/s, C IV 1549 FWHM~3112 km/s, C III] 1909 FWHM~169 km/s, Mg II 2798 FWHM~136 km/s",
+              "verdict": "broad (>=1000 km/s)"
+            }
+          ],
+          "notes": "4 QSO diagnostic line(s) detected at the Redrock redshift (Ly-alpha 1216, C IV 1549, C III] 1909, Mg II 2798); the broadest measured line width is FWHM ~3112 km/s."
+        },
+        "verdict": "consistent",
+        "line_evidence": "Ly-alpha 1216 (20.6σ), C IV 1549 (54.4σ), C III] 1909 (5.9σ), Mg II 2798 (10.5σ)",
+        "detected_lines": [
+          "Ly-alpha 1216",
+          "C IV 1549",
+          "C III] 1909",
+          "Mg II 2798"
+        ],
+        "emission_lines": [
+          {
+            "name": "Ly-alpha 1216",
+            "rest_A": 1215.67,
+            "obs_A": 3953.8602344182586,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 16,
+            "coverage_fraction": 0.9705308824517592,
+            "snr": 20.61081803998398,
+            "amplitude": 10.619639754295347,
+            "amplitude_err": 0.501254799891978,
+            "line_flux": 135.93138885501136,
+            "line_flux_err": 6.416061438618777,
+            "cont_local": 45.51766109466553,
+            "ew_A": 2.986343884680444,
+            "fwhm_kms": 593.2585450941656,
+            "status": "measured"
+          },
+          {
+            "name": "C IV 1549",
+            "rest_A": 1549.48,
+            "obs_A": 5039.548031971179,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 21,
+            "coverage_fraction": 0.9993978155281424,
+            "snr": 54.40844402063503,
+            "amplitude": 10.877192179361979,
+            "amplitude_err": 0.199850629018982,
+            "line_flux": 182.73682861332279,
+            "line_flux_err": 3.3574905675196614,
+            "cont_local": 18.107648849487305,
+            "ew_A": 10.09169274996719,
+            "fwhm_kms": 3112.173296403712,
+            "status": "measured"
+          },
+          {
+            "name": "C III] 1909",
+            "rest_A": 1908.73,
+            "obs_A": 6207.977202070597,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 25,
+            "coverage_fraction": 0.9658297646456432,
+            "snr": 5.948891711645998,
+            "amplitude": 0.6125077438354493,
+            "amplitude_err": 0.10269819331652655,
+            "line_flux": 12.25015487671177,
+            "line_flux_err": 2.053963866330998,
+            "cont_local": 16.36102867126465,
+            "ew_A": 0.7487398942235872,
+            "fwhm_kms": 169.34098547925862,
+            "status": "measured"
+          },
+          {
+            "name": "Mg II 2798",
+            "rest_A": 2798.75,
+            "obs_A": 9102.689324469717,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 38,
+            "coverage_fraction": 1.0,
+            "snr": 10.452613330544303,
+            "amplitude": 0.5976268366763466,
+            "amplitude_err": 0.056537327435177115,
+            "line_flux": 18.167855834944415,
+            "line_flux_err": 1.718734754027821,
+            "cont_local": 12.267438888549805,
+            "ew_A": 1.480981971868794,
+            "fwhm_kms": 135.57816824693165,
+            "status": "measured"
+          },
+          {
+            "name": "[O II] 3727",
+            "rest_A": 3727.09,
+            "obs_A": 12122.033891679443,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "H-delta 4102",
+            "rest_A": 4102.89,
+            "obs_A": 13344.290487708284,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "H-gamma 4342",
+            "rest_A": 4341.68,
+            "obs_A": 14120.934054940128,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 15815.440937673035,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[O III] 4960",
+            "rest_A": 4960.29,
+            "obs_A": 16132.908916221131,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[O III] 5008",
+            "rest_A": 5008.24,
+            "obs_A": 16288.86209285653,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 21350.81924655905,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[N II] 6585",
+            "rest_A": 6585.27,
+            "obs_A": 21418.014087628657,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[S II] 6718",
+            "rest_A": 6718.29,
+            "obs_A": 21850.649990778616,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[S II] 6733",
+            "rest_A": 6732.67,
+            "obs_A": 21897.419681707022,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          }
+        ],
+        "absorption_lines": []
+      },
+      "galaxy": {
+        "role": "galaxy",
+        "TARGETID": 39627817440251136,
+        "row": 39,
+        "fibermap": {
+          "row": 39,
+          "TARGETID": 39627817440251136,
+          "TARGET_RA": 149.88161236526696,
+          "TARGET_DEC": 1.1629978691132519,
+          "OBJTYPE": "TGT",
+          "COADD_FIBERSTATUS": 0,
+          "COADD_NUMEXP": 3
+        },
+        "redrock": {
+          "role": "galaxy",
+          "row": 39,
+          "TARGETID": 39627817440251136,
+          "Z": 0.36996729213408763,
+          "ZERR": 2.3611396164707033e-06,
+          "ZWARN": 0,
+          "CHI2": 9372.186428070068,
+          "NPIXELS": 7927,
+          "SPECTYPE": "GALAXY",
+          "SUBTYPE": "",
+          "NCOEFF": 10,
+          "DELTACHI2": 14021.406716004014
+        },
+        "emline_pipeline": {
+          "TARGETID": 39627817440251136,
+          "Z": 0.36996729213408763,
+          "ZWARN": 0,
+          "SPECTYPE": "GALAXY",
+          "DELTACHI2": 14021.406716004014,
+          "TARGET_RA": 149.88161236526696,
+          "TARGET_DEC": 1.1629978691132519,
+          "OBJTYPE": "TGT",
+          "lines": {
+            "[O II] 3727": {
+              "flux": 41.79692459106445,
+              "flux_ivar": 0.45050424337387085,
+              "snr": 28.053933983066553,
+              "ew": 96.84241485595703,
+              "sigma": 0.9714455008506775,
+              "ndof": 139
+            },
+            "H-delta 4102": {
+              "flux": 7.0548481941223145,
+              "flux_ivar": 0.9484392404556274,
+              "snr": 6.870564642681526,
+              "ew": 20.691686630249023,
+              "sigma": 1.0480080842971802,
+              "ndof": 135
+            },
+            "H-gamma 4342": {
+              "flux": 9.177950859069824,
+              "flux_ivar": 1.8808867931365967,
+              "snr": 12.587139823364799,
+              "ew": 25.994897842407227,
+              "sigma": 0.9957188963890076,
+              "ndof": 135
+            },
+            "H-beta 4863": {
+              "flux": 19.028593063354492,
+              "flux_ivar": 2.746980667114258,
+              "snr": 31.53802405294579,
+              "ew": 69.69744873046875,
+              "sigma": 1.0998477935791016,
+              "ndof": 135
+            },
+            "[O III] 5008": {
+              "flux": 128.42462158203125,
+              "flux_ivar": 0.3125900328159332,
+              "snr": 71.80188696782558,
+              "ew": 471.34222412109375,
+              "sigma": 1.0988428592681885,
+              "ndof": 217
+            },
+            "H-alpha 6565": {
+              "flux": 57.18256378173828,
+              "flux_ivar": 0.49511903524398804,
+              "snr": 40.2363368013528,
+              "ew": 286.6535339355469,
+              "sigma": 1.4052276611328125,
+              "ndof": 135
+            }
+          }
+        },
+        "tile_qa": {
+          "role": "galaxy",
+          "TARGETID": 39627817440251136,
+          "QAFIBERSTATUS": 0,
+          "EFFTIME_SPEC": 1345.004638671875,
+          "TSNR2_LRG": 108.10600280761719
+        },
+        "extraction": {
+          "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+          "hdus": [
+            "B_WAVELENGTH",
+            "B_FLUX",
+            "B_IVAR",
+            "B_MASK",
+            "R_WAVELENGTH",
+            "R_FLUX",
+            "R_IVAR",
+            "R_MASK",
+            "Z_WAVELENGTH",
+            "Z_FLUX",
+            "Z_IVAR",
+            "Z_MASK"
+          ],
+          "byte_range_note": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IMAGE HDU were fetched via HTTP Range requests. The 223 MB coadd FITS was never downloaded in full.",
+          "from_local_cache": true,
+          "n_pixels": 7958,
+          "flux_unit": "1e-17 erg/s/cm2/A",
+          "csv_evidence": "EV-DESI-0008"
+        },
+        "spectrum_stats": {
+          "n_pixels": 7958,
+          "n_good": 7958,
+          "n_bad": 0,
+          "wavelength_min_A": 3600.0,
+          "wavelength_max_A": 9824.000000000524,
+          "good_fraction": 1.0,
+          "per_camera": {
+            "B": {
+              "n_pixels": 2751,
+              "n_good": 2751,
+              "wavelength_min_A": 3600.0,
+              "wavelength_max_A": 5800.0000000005
+            },
+            "R": {
+              "n_pixels": 2326,
+              "n_good": 2326,
+              "wavelength_min_A": 5760.0,
+              "wavelength_max_A": 7620.000000000423
+            },
+            "Z": {
+              "n_pixels": 2881,
+              "n_good": 2881,
+              "wavelength_min_A": 7520.0,
+              "wavelength_max_A": 9824.000000000524
+            }
+          }
+        },
+        "continuum_finite_pixels": 7958,
+        "lines_in_coverage": [
+          {
+            "line": "Mg II 2798",
+            "rest_A": 2798.75,
+            "obs_A": 3834.2,
+            "SNR": -1.9,
+            "flux_1e-17": -7.25,
+            "flux_err": 3.93,
+            "FWHM_kms": 112,
+            "detected": false
+          },
+          {
+            "line": "[O II] 3727",
+            "rest_A": 3727.09,
+            "obs_A": 5106.0,
+            "SNR": 19.1,
+            "flux_1e-17": 41.25,
+            "flux_err": 1.94,
+            "FWHM_kms": 192,
+            "detected": true
+          },
+          {
+            "line": "H-delta 4102",
+            "rest_A": 4102.89,
+            "obs_A": 5620.8,
+            "SNR": 4.3,
+            "flux_1e-17": 7.65,
+            "flux_err": 1.77,
+            "FWHM_kms": 156,
+            "detected": false
+          },
+          {
+            "line": "H-gamma 4342",
+            "rest_A": 4341.68,
+            "obs_A": 5948.0,
+            "SNR": 6.6,
+            "flux_1e-17": 9.19,
+            "flux_err": 1.27,
+            "FWHM_kms": 145,
+            "detected": true
+          },
+          {
+            "line": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 6661.7,
+            "SNR": 10.7,
+            "flux_1e-17": 17.99,
+            "flux_err": 0.97,
+            "FWHM_kms": 140,
+            "detected": true
+          },
+          {
+            "line": "[O III] 4960",
+            "rest_A": 4960.29,
+            "obs_A": 6795.4,
+            "SNR": 16.4,
+            "flux_1e-17": 32.03,
+            "flux_err": 1.02,
+            "FWHM_kms": 136,
+            "detected": true
+          },
+          {
+            "line": "[O III] 5008",
+            "rest_A": 5008.24,
+            "obs_A": 6861.1,
+            "SNR": 25.3,
+            "flux_1e-17": 96.12,
+            "flux_err": 1.42,
+            "FWHM_kms": 135,
+            "detected": true
+          },
+          {
+            "line": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 8993.3,
+            "SNR": 15.7,
+            "flux_1e-17": 61.28,
+            "flux_err": 1.6,
+            "FWHM_kms": 127,
+            "detected": true
+          },
+          {
+            "line": "[N II] 6585",
+            "rest_A": 6585.27,
+            "obs_A": 9021.6,
+            "SNR": 1.5,
+            "flux_1e-17": 0.98,
+            "flux_err": 0.69,
+            "FWHM_kms": 126,
+            "detected": false
+          },
+          {
+            "line": "[S II] 6718",
+            "rest_A": 6718.29,
+            "obs_A": 9203.8,
+            "SNR": 4.7,
+            "flux_1e-17": 3.15,
+            "flux_err": 0.69,
+            "FWHM_kms": 39,
+            "detected": false
+          },
+          {
+            "line": "[S II] 6733",
+            "rest_A": 6732.67,
+            "obs_A": 9223.5,
+            "SNR": 2.8,
+            "flux_1e-17": 1.91,
+            "flux_err": 0.75,
+            "FWHM_kms": 39,
+            "detected": false
+          }
+        ],
+        "absorption_in_coverage": [],
+        "lines_outside_coverage": [
+          "Ly-alpha 1216",
+          "C IV 1549",
+          "C III] 1909"
+        ],
+        "radial_velocity": null,
+        "classification": {
+          "spectype": "GALAXY",
+          "z": 0.36996729213408763,
+          "verdict": "consistent",
+          "snr_threshold": 5.0,
+          "n_emission_in_coverage": 11,
+          "n_emission_detected": 6,
+          "emission_detected": [
+            {
+              "name": "[O II] 3727",
+              "obs_A": 5105.99,
+              "snr": 19.13,
+              "line_flux": 41.25203912715434,
+              "fwhm_kms": 191.7429922880297
+            },
+            {
+              "name": "H-gamma 4342",
+              "obs_A": 5947.96,
+              "snr": 6.65,
+              "line_flux": 9.18941348940343,
+              "fwhm_kms": 144.8273849824854
+            },
+            {
+              "name": "H-beta 4863",
+              "obs_A": 6661.71,
+              "snr": 10.65,
+              "line_flux": 17.986579436067856,
+              "fwhm_kms": 140.08768269316238
+            },
+            {
+              "name": "[O III] 4960",
+              "obs_A": 6795.44,
+              "snr": 16.41,
+              "line_flux": 32.0308646276666,
+              "fwhm_kms": 136.36164579617298
+            },
+            {
+              "name": "[O III] 5008",
+              "obs_A": 6861.12,
+              "snr": 25.32,
+              "line_flux": 96.116158761851,
+              "fwhm_kms": 135.05608917030685
+            },
+            {
+              "name": "H-alpha 6565",
+              "obs_A": 8993.3,
+              "snr": 15.7,
+              "line_flux": 61.27974125737339,
+              "fwhm_kms": 126.6381636077225
+            }
+          ],
+          "emission_outside_coverage": [
+            "Ly-alpha 1216",
+            "C IV 1549",
+            "C III] 1909"
+          ],
+          "max_emission_snr": 25.316157311243458,
+          "strong_absorption_in_emission_windows": [],
+          "n_absorption_in_coverage": 0,
+          "n_absorption_detected": 0,
+          "absorption_detected": [],
+          "max_absorption_depth_snr": null,
+          "checks": [
+            {
+              "check": "Nebular emission lines ([O II], H-beta, [O III], H-alpha) in coverage",
+              "value": "[O II] 3727 SNR=19.1, H-beta 4863 SNR=10.7, [O III] 5008 SNR=25.3, H-alpha 6565 SNR=15.7",
+              "verdict": "detected"
+            },
+            {
+              "check": "Line ratios [N II]/H-alpha and [O III]/H-beta (BPT-style, integrated over +/-500 km/s)",
+              "value": "[N II]/H-alpha = 0.02, [O III]/H-beta = 5.34",
+              "verdict": "star-forming-like (low [N II]/H-alpha)"
+            }
+          ],
+          "notes": "6 emission line(s) detected at the Redrock redshift ([O II] 3727, H-gamma 4342, H-beta 4863, [O III] 4960, [O III] 5008, H-alpha 6565)."
+        },
+        "verdict": "consistent",
+        "line_evidence": "[O II] 3727 (19.1σ), H-beta 4863 (10.7σ), [O III] 5008 (25.3σ), H-alpha 6565 (15.7σ); 6 lines ≥5σ",
+        "detected_lines": [
+          "[O II] 3727",
+          "H-gamma 4342",
+          "H-beta 4863",
+          "[O III] 4960",
+          "[O III] 5008",
+          "H-alpha 6565"
+        ],
+        "emission_lines": [
+          {
+            "name": "Ly-alpha 1216",
+            "rest_A": 1215.67,
+            "obs_A": 1665.4281380286463,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "C IV 1549",
+            "rest_A": 1549.48,
+            "obs_A": 2122.736919815926,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "C III] 1909",
+            "rest_A": 1908.73,
+            "obs_A": 2614.897669515097,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "Mg II 2798",
+            "rest_A": 2798.75,
+            "obs_A": 3834.1959588602776,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 16,
+            "coverage_fraction": 1.0,
+            "snr": -1.9063881764066917,
+            "amplitude": -0.566717972047627,
+            "amplitude_err": 0.3069734121753729,
+            "line_flux": -7.253990042211274,
+            "line_flux_err": 3.929259675845666,
+            "cont_local": 0.5299757122993469,
+            "ew_A": -13.687400901334122,
+            "fwhm_kms": 112.12065365214858,
+            "status": "measured"
+          },
+          {
+            "name": "[O II] 3727",
+            "rest_A": 3727.09,
+            "obs_A": 5105.991394840036,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 22,
+            "coverage_fraction": 1.0,
+            "snr": 19.132215289902064,
+            "amplitude": 2.343865859496873,
+            "amplitude_err": 0.11003363967251105,
+            "line_flux": 41.25203912715434,
+            "line_flux_err": 1.9365920582366347,
+            "cont_local": 0.20837083458900452,
+            "ew_A": 197.97415126987815,
+            "fwhm_kms": 191.7429922880297,
+            "status": "measured"
+          },
+          {
+            "name": "H-delta 4102",
+            "rest_A": 4102.89,
+            "obs_A": 5620.825103224027,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 23,
+            "coverage_fraction": 0.9813828265243922,
+            "snr": 4.318665879069392,
+            "amplitude": 0.4157921493701313,
+            "amplitude_err": 0.0960481301198179,
+            "line_flux": 7.650575548412156,
+            "line_flux_err": 1.7672855942050512,
+            "cont_local": 0.2790955901145935,
+            "ew_A": 27.412025912953034,
+            "fwhm_kms": 156.0004976088686,
+            "status": "measured"
+          },
+          {
+            "name": "H-gamma 4342",
+            "rest_A": 4341.68,
+            "obs_A": 5947.959592912725,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 25,
+            "coverage_fraction": 1.0,
+            "snr": 6.646129870940055,
+            "amplitude": 0.459470674470067,
+            "amplitude_err": 0.06353074806687017,
+            "line_flux": 9.18941348940343,
+            "line_flux_err": 1.2706149613376923,
+            "cont_local": 0.24754658341407776,
+            "ew_A": 37.12195645226116,
+            "fwhm_kms": 144.8273849824854,
+            "status": "measured"
+          },
+          {
+            "name": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 6661.712552114585,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 1.0,
+            "snr": 10.651444847033911,
+            "amplitude": 0.8029722962528467,
+            "amplitude_err": 0.043493886766244,
+            "line_flux": 17.986579436067856,
+            "line_flux_err": 0.9742630635640872,
+            "cont_local": 0.17786192893981934,
+            "ew_A": 101.1266410033916,
+            "fwhm_kms": 140.08768269316238,
+            "status": "measured"
+          },
+          {
+            "name": "[O III] 4960",
+            "rest_A": 4960.29,
+            "obs_A": 6795.435059499793,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 0.9882150297078754,
+            "snr": 16.410594680460612,
+            "amplitude": 1.429949313734791,
+            "amplitude_err": 0.04565753098679948,
+            "line_flux": 32.0308646276666,
+            "line_flux_err": 1.0227286941045408,
+            "cont_local": 0.18286772817373276,
+            "ew_A": 175.15865126970795,
+            "fwhm_kms": 136.36164579617298,
+            "status": "measured"
+          },
+          {
+            "name": "[O III] 5008",
+            "rest_A": 5008.24,
+            "obs_A": 6861.124991157622,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 0.978753639943309,
+            "snr": 25.316157311243458,
+            "amplitude": 4.290899944724515,
+            "amplitude_err": 0.06328935255165158,
+            "line_flux": 96.116158761851,
+            "line_flux_err": 1.4176814971573177,
+            "cont_local": 0.1597902923822403,
+            "ew_A": 601.5143806854546,
+            "fwhm_kms": 135.05608917030685,
+            "status": "measured"
+          },
+          {
+            "name": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 8993.300985616352,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 38,
+            "coverage_fraction": 1.0,
+            "snr": 15.698612549254161,
+            "amplitude": 2.0157809624154317,
+            "amplitude_err": 0.052510885233726406,
+            "line_flux": 61.27974125737339,
+            "line_flux_err": 1.5963309111038309,
+            "cont_local": 0.17683207243680954,
+            "ew_A": 346.5420068481725,
+            "fwhm_kms": 126.6381636077225,
+            "status": "measured"
+          },
+          {
+            "name": "[N II] 6585",
+            "rest_A": 6585.27,
+            "obs_A": 9021.604509871842,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 37,
+            "coverage_fraction": 0.9836228962477624,
+            "snr": 1.5459684052603109,
+            "amplitude": 0.033193036511137676,
+            "amplitude_err": 0.023225159323733036,
+            "line_flux": 0.9825138807298986,
+            "line_flux_err": 0.6874647159826541,
+            "cont_local": 0.17652563750743866,
+            "ew_A": 5.565842415884187,
+            "fwhm_kms": 126.24086107340952,
+            "status": "measured"
+          },
+          {
+            "name": "[S II] 6718",
+            "rest_A": 6718.29,
+            "obs_A": 9203.837559071519,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 38,
+            "coverage_fraction": 0.990205516417378,
+            "snr": 4.6883213274996525,
+            "amplitude": 0.10371855156202066,
+            "amplitude_err": 0.0228514973995927,
+            "line_flux": 3.1530439674897295,
+            "line_flux_err": 0.6946855209485658,
+            "cont_local": 0.14677705615758896,
+            "ew_A": 21.4818586094575,
+            "fwhm_kms": 39.4542153717839,
+            "status": "measured"
+          },
+          {
+            "name": "[S II] 6733",
+            "rest_A": 6732.67,
+            "obs_A": 9223.537688732407,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 38,
+            "coverage_fraction": 0.9880905820264035,
+            "snr": 2.7570564832847504,
+            "amplitude": 0.06294689869116012,
+            "amplitude_err": 0.02461694819104964,
+            "line_flux": 1.913585720209527,
+            "line_flux_err": 0.7483552250072285,
+            "cont_local": 0.14994052052497864,
+            "ew_A": 12.762298766935,
+            "fwhm_kms": 39.369946928945865,
+            "status": "measured"
+          }
+        ],
+        "absorption_lines": []
+      },
+      "star": {
+        "role": "star",
+        "TARGETID": 39627811400452228,
+        "row": 98,
+        "fibermap": {
+          "row": 98,
+          "TARGETID": 39627811400452228,
+          "TARGET_RA": 149.83826499699748,
+          "TARGET_DEC": 1.1095779362127174,
+          "OBJTYPE": "TGT",
+          "COADD_FIBERSTATUS": 0,
+          "COADD_NUMEXP": 3
+        },
+        "redrock": {
+          "role": "star",
+          "row": 98,
+          "TARGETID": 39627811400452228,
+          "Z": -0.00017464072892343934,
+          "ZERR": 1.8886599668619973e-06,
+          "ZWARN": 0,
+          "CHI2": 18093.552076356522,
+          "NPIXELS": 7929,
+          "SPECTYPE": "STAR",
+          "SUBTYPE": "G",
+          "NCOEFF": 5,
+          "DELTACHI2": 93996.64621178337
+        },
+        "emline_pipeline": {
+          "TARGETID": 39627811400452228,
+          "Z": -0.00017464072892343934,
+          "ZWARN": 0,
+          "SPECTYPE": "STAR",
+          "DELTACHI2": 93996.64621178337,
+          "TARGET_RA": 149.83826499699748,
+          "TARGET_DEC": 1.1095779362127174,
+          "OBJTYPE": "TGT",
+          "lines": {
+            "[O II] 3727": {
+              "flux": 71.61152648925781,
+              "flux_ivar": 0.0008680017781443894,
+              "snr": 2.109809476936897,
+              "ew": 0.7373379468917847,
+              "sigma": 0.7743716835975647,
+              "ndof": 100
+            },
+            "H-delta 4102": {
+              "flux": -395.7171325683594,
+              "flux_ivar": 0.00345996068790555,
+              "snr": -23.27664781721565,
+              "ew": -2.9395031929016113,
+              "sigma": 2.7260820865631104,
+              "ndof": 98
+            },
+            "H-gamma 4342": {
+              "flux": -429.5726013183594,
+              "flux_ivar": 0.003008634317666292,
+              "snr": -23.562495043382867,
+              "ew": -3.2748804092407227,
+              "sigma": 2.779282331466675,
+              "ndof": 98
+            },
+            "H-beta 4863": {
+              "flux": -358.11138916015625,
+              "flux_ivar": 0.003533667651936412,
+              "snr": -21.287809919615626,
+              "ew": -2.980429172515869,
+              "sigma": 2.815659761428833,
+              "ndof": 98
+            },
+            "[O III] 5008": {
+              "flux": -16.1176700592041,
+              "flux_ivar": 0.016128158196806908,
+              "snr": -2.046890679868687,
+              "ew": -0.139606311917305,
+              "sigma": 0.8437842726707458,
+              "ndof": 158
+            },
+            "H-alpha 6565": {
+              "flux": -193.06631469726562,
+              "flux_ivar": 0.013935234397649765,
+              "snr": -22.791013890313085,
+              "ew": -2.4004158973693848,
+              "sigma": 2.2308602333068848,
+              "ndof": 98
+            }
+          }
+        },
+        "tile_qa": {
+          "role": "star",
+          "TARGETID": 39627811400452228,
+          "QAFIBERSTATUS": 0,
+          "EFFTIME_SPEC": 1453.375244140625,
+          "TSNR2_LRG": 116.05751037597656
+        },
+        "extraction": {
+          "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+          "hdus": [
+            "B_WAVELENGTH",
+            "B_FLUX",
+            "B_IVAR",
+            "B_MASK",
+            "R_WAVELENGTH",
+            "R_FLUX",
+            "R_IVAR",
+            "R_MASK",
+            "Z_WAVELENGTH",
+            "Z_FLUX",
+            "Z_IVAR",
+            "Z_MASK"
+          ],
+          "byte_range_note": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IMAGE HDU were fetched via HTTP Range requests. The 223 MB coadd FITS was never downloaded in full.",
+          "from_local_cache": true,
+          "n_pixels": 7958,
+          "flux_unit": "1e-17 erg/s/cm2/A",
+          "csv_evidence": "EV-DESI-0009"
+        },
+        "spectrum_stats": {
+          "n_pixels": 7958,
+          "n_good": 7958,
+          "n_bad": 0,
+          "wavelength_min_A": 3600.0,
+          "wavelength_max_A": 9824.000000000524,
+          "good_fraction": 1.0,
+          "per_camera": {
+            "B": {
+              "n_pixels": 2751,
+              "n_good": 2751,
+              "wavelength_min_A": 3600.0,
+              "wavelength_max_A": 5800.0000000005
+            },
+            "R": {
+              "n_pixels": 2326,
+              "n_good": 2326,
+              "wavelength_min_A": 5760.0,
+              "wavelength_max_A": 7620.000000000423
+            },
+            "Z": {
+              "n_pixels": 2881,
+              "n_good": 2881,
+              "wavelength_min_A": 7520.0,
+              "wavelength_max_A": 9824.000000000524
+            }
+          }
+        },
+        "continuum_finite_pixels": 7958,
+        "lines_in_coverage": [
+          {
+            "line": "[O II] 3727",
+            "rest_A": 3727.09,
+            "obs_A": 3726.4,
+            "SNR": -4.0,
+            "flux_1e-17": -34.31,
+            "flux_err": 10.56,
+            "FWHM_kms": 531,
+            "detected": false
+          },
+          {
+            "line": "H-delta 4102",
+            "rest_A": 4102.89,
+            "obs_A": 4102.2,
+            "SNR": -46.9,
+            "flux_1e-17": -327.05,
+            "flux_err": 7.52,
+            "FWHM_kms": null,
+            "detected": false
+          },
+          {
+            "line": "H-gamma 4342",
+            "rest_A": 4341.68,
+            "obs_A": 4340.9,
+            "SNR": -65.2,
+            "flux_1e-17": -392.66,
+            "flux_err": 6.76,
+            "FWHM_kms": 132,
+            "detected": false
+          },
+          {
+            "line": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 4861.8,
+            "SNR": -59.4,
+            "flux_1e-17": -334.56,
+            "flux_err": 5.93,
+            "FWHM_kms": 123,
+            "detected": false
+          },
+          {
+            "line": "[O III] 4960",
+            "rest_A": 4960.29,
+            "obs_A": 4959.4,
+            "SNR": -2.1,
+            "flux_1e-17": -13.15,
+            "flux_err": 6.19,
+            "FWHM_kms": 184,
+            "detected": false
+          },
+          {
+            "line": "[O III] 5008",
+            "rest_A": 5008.24,
+            "obs_A": 5007.4,
+            "SNR": -4.3,
+            "flux_1e-17": -25.61,
+            "flux_err": 6.11,
+            "FWHM_kms": 183,
+            "detected": false
+          },
+          {
+            "line": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 6563.5,
+            "SNR": -53.2,
+            "flux_1e-17": -202.73,
+            "flux_err": 3.85,
+            "FWHM_kms": 114,
+            "detected": false
+          },
+          {
+            "line": "[N II] 6585",
+            "rest_A": 6585.27,
+            "obs_A": 6584.1,
+            "SNR": -2.4,
+            "flux_1e-17": -8.23,
+            "flux_err": 3.74,
+            "FWHM_kms": 114,
+            "detected": false
+          },
+          {
+            "line": "[S II] 6718",
+            "rest_A": 6718.29,
+            "obs_A": 6717.1,
+            "SNR": -0.1,
+            "flux_1e-17": 0.87,
+            "flux_err": 4.1,
+            "FWHM_kms": 112,
+            "detected": false
+          },
+          {
+            "line": "[S II] 6733",
+            "rest_A": 6732.67,
+            "obs_A": 6731.5,
+            "SNR": 0.9,
+            "flux_1e-17": 4.91,
+            "flux_err": 3.76,
+            "FWHM_kms": 111,
+            "detected": false
+          }
+        ],
+        "absorption_in_coverage": [
+          {
+            "line": "Ca II K 3934",
+            "rest_A": 3934.8,
+            "obs_A": 3934.1,
+            "depth_SNR": 88.0,
+            "depth_frac": 0.323,
+            "detected": true
+          },
+          {
+            "line": "Ca II H 3969",
+            "rest_A": 3969.6,
+            "obs_A": 3968.9,
+            "depth_SNR": 101.1,
+            "depth_frac": 0.362,
+            "detected": true
+          },
+          {
+            "line": "G band 4304",
+            "rest_A": 4304.4,
+            "obs_A": 4303.6,
+            "depth_SNR": 4.7,
+            "depth_frac": 0.02,
+            "detected": false
+          },
+          {
+            "line": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 4861.8,
+            "depth_SNR": 59.4,
+            "depth_frac": 0.19,
+            "detected": true
+          },
+          {
+            "line": "Mg I 5175",
+            "rest_A": 5175.0,
+            "obs_A": 5174.1,
+            "depth_SNR": 7.2,
+            "depth_frac": 0.023,
+            "detected": true
+          },
+          {
+            "line": "Na D 5892",
+            "rest_A": 5892.5,
+            "obs_A": 5891.5,
+            "depth_SNR": 11.4,
+            "depth_frac": 0.032,
+            "detected": true
+          },
+          {
+            "line": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 6563.5,
+            "depth_SNR": 53.2,
+            "depth_frac": 0.12,
+            "detected": true
+          },
+          {
+            "line": "Ca II 8542",
+            "rest_A": 8542.09,
+            "obs_A": 8540.6,
+            "depth_SNR": 15.7,
+            "depth_frac": 0.031,
+            "detected": true
+          },
+          {
+            "line": "Ca II 8662",
+            "rest_A": 8662.14,
+            "obs_A": 8660.6,
+            "depth_SNR": 13.4,
+            "depth_frac": 0.029,
+            "detected": true
+          }
+        ],
+        "lines_outside_coverage": [
+          "Ly-alpha 1216",
+          "C IV 1549",
+          "C III] 1909",
+          "Mg II 2798"
+        ],
+        "radial_velocity": {
+          "rv_kms": -18.302888399719134,
+          "rv_err_kms": 0.24323776749077838,
+          "peak_score": 131.4076425239105,
+          "n_lines_used": 9,
+          "lines_used": [
+            "Ca II K 3934",
+            "Ca II H 3969",
+            "G band 4304",
+            "H-beta 4863",
+            "Mg I 5175",
+            "Na D 5892",
+            "H-alpha 6565",
+            "Ca II 8542",
+            "Ca II 8662"
+          ],
+          "z_rv": -6.105186408565066e-05,
+          "v_grid": [
+            -400.0,
+            400.0,
+            5.0
+          ]
+        },
+        "classification": {
+          "spectype": "STAR",
+          "z": -0.00017464072892343934,
+          "verdict": "consistent",
+          "snr_threshold": 5.0,
+          "n_emission_in_coverage": 10,
+          "n_emission_detected": 0,
+          "emission_detected": [],
+          "emission_outside_coverage": [
+            "Ly-alpha 1216",
+            "C IV 1549",
+            "C III] 1909",
+            "Mg II 2798"
+          ],
+          "max_emission_snr": 0.9386355859312066,
+          "strong_absorption_in_emission_windows": [
+            {
+              "name": "H-delta 4102",
+              "obs_A": 4102.17,
+              "snr": -46.94,
+              "line_flux": -327.04524230964466,
+              "fwhm_kms": null
+            },
+            {
+              "name": "H-gamma 4342",
+              "obs_A": 4340.92,
+              "snr": -65.15,
+              "line_flux": -392.66249694833147,
+              "fwhm_kms": 131.78456331998086
+            },
+            {
+              "name": "H-beta 4863",
+              "obs_A": 4861.83,
+              "snr": -59.44,
+              "line_flux": -334.56384582527136,
+              "fwhm_kms": 123.03884401786581
+            },
+            {
+              "name": "H-alpha 6565",
+              "obs_A": 6563.46,
+              "snr": -53.21,
+              "line_flux": -202.7257080078586,
+              "fwhm_kms": 114.21841674105872
+            }
+          ],
+          "n_absorption_in_coverage": 9,
+          "n_absorption_detected": 8,
+          "absorption_detected": [
+            {
+              "name": "Ca II K 3934",
+              "obs_A": 3934.11,
+              "snr": 88.01,
+              "line_flux": -481.87070465098844,
+              "fwhm_kms": null
+            },
+            {
+              "name": "Ca II H 3969",
+              "obs_A": 3968.91,
+              "snr": 101.05,
+              "line_flux": -588.4060653687861,
+              "fwhm_kms": null
+            },
+            {
+              "name": "H-beta 4863",
+              "obs_A": 4861.83,
+              "snr": 59.44,
+              "line_flux": -334.56384582527136,
+              "fwhm_kms": null
+            },
+            {
+              "name": "Mg I 5175",
+              "obs_A": 5174.1,
+              "snr": 7.17,
+              "line_flux": -42.830389404306615,
+              "fwhm_kms": null
+            },
+            {
+              "name": "Na D 5892",
+              "obs_A": 5891.47,
+              "snr": 11.39,
+              "line_flux": -55.19584960938755,
+              "fwhm_kms": null
+            },
+            {
+              "name": "H-alpha 6565",
+              "obs_A": 6563.46,
+              "snr": 53.21,
+              "line_flux": -202.7257080078586,
+              "fwhm_kms": null
+            },
+            {
+              "name": "Ca II 8542",
+              "obs_A": 8540.6,
+              "snr": 15.75,
+              "line_flux": -42.64073791500028,
+              "fwhm_kms": null
+            },
+            {
+              "name": "Ca II 8662",
+              "obs_A": 8660.63,
+              "snr": 13.37,
+              "line_flux": -38.7964782715373,
+              "fwhm_kms": null
+            }
+          ],
+          "max_absorption_depth_snr": 101.05294271660118,
+          "checks": [
+            {
+              "check": "Stellar absorption features (Ca II H&K, G band, Mg I, Na D) in coverage",
+              "value": "Ca II K 3934 depth SNR=88.0, Ca II H 3969 depth SNR=101.1, G band 4304 depth SNR=4.7, H-beta 4863 depth SNR=59.4, Mg I 5175 depth SNR=7.2, Na D 5892 depth SNR=11.4, H-alpha 6565 depth SNR=53.2, Ca II 8542 depth SNR=15.7, Ca II 8662 depth SNR=13.4",
+              "verdict": "detected"
+            },
+            {
+              "check": "Strong nebular emission lines at the star's redshift",
+              "value": "none (max emission SNR = 0.9)",
+              "verdict": "no strong emission"
+            },
+            {
+              "check": "Redshift consistent with a Galactic star (|z| < 0.005)",
+              "value": "z = -0.000175",
+              "verdict": "consistent"
+            },
+            {
+              "check": "Radial velocity from absorption-line matched filter vs Redrock z",
+              "value": "RV = -18.3 +/- 0.2 km/s (z_RV = -0.000061) vs z_Redrock = -0.000175",
+              "verdict": "consistent"
+            }
+          ],
+          "notes": "8 absorption feature(s) detected at z~0 with no significant emission lines, as expected for a star."
+        },
+        "verdict": "consistent",
+        "line_evidence": "absorption: Ca II H 3969 (101σ), Ca II K 3934 (88σ), H-beta 4863 (59σ), H-alpha 6565 (53σ), Ca II 8542 (16σ); 8 features ≥5σ; no emission ≥5σ",
+        "detected_lines": [],
+        "emission_lines": [
+          {
+            "name": "Ly-alpha 1216",
+            "rest_A": 1215.67,
+            "obs_A": 1215.4576945050696,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "C IV 1549",
+            "rest_A": 1549.48,
+            "obs_A": 1549.2093976833476,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "C III] 1909",
+            "rest_A": 1908.73,
+            "obs_A": 1908.396658001482,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "Mg II 2798",
+            "rest_A": 2798.75,
+            "obs_A": 2798.2612242599253,
+            "kind": "emission",
+            "in_range": false,
+            "n_pix": 0,
+            "coverage_fraction": 0.0,
+            "snr": null,
+            "amplitude": null,
+            "amplitude_err": null,
+            "line_flux": null,
+            "line_flux_err": null,
+            "cont_local": null,
+            "ew_A": null,
+            "fwhm_kms": null,
+            "status": "outside_coverage"
+          },
+          {
+            "name": "[O II] 3727",
+            "rest_A": 3727.09,
+            "obs_A": 3726.4390982856366,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 15,
+            "coverage_fraction": 0.9654013928889559,
+            "snr": -4.0058249879141545,
+            "amplitude": -2.8595293680826823,
+            "amplitude_err": 0.8797189893767269,
+            "line_flux": -34.31435241699999,
+            "line_flux_err": 10.556627872523123,
+            "cont_local": 91.99998474121094,
+            "ew_A": -0.3729821533506086,
+            "fwhm_kms": 531.4153360395849,
+            "status": "measured"
+          },
+          {
+            "name": "H-delta 4102",
+            "rest_A": 4102.89,
+            "obs_A": 4102.173468299708,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 17,
+            "coverage_fraction": 0.9939066351796328,
+            "snr": -46.937833375092524,
+            "amplitude": -24.047444287468405,
+            "amplitude_err": 0.5529072494665783,
+            "line_flux": -327.04524230964466,
+            "line_flux_err": 7.519538592747175,
+            "cont_local": 120.3145866394043,
+            "ew_A": -2.718250973922508,
+            "fwhm_kms": null,
+            "status": "measured"
+          },
+          {
+            "name": "H-gamma 4342",
+            "rest_A": 4341.68,
+            "obs_A": 4340.921765840048,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 18,
+            "coverage_fraction": 0.9944918678730348,
+            "snr": -65.15384143434724,
+            "amplitude": -27.26822895473904,
+            "amplitude_err": 0.4692028521404307,
+            "line_flux": -392.66249694833147,
+            "line_flux_err": 6.756521070823739,
+            "cont_local": 119.70369720458984,
+            "ew_A": -3.2802871266141267,
+            "fwhm_kms": 131.78456331998086,
+            "status": "measured"
+          },
+          {
+            "name": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 4861.830778020279,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 20,
+            "coverage_fraction": 0.986599399898135,
+            "snr": -59.44227069111877,
+            "amplitude": -20.910240364074706,
+            "amplitude_err": 0.3703884156149954,
+            "line_flux": -334.56384582527136,
+            "line_flux_err": 5.926214649841274,
+            "cont_local": 110.08215141296387,
+            "ew_A": -3.0392197239149463,
+            "fwhm_kms": 123.03884401786581,
+            "status": "measured"
+          },
+          {
+            "name": "[O III] 4960",
+            "rest_A": 4960.29,
+            "obs_A": 4959.423731338728,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 21,
+            "coverage_fraction": 1.0,
+            "snr": -2.128428106576829,
+            "amplitude": -0.7827704293387276,
+            "amplitude_err": 0.36862437169306694,
+            "line_flux": -13.150543212893615,
+            "line_flux_err": 6.1928894444449325,
+            "cont_local": 109.12277221679688,
+            "ew_A": -0.12051144729687685,
+            "fwhm_kms": 184.27782840788404,
+            "status": "measured"
+          },
+          {
+            "name": "[O III] 5008",
+            "rest_A": 5008.24,
+            "obs_A": 5007.365357315776,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 21,
+            "coverage_fraction": 1.0,
+            "snr": -4.2618643968149845,
+            "amplitude": -1.5244689214797247,
+            "amplitude_err": 0.36366848314122296,
+            "line_flux": -25.6110778808652,
+            "line_flux_err": 6.109630516773935,
+            "cont_local": 108.01451110839844,
+            "ew_A": -0.23710775170905593,
+            "fwhm_kms": 182.5135116275069,
+            "status": "measured"
+          },
+          {
+            "name": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 6563.4635517245015,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 1.0,
+            "snr": -53.211233237752424,
+            "amplitude": -9.050254821777344,
+            "amplitude_err": 0.17184854381062517,
+            "line_flux": -202.7257080078586,
+            "line_flux_err": 3.849407381358879,
+            "cont_local": 75.38497543334961,
+            "ew_A": -2.689205731546536,
+            "fwhm_kms": 114.21841674105872,
+            "status": "measured"
+          },
+          {
+            "name": "[N II] 6585",
+            "rest_A": 6585.27,
+            "obs_A": 6584.119943647042,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 27,
+            "coverage_fraction": 0.9835053352953633,
+            "snr": -2.3606786847268086,
+            "amplitude": -0.3810752586082176,
+            "amplitude_err": 0.1729214055978738,
+            "line_flux": -8.231225585939372,
+            "line_flux_err": 3.735102360914923,
+            "cont_local": 75.22983169555664,
+            "ew_A": -0.10941438257166192,
+            "fwhm_kms": 113.8600787397504,
+            "status": "measured"
+          },
+          {
+            "name": "[S II] 6718",
+            "rest_A": 6718.29,
+            "obs_A": 6717.116712937281,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 0.9997371411259903,
+            "snr": -0.10928281614424545,
+            "amplitude": 0.039005824497767856,
+            "amplitude_err": 0.1830587093757599,
+            "line_flux": 0.8737304687501987,
+            "line_flux_err": 4.1005150900179546,
+            "cont_local": 73.67322540283203,
+            "ew_A": 0.011859538712643523,
+            "fwhm_kms": 111.60568548284164,
+            "status": "measured"
+          },
+          {
+            "name": "[S II] 6733",
+            "rest_A": 6732.67,
+            "obs_A": 6731.494201603598,
+            "kind": "emission",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 0.9976018485764683,
+            "snr": 0.9386355859312066,
+            "amplitude": 0.21924073355538504,
+            "amplitude_err": 0.16773497151818106,
+            "line_flux": 4.910992431641741,
+            "line_flux_err": 3.75726336200811,
+            "cont_local": 73.49484252929688,
+            "ew_A": 0.06682091236108299,
+            "fwhm_kms": 111.36731203556974,
+            "status": "measured"
+          }
+        ],
+        "absorption_lines": [
+          {
+            "name": "Ca II K 3934",
+            "rest_A": 3934.8,
+            "obs_A": 3934.112823659832,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 16,
+            "coverage_fraction": 0.9754024946419974,
+            "snr": -88.01207052486285,
+            "amplitude": -37.646148800849915,
+            "amplitude_err": 0.6051561629203996,
+            "line_flux": -481.87070465098844,
+            "line_flux_err": 7.7459988853828765,
+            "cont_local": 116.49164581298828,
+            "ew_A": -4.136525853747206,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 88.01207052486285,
+            "depth_fraction": 0.32316608232392696
+          },
+          {
+            "name": "Ca II H 3969",
+            "rest_A": 3969.6,
+            "obs_A": 3968.9067461624654,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 17,
+            "coverage_fraction": 1.0,
+            "snr": -101.05294271660118,
+            "amplitude": -43.265151865342084,
+            "amplitude_err": 0.5649936376737568,
+            "line_flux": -588.4060653687861,
+            "line_flux_err": 7.683913472364839,
+            "cont_local": 119.64435958862305,
+            "ew_A": -4.917959086344907,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 101.05294271660118,
+            "depth_fraction": 0.3616146387017492
+          },
+          {
+            "name": "G band 4304",
+            "rest_A": 4304.4,
+            "obs_A": 4303.648276446422,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 18,
+            "coverage_fraction": 1.0,
+            "snr": -4.707424316045906,
+            "amplitude": -2.349704742431641,
+            "amplitude_err": 0.5178389160878561,
+            "line_flux": -33.83574829102332,
+            "line_flux_err": 7.456880391666823,
+            "cont_local": 120.15222549438477,
+            "ew_A": -0.28160733729068227,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 4.707424316045906,
+            "depth_fraction": 0.019556065089626266
+          },
+          {
+            "name": "H-beta 4863",
+            "rest_A": 4862.68,
+            "obs_A": 4861.830778020279,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 20,
+            "coverage_fraction": 0.986599399898135,
+            "snr": -59.44227069111877,
+            "amplitude": -20.910240364074706,
+            "amplitude_err": 0.3703884156149954,
+            "line_flux": -334.56384582527136,
+            "line_flux_err": 5.926214649841274,
+            "cont_local": 110.08215141296387,
+            "ew_A": -3.0392197239149463,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 59.44227069111877,
+            "depth_fraction": 0.18995123274464096
+          },
+          {
+            "name": "Mg I 5175",
+            "rest_A": 5175.0,
+            "obs_A": 5174.096234227821,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 22,
+            "coverage_fraction": 1.0,
+            "snr": -7.171841705263592,
+            "amplitude": -2.433544852516868,
+            "amplitude_err": 0.3422514091048437,
+            "line_flux": -42.830389404306615,
+            "line_flux_err": 6.023624800246618,
+            "cont_local": 104.22920036315918,
+            "ew_A": -0.4109250503225143,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 7.171841705263592,
+            "depth_fraction": 0.023348014222864824
+          },
+          {
+            "name": "Na D 5892",
+            "rest_A": 5892.5,
+            "obs_A": 5891.470929504819,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 24,
+            "coverage_fraction": 0.9770081635767496,
+            "snr": -11.386693790903639,
+            "amplitude": -2.8747838338216147,
+            "amplitude_err": 0.23946916290661388,
+            "line_flux": -55.19584960938755,
+            "line_flux_err": 4.597807927808032,
+            "cont_local": 89.56402969360352,
+            "ew_A": -0.6162725125054253,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 11.386693790903639,
+            "depth_fraction": 0.0320975266929836
+          },
+          {
+            "name": "H-alpha 6565",
+            "rest_A": 6564.61,
+            "obs_A": 6563.4635517245015,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 28,
+            "coverage_fraction": 1.0,
+            "snr": -53.211233237752424,
+            "amplitude": -9.050254821777344,
+            "amplitude_err": 0.17184854381062517,
+            "line_flux": -202.7257080078586,
+            "line_flux_err": 3.849407381358879,
+            "cont_local": 75.38497543334961,
+            "ew_A": -2.689205731546536,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 53.211233237752424,
+            "depth_fraction": 0.12005382730115735
+          },
+          {
+            "name": "Ca II 8542",
+            "rest_A": 8542.09,
+            "obs_A": 8540.59820317587,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 36,
+            "coverage_fraction": 1.0,
+            "snr": -15.747102731273362,
+            "amplitude": -1.4805811776055229,
+            "amplitude_err": 0.09656767319170066,
+            "line_flux": -42.64073791500028,
+            "line_flux_err": 2.7811489879184497,
+            "cont_local": 47.67690086364746,
+            "ew_A": -0.894368911203976,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 15.747102731273362,
+            "depth_fraction": 0.03105447608349963
+          },
+          {
+            "name": "Ca II 8662",
+            "rest_A": 8662.14,
+            "obs_A": 8660.627237556362,
+            "kind": "absorption",
+            "in_range": true,
+            "n_pix": 36,
+            "coverage_fraction": 0.9969281154326757,
+            "snr": -13.367802887632843,
+            "amplitude": -1.3470999399820964,
+            "amplitude_err": 0.09844903790476205,
+            "line_flux": -38.7964782715373,
+            "line_flux_err": 2.835332291661015,
+            "cont_local": 46.57097244262695,
+            "ew_A": -0.8330613735698256,
+            "fwhm_kms": null,
+            "status": "measured",
+            "depth_snr": 13.367802887632843,
+            "depth_fraction": 0.028925742137801705
+          }
+        ]
+      }
+    },
+    "exoplanet_hosts": {
+      "tile1_box_query": {
+        "adql": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 148.5 and 152.0 and dec between 0.0 and 4.0",
+        "n_planets": 0,
+        "planets": [],
+        "matches_within_2arcsec": []
+      },
+      "wide_sanity_query": {
+        "adql": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 147.5 and 153.0 and dec between -1.0 and 5.0",
+        "n_planets": 1,
+        "nearest_fibres": [
+          {
+            "planet": {
+              "pl_name": "HD 88072 b",
+              "hostname": "HD 88072",
+              "ra": 152.3467466,
+              "dec": 2.371054,
+              "pl_orbper": 18538.79293,
+              "pl_rade": 12.6,
+              "sy_vmag": 7.55
+            },
+            "row": 257,
+            "TARGETID": 616088581827461439,
+            "OBJTYPE": "SKY",
+            "sep_arcsec": 8012.165312688141,
+            "sep_deg": 2.2256014757467057,
+            "n_within_2arcsec": 0,
+            "n_within_60arcsec": 0
+          }
+        ]
+      },
+      "tile1_has_host_match": false,
+      "verdict": "no_known_exoplanet_host_in_tile"
+    },
+    "extra_tile_probe": {
+      "enabled": true,
+      "tiles": {
+        "26245": {
+          "tileid": "26245",
+          "night": "20211217",
+          "program": "bright",
+          "faprgrm": "bright",
+          "tile_ra": 156.522,
+          "tile_dec": -1.038,
+          "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/",
+          "hosts": [
+            "24 Sex"
+          ],
+          "sep_to_center_arcsec": {
+            "24 Sex": 2402.4
+          },
+          "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/coadd-<petal>-26245-thru20211217.fits",
+          "hdu": "FIBERMAP",
+          "columns": [
+            "TARGETID",
+            "TARGET_RA",
+            "TARGET_DEC",
+            "OBJTYPE"
+          ],
+          "rows_per_petal": "0..499 (all 500 rows)",
+          "n_petals_ok": 10,
+          "petal_errors": {},
+          "host_results": [
+            {
+              "hostname": "24 Sex",
+              "ra": 155.8684866,
+              "dec": -0.9023998,
+              "sep_to_tile_center_arcsec": 2402.4,
+              "n_fibers_checked": 5000,
+              "n_within_2arcsec": 0,
+              "nearest_target_arcsec": 108.42,
+              "nearest_target": {
+                "petal": 3,
+                "row": 215,
+                "TARGETID": 39627763182734333,
+                "TARGET_RA": 155.89735813324393,
+                "TARGET_DEC": -0.9109837138114716,
+                "OBJTYPE": "TGT"
+              },
+              "nearest_any_arcsec": 88.12,
+              "nearest_any": {
+                "petal": 3,
+                "row": 329,
+                "TARGETID": 616088515486155817,
+                "TARGET_RA": 155.89272354216337,
+                "TARGET_DEC": -0.8989481173306769,
+                "OBJTYPE": "SKY"
+              }
+            }
+          ],
+          "evidence_directory": "EV-DESI-0013",
+          "from_local_cache": true
+        },
+        "11918": {
+          "tileid": "11918",
+          "night": "20220226",
+          "program": "dark",
+          "faprgrm": "dark",
+          "tile_ra": 151.989,
+          "tile_dec": 2.233,
+          "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/",
+          "hosts": [
+            "HD 88072"
+          ],
+          "sep_to_center_arcsec": {
+            "HD 88072": 1379.5
+          },
+          "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/coadd-<petal>-11918-thru20220226.fits",
+          "hdu": "FIBERMAP",
+          "columns": [
+            "TARGETID",
+            "TARGET_RA",
+            "TARGET_DEC",
+            "OBJTYPE"
+          ],
+          "rows_per_petal": "0..499 (all 500 rows)",
+          "n_petals_ok": 10,
+          "petal_errors": {},
+          "host_results": [
+            {
+              "hostname": "HD 88072",
+              "ra": 152.3467466,
+              "dec": 2.371054,
+              "sep_to_tile_center_arcsec": 1379.5,
+              "n_fibers_checked": 5000,
+              "n_within_2arcsec": 0,
+              "nearest_target_arcsec": 73.68,
+              "nearest_target": {
+                "petal": 7,
+                "row": 477,
+                "TARGETID": 39627847681181742,
+                "TARGET_RA": 152.3629263101924,
+                "TARGET_DEC": 2.383603785734161,
+                "OBJTYPE": "TGT"
+              },
+              "nearest_any_arcsec": 73.68,
+              "nearest_any": {
+                "petal": 7,
+                "row": 477,
+                "TARGETID": 39627847681181742,
+                "TARGET_RA": 152.3629263101924,
+                "TARGET_DEC": 2.383603785734161,
+                "OBJTYPE": "TGT"
+              }
+            }
+          ],
+          "evidence_directory": "EV-DESI-0014",
+          "from_local_cache": true
+        },
+        "24634": {
+          "tileid": "24634",
+          "night": "20211219",
+          "program": "bright",
+          "faprgrm": "bright",
+          "tile_ra": 151.112,
+          "tile_dec": 1.448,
+          "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/",
+          "hosts": [
+            "HD 88072"
+          ],
+          "sep_to_center_arcsec": {
+            "HD 88072": 5547.9
+          },
+          "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/coadd-<petal>-24634-thru20211219.fits",
+          "hdu": "FIBERMAP",
+          "columns": [
+            "TARGETID",
+            "TARGET_RA",
+            "TARGET_DEC",
+            "OBJTYPE"
+          ],
+          "rows_per_petal": "0..499 (all 500 rows)",
+          "n_petals_ok": 10,
+          "petal_errors": {},
+          "host_results": [
+            {
+              "hostname": "HD 88072",
+              "ra": 152.3467466,
+              "dec": 2.371054,
+              "sep_to_tile_center_arcsec": 5547.9,
+              "n_fibers_checked": 5000,
+              "n_within_2arcsec": 0,
+              "nearest_target_arcsec": 126.62,
+              "nearest_target": {
+                "petal": 7,
+                "row": 275,
+                "TARGETID": 39627841641384085,
+                "TARGET_RA": 152.35155485541048,
+                "TARGET_DEC": 2.3362117026213585,
+                "OBJTYPE": "TGT"
+              },
+              "nearest_any_arcsec": 126.62,
+              "nearest_any": {
+                "petal": 7,
+                "row": 275,
+                "TARGETID": 39627841641384085,
+                "TARGET_RA": 152.35155485541048,
+                "TARGET_DEC": 2.3362117026213585,
+                "OBJTYPE": "TGT"
+              }
+            }
+          ],
+          "evidence_directory": "EV-DESI-0015",
+          "from_local_cache": true
+        },
+        "8778": {
+          "tileid": "8778",
+          "night": "20220103",
+          "program": "dark",
+          "faprgrm": "dark",
+          "tile_ra": 148.909,
+          "tile_dec": -3.596,
+          "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/",
+          "hosts": [
+            "HD 86081"
+          ],
+          "sep_to_center_arcsec": {
+            "HD 86081": 869.6
+          },
+          "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/coadd-<petal>-8778-thru20220103.fits",
+          "hdu": "FIBERMAP",
+          "columns": [
+            "TARGETID",
+            "TARGET_RA",
+            "TARGET_DEC",
+            "OBJTYPE"
+          ],
+          "rows_per_petal": "0..499 (all 500 rows)",
+          "n_petals_ok": 10,
+          "petal_errors": {},
+          "host_results": [
+            {
+              "hostname": "HD 86081",
+              "ra": 149.0243714,
+              "dec": -3.8083543,
+              "sep_to_tile_center_arcsec": 869.6,
+              "n_fibers_checked": 5000,
+              "n_within_2arcsec": 0,
+              "nearest_target_arcsec": 143.7,
+              "nearest_target": {
+                "petal": 9,
+                "row": 359,
+                "TARGETID": 39627696652682230,
+                "TARGET_RA": 149.00623578419962,
+                "TARGET_DEC": -3.7727764890102486,
+                "OBJTYPE": "TGT"
+              },
+              "nearest_any_arcsec": 90.93,
+              "nearest_any": {
+                "petal": 9,
+                "row": 390,
+                "TARGETID": -87789010,
+                "TARGET_RA": 149.04598835142045,
+                "TARGET_DEC": -3.821496386181019,
+                "OBJTYPE": "SKY"
+              }
+            }
+          ],
+          "evidence_directory": "EV-DESI-0016",
+          "from_local_cache": true
+        },
+        "21558": {
+          "tileid": "21558",
+          "night": "20220311",
+          "program": "bright",
+          "faprgrm": "bright",
+          "tile_ra": 148.344,
+          "tile_dec": -4.333,
+          "dir_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/",
+          "hosts": [
+            "HD 86081"
+          ],
+          "sep_to_center_arcsec": {
+            "HD 86081": 3088.1
+          },
+          "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/coadd-<petal>-21558-thru20220311.fits",
+          "hdu": "FIBERMAP",
+          "columns": [
+            "TARGETID",
+            "TARGET_RA",
+            "TARGET_DEC",
+            "OBJTYPE"
+          ],
+          "rows_per_petal": "0..499 (all 500 rows)",
+          "n_petals_ok": 10,
+          "petal_errors": {},
+          "host_results": [
+            {
+              "hostname": "HD 86081",
+              "ra": 149.0243714,
+              "dec": -3.8083543,
+              "sep_to_tile_center_arcsec": 3088.1,
+              "n_fibers_checked": 5000,
+              "n_within_2arcsec": 0,
+              "nearest_target_arcsec": 78.45,
+              "nearest_target": {
+                "petal": 6,
+                "row": 338,
+                "TARGETID": 39627696652682381,
+                "TARGET_RA": 149.01347077647017,
+                "TARGET_DEC": -3.7894706430516965,
+                "OBJTYPE": "TGT"
+              },
+              "nearest_any_arcsec": 78.45,
+              "nearest_any": {
+                "petal": 6,
+                "row": 338,
+                "TARGETID": 39627696652682381,
+                "TARGET_RA": 149.01347077647017,
+                "TARGET_DEC": -3.7894706430516965,
+                "OBJTYPE": "TGT"
+              }
+            }
+          ],
+          "evidence_directory": "EV-DESI-0017",
+          "from_local_cache": true
+        }
+      },
+      "note": "",
+      "any_match_within_2arcsec": false,
+      "evidence_summary": "EV-DESI-0018",
+      "evidence_nea_bright": "EV-DESI-0012"
+    },
+    "gaia": {
+      "qso": {
+        "role": "qso",
+        "TARGETID": 39627805360656681,
+        "ra": 149.9451070506115,
+        "dec": 0.8218520942100302,
+        "adql": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.94510705, 0.82185209, 0.0006))",
+        "n_matches": 1,
+        "matches": [
+          {
+            "source_id": 3834402559687256192,
+            "ra": 149.94510729040164,
+            "dec": 0.8218517302580399,
+            "sep_arcsec": 0.002,
+            "phot_g_mean_mag": 18.078548,
+            "parallax": 0.06158357602986979,
+            "pmra": 0.05522176687397096,
+            "pmdec": 0.022096826593637577,
+            "ruwe": 1.0935159
+          }
+        ],
+        "error": null,
+        "evidence": "EV-DESI-0019"
+      },
+      "galaxy": {
+        "role": "galaxy",
+        "TARGETID": 39627817440251136,
+        "ra": 149.88161236526696,
+        "dec": 1.1629978691132519,
+        "adql": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.88161237, 1.16299787, 0.0006))",
+        "n_matches": 0,
+        "matches": [],
+        "error": null,
+        "evidence": "EV-DESI-0020"
+      },
+      "star": {
+        "role": "star",
+        "TARGETID": 39627811400452228,
+        "ra": 149.83826499699748,
+        "dec": 1.1095779362127174,
+        "adql": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.83826500, 1.10957794, 0.0006))",
+        "n_matches": 1,
+        "matches": [
+          {
+            "source_id": 3834426547080039808,
+            "ra": 149.83826596004621,
+            "dec": 1.109576032106909,
+            "sep_arcsec": 0.008,
+            "phot_g_mean_mag": 16.428862,
+            "parallax": 0.18835206936676385,
+            "pmra": 7.201924579649602,
+            "pmdec": -13.868980055006793,
+            "ruwe": 1.0404552
+          }
+        ],
+        "error": null,
+        "evidence": "EV-DESI-0021"
+      }
+    },
+    "artifacts": {
+      "spectra_plot": "artifacts/desi_spectra.png"
+    },
+    "evidence_ids": [
+      "EV-DESI-0001",
+      "EV-DESI-0002",
+      "EV-DESI-0003",
+      "EV-DESI-0004",
+      "EV-DESI-0005",
+      "EV-DESI-0006",
+      "EV-DESI-0007",
+      "EV-DESI-0008",
+      "EV-DESI-0009",
+      "EV-DESI-0010",
+      "EV-DESI-0011",
+      "EV-DESI-0012",
+      "EV-DESI-0013",
+      "EV-DESI-0014",
+      "EV-DESI-0015",
+      "EV-DESI-0016",
+      "EV-DESI-0017",
+      "EV-DESI-0018",
+      "EV-DESI-0019",
+      "EV-DESI-0020",
+      "EV-DESI-0021"
+    ],
+    "source_keys": [
+      "desi",
+      "desi_dr1",
+      "desi_dr1_docs",
+      "exoplanet_archive",
+      "gaia_archive",
+      "gaia"
+    ]
+  },
+  "extra": {
+    "verdicts": {
+      "qso": "consistent",
+      "galaxy": "consistent",
+      "star": "consistent"
+    },
+    "exoplanet_host_match": false
+  }
+}

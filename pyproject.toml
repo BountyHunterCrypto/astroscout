@@ -1,0 +1,11 @@
+[project]
+name = "astroscout"
+version = "0.1.0"
+description = "Evidence-first astronomy pipelines: exoplanet transit searches, JWST atmosphere follow-up, Rubin/Legacy Survey asteroid cross-matching, DESI spectra, Gaia and Hipparcos astrometry."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "projects"]
+addopts = "-ra --import-mode=importlib"

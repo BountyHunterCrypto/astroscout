@@ -1,0 +1,18 @@
+[
+{"pl_name": "HAT-P-7 b",
+"hostname": "HAT-P-7",
+"ra": 292.2471900,
+"dec": 47.9695429,
+"pl_orbper": 2.20474000000,
+"pl_trandep": 0.60000000,
+"pl_trandur": 3.8821600,
+"pl_rade": 16.92559000,
+"pl_ratror": 0.07540800,
+"pl_tranmid": 2454954.35857200,
+"sy_pnum": 1,
+"st_rad": 2.000000,
+"st_teff": 6389.00,
+"disc_facility": "HATNet",
+"discoverymethod": "Transit",
+"sy_vmag": 10.4810000}
+]
