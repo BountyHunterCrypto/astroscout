@@ -1,0 +1,17 @@
+{
+  "gaia_epoch_name": "J2016.0",
+  "gaia_epoch_year": 2016.0,
+  "gaia_epoch_jd": 2457389.0,
+  "gaia_time_scale": "TCB",
+  "hipparcos_epoch_name": "J1991.25",
+  "hipparcos_epoch_year": 1991.25,
+  "hipparcos_epoch_jd": 2448349.0625,
+  "baseline_years": 24.75,
+  "baseline_days": 9039.9375,
+  "baseline_days_from_years": 9039.9375,
+  "baseline_consistent": true,
+  "days_per_julian_year": 365.25,
+  "check_gaia_jd_expected": 2457389.0,
+  "check_hipparcos_jd_expected": 2448349.0625,
+  "check_baseline_days_expected": 9039.9375
+}

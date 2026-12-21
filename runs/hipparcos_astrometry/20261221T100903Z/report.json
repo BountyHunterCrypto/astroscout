@@ -2,7 +2,7 @@
   "project": "hipparcos_astrometry",
   "title": "Hipparcos-Gaia proper-motion anomaly screening of known exoplanet hosts",
   "run_dir": "runs/hipparcos_astrometry/20261221T100903Z",
-  "generated_at_utc": "2026-12-21T14:53:25Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "summary": "We paired Hipparcos-2 (J1991.25) with Gaia DR3 (J2016.0) astrometry for **15 bright, well-known exoplanet hosts**. **15** have a Hipparcos-2 counterpart and **14** have a usable Gaia DR3 five-parameter solution, giving a **24.75-yr** baseline. Using the simplified proper-motion-anomaly statistics defined below (flag threshold: 2D chi >= 4σ or any component >= 4σ), **8 of 14 hosts are flagged as acceleration candidates**: **gam Cep** (111.0σ), **tau Boo** (101.8σ), **HD 206893** (21.3σ), **HD 39091** (9.2σ), **eps Eri** (7.4σ), **HR 8799** (7.1σ), **bet Pic** (6.2σ), **ups And** (4.3σ). 7 reach the strong tier (>= 5σ). The strongest anomalies are tau Boo (consistent with its massive hot Jupiter, K ~ 9 mas/yr) and gam Cep (far too large for its planet; a known stellar binary companion and/or bright-star systematics are more plausible). HD 206893, HD 39091/pi Men, bet Pic, eps Eri and HR 8799 show anomalies consistent in order of magnitude with their known massive long-period or imaged companions; ups And is flagged only marginally and has RUWE = 7.25. Hot-Jupiter hosts with lower-mass planets (51 Peg, HD 209458, HD 189733, 55 Cnc, HD 80606) and iot Dra are not flagged (HD 189733 is borderline at ~4.0σ). **No new planet or companion is discovered here: every flag is a screening result, and a high significance can also come from a stellar companion or catalogue systematics.**",
   "sections": [
     {

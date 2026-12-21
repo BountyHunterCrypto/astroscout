@@ -1,0 +1,209 @@
+{
+  "curve": "planet_removed",
+  "period_days": 6.267823,
+  "duration_days": 0.12370833333333332,
+  "stellar_radius_rsun": 1.19,
+  "seed": 42,
+  "n_injections": 10,
+  "depths_ppm": [
+    50.0,
+    75.0,
+    100.0,
+    150.0,
+    200.0,
+    270.0,
+    350.0,
+    450.0,
+    600.0
+  ],
+  "period_grid_days": [
+    5.5,
+    7.0
+  ],
+  "n_periods_searched": 405,
+  "durations_days": [
+    0.08,
+    0.1,
+    0.12,
+    0.15,
+    0.18
+  ],
+  "frequency_factor": 1.0,
+  "recovery_criterion": {
+    "period_tol_relative": 0.01,
+    "depth_tol_relative": 0.25,
+    "definition": "|P_rec - P_inj|/P_inj < 0.01 AND |depth_rec - depth_inj|/depth_inj < 0.25"
+  },
+  "bls": "astropy BoxLeastSquares likelihood objective, local period grid 5.5-7.0 d",
+  "mask": {
+    "rule": "remove cadences with |phase x period| <= duration/2 + 1.5 x cadence = 0.063938 d around the baseline BLS mid-transit times",
+    "period_days": 6.267721575421127,
+    "t0_days": 1.6760000000000002,
+    "duration_days": 0.12370833333333332,
+    "cadence_days": 0.0013889175634176354,
+    "margin_factor": 1.5,
+    "margin_days": 0.002083376345126453,
+    "half_window_days": 0.06393754301179311,
+    "window_days": 0.12787508602358622,
+    "n_transits_in_span": 5,
+    "n_before": 20250,
+    "n_masked": 459,
+    "n_after": 19791,
+    "mask_fraction": 0.02266666666666667,
+    "mask_percent": 2.2666666666666666,
+    "baseline_before_days": 28.806155667630264,
+    "baseline_after_days": 28.806155667630264,
+    "scatter_ppm_before": 170.54676718734967,
+    "scatter_ppm_after": 165.862520004079
+  },
+  "completeness_table": [
+    {
+      "depth_inj_ppm": 50.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 106.97487333754125,
+      "median_depth_rec_ppm": 104.28997098677345,
+      "mean_snr": 27.33829137803275,
+      "rp_over_rs": 0.007071067811865475,
+      "rp_rearth": 0.9178277132499758
+    },
+    {
+      "depth_inj_ppm": 75.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 105.27416116129874,
+      "median_depth_rec_ppm": 103.82735507450082,
+      "mean_snr": 27.23526703151333,
+      "rp_over_rs": 0.008660254037844387,
+      "rp_rearth": 1.124104784623978
+    },
+    {
+      "depth_inj_ppm": 100.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 119.7531668022086,
+      "median_depth_rec_ppm": 113.10756399411332,
+      "mean_snr": 29.996352426641682,
+      "rp_over_rs": 0.01,
+      "rp_rearth": 1.2980043999999997
+    },
+    {
+      "depth_inj_ppm": 150.0,
+      "n": 10,
+      "n_recovered": 4,
+      "completeness": 0.4,
+      "completeness_err": 0.15491933384829668,
+      "mean_depth_rec_ppm": 135.24774679456817,
+      "median_depth_rec_ppm": 116.71202363532048,
+      "mean_snr": 30.951681659591664,
+      "rp_over_rs": 0.01224744871391589,
+      "rp_rearth": 1.5897242319437164
+    },
+    {
+      "depth_inj_ppm": 200.0,
+      "n": 10,
+      "n_recovered": 9,
+      "completeness": 0.9,
+      "completeness_err": 0.09486832980505137,
+      "mean_depth_rec_ppm": 189.20730677104504,
+      "median_depth_rec_ppm": 184.59028618559563,
+      "mean_snr": 40.75405627262835,
+      "rp_over_rs": 0.01414213562373095,
+      "rp_rearth": 1.8356554264999516
+    },
+    {
+      "depth_inj_ppm": 270.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 269.8896635712591,
+      "median_depth_rec_ppm": 268.7738042396211,
+      "mean_snr": 58.67326580411948,
+      "rp_over_rs": 0.016431676725154984,
+      "rp_rearth": 2.132838868862876
+    },
+    {
+      "depth_inj_ppm": 350.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 333.59459554152966,
+      "median_depth_rec_ppm": 326.07537084198935,
+      "mean_snr": 73.80887305968997,
+      "rp_over_rs": 0.01870828693386971,
+      "rp_rearth": 2.428343875662539
+    },
+    {
+      "depth_inj_ppm": 450.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 441.6041404560621,
+      "median_depth_rec_ppm": 427.8302734188966,
+      "mean_snr": 96.56411842692413,
+      "rp_over_rs": 0.021213203435596427,
+      "rp_rearth": 2.7534831397499278
+    },
+    {
+      "depth_inj_ppm": 600.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 593.9608167479942,
+      "median_depth_rec_ppm": 588.4817200745631,
+      "mean_snr": 131.65185441748648,
+      "rp_over_rs": 0.02449489742783178,
+      "rp_rearth": 3.1794484638874327
+    }
+  ],
+  "threshold_50": {
+    "target": 0.5,
+    "reached": true,
+    "depth_ppm": 160.0,
+    "lower_limit_ppm": null,
+    "bracket_ppm": [
+      150.0,
+      200.0
+    ],
+    "censored": null,
+    "note": "linear interpolation between completeness 0.40 at 150 ppm and 0.90 at 200 ppm",
+    "rp_over_rs": 0.012649110640673518,
+    "rp_rearth": 1.6418601267681043
+  },
+  "threshold_90": {
+    "target": 0.9,
+    "reached": true,
+    "depth_ppm": 200.0,
+    "lower_limit_ppm": null,
+    "bracket_ppm": [
+      150.0,
+      200.0
+    ],
+    "censored": null,
+    "note": "linear interpolation between completeness 0.40 at 150 ppm and 0.90 at 200 ppm",
+    "rp_over_rs": 0.01414213562373095,
+    "rp_rearth": 1.8356554264999516
+  },
+  "real_planet_reference": {
+    "archive_depth_ppm": 267.59000000000003,
+    "bls_depth_ppm": 269.3939040120838,
+    "completeness_at_270ppm_bin": 1.0,
+    "n_recovered_at_270ppm_bin": 10,
+    "n_at_270ppm_bin": 10,
+    "completeness_at_archive_depth": 0.9965571428571429,
+    "completeness_at_bls_depth": 0.9991341485886911,
+    "rp_rearth_from_archive_depth": 2.1232987516720216,
+    "rp_rearth_from_bls_depth": 2.1304436255984793,
+    "rp_archive_rearth": 2.10728837
+  }
+}

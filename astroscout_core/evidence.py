@@ -32,6 +32,7 @@ class EvidenceRecord:
     source_name: str
     source_url: str
     query_url: str | None = None
+    request_url: str | None = None   # URL actually requested (before redirects), used by replay
     query: Any = None
     doi: str | None = None
     citation: str | None = None
@@ -124,12 +125,14 @@ class EvidenceStore:
         from_cache = False
         stale_reason: str | None = None
         query_url = url
+        request_url: str | None = None
 
         data: bytes | None = None
         name_hint = raw_name
         if response is not None:
             data = response.content
             query_url = url or response.url
+            request_url = response.request_url or response.url
             retrieved_at = response.retrieved_at
             status_code = response.status_code
             from_cache = response.from_cache
@@ -171,6 +174,7 @@ class EvidenceStore:
             source_name=src.name,
             source_url=source_url or src.url,
             query_url=query_url,
+            request_url=request_url,
             query=to_jsonable(query),
             doi=doi or src.doi,
             citation=citation or src.citation,
@@ -223,6 +227,24 @@ class EvidenceStore:
                     changed += 1
         return changed
 
+    def ensure_request_urls(self) -> int:
+        """Populate ``request_url`` for records written before that field existed.
+
+        Redirected downloads (e.g. MAST -> S3) stored the final URL in
+        ``query_url`` and the originally requested URL in ``query['download_url']``;
+        everything else was requested at ``query_url``.
+        """
+        changed = 0
+        for r in self.records:
+            if not r.request_url:
+                q = r.query
+                if isinstance(q, dict) and isinstance(q.get("download_url"), str):
+                    r.request_url = q["download_url"]
+                else:
+                    r.request_url = r.query_url
+                changed += 1
+        return changed
+
     # ------------------------------------------------------------------ rendering
     def markdown(self, detailed: bool = True) -> str:
         if not self.records:
@@ -241,6 +263,8 @@ class EvidenceStore:
             if r.citations:
                 out.append(f"- **Citations for this data/source:** {refs_markdown(r.citations)}")
             out.append(f"- **Landing page:** <{r.source_url}>")
+            if r.request_url and r.request_url != r.query_url:
+                out.append(f"- **Request URL (before redirects):** <{r.request_url}>")
             if r.query_url:
                 out.append(f"- **Exact query / download URL:** <{r.query_url}>")
             if r.query:
@@ -270,6 +294,7 @@ class EvidenceStore:
     def save(self) -> dict[str, Any]:
         """Write evidence.json, evidence.md and return the summary dict."""
         self.ensure_citations()
+        self.ensure_request_urls()
         payload = {
             "project": self.project,
             "prefix": self.prefix,

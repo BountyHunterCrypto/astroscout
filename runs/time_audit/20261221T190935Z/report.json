@@ -1,0 +1,1710 @@
+{
+  "project": "time_audit",
+  "title": "Time-standard audit — UTC, TAI, TT, TDB, TCB, BTJD, BKJD, MJD and Gaia/Hipparcos epochs in AstroScout cross-matches",
+  "run_dir": "runs/time_audit/20261221T190935Z",
+  "generated_at_utc": "2026-12-21T19:10:06Z",
+  "summary": "This audit quantifies the time scales and epochs used across the archives AstroScout cross-matches and measures their impact on real data. At **2026-12-21T00:00:00 UTC**: **TAI−UTC = 37.000 s**, **TT−UTC = 69.184 s**, **TDB−UTC = 69.184 s** (TDB−TT = -0.402 ms), and **TCB−UTC = 93.634 s** (TCB−TT = 24.450 s at this epoch). **Rubin/Fink TAI→UTC:** for 4 known Solar System objects (253 Fink detections, topocentric JPL Horizons predictions at Rubin X05), treating `midpointMjdTai` (MJD TAI) as UTC gives median (O−C) residuals of 0.144″ (2003 BU55); 0.204″ (2006 KC102); 0.136″ (2010 LD94); 0.114″ (2015 QM18); removing the 37 s offset reduces the median for **3 of 4 objects**: 2003 BU55 0.144″ → 0.016″; 2006 KC102 0.204″ → 0.064″; 2010 LD94 0.136″ → 0.057″ (improvements matching the predicted 37 s sky-plane shifts). The exception is 2015 QM18 0.114″ → 0.228″ (Fink ephemeris vs corrected Horizons 0.174″; SBDB orbit solution 23, 198 obs, last obs 2024-06-03): there a ~0.1–0.2″ orbit-level offset between Fink's Miriade ephemeris and JPL Horizons is comparable to the predicted 37 s shift and masks it in the raw residual. **Transit epochs:** pi Men c `pl_tranmid` 2458325.5041 BJD converts to BTJD 1325.5041; extrapolated with P = 6.267823 d to the TESS sector-89 transit (cycle 382) it predicts BTJD 3719.812486, **-64.0 s** from the measured 3719.811745. HAT-P-7 b `pl_tranmid` 2454954.358572 BJD converts to BKJD 121.358572; cycle 24 predicts BKJD 174.272332 (cycle 44 = 218.367132), **+157.7 s** from the measured 174.274157. Using the wrong mission offset (2457000 vs 2454833, a 2167 d difference) would shift the predicted transits by +39.98 h (TESS) and -6.18 h (Kepler). **Catalogue epochs:** Gaia DR3 J2016.0 = JD 2457389.0 (TCB) and Hipparcos J1991.25 = JD 2448349.0625 give a baseline of **24.75 Julian years = 9039.9375 days**. **Verdict: `time_standard_audit_completed`.**",
+  "sections": [
+    {
+      "title": "Time-scale audit table",
+      "markdown": "- **Reference epoch:** 2026-12-21T00:00:00 UTC (JD 2461395.5)\n- **TAI − UTC:** 37.000000 s (37 s constant since 2017-01-01)\n- **TT − UTC:** 69.184014 s (= TAI + 32.184 s)\n- **TDB − UTC:** 69.183612 s\n- **TDB − TT:** -0.402 ms (periodic term within ±1.7 ms)\n- **TCB − UTC:** 93.633610 s (TCB − TT = 24.450 s)\n- **BTJD / BKJD / MJD zero points:** BJD − 2457000 / BJD − 2454833 / JD − 2400000.5; BTJD − BKJD = 2167 d\n- **Gaia DR3 / Hipparcos epochs:** J2016.0 = JD 2457389.0 (TCB) / J1991.25 = JD 2448349.0625; baseline 9039.9375 d = 24.75 yr\n\n| Scale / epoch | Used by | Definition | Offset or epoch | Notes |\n| --- | --- | --- | --- | --- |\n| UTC | MPC observations, ground-based logs, calendar dates | Coordinated Universal Time (leap seconds) | 0 s (reference) | All conversions below start from JD(UTC). |\n| TAI | Rubin/LSST alert midpointMjdTai; leap-second-free atomic time | International Atomic Time | UTC + 37.000 s | Rubin midpointMjdTai is MJD(TAI): subtract 37 s (in 2026) to compare with UTC/Horizons. |\n| TT | ephemeris time argument, Gaia reference epochs | Terrestrial Time = TAI + 32.184 s | UTC + 69.184 s | TT-UTC = 69.184 s while TAI-UTC = 37 s. |\n| TDB | JPL Horizons ephemerides, BJD (TESS BTJD, Kepler BKJD) | Barycentric Dynamical Time (TT + periodic ~1.7 ms terms) | UTC + 69.184 s (TDB-TT = -0.402 ms at reference epoch) | BJD = JD(TDB); BTJD = BJD - 2457000; BKJD = BJD - 2454833. |\n| TCB | Gaia astrometry reference epoch J2016.0 | Barycentric Coordinate Time | UTC + 93.634 s | Gaia DR3 positions refer to epoch J2016.0 = JD 2457389.0 (TCB); Hipparcos to J1991.25 = JD 2448349.0625. |\n| BTJD | TESS SPOC light curves (TIME column) | BJD - 2457000 | BJD = BTJD + 2457000 | Compare with Exoplanet Archive pl_tranmid (full BJD) only after subtracting 2457000. |\n| BKJD | Kepler light curves (TIME column) | BJD - 2454833 | BJD = BKJD + 2454833 | Kepler archive pl_tranmid is full BJD. |\n| MJD | Fink/Rubin detections (MJD TAI), Tractor mjd_min/mjd_max (MJD UTC) | JD - 2400000.5 | JD = MJD + 2400000.5 | Rubin/Fink midpointMjdTai is TAI; Legacy Survey Tractor mjd_min/mjd_max are UTC. |\n| J2016.0 | Gaia DR3 astrometry | Julian year 2016.0 | JD 2457389.0 | Baseline from Hipparcos J1991.25: 24.75 yr = 9039.9375 d (JD 2457389.0 - 2448349.0625). |\n| J1991.25 | Hipparcos-2 astrometry | Julian year 1991.25 | JD 2448349.0625 | Hipparcos-Gaia baseline = (J2016.0 - J1991.25) = 24.75 yr. |\n\n*Note:* the 'Offset or epoch' and 'Notes' columns of the table above are reproduced verbatim from `astroscout_core.time_audit.audit_table()`. Its catalogue-epoch values and notes (J2016.0 = JD 2457389.0 TCB, J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 yr) agree with the computed values listed above.\n\nEvidence: [EV-TIME-0001](https://www.astropy.org/) (computed table, astropy). Plot: [`artifacts/time_offsets.png`](artifacts/time_offsets.png).\n\n**Observed-minus-computed (O-C) residuals.** An ephemeris service (JPL Horizons) predicts the apparent RA/Dec of an object at the time of each observation from its orbit. Subtracting the predicted from the observed position gives the O-C residual. For a known, well-observed object the residuals should be small (sub-arcsecond for a good orbit, a few arcsec for a recently discovered object) and show no systematic trend; large or drifting residuals would indicate a mis-identification, an orbit problem, or a different object. This is the core quantitative test that a Rubin/Legacy Survey detection really is the known object it was matched to. [ref](https://ssd.jpl.nasa.gov/horizons/) [ref](https://www.minorplanetcenter.net/)",
+      "level": 2
+    },
+    {
+      "title": "Rubin/Fink SSO astrometry: TAI−UTC before and after",
+      "markdown": "Rubin/Fink `midpointMjdTai` is an MJD in the **TAI** time scale. JPL Horizons `TLIST` values are **JD(UTC)**. For each detection we asked Horizons for the topocentric astrometric position at Rubin Observatory (`CENTER='X05@399'`, `QUANTITIES='1,20'`, `EXTRA_PREC='YES'`) twice: **uncorrected** = `midpointMjdTai + 2400000.5` fed directly as JD(UTC) (what happens when the TAI label is ignored), and **corrected** = `time_audit.tai_to_utc_jd(midpointMjdTai + 2400000.5)`, which removes TAI−UTC = 37 s. The residuals are great-circle separations between the observed Fink ICRF RA/Dec and the Horizons predictions. The candidate objects (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18) were chosen because Fink lists Rubin detections for them; all have ≥ 5 astrometric detections and none was dropped on the basis of its residual outcome.\n\n| Object | N | Arc (d) | Bands (count) | Median uncorr. (″) | Median corr. (″) | RMS uncorr. (″) | RMS corr. (″) | Max uncorr. (″) | Max corr. (″) | Predicted 37 s shift (″) | Median improvement (″) | Ratio corr/uncorr | Detections improved | Fink eph vs corr. Horizons (″) | Verdict |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2003 BU55 | 104 | 54.0 | g:12, i:18, r:21, u:32, z:21 | 0.144 | 0.016 | 0.159 | 0.041 | 0.297 | 0.206 | 0.146 | 0.128 | 0.114 | 98% | 0.013 | improved |\n| 2006 KC102 | 53 | 138.6 | i:46, r:2, z:5 | 0.204 | 0.064 | 0.269 | 0.076 | 0.558 | 0.191 | 0.197 | 0.140 | 0.312 | 100% | 0.019 | improved |\n| 2010 LD94 | 84 | 51.0 | g:20, i:25, r:21, z:18 | 0.136 | 0.057 | 0.142 | 0.081 | 0.306 | 0.249 | 0.125 | 0.079 | 0.419 | 83% | 0.027 | improved |\n| 2015 QM18 | 12 | 20.9 | i:4, z:8 | 0.114 | 0.228 | 0.125 | 0.239 | 0.201 | 0.307 | 0.242 | -0.114 | 1.997 | 0% | 0.174 | worse (orbit offset) |\n\n- **2003 BU55** (n = 104, 54.0 d): apparent rate ≈ 0.095 deg/day from the median separation between the uncorrected and corrected Horizons predictions (0.146″ over 37 s); uncorrected median 0.144″ → corrected 0.016″. Fink's own ephemeris differs from corrected Horizons by 0.013″ (0.143″ vs uncorrected); its reported median ephOffset is 0.019″. SBDB: orbit solution 47, 1916 obs, fit RMS 0.54″, last obs 2026-03-20. Evidence [EV-TIME-0002](https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2003+BU55&output-format=json) (Fink SSO), [EV-TIME-0004](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272003+BU55%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.49910634+2461135.49957471+2461135.50239329+2461136.51993735+2461136.52040534+2461136.52289331+2461136.52335990+2461138.57589603+2461138.57878188+2461138.57924868+2461140.57860849+2461140.57907282+2461140.58084062+2461140.58130733+2461141.57240135+2461141.57472157+2461141.57519468+2461141.62484059+2461141.62531287+2461141.67177138+2461142.56471502+2461142.56527085+2461142.56725058+2461142.56968923+2461142.57015392+2461143.50224188+2461143.50279989+2461143.50335898+2461143.55420085+2461143.55466376+2461143.55643239+2461143.55689615+2461143.55877258+2461143.55932566+2461143.55988332+2461144.56009043+2461144.56310604+2461144.56553274+2461144.56599867+2461144.56794545+2461144.59261878+2461145.62629565+2461145.62823051+2461145.62878728+2461145.62934547+2461145.63007987+2461145.63063941+2461146.58039246+2461146.59195130+2461160.50567353+2461160.50796299+2461160.50843688+2461160.56979167+2461160.57026106+2461161.59061362+2461161.59108499+2461162.56951306+2461172.50234248+2461172.50422319+2461172.50468905%27&EXTRA_PREC=%27YES%27), [EV-TIME-0006](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272003+BU55%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461173.48036160+2461173.48083174+2461173.48269662+2461173.48325237+2461173.48381195+2461173.48441277+2461173.48497798+2461173.48553286+2461173.48790189+2461177.48641421+2461177.48689409+2461177.48920126+2461177.49011938+2461178.49599810+2461178.49783823+2461178.49859302+2461178.49916628+2461178.49977214+2461178.50173511+2461178.50421448+2461178.50469608+2461179.48076791+2461179.48278814+2461179.48325485+2461179.48646728+2461180.46962664+2461180.48197888+2461180.49121652+2461180.49168292+2461180.49357040+2461180.49564280+2461180.49619893+2461180.49678346+2461180.49873215+2461180.49920761+2461186.47679007+2461186.47725653+2461186.47902377+2461186.47949097+2461187.46354313+2461187.47514520+2461187.48054500+2461187.48102346+2461189.53304846%27&EXTRA_PREC=%27YES%27) (Horizons, corrected), [EV-TIME-0005](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272003+BU55%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.49953458+2461135.50000295+2461135.50282153+2461136.52036559+2461136.52083358+2461136.52332155+2461136.52378815+2461138.57632427+2461138.57921012+2461138.57967693+2461140.57903673+2461140.57950106+2461140.58126886+2461140.58173557+2461141.57282960+2461141.57514981+2461141.57562292+2461141.62526883+2461141.62574111+2461141.67219962+2461142.56514326+2461142.56569909+2461142.56767882+2461142.57011747+2461142.57058216+2461143.50267013+2461143.50322813+2461143.50378722+2461143.55462909+2461143.55509200+2461143.55686063+2461143.55732439+2461143.55920083+2461143.55975390+2461143.56031156+2461144.56051867+2461144.56353428+2461144.56596098+2461144.56642691+2461144.56837369+2461144.59304702+2461145.62672390+2461145.62865875+2461145.62921552+2461145.62977371+2461145.63050811+2461145.63106765+2461146.58082070+2461146.59237954+2461160.50610177+2461160.50839123+2461160.50886512+2461160.57021991+2461160.57068930+2461161.59104186+2461161.59151324+2461162.56994131+2461172.50277072+2461172.50465143+2461172.50511729%27&EXTRA_PREC=%27YES%27), [EV-TIME-0007](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272003+BU55%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461173.48078984+2461173.48125998+2461173.48312486+2461173.48368061+2461173.48424019+2461173.48484101+2461173.48540622+2461173.48596110+2461173.48833013+2461177.48684245+2461177.48732233+2461177.48962950+2461177.49054762+2461178.49642634+2461178.49826647+2461178.49902127+2461178.49959452+2461178.50020039+2461178.50216335+2461178.50464272+2461178.50512432+2461179.48119615+2461179.48321638+2461179.48368309+2461179.48689552+2461180.47005488+2461180.48240712+2461180.49164476+2461180.49211116+2461180.49399864+2461180.49607104+2461180.49662717+2461180.49721170+2461180.49916039+2461180.49963585+2461186.47721831+2461186.47768477+2461186.47945201+2461186.47991921+2461187.46397137+2461187.47557344+2461187.48097324+2461187.48145170+2461189.53347670%27&EXTRA_PREC=%27YES%27) (Horizons, uncorrected), [EV-TIME-0003](https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2003+BU55&phys-par=1&ca-data=1) (SBDB).\n- **2006 KC102** (n = 53, 138.6 d): apparent rate ≈ 0.128 deg/day from the median separation between the uncorrected and corrected Horizons predictions (0.197″ over 37 s); uncorrected median 0.204″ → corrected 0.064″. Fink's own ephemeris differs from corrected Horizons by 0.019″ (0.179″ vs uncorrected); its reported median ephOffset is 0.065″. SBDB: orbit solution 21, 153 obs, fit RMS 0.6″, last obs 2025-03-03. Evidence [EV-TIME-0008](https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2006+KC102&output-format=json) (Fink SSO), [EV-TIME-0010](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272006+KC102%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-25%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.89433775+2461218.89481555+2461218.92426486+2461218.92475135+2461219.89927307+2461219.91266977+2461221.86659100+2461221.89635916+2461233.84933875+2461233.84979001+2461233.87844888+2461233.87889371+2461343.56551245+2461350.54664368+2461350.54709914+2461350.54798522+2461350.54843225+2461354.52074526+2461355.66304683+2461356.52373458+2461356.52458915+2461356.52503565+2461356.52546357+2461356.52588437+2461356.52634967+2461356.52677660+2461356.52719801+2461356.52765335+2461356.52809094+2461356.52851087+2461356.52894942+2461356.52937555+2461356.52979799+2461356.53022811+2461356.53065494+2461356.53108091+2461356.53152308+2461356.53525988+2461356.56082451+2461357.52308110+2461357.52397905+2461357.52439733+2461357.52482634+2461357.52527281+2461357.52569919+2461357.52613741+2461357.52658628+2461357.52702293+2461357.52745629+2461357.52790435+2461357.52832501+2461357.52876407+2461357.52921462%27&EXTRA_PREC=%27YES%27) (Horizons, corrected), [EV-TIME-0011](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272006+KC102%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-25%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.89476599+2461218.89524379+2461218.92469310+2461218.92517959+2461219.89970131+2461219.91309801+2461221.86701924+2461221.89678740+2461233.84976699+2461233.85021825+2461233.87887712+2461233.87932195+2461343.56594069+2461350.54707192+2461350.54752738+2461350.54841346+2461350.54886049+2461354.52117350+2461355.66347507+2461356.52416283+2461356.52501739+2461356.52546389+2461356.52589181+2461356.52631261+2461356.52677791+2461356.52720484+2461356.52762625+2461356.52808159+2461356.52851918+2461356.52893911+2461356.52937766+2461356.52980379+2461356.53022623+2461356.53065635+2461356.53108318+2461356.53150915+2461356.53195132+2461356.53568812+2461356.56125275+2461357.52350934+2461357.52440730+2461357.52482557+2461357.52525458+2461357.52570105+2461357.52612743+2461357.52656565+2461357.52701453+2461357.52745117+2461357.52788454+2461357.52833259+2461357.52875325+2461357.52919231+2461357.52964286%27&EXTRA_PREC=%27YES%27) (Horizons, uncorrected), [EV-TIME-0009](https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2006+KC102&phys-par=1&ca-data=1) (SBDB).\n- **2010 LD94** (n = 84, 51.0 d): apparent rate ≈ 0.081 deg/day from the median separation between the uncorrected and corrected Horizons predictions (0.125″ over 37 s); uncorrected median 0.136″ → corrected 0.057″. Fink's own ephemeris differs from corrected Horizons by 0.027″ (0.124″ vs uncorrected); its reported median ephOffset is 0.054″. SBDB: orbit solution 17, 93 obs, fit RMS 0.51″, last obs 2026-02-23. Evidence [EV-TIME-0012](https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2010+LD94&output-format=json) (Fink SSO), [EV-TIME-0014](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272010+LD94%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.49910634+2461135.49957471+2461135.50239329+2461135.50285952+2461135.54288946+2461136.51993735+2461136.52040534+2461136.52289331+2461136.55988758+2461136.56032987+2461137.57035184+2461137.57081752+2461137.57330654+2461137.57378068+2461137.60762015+2461137.61011684+2461137.61058412+2461137.66529009+2461137.66575884+2461137.66847728+2461138.57589603+2461138.57878188+2461140.57860849+2461140.57907282+2461140.58084062+2461140.58130733+2461140.60554097+2461140.62988886+2461141.57240135+2461141.57472157+2461141.57519468+2461141.62484059+2461141.67177138+2461141.68593035+2461142.56725058+2461142.57015392+2461143.55420085+2461143.55466376+2461143.55643239+2461143.55689615+2461144.56009043+2461144.56794545+2461144.56838998+2461144.59261878+2461145.62583172+2461145.62629565+2461145.63320892+2461145.63367429+2461146.59195130+2461151.52774243+2461151.53492647+2461151.53539174+2461152.58271528+2461152.58509032+2461152.58556216+2461160.50567353+2461160.50796299+2461160.50843688+2461160.57026106+2461160.57256955%27&EXTRA_PREC=%27YES%27), [EV-TIME-0016](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272010+LD94%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461161.59108499+2461162.56577623+2461162.56763376+2461162.56951306+2461172.50187951+2461172.50234248+2461172.50422319+2461172.50468905+2461173.48036160+2461173.48743878+2461173.48790189+2461177.48641421+2461177.48689409+2461178.50421448+2461178.50469608+2461179.48013531+2461179.48076791+2461179.48278814+2461179.48325485+2461180.46962664+2461180.48197888+2461180.49121652+2461180.49168292+2461186.47949097%27&EXTRA_PREC=%27YES%27) (Horizons, corrected), [EV-TIME-0015](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272010+LD94%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.49953458+2461135.50000295+2461135.50282153+2461135.50328776+2461135.54331770+2461136.52036559+2461136.52083358+2461136.52332155+2461136.56031582+2461136.56075811+2461137.57078008+2461137.57124576+2461137.57373479+2461137.57420892+2461137.60804839+2461137.61054508+2461137.61101236+2461137.66571834+2461137.66618708+2461137.66890552+2461138.57632427+2461138.57921012+2461140.57903673+2461140.57950106+2461140.58126886+2461140.58173557+2461140.60596921+2461140.63031710+2461141.57282960+2461141.57514981+2461141.57562292+2461141.62526883+2461141.67219962+2461141.68635859+2461142.56767882+2461142.57058216+2461143.55462909+2461143.55509200+2461143.55686063+2461143.55732439+2461144.56051867+2461144.56837369+2461144.56881822+2461144.59304702+2461145.62625996+2461145.62672390+2461145.63363716+2461145.63410253+2461146.59237954+2461151.52817067+2461151.53535471+2461151.53581998+2461152.58314352+2461152.58551856+2461152.58599040+2461160.50610177+2461160.50839123+2461160.50886512+2461160.57068930+2461160.57299779%27&EXTRA_PREC=%27YES%27), [EV-TIME-0017](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272010+LD94%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-02%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461161.59151324+2461162.56620447+2461162.56806200+2461162.56994131+2461172.50230775+2461172.50277072+2461172.50465143+2461172.50511729+2461173.48078984+2461173.48786702+2461173.48833013+2461177.48684245+2461177.48732233+2461178.50464272+2461178.50512432+2461179.48056355+2461179.48119615+2461179.48321638+2461179.48368309+2461180.47005488+2461180.48240712+2461180.49164476+2461180.49211116+2461186.47991921%27&EXTRA_PREC=%27YES%27) (Horizons, uncorrected), [EV-TIME-0013](https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2010+LD94&phys-par=1&ca-data=1) (SBDB).\n- **2015 QM18** (n = 12, 20.9 d): apparent rate ≈ 0.157 deg/day from the median separation between the uncorrected and corrected Horizons predictions (0.242″ over 37 s); uncorrected median 0.114″ → corrected 0.228″. Fink's own ephemeris differs from corrected Horizons by 0.174″ (0.113″ vs uncorrected); its reported median ephOffset is 0.057″. SBDB: orbit solution 23, 198 obs, fit RMS 0.58″, last obs 2024-06-03. Evidence [EV-TIME-0018](https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2015+QM18&output-format=json) (Fink SSO), [EV-TIME-0020](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272015+QM18%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-11-09%27&STOP_TIME=%272026-12-04%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461355.67161500+2461356.66997953+2461356.67044490+2461358.63859656+2461359.68066881+2461359.68113322+2461372.61275166+2461374.60690807+2461374.60736618+2461375.61070192+2461376.60433008+2461376.60479041%27&EXTRA_PREC=%27YES%27) (Horizons, corrected), [EV-TIME-0021](https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%272015+QM18%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-11-09%27&STOP_TIME=%272026-12-04%27&STEP_SIZE=%271+d%27&QUANTITIES=%271%2C20%27&CSV_FORMAT=%27YES%27&TLIST=%272461355.67204324+2461356.67040777+2461356.67087314+2461358.63902480+2461359.68109705+2461359.68156146+2461372.61317990+2461374.60733631+2461374.60779442+2461375.61113016+2461376.60475832+2461376.60521865%27&EXTRA_PREC=%27YES%27) (Horizons, uncorrected), [EV-TIME-0019](https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2015+QM18&phys-par=1&ca-data=1) (SBDB). **Exception:** here the TAI→UTC correction increases the residual. Fink's Miriade ephemeris and JPL Horizons disagree by more than the 37 s displacement and in roughly the opposite direction, so the naive epoch lands closer to the observed positions. The time-scale shift is still present (predicted shift 0.242″), but this object's residual is dominated by orbit-level systematics (an older/sparser JPL orbit solution, see SBDB metadata).\n\nPlot: [`artifacts/rubin_residuals_before_after.png`](artifacts/rubin_residuals_before_after.png) · per-detection table: [`artifacts/rubin_residuals.csv`](artifacts/rubin_residuals.csv) ([EV-TIME-0022](https://ssd.jpl.nasa.gov/horizons/)).\n\nThe 37 s correction reduces the median residual for 3 of 4 objects by an amount close to the median separation between the two Horizons predictions (the predicted sky-plane shift), confirming that the improvement is the time-scale effect and not noise; for those objects the corrected residuals are ~0.02–0.1″, the level expected from Rubin/Fink astrometric noise and the JPL orbit. The exception (2015 QM18) shows the honest limit of the test: when the JPL orbit and Fink's independent ephemeris disagree by a comparable amount, an orbit-level offset can mask the 37 s signal in a single-object residual.\n\n**Solar System objects (SSOs) and designations.** SSOs are asteroids, comets, TNOs and other bodies orbiting the Sun; they are identified by a numbered designation (e.g. (433) Eros), a provisional designation (e.g. 2015 QM18), or both. Because they move relative to the stars (typically 0.1-1 deg/day for main-belt asteroids, more for NEOs), they appear in difference images as moving sources and must be cross-matched against orbit catalogues (MPC, JPL SBDB) at the epoch of observation. Fink's SSoFT table lists ~79,000 SSOs detected in Rubin alerts with fitted absolute magnitudes. [ref](https://www.minorplanetcenter.net/) [ref](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html)\n\n**Alert packets and diaSources.** An alert packet is produced for each difference-image detection (diaSource): it contains the source's position, flux and shape measurements, the visit metadata (exposure time, band, seeing), a 12-month history of previous detections of the same diaObject, and postage-stamp cutouts. For Solar System objects, Rubin's Solar System Processing links detections to known orbits and attaches an SSObject record; Fink mirrors these as SSO light curves keyed by IAU number or designation. [ref](https://prompt-products.lsst.io/)",
+      "level": 2
+    },
+    {
+      "title": "Epoch audit: transit epochs, catalogue baseline and moving-object shifts",
+      "markdown": "| Object | Archive epoch (time system) | Conversion | Converted value | Measured / reference | Predicted epoch (archive P) | Measured − predicted | Offset if mis-converted | Evidence |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| pi Men c | pl_tranmid = 2458325.5041 (BJD, TDB); P = 6.267823 d | BJD (TDB) -> TESS BTJD = BJD - 2457000 | BTJD 1325.5041 | TESS sector 89 measured BTJD 3719.811745 | cycle 382: BTJD 3719.812486 | -0.000741 d = -64.0 s (-0.0178 h) | Kepler offset 2454833: +2167 d -> phase error +1.666 d (+39.98 h); full BJD vs BTJD differs by 2,454,605.7 d | EV-TIME-0023 |\n| HAT-P-7 b | pl_tranmid = 2454954.358572 (BJD, TDB); P = 2.20474 d | BJD (TDB) -> Kepler BKJD = BJD - 2454833 | BKJD 121.358572 | Kepler Q2 measured BKJD 174.274157 | cycle 24: BKJD 174.272332 (cycle 44: 218.367132) | +0.001825 d = +157.7 s (+0.0438 h) | TESS offset 2457000: -2167 d -> phase error -0.258 d (-6.18 h); full BJD vs BKJD differs by 2,454,780.1 d | EV-TIME-0024 |\n| Gaia DR3 - Hipparcos | J2016.0 (TCB) - J1991.25 | Julian years -> JD; Gaia TCB, Hipparcos catalogue epoch | JD 2457389.0 - 2448349.0625 = 9039.9375 d | 24.75 Julian yr x 365.25 d | - | consistent: True | no mis-conversion: J2016.0 = JD 2457389.0 (TCB), J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 Julian yr; co… | EV-TIME-0025 |\n| Rubin/Fink SSOs (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18) | midpointMjdTai = MJD(TAI) | MJD (TAI) -> JD (UTC) = tai_to_utc_jd(MJD + 2400000.5); Horizons TLIST in JD(UTC) | JD(UTC) = JD(TAI) - 37 s (2026) | 2003 BU55: corrected median 0.016 arcsec; 2006 KC102: corrected median 0.064 arcsec; 2010 LD94: corrected median 0.057 … | 2003 BU55: uncorrected median 0.144 arcsec; 2006 KC102: uncorrected median 0.204 arcsec; 2010 LD94: uncorrected median … | 2003 BU55: -37 s = 0.146 arcsec along track; 2006 KC102: -37 s = 0.197 arcsec along track; 2010 LD94: -37 s = 0.125 arc… | TAI treated as UTC: +37 s epoch error; the predicted shift matches the measured residual improvement for 3 of 4 objects… | EV-TIME-0022 |\n\n### pi Men c (TESS BTJD)\n\n- Archive `pl_tranmid` = 2458325.5041 (full BJD) and `pl_orbper` = 6.267823 d; `bjd_to_btjd` subtracts 2457000 → **BTJD 1325.5041**.\n- Cycle nearest the TESS sector-89 measurement: n = 382; predicted BTJD = 1325.5041 + 382 × 6.267823 = **3719.812486**. Measured (TESS run, `tess_exoplanets/20261221T095710Z`): **3719.811745**; difference **-0.000741 d = -64.0 s (-0.0178 h)**.\n- The TESS run's own comparison used the mid-sector cycle 384 (predicted BTJD 3732.348132) and stored `t0_diff_hours` = +0.00585 h. That number is reproduced exactly (+0.00585 h) when the 2-cycle difference is wrapped with the run's measured period (6.268315 d); wrapping with the archive period gives -64.0 s. The ~85 s difference is the measured-period error (79 ppm) accumulated over 2 cycles, not a time-standard effect.\n- Mis-conversion: using the Kepler constant 2454833 instead of 2457000 puts the epoch at BTJD 3492.5041 (+2167 d) and predicts the nearest transit +1.666 d = +39.98 h away. Comparing the raw BJD 2458325.5041 directly with BTJD epochs is a 2,454,605.7 d mismatch.\n\n### HAT-P-7 b (Kepler BKJD)\n\n- Archive `pl_tranmid` = 2454954.358572 (full BJD) and `pl_orbper` = 2.20474 d; `bjd_to_bkjd` subtracts 2454833 → **BKJD 121.358572**.\n- 44 cycles give the Kepler run's mid-Q2 prediction **BKJD 218.367132** (archive-consistent: True). The measured transit epoch (Kepler run, `kepler_exoplanets/20261221T095732Z`) is **BKJD 174.274157**, which lies at cycle 24 (20 cycles = 44.0930 d before cycle 44). At cycle 24 the archive ephemeris predicts **BKJD 174.272332**; measured − predicted = **+0.001825 d = +157.7 s (+0.0438 h = +2.63 min)**.\n- The Kepler run's stored `t0_diff_hours` = -0.02155 h is reproduced exactly (-0.02155 h) when the 20-cycle difference is wrapped with the run's measured period (2.204604 d); the −62 ppm period error over 20 cycles (~−236 s) flips the sign relative to the archive-period residual (+157.7 s).\n- The Kepler KOI ephemeris (`koi_time0bk` = 121.3585417 BKJD, `koi_period` = 2.204735417 d) predicts BKJD 174.272192 at cycle 24, +169.8 s from the measurement.\n- Mis-conversion: using the TESS constant 2457000 instead of 2454833 gives BKJD -2045.6414 (-2167 d) and a nearest-transit phase error of -0.258 d = -6.18 h. Comparing the raw BJD 2454954.358572 directly with BKJD is a 2,454,780.1 d mismatch.\n\n### Hipparcos → Gaia baseline\n\n- Gaia DR3 reference epoch **J2016.0 = JD 2457389.0** (TCB); Hipparcos epoch **J1991.25 = JD 2448349.0625**. Baseline = **9039.9375 d = 24.75 Julian years** (consistent with 24.75 × 365.25: True).\n- The computed epochs and baseline agree with the core audit-table note text and with Gaia DR3 documentation: J2016.0 = JD 2457389.0 (TCB), J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 Julian years.\n- Gaia TCB vs TDB: the absolute offset is ~19.08 s at J2016.0 and ~6.97 s at J1991.25 (TCB−TDB ≈ 24.45 s in 2026); the relative rate 1.55e-8 accumulates to ~12.1 s of elapsed coordinate time over 24.75 yr, but changes proper-motion propagation by only the fractional 1.55e-8 (microarcsecond-level for real stars).\n\n### Moving-object shift illustration (TT/TDB vs UTC)\n\nFor an asteroid at 0.6 deg/day = 90 arcsec/h, `shift_arcsec_for_time_offset(69.184 s, 90 arcsec/h)` = **1.730″**; the 37 s TAI−UTC offset gives **0.925″**. A ~0.05″ shift corresponds to a slow mover (~0.0173 deg/day, e.g. a TNO at 0.02 deg/day → 0.058″) or to a ~2.0 s timing error for the 0.6 deg/day object.\n\n| Offset | Offset (s) | Rate (deg/day) | Rate (arcsec/h) | Shift (arcsec) |\n| --- | --- | --- | --- | --- |\n| TAI − UTC (Rubin midpointMjdTai) | 37.000 | 0.60 | 90.0 | 0.925 |\n| TAI − UTC (Rubin midpointMjdTai) | 37.000 | 0.30 | 45.0 | 0.463 |\n| TAI − UTC (Rubin midpointMjdTai) | 37.000 | 0.10 | 15.0 | 0.154 |\n| TAI − UTC (Rubin midpointMjdTai) | 37.000 | 0.02 | 3.0 | 0.031 |\n| TT − UTC = TAI + 32.184 s | 69.184 | 0.60 | 90.0 | 1.730 |\n| TT − UTC = TAI + 32.184 s | 69.184 | 0.30 | 45.0 | 0.865 |\n| TT − UTC = TAI + 32.184 s | 69.184 | 0.10 | 15.0 | 0.288 |\n| TT − UTC = TAI + 32.184 s | 69.184 | 0.02 | 3.0 | 0.058 |\n\nEvidence: [EV-TIME-0023](https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdisc_facility%2Cdiscoverymethod+from+pscomppars+where+pl_name%3D%27pi+Men+c%27&format=json) (pi Men c archive row), [EV-TIME-0024](https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdisc_facility%2Cdiscoverymethod+from+pscomppars+where+pl_name%3D%27HAT-P-7+b%27&format=json) (HAT-P-7 b archive row), [EV-TIME-0025](https://www.astropy.org/) (baseline), [EV-TIME-0026](https://www.astropy.org/) (computed epoch-audit table).",
+      "level": 2
+    },
+    {
+      "title": "Interpretation for astronomers",
+      "markdown": "- **Sub-minute offsets dominate moving-object astrometry.** At the reference epoch TAI is 37 s ahead of UTC, TT/TDB are 69.184 s ahead, and TCB is 93.634 s ahead (TCB−TT = 24.450 s at 2026). For Rubin/Fink asteroids, treating `midpointMjdTai` (MJD TAI) as UTC displaces the Horizons prediction along the track by ~0.1–0.9″ for main-belt apparent rates of 0.05–0.6 deg/day; in our sample the median (O−C) residuals change as 2003 BU55 0.144″ → 0.016″, 2006 KC102 0.204″ → 0.064″, 2010 LD94 0.136″ → 0.057″, 2015 QM18 0.114″ → 0.228″ when the 37 s is removed. The exception (2015 QM18) is instructive: its Fink-vs-JPL orbit offset is comparable to the 37 s shift, showing that a time-standard error can be masked by orbit systematics in a single object and must be tested on a sample. Any cross-match that feeds TAI-stamped alert times to a UTC-based ephemeris or catalogue matcher will see a systematic offset of this size and may mis-rank or reject real counterparts.\n- **Day-scale zero points dominate transit epochs.** TESS BTJD (BJD − 2457000) and Kepler BKJD (BJD − 2454833) differ by 2167 d, and both differ from full BJD by millions of days. With the correct constants, the archive ephemerides predict the measured TESS sector-89 transit of pi Men c to -64.0 s and the Kepler Q2 transit of HAT-P-7 b to +157.7 s (+2.63 min) — consistent with single-sector/quarter BLS precision. Using the other mission's constant produces 40 h and −6.2 h timing errors, which would look like a period alias or a non-transiting signal.\n- **Beware period-error leakage into epoch comparisons.** The reference TESS and Kepler runs wrapped their epoch differences with their *measured* periods; over 2 and 20 cycles the measured-period error (79 ppm and −62 ppm) shifted the reported offsets by ~85 s and ~−236 s respectively, even changing sign. When comparing an archive ephemeris at a distant cycle, wrap with the archive period (or compare at the nearest cycle) and report the cycle number explicitly.\n- **Catalogue epochs are consistent at day level.** Gaia DR3 J2016.0 = JD 2457389.0 (TCB) and Hipparcos J1991.25 = JD 2448349.0625 give 24.75 Julian years = 9039.9375 d. The TCB−TDB absolute offset (~24.45 s in 2026) is a constant tag shift that cancels in epoch differences, and the 1.55e-8 rate difference is negligible for arcsecond-level proper-motion propagation. These computed epochs and baseline agree with the core audit-table note text and with Gaia DR3 documentation.\n- **Practical rule.** Convert every epoch to a named scale before comparing: MJD(TAI) → UTC with `tai_to_utc_jd` (or to TDB with `utc_to_tdb_jd`); BJD → BTJD/BKJD with the mission constant; catalogue epochs with `julian_year_to_jd`. The offsets are small in seconds or days but they are not negligible relative to Rubin astrometry or transit timing.",
+      "level": 2
+    }
+  ],
+  "findings": {
+    "headers": [
+      "Check",
+      "Before / naive",
+      "After / correct",
+      "Impact / interpretation"
+    ],
+    "rows": [
+      [
+        "Time-scale offsets at 2026-12-21T00:00:00 UTC",
+        "TAI−UTC 37.000 s; TT−UTC 69.184 s; TDB−UTC 69.184 s",
+        "TDB−TT = -0.402 ms; TCB−UTC = 93.634 s",
+        "Sub-minute offsets dominate moving-object astrometry; TCB−TT = 24.450 s at this epoch"
+      ],
+      [
+        "Rubin/Fink O−C vs Horizons: 2003 BU55 (n=104, 54.0 d)",
+        "median 0.144″ (RMS 0.159″, max 0.297″)",
+        "median 0.016″ (RMS 0.041″, max 0.206″)",
+        "median improvement 0.128″ (ratio 0.114); predicted 37 s shift 0.146″ at 0.095 deg/day"
+      ],
+      [
+        "Rubin/Fink O−C vs Horizons: 2006 KC102 (n=53, 138.6 d)",
+        "median 0.204″ (RMS 0.269″, max 0.558″)",
+        "median 0.064″ (RMS 0.076″, max 0.191″)",
+        "median improvement 0.140″ (ratio 0.312); predicted 37 s shift 0.197″ at 0.128 deg/day"
+      ],
+      [
+        "Rubin/Fink O−C vs Horizons: 2010 LD94 (n=84, 51.0 d)",
+        "median 0.136″ (RMS 0.142″, max 0.306″)",
+        "median 0.057″ (RMS 0.081″, max 0.249″)",
+        "median improvement 0.079″ (ratio 0.419); predicted 37 s shift 0.125″ at 0.081 deg/day"
+      ],
+      [
+        "Rubin/Fink O−C vs Horizons: 2015 QM18 (n=12, 20.9 d)",
+        "median 0.114″ (RMS 0.125″, max 0.201″)",
+        "median 0.228″ (RMS 0.239″, max 0.307″)",
+        "median improvement -0.114″ (ratio 1.997); predicted 37 s shift 0.242″ at 0.157 deg/day; EXCEPTION: correction increases the residual because Fink's Miriade ephemeris differs from corrected Horizons by 0.174″ (orbit-level offset masks the 37 s shift)"
+      ],
+      [
+        "Transit epoch pi Men c (TESS BTJD)",
+        "pl_tranmid 2458325.5041 BJD; raw BJD vs BTJD differs by 2,454,605.7 d",
+        "BTJD 1325.5041; cycle 382 predicts 3719.812486",
+        "measured BTJD 3719.811745: -64.0 s (-0.0178 h); wrong Kepler offset (2167 d) → +39.98 h phase error"
+      ],
+      [
+        "Transit epoch HAT-P-7 b (Kepler BKJD)",
+        "pl_tranmid 2454954.358572 BJD; raw BJD vs BKJD differs by 2,454,780.1 d",
+        "BKJD 121.358572; cycle 24 predicts 174.272332 (cycle 44: 218.367132)",
+        "measured BKJD 174.274157: +157.7 s (+0.0438 h); wrong TESS offset (2167 d) → -6.18 h phase error"
+      ],
+      [
+        "Hipparcos → Gaia baseline",
+        "J1991.25 (Hipparcos) → J2016.0 (Gaia DR3, TCB)",
+        "JD 2448349.0625 → JD 2457389.0",
+        "9039.9375 d = 24.75 Julian yr (consistent with the core audit-table note: JD 2457389.0 − 2448349.0625 = 9039.9375 d)"
+      ],
+      [
+        "Gaia SSO / Horizons TT−UTC illustration",
+        "69.184 s offset, asteroid at 0.6 deg/day",
+        "1.730″ (37 s: 0.925″)",
+        "~0.05″ corresponds to ~0.0173 deg/day or a ~2.0 s timing error"
+      ]
+    ]
+  },
+  "limitations": [
+    "TAI−UTC is 37 s only because no leap second has been inserted since 2017-01-01; the Rubin/Fink detections here are from 2026, and astropy applies the historical leap-second table for earlier epochs. A future leap second would change the TAI−UTC offset for new alerts.",
+    "TDB−TT is periodic (~1.7 ms amplitude); it is −0.402 ms at the reference epoch and varies with the Earth's orbit. It is far below the arcsecond-level astrometric tests here but matters for pulse timing.",
+    "JPL Horizons TLIST values are interpreted as JD(UTC), while Horizons integrates orbits in TDB; the ~69.184 s UTC-to-TDB conversion is performed inside Horizons and is not something the caller applies to TLIST. Passing JD(TDB) directly to TLIST would introduce a ~69.184 s error.",
+    "Horizons predictions use the current JPL orbit solution, which may already include some Rubin astrometry; the O−C residuals test consistency with that orbit rather than a fully independent orbit determination.",
+    "Fink RA/Dec are delivered as rounded floats (raErr/decErr are sub-mas formal errors); rounding, centroiding and difference-imaging systematics set the corrected-residual floor (~0.02–0.1″), not the time-scale conversion.",
+    "Gaia TCB vs TDB: the relative rate is ~1.55e-8, which accumulates to ~12.1 s of elapsed coordinate time over the 24.75-yr Hipparcos–Gaia baseline, but the fractional baseline error is 1.55e-8, so proper-motion propagation changes by only ~4e-8 arcsec for a 100 mas/yr star; the absolute TCB−TDB tag offset (~24.45 s in 2026, ~19.08 s at J2016.0) cancels in epoch differences. Not relevant at arcsecond level.",
+    "Catalogue-epoch conventions: Gaia DR3 astrometry refers to J2016.0 = JD 2457389.0 (TCB) and Hipparcos to J1991.25 = JD 2448349.0625, a baseline of 24.75 Julian years = 9039.9375 d; these computed values agree with the core audit-table note text and with Gaia DR3 documentation.",
+    "Transit-epoch residuals are limited by the precision of the reference TESS/Kepler BLS measurements (single sector/quarter, box model, Kepler 29.4-min cadence) and by literature-composite archive ephemerides, not by the time-scale conversions themselves.",
+    "The Rubin/Fink sample is four known objects (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18) already associated by Rubin Solar System Processing; it is a demonstration of the TAI−UTC effect, not a statistical sample of asteroids or unassociated alerts.",
+    "For 2015 QM18 the TAI→UTC correction increases the Horizons residual (0.114″ → 0.228″): Fink's own Miriade ephemeris differs from the corrected Horizons prediction by ~0.17″, comparable to the 0.24″ predicted 37 s shift and roughly opposite to it, so an orbit-level offset masks the time-scale signal. The object is retained and reported as an exception rather than dropped; its SBDB orbit solution (198 observations, last observation 2024) is older and sparser than those of the other three objects.",
+    "The brief's illustrative estimate of ~0.05″ for a 69.184 s offset at 0.6 deg/day is arithmetically 1.730″; 0.05″ corresponds to ~0.017 deg/day or a ~2 s timing error at 0.6 deg/day. The computed values are reported."
+  ],
+  "reproduction": [
+    "`python projects/time_audit/run.py` (live; add `--offline` to reuse the HTTP cache under `data/cache/time_audit/`).",
+    "`python projects/time_audit/run.py --run-id <id>` writes a specific run directory; the latest report is copied to `reports/time_audit.md`.",
+    "`python -m pytest projects/time_audit/tests -q` runs synthetic conversion, parsing, residual-improvement and epoch-arithmetic tests.",
+    "`python scripts/replay_run.py --project time_audit` re-executes the pipeline against the stored evidence_raw/ bytes and compares results.json field by field.",
+    "`python scripts/verify_evidence.py --project time_audit` re-hashes every stored raw evidence file of this project."
+  ],
+  "citations": {
+    "project": "time_audit",
+    "data": [
+      {
+        "key": "fink_moller2021",
+        "short": "Moller et al. 2021",
+        "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+        "year": 2021,
+        "title": "fink, a new generation of broker for the LSST community",
+        "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+        "doi": "10.1093/mnras/staa3602",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1093/mnras/staa3602"
+      },
+      {
+        "key": "fink_lsst_api",
+        "short": "Fink/LSST API",
+        "authors": "Fink broker collaboration",
+        "year": 2026,
+        "title": "Fink/LSST public REST API (objects, sources, conesearch, SSO, SSoFT)",
+        "venue": "API documentation: https://api.lsst.fink-portal.org/",
+        "doi": null,
+        "url": "https://api.lsst.fink-portal.org/",
+        "type": "archive",
+        "verified_via": "official API endpoint (no DOI)",
+        "note": null,
+        "link": "https://api.lsst.fink-portal.org/"
+      },
+      {
+        "key": "rubin_alert_packets_2026",
+        "short": "Rubin Observatory 2026 (alert packets)",
+        "authors": "NSF-DOE Vera C. Rubin Observatory",
+        "year": 2026,
+        "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+        "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+        "doi": "10.71929/rubin/3020139",
+        "url": null,
+        "type": "data",
+        "verified_via": "DataCite DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.71929/rubin/3020139"
+      },
+      {
+        "key": "jpl_horizons",
+        "short": "JPL Horizons",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Horizons ephemeris system and API",
+        "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/horizons/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/horizons/"
+      },
+      {
+        "key": "tess_ricker2015",
+        "short": "Ricker et al. 2015",
+        "authors": "Ricker, G. R., Winn, J. N., Vanderspek, R., et al.",
+        "year": 2015,
+        "title": "Transiting Exoplanet Survey Satellite (TESS)",
+        "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 1, 014003",
+        "doi": "10.1117/1.JATIS.1.1.014003",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1117/1.JATIS.1.1.014003"
+      },
+      {
+        "key": "kepler_borucki2010",
+        "short": "Borucki et al. 2010",
+        "authors": "Borucki, W. J., Koch, D., Basri, G., et al.",
+        "year": 2010,
+        "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+        "venue": "Science 327, 977",
+        "doi": "10.1126/science.1185402",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1126/science.1185402"
+      },
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      },
+      {
+        "key": "hipparcos_vanleeuwen2007",
+        "short": "van Leeuwen 2007",
+        "authors": "van Leeuwen, F.",
+        "year": 2007,
+        "title": "Validation of the new Hipparcos reduction",
+        "venue": "Astronomy & Astrophysics 474, 653",
+        "doi": "10.1051/0004-6361:20078357",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+        "link": "https://doi.org/10.1051/0004-6361:20078357"
+      },
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Time-scale conversions (UTC, TAI, TT, TDB, TCB; BTJD, BKJD, MJD; J2016.0, J1991.25) and their offsets at the reference epoch",
+        "refs": [
+          {
+            "key": "astropy2022",
+            "short": "Astropy Collaboration 2022",
+            "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+            "year": 2022,
+            "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+            "venue": "The Astrophysical Journal 935, 167",
+            "doi": "10.3847/1538-4357/ac7c74",
+            "url": null,
+            "type": "software",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+          },
+          {
+            "key": "gaia_astrometry_lindegren2021",
+            "short": "Lindegren et al. 2021",
+            "authors": "Lindegren, L., Klioner, S. A., Hernandez, J., et al.",
+            "year": 2021,
+            "title": "Gaia Early Data Release 3: The astrometric solution",
+            "venue": "Astronomy & Astrophysics 649, A2",
+            "doi": "10.1051/0004-6361/202039709",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Defines RUWE and astrometric excess noise; the DR3 astrometric solution is described in the DR3 documentation.",
+            "link": "https://doi.org/10.1051/0004-6361/202039709"
+          },
+          {
+            "key": "hipparcos_vanleeuwen2007",
+            "short": "van Leeuwen 2007",
+            "authors": "van Leeuwen, F.",
+            "year": 2007,
+            "title": "Validation of the new Hipparcos reduction",
+            "venue": "Astronomy & Astrophysics 474, 653",
+            "doi": "10.1051/0004-6361:20078357",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+            "link": "https://doi.org/10.1051/0004-6361:20078357"
+          }
+        ]
+      },
+      {
+        "claim": "Impact of the 37 s TAI-UTC offset in Rubin/Fink alert epochs on asteroid (O-C) residuals against JPL Horizons",
+        "refs": [
+          {
+            "key": "fink_moller2021",
+            "short": "Moller et al. 2021",
+            "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+            "year": 2021,
+            "title": "fink, a new generation of broker for the LSST community",
+            "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+            "doi": "10.1093/mnras/staa3602",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1093/mnras/staa3602"
+          },
+          {
+            "key": "rubin_alert_packets_2026",
+            "short": "Rubin Observatory 2026 (alert packets)",
+            "authors": "NSF-DOE Vera C. Rubin Observatory",
+            "year": 2026,
+            "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+            "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+            "doi": "10.71929/rubin/3020139",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.71929/rubin/3020139"
+          },
+          {
+            "key": "jpl_horizons",
+            "short": "JPL Horizons",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Horizons ephemeris system and API",
+            "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          }
+        ]
+      },
+      {
+        "claim": "Epoch audit of TESS/Kepler transit times against Exoplanet Archive BJD ephemerides and of the Hipparcos-Gaia baseline",
+        "refs": [
+          {
+            "key": "tess_ricker2015",
+            "short": "Ricker et al. 2015",
+            "authors": "Ricker, G. R., Winn, J. N., Vanderspek, R., et al.",
+            "year": 2015,
+            "title": "Transiting Exoplanet Survey Satellite (TESS)",
+            "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 1, 014003",
+            "doi": "10.1117/1.JATIS.1.1.014003",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1117/1.JATIS.1.1.014003"
+          },
+          {
+            "key": "kepler_borucki2010",
+            "short": "Borucki et al. 2010",
+            "authors": "Borucki, W. J., Koch, D., Basri, G., et al.",
+            "year": 2010,
+            "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+            "venue": "Science 327, 977",
+            "doi": "10.1126/science.1185402",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1126/science.1185402"
+          },
+          {
+            "key": "hipparcos_vanleeuwen2007",
+            "short": "van Leeuwen 2007",
+            "authors": "van Leeuwen, F.",
+            "year": 2007,
+            "title": "Validation of the new Hipparcos reduction",
+            "venue": "Astronomy & Astrophysics 474, 653",
+            "doi": "10.1051/0004-6361:20078357",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+            "link": "https://doi.org/10.1051/0004-6361:20078357"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "fink_moller2021",
+      "fink_lsst_api",
+      "rubin_alert_packets_2026",
+      "jpl_horizons",
+      "tess_ricker2015",
+      "kepler_borucki2010",
+      "gaia_dr3_2023",
+      "hipparcos_vanleeuwen2007",
+      "astropy2022",
+      "gaia_astrometry_lindegren2021",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
+  "sources": [
+    {
+      "key": "astropy",
+      "name": "Astropy (time scales, units, FITS, tables)",
+      "url": "https://www.astropy.org/",
+      "description": "Astropy core package used for time-scale conversions (UTC/TAI/TT/TDB/TCB), FITS and table I/O and WCS handling.",
+      "api": "https://docs.astropy.org/en/stable/time/",
+      "citation": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. 2022, ApJ 935, 167",
+      "doi": "10.3847/1538-4357/ac7c74",
+      "notes": null
+    },
+    {
+      "key": "exoplanet_archive",
+      "name": "NASA Exoplanet Archive",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "description": "NASA's authoritative archive of confirmed exoplanets, candidates (TESS TOI, Kepler KOI) and host-star properties. The `ps` table is the confirmed-planet table; `toi` is the TESS Project Candidates table; `CUMULATIVE` is the cumulative Kepler KOI table.",
+      "api": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "citation": "NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)",
+      "doi": null,
+      "notes": "TAP queries use ?query=<ADQL>&format=json. The archive is updated continuously; record retrieval timestamps with every result."
+    },
+    {
+      "key": "fink_lsst",
+      "name": "Fink/LSST public API",
+      "url": "https://api.lsst.fink-portal.org/",
+      "description": "Community alert broker Fink's public REST API for Rubin/LSST alerts: /api/v1/objects, /sources, /conesearch, /explore, /tags, /sso, /ssoft, /resolver. No authentication is required for the read endpoints used here.",
+      "api": "https://api.lsst.fink-portal.org/swagger.json",
+      "citation": "Fink broker (Moller et al. 2021, MNRAS 501, 3272) -- Fink/LSST API",
+      "doi": "10.1093/mnras/staa3385",
+      "notes": "Read endpoints are public. Some endpoints are slow or return the doc string when called without required parameters; always check the response content type."
+    },
+    {
+      "key": "fink_sso",
+      "name": "Fink/LSST Solar System Object light curves",
+      "url": "https://api.lsst.fink-portal.org/api/v1/sso",
+      "description": "Rubin difference-imaging detections (diaSources) matched by the Solar System Processing to a known SSO designation, returned as a per-detection light curve with band-prefixed photometry columns (psfFlux in nJy, midpointMjdTai, ra/dec, etc.).",
+      "api": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=<designation>&output-format=json",
+      "citation": "Fink/LSST SSO endpoint; Rubin Solar System Processing",
+      "doi": null,
+      "notes": null
+    },
+    {
+      "key": "gaia",
+      "name": "ESA Gaia mission",
+      "url": "https://www.cosmos.esa.int/web/gaia",
+      "description": "Astrometric space mission mapping 1.8 billion stars; Gaia DR3 (June 2022) provides positions, parallaxes, proper motions, photometry, radial velocities, non-single-star orbital solutions and Solar System object astrometry.",
+      "api": null,
+      "citation": "Gaia Collaboration, Vallenari, A. et al. 2023, A&A 674, A1",
+      "doi": "10.1051/0004-6361/202243940",
+      "notes": null
+    },
+    {
+      "key": "gaia_archive",
+      "name": "Gaia Archive (ESA/DPAC)",
+      "url": "https://gea.esac.esa.int/archive/",
+      "description": "Official Gaia TAP archive. Tables used: gaiadr3.gaia_source (5-parameter astrometric solutions, RUWE, excess noise), gaiadr3.nss_two_body_orbit (astrometric/orbital non-single-star solutions), gaiadr3.sso_observation (Solar System object astrometry), gaiadr3.hipparcos2_best_neighbour (Hipparcos-2 cross-match).",
+      "api": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "citation": "Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/",
+      "doi": null,
+      "notes": "TAP queries use REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=<adql>. Long queries may time out; filter with TOP and indexed columns."
+    },
+    {
+      "key": "hip2_catalog",
+      "name": "Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2",
+      "url": "https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2",
+      "description": "Re-reduced Hipparcos catalogue (van Leeuwen 2007): astrometry, parallaxes, proper motions, photometry for 117,955 stars. AstroScout queries the Harvard VizieR mirror because the main CDS host was unavailable from the build environment.",
+      "api": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/311/hip2",
+      "citation": "van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'",
+      "doi": "10.1051/0004-6361:20078357",
+      "notes": "VizieR ASU query parameters: -source=I/311/hip2, -c=<ra> <dec>, -c.rs=<arcsec>, -out=<columns>, -out.max=<n>; response is TSV with '#' comment headers."
+    },
+    {
+      "key": "hipparcos",
+      "name": "Hipparcos mission (ESA, 1989-1993)",
+      "url": "https://www.cosmos.esa.int/web/hipparcos",
+      "description": "ESA's Hipparcos satellite produced the first space-based astrometric catalogue: positions, parallaxes and proper motions for 118,218 stars, with epoch J1991.25. The Hipparcos-2 re-reduction (van Leeuwen 2007) is VizieR catalogue I/311.",
+      "api": null,
+      "citation": "ESA 1997, The Hipparcos and Tycho Catalogues, ESA SP-1200",
+      "doi": null,
+      "notes": null
+    },
+    {
+      "key": "jpl_horizons",
+      "name": "JPL Horizons ephemeris system and API",
+      "url": "https://ssd.jpl.nasa.gov/horizons/",
+      "description": "High-precision ephemerides for Solar System bodies; used to predict an asteroid's apparent RA/Dec and phase angle at an observation epoch and to compute (O-C) residuals.",
+      "api": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "citation": "JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API",
+      "doi": null,
+      "notes": "Use format=json; the ephemeris table sits between $$SOE and $$EOE in result. COMMAND='433' for asteroid 433; CENTER='500@399' for geocentric."
+    },
+    {
+      "key": "jpl_sbdb",
+      "name": "JPL Small-Body Database (SBDB) and API",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+      "description": "JPL's authoritative physical and orbital database for asteroids and comets; the API returns orbit elements, physical parameters (H magnitude, diameter, albedo) and close-approach data.",
+      "api": "https://ssd-api.jpl.nasa.gov/sbdb.api",
+      "citation": "JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API",
+      "doi": null,
+      "notes": null
+    },
+    {
+      "key": "kepler_mission",
+      "name": "Kepler mission paper (Borucki et al. 2010)",
+      "url": "https://doi.org/10.1126/science.1185402",
+      "description": "Kepler mission overview: 0.95 m space telescope monitoring ~150,000 stars in a fixed 115 deg^2 field for 4 years to detect Earth-size transiting planets.",
+      "api": null,
+      "citation": "Borucki, W. J. et al. 2010, Science 327, 977, 'Kepler Planet-Detection Mission: Introduction and First Results'",
+      "doi": "10.1126/science.1185402",
+      "notes": null
+    },
+    {
+      "key": "rubin_alerts",
+      "name": "Rubin alerts and brokers (Prompt Products documentation)",
+      "url": "https://rubinobservatory.org/for-scientists/data-products/alerts-and-brokers",
+      "description": "Alert packets are world-public difference-image detections (variable stars, transients, moving objects) streamed to community brokers (ALeRCE, AMPEL, ANTARES, Babamul, Fink, Lasair, Pitt-Google). Rubin First Alerts began 2026-02-24.",
+      "api": "https://prompt-products.lsst.io/",
+      "citation": "NSF-DOE Vera C. Rubin Observatory (2026), Legacy Survey of Space and Time Prompt Products: alerts",
+      "doi": "10.71929/rubin/3020139",
+      "notes": "Alerts are public; the Rubin Science Platform (PPDB, DP1/DP2 images) requires an RSP account with data rights."
+    },
+    {
+      "key": "tess_mission",
+      "name": "TESS mission paper (Ricker et al. 2015)",
+      "url": "https://doi.org/10.1117/1.JATIS.1.1.014003",
+      "description": "Transiting Exoplanet Survey Satellite mission overview: wide-field, bright-star transit survey in a 13.7-day lunar-resonant orbit; 2-minute cadence targets plus 30-minute full-frame images.",
+      "api": null,
+      "citation": "Ricker, G. R. et al. 2015, JATIS 1, 014003, 'Transiting Exoplanet Survey Satellite (TESS)'",
+      "doi": "10.1117/1.JATIS.1.1.014003",
+      "notes": null
+    }
+  ],
+  "evidence_count": 26,
+  "results": {
+    "project": "time_audit",
+    "run_id": "20261221T190935Z",
+    "reference_epoch": {
+      "iso": "2026-12-21T00:00:00",
+      "jd_utc": 2461395.5
+    },
+    "time_scale_audit": {
+      "offsets": {
+        "TAI_minus_UTC_s": 37.00000047683716,
+        "TT_minus_UTC_s": 69.18401420116425,
+        "TDB_minus_UTC_s": 69.18361186981201,
+        "TCB_minus_UTC_s": 93.6336100101471,
+        "TDB_minus_TT_s": -0.0004023313522338867
+      },
+      "offset_bars": [
+        {
+          "label": "TAI − UTC",
+          "key": "TAI_minus_UTC_s",
+          "seconds": 37.00000047683716,
+          "note": "atomic time; Rubin midpointMjdTai is MJD(TAI)"
+        },
+        {
+          "label": "TT − UTC",
+          "key": "TT_minus_UTC_s",
+          "seconds": 69.18401420116425,
+          "note": "TT = TAI + 32.184 s"
+        },
+        {
+          "label": "TDB − UTC",
+          "key": "TDB_minus_UTC_s",
+          "seconds": 69.18361186981201,
+          "note": "Horizons / BJD time argument (TDB = TT + periodic ms)"
+        },
+        {
+          "label": "TCB − UTC",
+          "key": "TCB_minus_UTC_s",
+          "seconds": 93.6336100101471,
+          "note": "barycentric coordinate time; Gaia DR3 reference scale"
+        }
+      ],
+      "epoch_constants": {
+        "btjd_offset_days": 2457000.0,
+        "bkjd_offset_days": 2454833.0,
+        "mjd_offset_days": 2400000.5,
+        "btjd_minus_bkjd_days": 2167.0,
+        "gaia_epoch_year": 2016.0,
+        "hipparcos_epoch_year": 1991.25,
+        "gaia_epoch_jd": 2457389.0,
+        "hipparcos_epoch_jd": 2448349.0625,
+        "hipparcos_gaia_baseline_years": 24.75,
+        "hipparcos_gaia_baseline_days": 9039.9375,
+        "days_per_julian_year": 365.25,
+        "gaia_reference_scale": "TCB",
+        "hipparcos_reference_scale": "J1991.25 (catalogue epoch; see van Leeuwen 2007)"
+      },
+      "rows": [
+        {
+          "name": "UTC",
+          "used_by": "MPC observations, ground-based logs, calendar dates",
+          "definition": "Coordinated Universal Time (leap seconds)",
+          "offset_or_epoch": "0 s (reference)",
+          "notes": "All conversions below start from JD(UTC)."
+        },
+        {
+          "name": "TAI",
+          "used_by": "Rubin/LSST alert midpointMjdTai; leap-second-free atomic time",
+          "definition": "International Atomic Time",
+          "offset_or_epoch": "UTC + 37.000 s",
+          "notes": "Rubin midpointMjdTai is MJD(TAI): subtract 37 s (in 2026) to compare with UTC/Horizons."
+        },
+        {
+          "name": "TT",
+          "used_by": "ephemeris time argument, Gaia reference epochs",
+          "definition": "Terrestrial Time = TAI + 32.184 s",
+          "offset_or_epoch": "UTC + 69.184 s",
+          "notes": "TT-UTC = 69.184 s while TAI-UTC = 37 s."
+        },
+        {
+          "name": "TDB",
+          "used_by": "JPL Horizons ephemerides, BJD (TESS BTJD, Kepler BKJD)",
+          "definition": "Barycentric Dynamical Time (TT + periodic ~1.7 ms terms)",
+          "offset_or_epoch": "UTC + 69.184 s (TDB-TT = -0.402 ms at reference epoch)",
+          "notes": "BJD = JD(TDB); BTJD = BJD - 2457000; BKJD = BJD - 2454833."
+        },
+        {
+          "name": "TCB",
+          "used_by": "Gaia astrometry reference epoch J2016.0",
+          "definition": "Barycentric Coordinate Time",
+          "offset_or_epoch": "UTC + 93.634 s",
+          "notes": "Gaia DR3 positions refer to epoch J2016.0 = JD 2457389.0 (TCB); Hipparcos to J1991.25 = JD 2448349.0625."
+        },
+        {
+          "name": "BTJD",
+          "used_by": "TESS SPOC light curves (TIME column)",
+          "definition": "BJD - 2457000",
+          "offset_or_epoch": "BJD = BTJD + 2457000",
+          "notes": "Compare with Exoplanet Archive pl_tranmid (full BJD) only after subtracting 2457000."
+        },
+        {
+          "name": "BKJD",
+          "used_by": "Kepler light curves (TIME column)",
+          "definition": "BJD - 2454833",
+          "offset_or_epoch": "BJD = BKJD + 2454833",
+          "notes": "Kepler archive pl_tranmid is full BJD."
+        },
+        {
+          "name": "MJD",
+          "used_by": "Fink/Rubin detections (MJD TAI), Tractor mjd_min/mjd_max (MJD UTC)",
+          "definition": "JD - 2400000.5",
+          "offset_or_epoch": "JD = MJD + 2400000.5",
+          "notes": "Rubin/Fink midpointMjdTai is TAI; Legacy Survey Tractor mjd_min/mjd_max are UTC."
+        },
+        {
+          "name": "J2016.0",
+          "used_by": "Gaia DR3 astrometry",
+          "definition": "Julian year 2016.0",
+          "offset_or_epoch": "JD 2457389.0",
+          "notes": "Baseline from Hipparcos J1991.25: 24.75 yr = 9039.9375 d (JD 2457389.0 - 2448349.0625)."
+        },
+        {
+          "name": "J1991.25",
+          "used_by": "Hipparcos-2 astrometry",
+          "definition": "Julian year 1991.25",
+          "offset_or_epoch": "JD 2448349.0625",
+          "notes": "Hipparcos-Gaia baseline = (J2016.0 - J1991.25) = 24.75 yr."
+        }
+      ]
+    },
+    "rubin_fink": {
+      "horizons_center": "X05@399",
+      "horizons_quantities": "1,20",
+      "tai_minus_utc_s": 37.0,
+      "objects": [
+        {
+          "name": "2003 BU55",
+          "designation": "2003 BU55",
+          "fink_sso_name": "2003 BU55",
+          "n_detections": 104,
+          "n_valid_astrometry": 104,
+          "n_valid_photometry": 104,
+          "bands": {
+            "g": 12,
+            "i": 18,
+            "r": 21,
+            "u": 32,
+            "z": 21
+          },
+          "mjd_tai_min": 61134.9995345834,
+          "mjd_tai_max": 61189.0334766965,
+          "arc_days": 54.03394211309933,
+          "schema_prefix": "r:",
+          "flux_column": "r:psfFlux",
+          "tai_minus_utc_median_s": 37.00000047683716,
+          "n_horizons_batches": 2,
+          "max_horizons_epoch_echo_offset_s": {
+            "utc_request": 0.0008448958396911621,
+            "naive_request": 0.0008851289749145508
+          },
+          "residuals_uncorrected": {
+            "n": 104,
+            "median_arcsec": 0.14387742396365932,
+            "mean_arcsec": 0.14836177218020388,
+            "rms_arcsec": 0.15893639437858237,
+            "max_arcsec": 0.2973564468004498,
+            "min_arcsec": 0.03024946565429364,
+            "p95_arcsec": 0.23900241426221894,
+            "median_dra_cosdec_arcsec": -0.03130136738606426,
+            "rms_dra_cosdec_arcsec": 0.1488927094602933,
+            "median_ddec_arcsec": 0.020604219999764695,
+            "rms_ddec_arcsec": 0.05560340266840421
+          },
+          "residuals_corrected": {
+            "n": 104,
+            "median_arcsec": 0.01637212965853426,
+            "mean_arcsec": 0.02743739913155597,
+            "rms_arcsec": 0.0410432300227681,
+            "max_arcsec": 0.20606822406749142,
+            "min_arcsec": 0.0017973566485929974,
+            "p95_arcsec": 0.08066275458390405,
+            "median_dra_cosdec_arcsec": 0.005943688588172834,
+            "rms_dra_cosdec_arcsec": 0.03106873413820772,
+            "median_ddec_arcsec": -0.007722540000276723,
+            "rms_ddec_arcsec": 0.0268194052595775
+          },
+          "comparison": {
+            "n": 104,
+            "uncorrected": {
+              "n": 104,
+              "median_arcsec": 0.14387742396365932,
+              "mean_arcsec": 0.14836177218020388,
+              "rms_arcsec": 0.15893639437858237,
+              "max_arcsec": 0.2973564468004498,
+              "min_arcsec": 0.03024946565429364,
+              "p95_arcsec": 0.23900241426221894,
+              "median_dra_cosdec_arcsec": -0.03130136738606426,
+              "rms_dra_cosdec_arcsec": 0.1488927094602933,
+              "median_ddec_arcsec": 0.020604219999764695,
+              "rms_ddec_arcsec": 0.05560340266840421
+            },
+            "corrected": {
+              "n": 104,
+              "median_arcsec": 0.01637212965853426,
+              "mean_arcsec": 0.02743739913155597,
+              "rms_arcsec": 0.0410432300227681,
+              "max_arcsec": 0.20606822406749142,
+              "min_arcsec": 0.0017973566485929974,
+              "p95_arcsec": 0.08066275458390405,
+              "median_dra_cosdec_arcsec": 0.005943688588172834,
+              "rms_dra_cosdec_arcsec": 0.03106873413820772,
+              "median_ddec_arcsec": -0.007722540000276723,
+              "rms_ddec_arcsec": 0.0268194052595775
+            },
+            "median_improvement_arcsec": 0.12750529430512506,
+            "rms_improvement_arcsec": 0.11789316435581426,
+            "median_ratio_corrected_over_uncorrected": 0.11379220733524911,
+            "fraction_detections_improved": 0.9807692307692307,
+            "corrected_is_better": true,
+            "predicted_shift_median_arcsec": 0.14589018431153428,
+            "predicted_rate_deg_per_day": 0.09463147090477897
+          },
+          "predicted_shift_median_arcsec": 0.14589018431153428,
+          "predicted_shift_rms_arcsec": 0.152647995147987,
+          "predicted_shift_max_arcsec": 0.2578508188212702,
+          "predicted_rate_deg_per_day": 0.09463147090477897,
+          "sbdb": {
+            "fullname": "174505 (2003 BU55)",
+            "des": "174505",
+            "orbit_class": "Main-belt Asteroid",
+            "orbit_id": "47",
+            "n_obs_used": 1916,
+            "rms_arcsec": 0.54,
+            "data_arc_days": 9690.0,
+            "first_obs": "1999-09-08",
+            "last_obs": "2026-03-20",
+            "moid_au": 1.36
+          },
+          "fink_ephemeris_comparison": {
+            "available": true,
+            "fink_eph_offset_reported_median_arcsec": 0.018697438,
+            "observed_vs_fink_ephemeris": {
+              "n": 104,
+              "median_arcsec": 0.01869727935091193,
+              "mean_arcsec": 0.03035974891700103,
+              "rms_arcsec": 0.043341888135422196,
+              "max_arcsec": 0.2093659519624867,
+              "min_arcsec": 0.005488458931052827,
+              "p95_arcsec": 0.08484959132609651,
+              "median_dra_cosdec_arcsec": 0.013355455503859033,
+              "rms_dra_cosdec_arcsec": 0.03390576538151618,
+              "median_ddec_arcsec": 0.0031878000007701246,
+              "rms_ddec_arcsec": 0.026998487864970454
+            },
+            "fink_ephemeris_vs_horizons_corrected": {
+              "n": 104,
+              "median_arcsec": 0.0127460425684599,
+              "mean_arcsec": 0.012779286673642242,
+              "rms_arcsec": 0.012848891198598318,
+              "max_arcsec": 0.014568108845681856,
+              "min_arcsec": 0.01075401940365112,
+              "p95_arcsec": 0.014553016173012617,
+              "median_dra_cosdec_arcsec": -0.007367000583921151,
+              "rms_dra_cosdec_arcsec": 0.00721924486269042,
+              "median_ddec_arcsec": -0.010396740000118143,
+              "rms_ddec_arcsec": 0.010629040823272099
+            },
+            "fink_ephemeris_vs_horizons_uncorrected": {
+              "n": 104,
+              "median_arcsec": 0.14278197696413467,
+              "mean_arcsec": 0.14148898375989097,
+              "rms_arcsec": 0.15159297397473911,
+              "max_arcsec": 0.2588474275283326,
+              "min_arcsec": 0.048526189278571476,
+              "p95_arcsec": 0.2387673302975066,
+              "median_dra_cosdec_arcsec": -0.04719010470380364,
+              "rms_dra_cosdec_arcsec": 0.14485232247947702,
+              "median_ddec_arcsec": 0.01320491999985407,
+              "rms_ddec_arcsec": 0.04470161359809971
+            }
+          },
+          "evidence": {
+            "fink_sso": "EV-TIME-0002",
+            "sbdb": "EV-TIME-0003",
+            "horizons_utc": [
+              "EV-TIME-0004",
+              "EV-TIME-0006"
+            ],
+            "horizons_naive": [
+              "EV-TIME-0005",
+              "EV-TIME-0007"
+            ]
+          }
+        },
+        {
+          "name": "2006 KC102",
+          "designation": "2006 KC102",
+          "fink_sso_name": "2006 KC102",
+          "n_detections": 53,
+          "n_valid_astrometry": 53,
+          "n_valid_photometry": 53,
+          "bands": {
+            "i": 46,
+            "r": 2,
+            "z": 5
+          },
+          "mjd_tai_min": 61218.3947659909,
+          "mjd_tai_max": 61357.0296428604,
+          "arc_days": 138.6348768694952,
+          "schema_prefix": "r:",
+          "flux_column": "r:psfFlux",
+          "tai_minus_utc_median_s": 37.00000047683716,
+          "n_horizons_batches": 1,
+          "max_horizons_epoch_echo_offset_s": {
+            "utc_request": 0.0008448958396911621,
+            "naive_request": 0.0008046627044677734
+          },
+          "residuals_uncorrected": {
+            "n": 53,
+            "median_arcsec": 0.20403343032321042,
+            "mean_arcsec": 0.24077792564449896,
+            "rms_arcsec": 0.2689647387467908,
+            "max_arcsec": 0.5578815852227372,
+            "min_arcsec": 0.09002749396949605,
+            "p95_arcsec": 0.5003254088256603,
+            "median_dra_cosdec_arcsec": -0.18833563375102572,
+            "rms_dra_cosdec_arcsec": 0.2630896686233216,
+            "median_ddec_arcsec": -0.023483999999029948,
+            "rms_ddec_arcsec": 0.055909361120516685
+          },
+          "residuals_corrected": {
+            "n": 53,
+            "median_arcsec": 0.0635730981369065,
+            "mean_arcsec": 0.06779642186940778,
+            "rms_arcsec": 0.07612954050887347,
+            "max_arcsec": 0.1912005673496809,
+            "min_arcsec": 0.008516706079071281,
+            "p95_arcsec": 0.13326909870402953,
+            "median_dra_cosdec_arcsec": -0.008454095756502675,
+            "rms_dra_cosdec_arcsec": 0.03408348133042367,
+            "median_ddec_arcsec": 0.05674364000114451,
+            "rms_ddec_arcsec": 0.06807366082509031
+          },
+          "comparison": {
+            "n": 53,
+            "uncorrected": {
+              "n": 53,
+              "median_arcsec": 0.20403343032321042,
+              "mean_arcsec": 0.24077792564449896,
+              "rms_arcsec": 0.2689647387467908,
+              "max_arcsec": 0.5578815852227372,
+              "min_arcsec": 0.09002749396949605,
+              "p95_arcsec": 0.5003254088256603,
+              "median_dra_cosdec_arcsec": -0.18833563375102572,
+              "rms_dra_cosdec_arcsec": 0.2630896686233216,
+              "median_ddec_arcsec": -0.023483999999029948,
+              "rms_ddec_arcsec": 0.055909361120516685
+            },
+            "corrected": {
+              "n": 53,
+              "median_arcsec": 0.0635730981369065,
+              "mean_arcsec": 0.06779642186940778,
+              "rms_arcsec": 0.07612954050887347,
+              "max_arcsec": 0.1912005673496809,
+              "min_arcsec": 0.008516706079071281,
+              "p95_arcsec": 0.13326909870402953,
+              "median_dra_cosdec_arcsec": -0.008454095756502675,
+              "rms_dra_cosdec_arcsec": 0.03408348133042367,
+              "median_ddec_arcsec": 0.05674364000114451,
+              "rms_ddec_arcsec": 0.06807366082509031
+            },
+            "median_improvement_arcsec": 0.14046033218630394,
+            "rms_improvement_arcsec": 0.1928351982379173,
+            "median_ratio_corrected_over_uncorrected": 0.3115817738112819,
+            "fraction_detections_improved": 1.0,
+            "corrected_is_better": true,
+            "predicted_shift_median_arcsec": 0.19663818989891083,
+            "predicted_rate_deg_per_day": 0.12754909615064486
+          },
+          "predicted_shift_median_arcsec": 0.19663818989891083,
+          "predicted_shift_rms_arcsec": 0.2637265350559793,
+          "predicted_shift_max_arcsec": 0.47869465255327265,
+          "predicted_rate_deg_per_day": 0.12754909615064486,
+          "sbdb": {
+            "fullname": "470000 (2006 KC102)",
+            "des": "470000",
+            "orbit_class": "Main-belt Asteroid",
+            "orbit_id": "21",
+            "n_obs_used": 153,
+            "rms_arcsec": 0.6,
+            "data_arc_days": 6859.0,
+            "first_obs": "2006-05-23",
+            "last_obs": "2025-03-03",
+            "moid_au": 0.777
+          },
+          "fink_ephemeris_comparison": {
+            "available": true,
+            "fink_eph_offset_reported_median_arcsec": 0.06487065,
+            "observed_vs_fink_ephemeris": {
+              "n": 53,
+              "median_arcsec": 0.0648706498977057,
+              "mean_arcsec": 0.07148610297590287,
+              "rms_arcsec": 0.08084108383824977,
+              "max_arcsec": 0.19271119745997822,
+              "min_arcsec": 0.011584633767487881,
+              "p95_arcsec": 0.15706141457047496,
+              "median_dra_cosdec_arcsec": -0.03169939583980944,
+              "rms_dra_cosdec_arcsec": 0.049264859506665586,
+              "median_ddec_arcsec": 0.04642235999767763,
+              "rms_ddec_arcsec": 0.0640956668317143
+            },
+            "fink_ephemeris_vs_horizons_corrected": {
+              "n": 53,
+              "median_arcsec": 0.019449466166461416,
+              "mean_arcsec": 0.028144627855519185,
+              "rms_arcsec": 0.03229324807610302,
+              "max_arcsec": 0.06096660762972046,
+              "min_arcsec": 0.019306541552672054,
+              "p95_arcsec": 0.06019682484505223,
+              "median_dra_cosdec_arcsec": 0.013180674336404807,
+              "rms_dra_cosdec_arcsec": 0.02626005807078085,
+              "median_ddec_arcsec": 0.014302360000328918,
+              "rms_ddec_arcsec": 0.01879529789949969
+            },
+            "fink_ephemeris_vs_horizons_uncorrected": {
+              "n": 53,
+              "median_arcsec": 0.1786856980309193,
+              "mean_arcsec": 0.21850794043532848,
+              "rms_arcsec": 0.23985752984345451,
+              "max_arcsec": 0.4426233664138572,
+              "min_arcsec": 0.027368541139388754,
+              "p95_arcsec": 0.4422356105788687,
+              "median_dra_cosdec_arcsec": -0.1663368411641789,
+              "rms_dra_cosdec_arcsec": 0.22536809169714106,
+              "median_ddec_arcsec": -0.06527351999707776,
+              "rms_ddec_arcsec": 0.08210272154082877
+            }
+          },
+          "evidence": {
+            "fink_sso": "EV-TIME-0008",
+            "sbdb": "EV-TIME-0009",
+            "horizons_utc": [
+              "EV-TIME-0010"
+            ],
+            "horizons_naive": [
+              "EV-TIME-0011"
+            ]
+          }
+        },
+        {
+          "name": "2010 LD94",
+          "designation": "2010 LD94",
+          "fink_sso_name": "2010 LD94",
+          "n_detections": 84,
+          "n_valid_astrometry": 84,
+          "n_valid_photometry": 84,
+          "bands": {
+            "g": 20,
+            "i": 25,
+            "r": 21,
+            "z": 18
+          },
+          "mjd_tai_min": 61134.9995345834,
+          "mjd_tai_max": 61185.9799192142,
+          "arc_days": 50.98038463079865,
+          "schema_prefix": "r:",
+          "flux_column": "r:psfFlux",
+          "tai_minus_utc_median_s": 37.00000047683716,
+          "n_horizons_batches": 2,
+          "max_horizons_epoch_echo_offset_s": {
+            "utc_request": 0.0008046627044677734,
+            "naive_request": 0.0008046627044677734
+          },
+          "residuals_uncorrected": {
+            "n": 84,
+            "median_arcsec": 0.1356862672180304,
+            "mean_arcsec": 0.13188027881584238,
+            "rms_arcsec": 0.1418381237227278,
+            "max_arcsec": 0.3061997705346123,
+            "min_arcsec": 0.026707983911970386,
+            "p95_arcsec": 0.21858746321142764,
+            "median_dra_cosdec_arcsec": 0.04248007595907054,
+            "rms_dra_cosdec_arcsec": 0.11681296077693254,
+            "median_ddec_arcsec": -0.041955039999752586,
+            "rms_ddec_arcsec": 0.08045362402576728
+          },
+          "residuals_corrected": {
+            "n": 84,
+            "median_arcsec": 0.05691171132069865,
+            "mean_arcsec": 0.06782337715993603,
+            "rms_arcsec": 0.08129501122244645,
+            "max_arcsec": 0.24870063631924483,
+            "min_arcsec": 0.007005488342023898,
+            "p95_arcsec": 0.1554634130866602,
+            "median_dra_cosdec_arcsec": -0.019801293917018865,
+            "rms_dra_cosdec_arcsec": 0.04981585718734024,
+            "median_ddec_arcsec": -0.0262435599995392,
+            "rms_ddec_arcsec": 0.06424374872463272
+          },
+          "comparison": {
+            "n": 84,
+            "uncorrected": {
+              "n": 84,
+              "median_arcsec": 0.1356862672180304,
+              "mean_arcsec": 0.13188027881584238,
+              "rms_arcsec": 0.1418381237227278,
+              "max_arcsec": 0.3061997705346123,
+              "min_arcsec": 0.026707983911970386,
+              "p95_arcsec": 0.21858746321142764,
+              "median_dra_cosdec_arcsec": 0.04248007595907054,
+              "rms_dra_cosdec_arcsec": 0.11681296077693254,
+              "median_ddec_arcsec": -0.041955039999752586,
+              "rms_ddec_arcsec": 0.08045362402576728
+            },
+            "corrected": {
+              "n": 84,
+              "median_arcsec": 0.05691171132069865,
+              "mean_arcsec": 0.06782337715993603,
+              "rms_arcsec": 0.08129501122244645,
+              "max_arcsec": 0.24870063631924483,
+              "min_arcsec": 0.007005488342023898,
+              "p95_arcsec": 0.1554634130866602,
+              "median_dra_cosdec_arcsec": -0.019801293917018865,
+              "rms_dra_cosdec_arcsec": 0.04981585718734024,
+              "median_ddec_arcsec": -0.0262435599995392,
+              "rms_ddec_arcsec": 0.06424374872463272
+            },
+            "median_improvement_arcsec": 0.07877455589733175,
+            "rms_improvement_arcsec": 0.060543112500281354,
+            "median_ratio_corrected_over_uncorrected": 0.4194360452797249,
+            "fraction_detections_improved": 0.8333333333333334,
+            "corrected_is_better": true,
+            "predicted_shift_median_arcsec": 0.12491960110006962,
+            "predicted_rate_deg_per_day": 0.08102893044328839
+          },
+          "predicted_shift_median_arcsec": 0.12491960110006962,
+          "predicted_shift_rms_arcsec": 0.12664495032852124,
+          "predicted_shift_max_arcsec": 0.1981245783886269,
+          "predicted_rate_deg_per_day": 0.08102893044328839,
+          "sbdb": {
+            "fullname": "833837 (2010 LD94)",
+            "des": "833837",
+            "orbit_class": "Main-belt Asteroid",
+            "orbit_id": "17",
+            "n_obs_used": 93,
+            "rms_arcsec": 0.51,
+            "data_arc_days": 6237.0,
+            "first_obs": "2009-01-26",
+            "last_obs": "2026-02-23",
+            "moid_au": 1.36
+          },
+          "fink_ephemeris_comparison": {
+            "available": true,
+            "fink_eph_offset_reported_median_arcsec": 0.054464330000000005,
+            "observed_vs_fink_ephemeris": {
+              "n": 84,
+              "median_arcsec": 0.0544644726136933,
+              "mean_arcsec": 0.06218882007736134,
+              "rms_arcsec": 0.07598817341442991,
+              "max_arcsec": 0.22427494015996527,
+              "min_arcsec": 0.005305277918271948,
+              "p95_arcsec": 0.144665023976632,
+              "median_dra_cosdec_arcsec": -0.008430856722811936,
+              "rms_dra_cosdec_arcsec": 0.04600959314920554,
+              "median_ddec_arcsec": -0.003139379999961278,
+              "rms_ddec_arcsec": 0.06047577903139094
+            },
+            "fink_ephemeris_vs_horizons_corrected": {
+              "n": 84,
+              "median_arcsec": 0.026518544751162415,
+              "mean_arcsec": 0.026183573048154746,
+              "rms_arcsec": 0.026193086129064416,
+              "max_arcsec": 0.026884288923287245,
+              "min_arcsec": 0.024515268575073582,
+              "p95_arcsec": 0.026862165596226725,
+              "median_dra_cosdec_arcsec": -0.011356077870266254,
+              "rms_dra_cosdec_arcsec": 0.011258636563144495,
+              "median_ddec_arcsec": -0.023978980000016747,
+              "rms_ddec_arcsec": 0.02364996542321648
+            },
+            "fink_ephemeris_vs_horizons_uncorrected": {
+              "n": 84,
+              "median_arcsec": 0.12443033094105396,
+              "mean_arcsec": 0.12164122905446731,
+              "rms_arcsec": 0.12847996008602278,
+              "max_arcsec": 0.2025175538757491,
+              "min_arcsec": 0.041591623826135876,
+              "p95_arcsec": 0.16791646683861508,
+              "median_dra_cosdec_arcsec": 0.08426846654259129,
+              "rms_dra_cosdec_arcsec": 0.11701171917317052,
+              "median_ddec_arcsec": -0.05793676000074299,
+              "rms_ddec_arcsec": 0.053059945744263266
+            }
+          },
+          "evidence": {
+            "fink_sso": "EV-TIME-0012",
+            "sbdb": "EV-TIME-0013",
+            "horizons_utc": [
+              "EV-TIME-0014",
+              "EV-TIME-0016"
+            ],
+            "horizons_naive": [
+              "EV-TIME-0015",
+              "EV-TIME-0017"
+            ]
+          }
+        },
+        {
+          "name": "2015 QM18",
+          "designation": "2015 QM18",
+          "fink_sso_name": "2015 QM18",
+          "n_detections": 12,
+          "n_valid_astrometry": 12,
+          "n_valid_photometry": 12,
+          "bands": {
+            "i": 4,
+            "z": 8
+          },
+          "mjd_tai_min": 61355.1720432448,
+          "mjd_tai_max": 61376.1052186512,
+          "arc_days": 20.93317540640419,
+          "schema_prefix": "r:",
+          "flux_column": "r:psfFlux",
+          "tai_minus_utc_median_s": 37.00000047683716,
+          "n_horizons_batches": 1,
+          "max_horizons_epoch_echo_offset_s": {
+            "utc_request": 0.0006034970283508301,
+            "naive_request": 0.0006034970283508301
+          },
+          "residuals_uncorrected": {
+            "n": 12,
+            "median_arcsec": 0.11426734373543396,
+            "mean_arcsec": 0.11978561788039539,
+            "rms_arcsec": 0.1254823231422558,
+            "max_arcsec": 0.2007791677560846,
+            "min_arcsec": 0.07075140687320701,
+            "p95_arcsec": 0.17483289310253342,
+            "median_dra_cosdec_arcsec": 0.011116699112103532,
+            "rms_dra_cosdec_arcsec": 0.057196556778059196,
+            "median_ddec_arcsec": -0.10949105999937814,
+            "rms_ddec_arcsec": 0.11168870648923186
+          },
+          "residuals_corrected": {
+            "n": 12,
+            "median_arcsec": 0.228246562526163,
+            "mean_arcsec": 0.23645846457617878,
+            "rms_arcsec": 0.23860030518823566,
+            "max_arcsec": 0.3068085595135471,
+            "min_arcsec": 0.19650522478207277,
+            "p95_arcsec": 0.2967952456538676,
+            "median_dra_cosdec_arcsec": -0.21711651555919337,
+            "rms_dra_cosdec_arcsec": 0.2249839924977338,
+            "median_ddec_arcsec": -0.07254305999904176,
+            "rms_ddec_arcsec": 0.0794500274781591
+          },
+          "comparison": {
+            "n": 12,
+            "uncorrected": {
+              "n": 12,
+              "median_arcsec": 0.11426734373543396,
+              "mean_arcsec": 0.11978561788039539,
+              "rms_arcsec": 0.1254823231422558,
+              "max_arcsec": 0.2007791677560846,
+              "min_arcsec": 0.07075140687320701,
+              "p95_arcsec": 0.17483289310253342,
+              "median_dra_cosdec_arcsec": 0.011116699112103532,
+              "rms_dra_cosdec_arcsec": 0.057196556778059196,
+              "median_ddec_arcsec": -0.10949105999937814,
+              "rms_ddec_arcsec": 0.11168870648923186
+            },
+            "corrected": {
+              "n": 12,
+              "median_arcsec": 0.228246562526163,
+              "mean_arcsec": 0.23645846457617878,
+              "rms_arcsec": 0.23860030518823566,
+              "max_arcsec": 0.3068085595135471,
+              "min_arcsec": 0.19650522478207277,
+              "p95_arcsec": 0.2967952456538676,
+              "median_dra_cosdec_arcsec": -0.21711651555919337,
+              "rms_dra_cosdec_arcsec": 0.2249839924977338,
+              "median_ddec_arcsec": -0.07254305999904176,
+              "rms_ddec_arcsec": 0.0794500274781591
+            },
+            "median_improvement_arcsec": -0.11397921879072903,
+            "rms_improvement_arcsec": -0.11311798204597986,
+            "median_ratio_corrected_over_uncorrected": 1.9974785014223133,
+            "fraction_detections_improved": 0.0,
+            "corrected_is_better": false,
+            "predicted_shift_median_arcsec": 0.24153858267941536,
+            "predicted_rate_deg_per_day": 0.15667367525151266
+          },
+          "predicted_shift_median_arcsec": 0.24153858267941536,
+          "predicted_shift_rms_arcsec": 0.24395508238874405,
+          "predicted_shift_max_arcsec": 0.2968220675668731,
+          "predicted_rate_deg_per_day": 0.15667367525151266,
+          "sbdb": {
+            "fullname": "582227 (2015 QM18)",
+            "des": "582227",
+            "orbit_class": "Main-belt Asteroid",
+            "orbit_id": "23",
+            "n_obs_used": 198,
+            "rms_arcsec": 0.58,
+            "data_arc_days": 6733.0,
+            "first_obs": "2005-12-27",
+            "last_obs": "2024-06-03",
+            "moid_au": 1.65
+          },
+          "fink_ephemeris_comparison": {
+            "available": true,
+            "fink_eph_offset_reported_median_arcsec": 0.0567587165,
+            "observed_vs_fink_ephemeris": {
+              "n": 12,
+              "median_arcsec": 0.05675873676647837,
+              "mean_arcsec": 0.06853319901752301,
+              "rms_arcsec": 0.07542443263898453,
+              "max_arcsec": 0.1379197387600676,
+              "min_arcsec": 0.025627505399948534,
+              "p95_arcsec": 0.12887588911065462,
+              "median_dra_cosdec_arcsec": -0.04406674127156774,
+              "rms_dra_cosdec_arcsec": 0.06047009181453745,
+              "median_ddec_arcsec": -0.03498498000098493,
+              "rms_ddec_arcsec": 0.04508007261752345
+            },
+            "fink_ephemeris_vs_horizons_corrected": {
+              "n": 12,
+              "median_arcsec": 0.17412618637230548,
+              "mean_arcsec": 0.17404400801539913,
+              "rms_arcsec": 0.17406756258312478,
+              "max_arcsec": 0.17797703514590782,
+              "min_arcsec": 0.1699510378777516,
+              "p95_arcsec": 0.17768682936713798,
+              "median_dra_cosdec_arcsec": -0.17017353358843773,
+              "rms_dra_cosdec_arcsec": 0.1701098033174159,
+              "median_ddec_arcsec": -0.03689012000034353,
+              "rms_ddec_arcsec": 0.03690759614965175
+            },
+            "fink_ephemeris_vs_horizons_uncorrected": {
+              "n": 12,
+              "median_arcsec": 0.1127861036494711,
+              "mean_arcsec": 0.11313686141273353,
+              "rms_arcsec": 0.11327145060286135,
+              "max_arcsec": 0.1211155459936288,
+              "min_arcsec": 0.10154276651511936,
+              "p95_arcsec": 0.11954118127753825,
+              "median_dra_cosdec_arcsec": 0.06654340807014532,
+              "rms_dra_cosdec_arcsec": 0.0808075837375026,
+              "median_ddec_arcsec": -0.06234582000104183,
+              "rms_ddec_arcsec": 0.07937604095728074
+            }
+          },
+          "evidence": {
+            "fink_sso": "EV-TIME-0018",
+            "sbdb": "EV-TIME-0019",
+            "horizons_utc": [
+              "EV-TIME-0020"
+            ],
+            "horizons_naive": [
+              "EV-TIME-0021"
+            ]
+          }
+        }
+      ],
+      "skipped": [],
+      "n_objects": 4,
+      "n_detections_total": 253,
+      "n_valid_astrometry_total": 253,
+      "median_improvement_range_arcsec": [
+        -0.11397921879072903,
+        0.14046033218630394
+      ],
+      "n_objects_corrected_better": 3,
+      "objects_corrected_better": [
+        "2003 BU55",
+        "2006 KC102",
+        "2010 LD94"
+      ],
+      "objects_corrected_worse": [
+        "2015 QM18"
+      ],
+      "all_objects_corrected_better": false
+    },
+    "epoch_audit": {
+      "rows": [
+        {
+          "object": "pi Men c",
+          "archive_epoch": "pl_tranmid = 2458325.5041 (BJD, TDB); P = 6.267823 d",
+          "archive_time_system": "BJD (TDB) -> TESS BTJD = BJD - 2457000",
+          "converted_epoch": "BTJD 1325.5041",
+          "measured_or_reference": "TESS sector 89 measured BTJD 3719.811745",
+          "predicted_epoch": "cycle 382: BTJD 3719.812486",
+          "measured_minus_predicted": "-0.000741 d = -64.0 s (-0.0178 h)",
+          "offset_if_misconverted": "Kepler offset 2454833: +2167 d -> phase error +1.666 d (+39.98 h); full BJD vs BTJD differs by 2,454,605.7 d",
+          "evidence": "EV-TIME-0023"
+        },
+        {
+          "object": "HAT-P-7 b",
+          "archive_epoch": "pl_tranmid = 2454954.358572 (BJD, TDB); P = 2.20474 d",
+          "archive_time_system": "BJD (TDB) -> Kepler BKJD = BJD - 2454833",
+          "converted_epoch": "BKJD 121.358572",
+          "measured_or_reference": "Kepler Q2 measured BKJD 174.274157",
+          "predicted_epoch": "cycle 24: BKJD 174.272332 (cycle 44: 218.367132)",
+          "measured_minus_predicted": "+0.001825 d = +157.7 s (+0.0438 h)",
+          "offset_if_misconverted": "TESS offset 2457000: -2167 d -> phase error -0.258 d (-6.18 h); full BJD vs BKJD differs by 2,454,780.1 d",
+          "evidence": "EV-TIME-0024"
+        },
+        {
+          "object": "Gaia DR3 - Hipparcos",
+          "archive_epoch": "J2016.0 (TCB) - J1991.25",
+          "archive_time_system": "Julian years -> JD; Gaia TCB, Hipparcos catalogue epoch",
+          "converted_epoch": "JD 2457389.0 - 2448349.0625 = 9039.9375 d",
+          "measured_or_reference": "24.75 Julian yr x 365.25 d",
+          "predicted_epoch": "-",
+          "measured_minus_predicted": "consistent: True",
+          "offset_if_misconverted": "no mis-conversion: J2016.0 = JD 2457389.0 (TCB), J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 Julian yr; computed and documented values agree",
+          "evidence": "EV-TIME-0025"
+        },
+        {
+          "object": "Rubin/Fink SSOs (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18)",
+          "archive_epoch": "midpointMjdTai = MJD(TAI)",
+          "archive_time_system": "MJD (TAI) -> JD (UTC) = tai_to_utc_jd(MJD + 2400000.5); Horizons TLIST in JD(UTC)",
+          "converted_epoch": "JD(UTC) = JD(TAI) - 37 s (2026)",
+          "measured_or_reference": "2003 BU55: corrected median 0.016 arcsec; 2006 KC102: corrected median 0.064 arcsec; 2010 LD94: corrected median 0.057 arcsec; 2015 QM18: corrected median 0.228 arcsec",
+          "predicted_epoch": "2003 BU55: uncorrected median 0.144 arcsec; 2006 KC102: uncorrected median 0.204 arcsec; 2010 LD94: uncorrected median 0.136 arcsec; 2015 QM18: uncorrected median 0.114 arcsec",
+          "measured_minus_predicted": "2003 BU55: -37 s = 0.146 arcsec along track; 2006 KC102: -37 s = 0.197 arcsec along track; 2010 LD94: -37 s = 0.125 arcsec along track; 2015 QM18: -37 s = 0.242 arcsec along track",
+          "offset_if_misconverted": "TAI treated as UTC: +37 s epoch error; the predicted shift matches the measured residual improvement for 3 of 4 objects (2003 BU55, 2006 KC102, 2010 LD94); 2015 QM18 is masked by a Fink-vs-JPL orbit offset",
+          "evidence": "EV-TIME-0022"
+        }
+      ],
+      "pi_men_c": {
+        "planet": "pi Men c",
+        "mission": "TESS",
+        "archive_pl_tranmid_bjd": 2458325.5041,
+        "archive_pl_orbper_d": 6.267823,
+        "offset_days": 2457000.0,
+        "wrong_offset_days": 2454833.0,
+        "converted_epoch": 1325.5041000000201,
+        "measured_epoch": 3719.8117451949215,
+        "nearest_cycle": 382,
+        "predicted_epoch_nearest_cycle": 3719.8124860000203,
+        "measured_minus_predicted_days": -0.0007408050987578463,
+        "measured_minus_predicted_hours": -0.01777932237018831,
+        "measured_minus_predicted_seconds": -64.00556053267792,
+        "wrong_converted_epoch": 3492.50410000002,
+        "wrong_minus_correct_epoch_days": 2167.0,
+        "wrong_offset_phase_error_days": 1.666017194901542,
+        "wrong_offset_phase_error_hours": 39.98441267763701,
+        "wrong_offset_predicted_epoch": 3718.14572800002,
+        "raw_bjd_minus_measured_epoch_days": 2454605.6923548053,
+        "run_cycle": 384,
+        "run_predicted_epoch": 3732.34813200002,
+        "run_predicted_epoch_equals_archive_ephemeris": true,
+        "run_predicted_minus_measured_days": 12.536386805098573,
+        "measured_minus_run_predicted_phase_archive_period_days": -0.0007408050985731052,
+        "measured_minus_run_predicted_phase_archive_period_hours": -0.017779322365754524,
+        "measured_minus_run_predicted_phase_archive_period_seconds": -64.00556051671629,
+        "run_reported_diff_hours": 0.005845667680027589,
+        "run_measured_period_d": 6.26831518729262,
+        "phase_with_measured_period_hours": 0.005845667680027589,
+        "run_reported_diff_reproduced": true,
+        "tess_sector": 89,
+        "tess_source_run": "20261221T095710Z"
+      },
+      "hat_p_7_b": {
+        "planet": "HAT-P-7 b",
+        "mission": "Kepler",
+        "archive_pl_tranmid_bjd": 2454954.358572,
+        "archive_pl_orbper_d": 2.20474,
+        "offset_days": 2454833.0,
+        "wrong_offset_days": 2457000.0,
+        "converted_epoch": 121.35857200017199,
+        "measured_epoch": 174.2741571750841,
+        "nearest_cycle": 24,
+        "predicted_epoch_nearest_cycle": 174.27233200017199,
+        "measured_minus_predicted_days": 0.0018251749121134253,
+        "measured_minus_predicted_hours": 0.04380419789072221,
+        "measured_minus_predicted_seconds": 157.69511240659995,
+        "wrong_converted_epoch": -2045.641427999828,
+        "wrong_minus_correct_epoch_days": -2167.0,
+        "wrong_offset_phase_error_days": -0.2575948250881197,
+        "wrong_offset_phase_error_hours": -6.182275802114873,
+        "wrong_offset_predicted_epoch": 174.53175200017222,
+        "raw_bjd_minus_measured_epoch_days": 2454780.0844148253,
+        "run_cycle": 44,
+        "run_predicted_epoch": 218.36713200017198,
+        "run_predicted_epoch_equals_archive_ephemeris": true,
+        "run_predicted_minus_measured_days": 44.09297482508788,
+        "measured_minus_run_predicted_phase_archive_period_days": 0.0018251749121245275,
+        "measured_minus_run_predicted_phase_archive_period_hours": 0.04380419789098866,
+        "measured_minus_run_predicted_phase_archive_period_seconds": 157.69511240755918,
+        "run_reported_diff_hours": -0.021546160415670812,
+        "run_measured_period_d": 2.2046038534201946,
+        "phase_with_measured_period_hours": -0.021546160415670812,
+        "run_reported_diff_reproduced": true,
+        "koi_epoch": 121.3585417,
+        "koi_period_d": 2.204735417,
+        "koi_nearest_cycle": 24,
+        "koi_predicted_epoch": 174.272191708,
+        "measured_minus_koi_predicted_days": 0.001965467084090733,
+        "measured_minus_koi_predicted_hours": 0.04717121001817759,
+        "measured_minus_koi_predicted_seconds": 169.81635606543932,
+        "kepler_quarter": 2,
+        "kepler_source_run": "20261221T095732Z"
+      },
+      "gaia_hipparcos_baseline": {
+        "gaia_epoch_name": "J2016.0",
+        "gaia_epoch_year": 2016.0,
+        "gaia_epoch_jd": 2457389.0,
+        "gaia_time_scale": "TCB",
+        "hipparcos_epoch_name": "J1991.25",
+        "hipparcos_epoch_year": 1991.25,
+        "hipparcos_epoch_jd": 2448349.0625,
+        "baseline_years": 24.75,
+        "baseline_days": 9039.9375,
+        "baseline_days_from_years": 9039.9375,
+        "baseline_consistent": true,
+        "days_per_julian_year": 365.25,
+        "check_gaia_jd_expected": 2457389.0,
+        "check_hipparcos_jd_expected": 2448349.0625,
+        "check_baseline_days_expected": 9039.9375
+      },
+      "gaia_sso_illustration": {
+        "offset_seconds": 69.184,
+        "rate_deg_per_day": 0.6,
+        "rate_arcsec_per_hour": 90.0,
+        "shift_arcsec": 1.7295999999999998,
+        "tai_offset_seconds": 37.0,
+        "tai_shift_arcsec": 0.925,
+        "rate_for_0.05_arcsec_deg_per_day": 0.017345050878815913,
+        "offset_seconds_for_0.05_arcsec": 2.0,
+        "formula": "shift_arcsec = rate_arcsec_per_hour * offset_seconds / 3600"
+      },
+      "shift_examples": [
+        {
+          "offset": "TAI − UTC (Rubin midpointMjdTai)",
+          "offset_seconds": 37.0,
+          "rate_label": "main-belt fast",
+          "rate_deg_per_day": 0.6,
+          "rate_arcsec_per_hour": 90.0,
+          "shift_arcsec": 0.925
+        },
+        {
+          "offset": "TAI − UTC (Rubin midpointMjdTai)",
+          "offset_seconds": 37.0,
+          "rate_label": "main-belt typical",
+          "rate_deg_per_day": 0.3,
+          "rate_arcsec_per_hour": 45.0,
+          "shift_arcsec": 0.4625
+        },
+        {
+          "offset": "TAI − UTC (Rubin midpointMjdTai)",
+          "offset_seconds": 37.0,
+          "rate_label": "main-belt slow",
+          "rate_deg_per_day": 0.1,
+          "rate_arcsec_per_hour": 15.0,
+          "shift_arcsec": 0.15416666666666667
+        },
+        {
+          "offset": "TAI − UTC (Rubin midpointMjdTai)",
+          "offset_seconds": 37.0,
+          "rate_label": "TNO-like",
+          "rate_deg_per_day": 0.02,
+          "rate_arcsec_per_hour": 3.0,
+          "shift_arcsec": 0.030833333333333334
+        },
+        {
+          "offset": "TT − UTC = TAI + 32.184 s",
+          "offset_seconds": 69.184,
+          "rate_label": "main-belt fast",
+          "rate_deg_per_day": 0.6,
+          "rate_arcsec_per_hour": 90.0,
+          "shift_arcsec": 1.7295999999999998
+        },
+        {
+          "offset": "TT − UTC = TAI + 32.184 s",
+          "offset_seconds": 69.184,
+          "rate_label": "main-belt typical",
+          "rate_deg_per_day": 0.3,
+          "rate_arcsec_per_hour": 45.0,
+          "shift_arcsec": 0.8647999999999999
+        },
+        {
+          "offset": "TT − UTC = TAI + 32.184 s",
+          "offset_seconds": 69.184,
+          "rate_label": "main-belt slow",
+          "rate_deg_per_day": 0.1,
+          "rate_arcsec_per_hour": 15.0,
+          "shift_arcsec": 0.28826666666666667
+        },
+        {
+          "offset": "TT − UTC = TAI + 32.184 s",
+          "offset_seconds": 69.184,
+          "rate_label": "TNO-like",
+          "rate_deg_per_day": 0.02,
+          "rate_arcsec_per_hour": 3.0,
+          "shift_arcsec": 0.057653333333333334
+        }
+      ]
+    },
+    "verdict": "time_standard_audit_completed",
+    "artifacts": {
+      "time_offsets_plot": "artifacts/time_offsets.png",
+      "rubin_residuals_plot": "artifacts/rubin_residuals_before_after.png",
+      "rubin_residuals_csv": "artifacts/rubin_residuals.csv"
+    },
+    "evidence_ids": [
+      "EV-TIME-0001",
+      "EV-TIME-0002",
+      "EV-TIME-0003",
+      "EV-TIME-0004",
+      "EV-TIME-0005",
+      "EV-TIME-0006",
+      "EV-TIME-0007",
+      "EV-TIME-0008",
+      "EV-TIME-0009",
+      "EV-TIME-0010",
+      "EV-TIME-0011",
+      "EV-TIME-0012",
+      "EV-TIME-0013",
+      "EV-TIME-0014",
+      "EV-TIME-0015",
+      "EV-TIME-0016",
+      "EV-TIME-0017",
+      "EV-TIME-0018",
+      "EV-TIME-0019",
+      "EV-TIME-0020",
+      "EV-TIME-0021",
+      "EV-TIME-0022",
+      "EV-TIME-0023",
+      "EV-TIME-0024",
+      "EV-TIME-0025",
+      "EV-TIME-0026"
+    ],
+    "source_keys": [
+      "astropy",
+      "fink_sso",
+      "jpl_horizons",
+      "jpl_sbdb",
+      "exoplanet_archive",
+      "tess_mission",
+      "kepler_mission",
+      "gaia",
+      "gaia_archive",
+      "hipparcos",
+      "hip2_catalog",
+      "rubin_alerts",
+      "fink_lsst"
+    ]
+  },
+  "extra": {
+    "verdict": "time_standard_audit_completed",
+    "time_scale_offsets": {
+      "TAI_minus_UTC_s": 37.00000047683716,
+      "TT_minus_UTC_s": 69.18401420116425,
+      "TDB_minus_UTC_s": 69.18361186981201,
+      "TCB_minus_UTC_s": 93.6336100101471,
+      "TDB_minus_TT_s": -0.0004023313522338867
+    },
+    "epoch_audit_table": [
+      {
+        "object": "pi Men c",
+        "archive_epoch": "pl_tranmid = 2458325.5041 (BJD, TDB); P = 6.267823 d",
+        "archive_time_system": "BJD (TDB) -> TESS BTJD = BJD - 2457000",
+        "converted_epoch": "BTJD 1325.5041",
+        "measured_or_reference": "TESS sector 89 measured BTJD 3719.811745",
+        "predicted_epoch": "cycle 382: BTJD 3719.812486",
+        "measured_minus_predicted": "-0.000741 d = -64.0 s (-0.0178 h)",
+        "offset_if_misconverted": "Kepler offset 2454833: +2167 d -> phase error +1.666 d (+39.98 h); full BJD vs BTJD differs by 2,454,605.7 d",
+        "evidence": "EV-TIME-0023"
+      },
+      {
+        "object": "HAT-P-7 b",
+        "archive_epoch": "pl_tranmid = 2454954.358572 (BJD, TDB); P = 2.20474 d",
+        "archive_time_system": "BJD (TDB) -> Kepler BKJD = BJD - 2454833",
+        "converted_epoch": "BKJD 121.358572",
+        "measured_or_reference": "Kepler Q2 measured BKJD 174.274157",
+        "predicted_epoch": "cycle 24: BKJD 174.272332 (cycle 44: 218.367132)",
+        "measured_minus_predicted": "+0.001825 d = +157.7 s (+0.0438 h)",
+        "offset_if_misconverted": "TESS offset 2457000: -2167 d -> phase error -0.258 d (-6.18 h); full BJD vs BKJD differs by 2,454,780.1 d",
+        "evidence": "EV-TIME-0024"
+      },
+      {
+        "object": "Gaia DR3 - Hipparcos",
+        "archive_epoch": "J2016.0 (TCB) - J1991.25",
+        "archive_time_system": "Julian years -> JD; Gaia TCB, Hipparcos catalogue epoch",
+        "converted_epoch": "JD 2457389.0 - 2448349.0625 = 9039.9375 d",
+        "measured_or_reference": "24.75 Julian yr x 365.25 d",
+        "predicted_epoch": "-",
+        "measured_minus_predicted": "consistent: True",
+        "offset_if_misconverted": "no mis-conversion: J2016.0 = JD 2457389.0 (TCB), J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 Julian yr; computed and documented values agree",
+        "evidence": "EV-TIME-0025"
+      },
+      {
+        "object": "Rubin/Fink SSOs (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18)",
+        "archive_epoch": "midpointMjdTai = MJD(TAI)",
+        "archive_time_system": "MJD (TAI) -> JD (UTC) = tai_to_utc_jd(MJD + 2400000.5); Horizons TLIST in JD(UTC)",
+        "converted_epoch": "JD(UTC) = JD(TAI) - 37 s (2026)",
+        "measured_or_reference": "2003 BU55: corrected median 0.016 arcsec; 2006 KC102: corrected median 0.064 arcsec; 2010 LD94: corrected median 0.057 arcsec; 2015 QM18: corrected median 0.228 arcsec",
+        "predicted_epoch": "2003 BU55: uncorrected median 0.144 arcsec; 2006 KC102: uncorrected median 0.204 arcsec; 2010 LD94: uncorrected median 0.136 arcsec; 2015 QM18: uncorrected median 0.114 arcsec",
+        "measured_minus_predicted": "2003 BU55: -37 s = 0.146 arcsec along track; 2006 KC102: -37 s = 0.197 arcsec along track; 2010 LD94: -37 s = 0.125 arcsec along track; 2015 QM18: -37 s = 0.242 arcsec along track",
+        "offset_if_misconverted": "TAI treated as UTC: +37 s epoch error; the predicted shift matches the measured residual improvement for 3 of 4 objects (2003 BU55, 2006 KC102, 2010 LD94); 2015 QM18 is masked by a Fink-vs-JPL orbit offset",
+        "evidence": "EV-TIME-0022"
+      }
+    ]
+  }
+}

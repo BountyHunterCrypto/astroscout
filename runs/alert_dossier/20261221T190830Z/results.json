@@ -1,0 +1,655 @@
+{
+  "project": "alert_dossier",
+  "run_id": "20261221T190830Z",
+  "mode": "alert",
+  "verdict": "alert_dossier_built",
+  "target": {
+    "ra": 137.3145254741,
+    "dec": 1.2995094105,
+    "frame": "ICRS",
+    "radius_arcsec": 15.0,
+    "ra_hms": "09h09m15.49s",
+    "dec_dms": "+01d17m58.2s",
+    "label": "RA 137.314525, Dec +1.299509 (ICRS)"
+  },
+  "alert": {
+    "dia_object_id": 171369954607628332,
+    "dia_source_id": 171369954921152518,
+    "ra": 137.3145254741,
+    "dec": 1.2995094105,
+    "ra_err_deg": 1.56135e-05,
+    "dec_err_deg": 1.73598e-05,
+    "midpoint_mjd_tai": 61395.3592153359,
+    "band": "i",
+    "psf_flux_njy": 30216.494,
+    "psf_flux_err_njy": 4043.5833,
+    "psf_ab_mag": 20.199389819944948,
+    "psf_ab_mag_err": 0.14529365272375253,
+    "ap_flux_njy": 11926.153,
+    "ap_flux_err_njy": 9327.586,
+    "snr": 7.1841574,
+    "snr_definition": "r:snr (provided in alert)",
+    "visit": 2026122000541,
+    "detector": 8,
+    "exposure_time_s": 30.0,
+    "observation_reason": "singles_i",
+    "reliability": 0.9999578,
+    "reliability_version": "0.3",
+    "extendedness": 0.44754547,
+    "is_dipole": false,
+    "is_negative": false,
+    "glint_trail": false,
+    "ss_object_id": 0,
+    "has_sso_association": false,
+    "classifiers": {
+      "cats": {
+        "class": 11,
+        "score": 0.7855969
+      },
+      "earlySNIa": {
+        "score": -1.0
+      },
+      "snnSnVsOthers": {
+        "score": 0.76589745
+      }
+    },
+    "classification_scores": {
+      "cats": 0.7855969,
+      "earlySNIa": -1.0,
+      "snnSnVsOthers": 0.76589745
+    },
+    "classification_labels": {
+      "cats": 11
+    },
+    "scores_not_available": [
+      "earlySNIa"
+    ],
+    "broker_crossmatches": {
+      "gaiadr3_DR3Name": "Fail",
+      "gaiadr3_VarFlag": "0",
+      "simbad_otype": "Fail"
+    },
+    "tags": [],
+    "source_tag": "extragalactic_new_candidate",
+    "schema_prefixes": [
+      "f",
+      "r"
+    ],
+    "n_keys": 144,
+    "fink_versions": {
+      "broker": "5.0rc0",
+      "science": "9.7.0",
+      "lsst_schema": "lsst.v11_2"
+    },
+    "field_keys": {
+      "ra": "r:ra",
+      "dec": "r:dec",
+      "midpointMjdTai": "r:midpointMjdTai",
+      "diaObjectId": "r:diaObjectId",
+      "diaSourceId": "r:diaSourceId",
+      "band": "r:band",
+      "psfFlux": "r:psfFlux",
+      "psfFluxErr": "r:psfFluxErr",
+      "apFlux": "r:apFlux",
+      "snr": "r:snr",
+      "ssObjectId": "r:ssObjectId"
+    }
+  },
+  "time_normalisation": {
+    "input_scale": "MJD(TAI)",
+    "mjd_tai": 61395.3592153359,
+    "tai_jd": 2461395.859215336,
+    "utc_jd": 2461395.858787095,
+    "tdb_jd": 2461395.8595878314,
+    "utc_mjd": 61395.358787095174,
+    "tdb_mjd": 61395.35958783142,
+    "utc_iso": "2026-12-21 08:36:39.205",
+    "tdb_iso": "2026-12-21 08:37:48.389",
+    "tai_minus_utc_s": 37.0,
+    "tt_minus_utc_s": 69.184014,
+    "tdb_minus_utc_s": 69.183612,
+    "tdb_minus_tt_ms": -0.402331,
+    "utc_minus_tai_s": -37.0,
+    "mjd_tai_minus_mjd_utc": 0.00042824074625968933,
+    "conversion": "JD(TAI) = MJD(TAI) + 2400000.5; JD(UTC) = tai_to_utc_jd(JD TAI); JD(TDB) = utc_to_tdb_jd(JD UTC)  [astroscout_core.time_audit / astropy.time]"
+  },
+  "services": {
+    "gaia_archive": {
+      "label": "Gaia DR3 (gaiadr3.gaia_source)",
+      "status": "ok",
+      "n_results": 2,
+      "n_matches": 2,
+      "radius_arcsec": 15.0,
+      "nearest": {
+        "id": "3843602001678679936",
+        "ra": 137.3145070573506,
+        "dec": 1.2994699279378186,
+        "separation_arcsec": 0.1568,
+        "properties": {
+          "parallax": 1.0884995189668178,
+          "parallax_error": 0.15655078,
+          "pmra": -2.6366282866285866,
+          "pmdec": 7.990183682220886,
+          "ruwe": 0.9806689,
+          "phot_g_mean_mag": 18.200684,
+          "bp_rp": 1.9997978
+        },
+        "link": null
+      },
+      "matches": [
+        {
+          "id": "3843602001678679936",
+          "ra": 137.3145070573506,
+          "dec": 1.2994699279378186,
+          "separation_arcsec": 0.1568,
+          "properties": {
+            "parallax": 1.0884995189668178,
+            "parallax_error": 0.15655078,
+            "pmra": -2.6366282866285866,
+            "pmdec": 7.990183682220886,
+            "ruwe": 0.9806689,
+            "phot_g_mean_mag": 18.200684,
+            "bp_rp": 1.9997978
+          },
+          "link": null
+        },
+        {
+          "id": "3843601967318940288",
+          "ra": 137.31198485219508,
+          "dec": 1.2975770926301897,
+          "separation_arcsec": 11.4892,
+          "properties": {
+            "parallax": -0.7994510702452339,
+            "parallax_error": 1.1026701,
+            "pmra": 3.1371994164712538,
+            "pmdec": -3.3443326415976937,
+            "ruwe": 1.0765146,
+            "phot_g_mean_mag": 20.53665,
+            "bp_rp": 1.2536812
+          },
+          "link": null
+        }
+      ],
+      "link": "https://gea.esac.esa.int/archive/",
+      "negative": false,
+      "negative_id": null,
+      "epoch_propagation": {
+        "gaia_epoch_year": 2016.0,
+        "gaia_epoch_jd": 2457389.0,
+        "dt_yr": 10.9702,
+        "ra_at_alert_epoch": 137.31449902075852,
+        "dec_at_alert_epoch": 1.299494276205898,
+        "displacement_mas": 92.303,
+        "separation_at_alert_epoch_arcsec": 0.1097
+      }
+    },
+    "datalab": {
+      "label": "Legacy Survey DR10 (Data Lab Tractor)",
+      "status": "ok",
+      "n_results": 6,
+      "n_matches": 3,
+      "radius_arcsec": 15.0,
+      "nearest": {
+        "id": "10995470819133901",
+        "ra": 137.3145070573506,
+        "dec": 1.299469927937819,
+        "separation_arcsec": 0.1568,
+        "properties": {
+          "brickname": "1373p012",
+          "objid": 2509,
+          "type": "PSF",
+          "mag_g": 19.67061424255371,
+          "mag_r": 18.240562438964844,
+          "mag_i": 17.44124412536621,
+          "mag_z": 17.1009578704834,
+          "flux_r": 50.556243896484375,
+          "mjd_min": 58146.23270997074,
+          "mjd_max": 58923.18781646074
+        },
+        "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10"
+      },
+      "matches": [
+        {
+          "id": "10995470819133901",
+          "ra": 137.3145070573506,
+          "dec": 1.299469927937819,
+          "separation_arcsec": 0.1568,
+          "properties": {
+            "brickname": "1373p012",
+            "objid": 2509,
+            "type": "PSF",
+            "mag_g": 19.67061424255371,
+            "mag_r": 18.240562438964844,
+            "mag_i": 17.44124412536621,
+            "mag_z": 17.1009578704834,
+            "flux_r": 50.556243896484375,
+            "mjd_min": 58146.23270997074,
+            "mjd_max": 58923.18781646074
+          },
+          "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10"
+        },
+        {
+          "id": "10995470819133845",
+          "ra": 137.3119848521951,
+          "dec": 1.29757709263019,
+          "separation_arcsec": 11.4892,
+          "properties": {
+            "brickname": "1373p012",
+            "objid": 2453,
+            "type": "PSF",
+            "mag_g": 22.00598907470703,
+            "mag_r": 20.623647689819336,
+            "mag_i": 19.752668380737305,
+            "mag_z": 19.37486457824707,
+            "flux_r": 5.630421161651611,
+            "mjd_min": 58146.23270997074,
+            "mjd_max": 58923.18781646074
+          },
+          "link": "https://www.legacysurvey.org/viewer?ra=137.3119849&dec=1.2975771&layer=ls-dr10"
+        },
+        {
+          "id": "10995470819134015",
+          "ra": 137.3180104569552,
+          "dec": 1.300832653599414,
+          "separation_arcsec": 13.4169,
+          "properties": {
+            "brickname": "1373p012",
+            "objid": 2623,
+            "type": "SER",
+            "mag_g": 21.642736434936523,
+            "mag_r": 20.377445220947266,
+            "mag_i": 19.951953887939453,
+            "mag_z": 19.666820526123047,
+            "flux_r": 7.063526153564453,
+            "mjd_min": 58146.23270997074,
+            "mjd_max": 59246.37068854074
+          },
+          "link": "https://www.legacysurvey.org/viewer?ra=137.3180105&dec=1.3008327&layer=ls-dr10"
+        }
+      ],
+      "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10",
+      "negative": false,
+      "negative_id": null
+    },
+    "exoplanet_archive": {
+      "label": "NASA Exoplanet Archive (pscomppars)",
+      "status": "empty",
+      "n_results": 0,
+      "n_matches": 0,
+      "radius_arcsec": 15.0,
+      "nearest": null,
+      "matches": [],
+      "link": "https://exoplanetarchive.ipac.caltech.edu/",
+      "negative": true,
+      "negative_id": "NEG-ALERT-0001",
+      "negative_question": "Is the search centre within 15 arcsec of a known confirmed exoplanet host star?",
+      "negative_completeness_note": "pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive."
+    },
+    "mast": {
+      "label": "MAST observations (CAOM cone)",
+      "status": "ok",
+      "n_results": 72,
+      "n_matches": 72,
+      "radius_arcsec": 15.0,
+      "nearest": {
+        "id": "sdss_image_000308-6-0207",
+        "ra": 137.310074218,
+        "dec": 1.32025484925,
+        "separation_arcsec": 76.3825,
+        "properties": {
+          "obs_collection": "SDSS",
+          "instrument_name": "SDSS Camera",
+          "target_name": "000308-6-0207",
+          "t_exptime": 53.907456,
+          "proposal_id": "N/A",
+          "dataproduct_type": "image"
+        },
+        "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+      },
+      "matches": [
+        {
+          "id": "sdss_image_000308-6-0207",
+          "ra": 137.310074218,
+          "dec": 1.32025484925,
+          "separation_arcsec": 76.3825,
+          "properties": {
+            "obs_collection": "SDSS",
+            "instrument_name": "SDSS Camera",
+            "target_name": "000308-6-0207",
+            "t_exptime": 53.907456,
+            "proposal_id": "N/A",
+            "dataproduct_type": "image"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 203.257035706923,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 70.6480817687954,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 70.6263500106901,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 283.232921714303,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 70.637215919075,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00036200007",
+          "ra": 137.285478364214,
+          "dec": 1.34310491147967,
+          "separation_arcsec": 188.5745,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "MOJB0906+015",
+            "t_exptime": 141.50243804329,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00091939006",
+          "ra": 137.29890057485102,
+          "dec": 1.35163832688313,
+          "separation_arcsec": 195.9085,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "SDSS090910.09+012135",
+            "t_exptime": 163.9260451921458,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00091939006",
+          "ra": 137.29890057485102,
+          "dec": 1.35163832688313,
+          "separation_arcsec": 195.9085,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "SDSS090910.09+012135",
+            "t_exptime": 163.9477966615431,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        {
+          "id": "00091939006",
+          "ra": 137.29890057485102,
+          "dec": 1.35163832688313,
+          "separation_arcsec": 195.9085,
+          "properties": {
+            "obs_collection": "SWIFT",
+            "instrument_name": "UVOT",
+            "target_name": "SDSS090910.09+012135",
+            "t_exptime": 163.90435279795977,
+            "proposal_id": null,
+            "dataproduct_type": "cube"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        }
+      ],
+      "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html",
+      "negative": false,
+      "negative_id": null,
+      "n_observations": 72,
+      "by_collection": [
+        [
+          "SWIFT",
+          47
+        ],
+        [
+          "GALEX",
+          6
+        ],
+        [
+          "HLSP",
+          6
+        ],
+        [
+          "PS1",
+          5
+        ],
+        [
+          "TESS",
+          5
+        ],
+        [
+          "SDSS",
+          3
+        ]
+      ],
+      "examples": [
+        {
+          "obs_id": "sdss_image_000308-6-0207",
+          "obs_collection": "SDSS",
+          "target_name": "000308-6-0207",
+          "instrument_name": "SDSS Camera",
+          "proposal_id": "N/A",
+          "t_exptime": 53.907456,
+          "dataproduct_type": "image",
+          "t_min": 51140.50120601852,
+          "t_max": 51140.505147077034,
+          "s_ra": 137.310074218,
+          "s_dec": 1.32025484925,
+          "separation_arcsec": 76.383
+        },
+        {
+          "obs_id": "00036200007",
+          "obs_collection": "SWIFT",
+          "target_name": "MOJB0906+015",
+          "instrument_name": "UVOT",
+          "proposal_id": null,
+          "t_exptime": 203.257035706923,
+          "dataproduct_type": "cube",
+          "t_min": 55265.5128819,
+          "t_max": 55265.5152662,
+          "s_ra": 137.285478364214,
+          "s_dec": 1.34310491147967,
+          "separation_arcsec": 188.575
+        },
+        {
+          "obs_id": "00091939006",
+          "obs_collection": "SWIFT",
+          "target_name": "SDSS090910.09+012135",
+          "instrument_name": "UVOT",
+          "proposal_id": null,
+          "t_exptime": 163.9260451921458,
+          "dataproduct_type": "cube",
+          "t_min": 56931.056794,
+          "t_max": 56931.8010069,
+          "s_ra": 137.29890057485102,
+          "s_dec": 1.35163832688313,
+          "separation_arcsec": 195.909
+        },
+        {
+          "obs_id": "00036200006",
+          "obs_collection": "SWIFT",
+          "target_name": "MOJB0906+015",
+          "instrument_name": "UVOT",
+          "proposal_id": null,
+          "t_exptime": 1574.2488471310098,
+          "dataproduct_type": "cube",
+          "t_min": 55264.1652894,
+          "t_max": 55264.6354051,
+          "s_ra": 137.285041215315,
+          "s_dec": 1.34814744511582,
+          "separation_arcsec": 204.742
+        },
+        {
+          "obs_id": "00036200004",
+          "obs_collection": "SWIFT",
+          "target_name": "MOJB0906+015",
+          "instrument_name": "UVOT",
+          "proposal_id": null,
+          "t_exptime": 8.57855080893684,
+          "dataproduct_type": "cube",
+          "t_min": 55260.4854167,
+          "t_max": 55260.4855208,
+          "s_ra": 137.28400520255298,
+          "s_dec": 1.3508665048922,
+          "separation_arcsec": 215.054
+        },
+        {
+          "obs_id": "hlsp_eleanor_tess_ffi_postcard-s0008-1-4-cal-1098-1510_tess_v2_pc",
+          "obs_collection": "HLSP",
+          "target_name": "postcard-s0008-1-4-cal-1098-1510",
+          "instrument_name": "Photometer",
+          "proposal_id": "",
+          "t_exptime": 1800.0,
+          "dataproduct_type": "image",
+          "t_min": 58516.86026016,
+          "t_max": 58541.50585597,
+          "s_ra": 137.338931809466,
+          "s_dec": 1.24137614871355,
+          "separation_arcsec": 226.967
+        }
+      ],
+      "service_used": "Mast.Caom.Cone"
+    }
+  },
+  "service_counts": {
+    "ok": 3,
+    "empty": 1,
+    "failed": 0,
+    "total": 4
+  },
+  "links": {
+    "fink_portal": "https://lsst.fink-portal.org/",
+    "gaia_archive": "https://gea.esac.esa.int/archive/",
+    "legacysurvey_viewer": "https://www.legacysurvey.org/viewer?ra=137.3145255&dec=1.2995094&layer=ls-dr10",
+    "exoplanet_archive": "https://exoplanetarchive.ipac.caltech.edu/",
+    "nea_overview": "https://exoplanetarchive.ipac.caltech.edu/",
+    "mast_portal": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+  },
+  "negatives": [
+    {
+      "service": "exoplanet_archive",
+      "catalogue": "NASA Exoplanet Archive (pscomppars, confirmed planets)",
+      "question": "Is the search centre within 15 arcsec of a known confirmed exoplanet host star?",
+      "radius_arcsec": 15.0,
+      "completeness_note": "pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive."
+    }
+  ],
+  "negative_ids": [
+    "NEG-ALERT-0001"
+  ],
+  "n_negatives": 1,
+  "not_queried": [
+    {
+      "item": "solar_system_crossmatch",
+      "status": "not_queried",
+      "reason": "alert metadata does not associate this alert with a known Solar System object (no ssObjectId); no SBDB/MPC cross-match is performed for a generic sky position"
+    },
+    {
+      "item": "other_fink_alerts",
+      "status": "not_queried",
+      "reason": "no Fink conesearch for other alerts at this position is performed; only the supplied alert (if any) is used"
+    }
+  ],
+  "caveats": [
+    "Broker classifier scores and tags are probabilistic outputs of Fink's science modules; they are recorded as metadata and are not treated as classifications or confirmed nature.",
+    "A classifier score of -1.0 is Fink's sentinel for a classifier that did not run or is not applicable at this epoch.",
+    "Positional coincidence (a small separation in arcseconds) is not proof of physical association; judge each match against the astrometric uncertainties and the local source density.",
+    "Gaia DR3 positions refer to epoch J2016.0; Legacy Survey DR10 is static coadd imaging from an earlier epoch; MAST rows are archival observations whose footprints overlap the cone, not detections of the alert source.",
+    "Non-detections are recorded in the negative-evidence registry with their search footprints and completeness notes; an empty result reflects catalogue limits (Gaia depth, Legacy Survey footprint, confirmed-planet-only archive) rather than a failed query.",
+    "This dossier is a cross-match and triage product: it makes no classification or discovery claim.",
+    "Alert metadata (position, flux, time) is taken verbatim from the Fink alert payload; the PSF flux is a difference-image flux in nJy, not a calibrated total flux of a static source, and the alert is a single-epoch detection whose reality and nature require independent vetting."
+  ],
+  "evidence_ids": [
+    "EV-ALERT-0001",
+    "EV-ALERT-0002",
+    "EV-ALERT-0003",
+    "EV-ALERT-0004",
+    "EV-ALERT-0005",
+    "EV-ALERT-0006",
+    "EV-ALERT-0007"
+  ],
+  "source_keys": [
+    "astropy",
+    "datalab",
+    "exoplanet_archive",
+    "fink_lsst",
+    "gaia_archive",
+    "mast"
+  ],
+  "artifacts": {
+    "report": "report.md",
+    "report_json": "report.json",
+    "evidence": "evidence.md",
+    "evidence_register": "evidence.json",
+    "negatives": "negatives.md",
+    "negatives_registry": "negatives.json",
+    "log": "log.md",
+    "results": "results.json"
+  }
+}

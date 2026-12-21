@@ -20,13 +20,18 @@ It is built for astronomers: every run produces a step-by-step log explaining *w
 | [`desi_spectra`](projects/desi_spectra/) | DESI DR1 data portal (redrock, emline, coadd via HTTP Range), NASA Exoplanet Archive, Gaia | Independent line/redshift verification of DESI spectra and cross-match of DESI targets with known exoplanet hosts and Gaia | [report](reports/desi_spectra.md) |
 | [`gaia_astrometry`](projects/gaia_astrometry/) | Gaia DR3 TAP (`gaia_source`, `nss_two_body_orbit`, `sso_observation`, `hipparcos2_best_neighbour`), Horizons | RUWE / excess-noise / orbital-solution companion indicators for known exoplanet hosts; Gaia asteroid astrometry vs Horizons residuals | [report](reports/gaia_astrometry.md) |
 | [`hipparcos_astrometry`](projects/hipparcos_astrometry/) | Hipparcos-2 (VizieR I/311/hip2), Gaia DR3 | Hipparcos–Gaia long-baseline proper-motion anomalies of known exoplanet hosts and acceleration significance | [report](reports/hipparcos_astrometry.md) |
+| [`host_catalog`](projects/host_catalog/) | NASA Exoplanet Archive, Gaia DR3 (source + NSS), Hipparcos-2 (VizieR), Legacy Survey DR10 (Data Lab), MAST cone | Cross-facility **Host Dossier Catalog** for bright confirmed transiting-planet hosts: Gaia astrometry/RUWE/NSS, Hipparcos entry, archival blend/dilution, observation coverage — plus a **negative-evidence registry** with search footprints and completeness notes | [report](reports/host_catalog.md) |
+| [`injection_recovery`](projects/injection_recovery/) | TESS SPOC light curve of pi Men c (MAST), NASA Exoplanet Archive | **Injection–recovery calibration**: injects synthetic transits at known depths, re-runs the identical BLS search, reports completeness curve, 50 %/90 % completeness depths and planet radii | [report](reports/injection_recovery.md) |
+| [`time_audit`](projects/time_audit/) | Astropy time scales, Fink/LSST SSO light curves, JPL Horizons, NASA Exoplanet Archive | **Time-standard audit**: UTC/TAI/TT/TDB/TCB, BTJD/BKJD/MJD, J2016.0/J1991.25; Rubin/Fink asteroid residuals before/after the 37 s TAI→UTC correction; transit-epoch and baseline audits | [report](reports/time_audit.md) |
+| [`alert_dossier`](projects/alert_dossier/) | Fink/LSST alerts, Gaia DR3, Legacy Survey DR10, NASA Exoplanet Archive, MAST cone | **Alert-to-dossier service**: real Rubin/Fink alert → time normalisation + cross-matched dossier; optional local HTTP API (`--serve PORT`, `GET /dossier?ra=..&dec=..`) | [report](reports/alert_dossier.md) |
+| [`literature_prior`](projects/literature_prior/) | arXiv API, OpenAlex, Crossref, NASA Exoplanet Archive, JPL SBDB, MPC | **Literature-prior check** ("is this already known?"): prior-work retrieval with sentence-level grounding to retrieved titles/abstract snippets, catalogue prior check and a negative control | [report](reports/literature_prior.md) |
 | [`crossmatch_hub`](projects/crossmatch_hub/) | All of the above | Positional/name dossiers across NASA Exoplanet Archive, Gaia, Hipparcos, Legacy Survey, Fink, MAST, SBDB/MPC/Horizons; master candidate ledger | [report](reports/crossmatch_hub.md) |
 
-**Master dashboard:** [`reports/index.md`](reports/index.md) · **Candidate ledger:** [`reports/candidate_ledger.md`](reports/candidate_ledger.md)
+**Master dashboard:** [`reports/index.md`](reports/index.md) · **Candidate ledger:** [`reports/candidate_ledger.md`](reports/candidate_ledger.md) · **Replay receipts:** [`reports/replay_index.md`](reports/replay_index.md) · **Negative-evidence registry:** [`reports/negative_evidence_registry.md`](reports/negative_evidence_registry.md)
 
 ## Reference run snapshot (2026-12-21, live archives)
 
-All nine projects ran end-to-end against the live public archives: **9/9 completed, 184 evidence items (179 raw-file SHA-256 hashes verified + 5 citation-only), 0 verification failures, 181 tests passing**. The committed runs are the authoritative outputs:
+All fourteen projects ran end-to-end against the live public archives: **14/14 completed, 286 evidence items (281 raw-file SHA-256 hashes verified + 5 citation-only), 15 negative-evidence records, 0 verification failures, 288 tests passing, 14/14 projects replayed offline from stored evidence with 0 mismatches**. The committed runs are the authoritative outputs:
 
 | Project | Committed run | Verdict | Headline result | Evidence |
 |---|---|---|---|---|
@@ -38,7 +43,12 @@ All nine projects ran end-to-end against the live public archives: **9/9 complet
 | DESI | [`runs/desi_spectra/20261221T100714Z`](runs/desi_spectra/20261221T100714Z/report.md) | 3/3 spectra consistent; no exoplanet host in tile | QSO z = 2.2524 (Lyα, C IV, C III], Mg II), galaxy z = 0.3700 ([O II], Hβ, [O III], Hα), star (Ca II, Mg I, Na D absorption; RV −18.3 km/s); QSO and star match Gaia DR3 within 0.008″; no known exoplanet host within 2″ in tile 1 or 5 nearby tiles | 21 |
 | Gaia | [`runs/gaia_astrometry/20261221T100743Z`](runs/gaia_astrometry/20261221T100743Z/report.md) | 16/16 hosts matched | 7 hosts RUWE > 1.4, 3 hosts with Gaia NSS two-body solutions (HD 81040, HD 162020, HD 142), union 8; (433) Eros: 128 Gaia observations vs Horizons, median residual 0.184″, RMS 0.349″ | 22 |
 | Hipparcos–Gaia | [`runs/hipparcos_astrometry/20261221T100903Z`](runs/hipparcos_astrometry/20261221T100903Z/report.md) | acceleration screening of known hosts | 15/15 hosts in Hipparcos-2, 14/15 in Gaia DR3; 8 acceleration candidates: gam Cep 111σ, tau Boo 102σ, HD 206893 21σ, HD 39091 9.2σ, eps Eri 7.4σ, HR 8799 7.1σ, bet Pic 6.2σ, ups And 4.3σ (marginal) | 22 |
-| Cross-match hub | [`runs/crossmatch_hub/20261221T101856Z`](runs/crossmatch_hub/20261221T101856Z/report.md) | dossiers + ledger built | WASP-39 b: NEA 0.000″, Gaia 0.009″, Legacy DR10 0.009″, MAST 777 observations, Fink/Hipparcos empty; (433) Eros: SBDB + Horizons + 21,303 MPC observations; master ledger over all 8 other projects | 17 |
+| Host Catalog | [`runs/host_catalog/20261221T195353Z`](runs/host_catalog/20261221T195353Z/report.md) | host catalog built with negative evidence | 10 bright transiting hosts (V 5.65–7.29): Gaia 10/10 (RUWE 0.81–1.07, none > 1.4), Gaia NSS 0/10 (10 negatives), Hipparcos-2 10/10, Legacy Survey DR10 8/10 (2 negatives; all 8 saturated → blend indicative; HR 858 r-band blend fraction 0.48), MAST 10/10 (TESS 9/10) | 44 (+12 negatives) |
+| Injection–recovery | [`runs/injection_recovery/20261221T190251Z`](runs/injection_recovery/20261221T190251Z/report.md) | completeness calibrated | pi Men c baseline P = 6.267722 d, depth 269.4 ± 4.3 ppm, SNR 62.1; planet-present 50 %/90 % completeness at 231/262 ppm (Rp 1.97/2.10 R⊕); planet-removed sensitivity 160/200 ppm (Rp 1.64/1.84 R⊕) | 8 |
+| Time audit | [`runs/time_audit/20261221T190935Z`](runs/time_audit/20261221T190935Z/report.md) | time-standard audit completed | TAI−UTC 37.000 s, TT−UTC 69.184 s, TDB−TT −0.402 ms, TCB−UTC 93.634 s; Rubin/Fink vs Horizons median residuals improve after TAI→UTC for 3/4 objects (e.g. 0.144″→0.016″, 0.204″→0.064″, 0.136″→0.057″; 2015 QM18 documented exception); pi Men c/HAT-P-7 b epoch audits | 26 |
+| Alert dossier | [`runs/alert_dossier/20261221T190830Z`](runs/alert_dossier/20261221T190830Z/report.md) | alert dossier built | Fink tag `extragalactic_new_candidate` alert at RA 137.3145°, Dec +1.2995°; MJD(TAI) → 2026-12-21 08:36:39 UTC; Gaia DR3 match 0.157″, Legacy Survey DR10 match 0.157″ (same source), NEA empty (1 negative), MAST 72 observations; local HTTP API via `--serve` | 7 (+1 negative) |
+| Literature prior | [`runs/literature_prior/20261221T190315Z`](runs/literature_prior/20261221T190315Z/report.md) | literature-prior check completed | WASP-39 b: 25 unique works (arXiv 10, OpenAlex 10, Crossref 10); pi Men c: 27; (433) Eros: 25 + SBDB + 21,303 MPC lines; grounded digests with sentence-level citations; non-existent-name control returned 0 in arXiv/OpenAlex (2 negatives) | 17 (+2 negatives) |
+| Cross-match hub | [`runs/crossmatch_hub/20261221T200334Z`](runs/crossmatch_hub/20261221T200334Z/report.md) | dossiers + ledger built | WASP-39 b and (433) Eros dossiers across NEA, Gaia, Hipparcos, Legacy DR10, Fink, MAST, SBDB/MPC/Horizons; master ledger over all 13 other projects | 17 |
 
 ## Quick start
 
@@ -62,6 +72,12 @@ python scripts/verify_evidence.py
 
 # verify the citation registry (add --online to resolve every DOI via doi.org)
 python scripts/verify_citations.py
+
+# replay every project offline from its stored evidence and compare results (reproducibility receipts)
+python scripts/replay_run.py --all
+
+# aggregate non-detections (with search footprints and completeness notes) across runs
+python scripts/build_negative_registry.py
 ```
 
 Requires Python 3.11+ (verified on Python 3.15 / Windows 11). See [`docs/RUNBOOK.md`](docs/RUNBOOK.md) for subcommands, cache behaviour and troubleshooting.
@@ -88,6 +104,8 @@ The latest report of each project is copied to `reports/<project>.md`; `reports/
 - **Links at three levels**: exact query/download URL · archive landing page + citation + DOI (only verified DOIs; see [`docs/SOURCES.md`](docs/SOURCES.md)) · reader links (NASA Exoplanet Archive overview, Gaia archive, VizieR, Legacy Survey viewer, Fink, JPL SBDB, MPC, MAST portal, Zenodo, Nature).
 - **Astronomer explanations everywhere**: each log step carries a physical/methodological `why`; ~45 glossary entries ([`docs/GLOSSARY.md`](docs/GLOSSARY.md), generated from `astroscout_core/glossary.py`) explain BLS, transit depth/SNR, limb darkening, odd–even tests, secondary eclipses, PDCSAP, transmission spectroscopy, the 4.3 µm CO₂ band, Δχ²/BIC, Rubin alerts, SSOs, H–G phase curves, ephemeris residuals, tracklets, precovery, Legacy Survey DR10, the Tractor, DESI redshifts/emission lines, HTTP Range reads, Gaia astrometry, RUWE, excess noise, NSS orbital solutions, proper-motion anomalies and Hipparcos–Gaia linking.
 - **Cached ≠ hidden**: live requests refresh the cache; if the network fails and a cached response is used, it is flagged `from_cache` with `stale_reason` while the original retrieval timestamp is preserved.
+- **Replayable claims**: `scripts/replay_run.py` re-executes every project from `evidence_raw/` with a `ReplayClient` (no network, no cache), compares the recomputed `results.json` field-by-field with the committed one, and writes a **reproducibility receipt** (`replay_receipt.md/json`) with status, fields compared, mismatches, evidence hashes verified, requests served from evidence, code commit and package versions. CI runs `python scripts/replay_run.py --all`. See [`docs/REPLAY.md`](docs/REPLAY.md).
+- **Negative evidence**: empty cross-matches are recorded with `NegativeStore` as `NEG-<PREFIX>-NNNN` records — exact query URL, search centre/radius, raw empty response copy and SHA-256, and a **completeness note** stating what the non-detection does and does not imply. `reports/negative_evidence_registry.md` aggregates them across runs; `verify_evidence.py` re-hashes `negatives_raw/` too. See [`docs/NEGATIVE_EVIDENCE.md`](docs/NEGATIVE_EVIDENCE.md).
 - **Citations for data and conclusions**: every evidence item automatically carries the references registered for its source (e.g. MAST → MAST archive; Zenodo 6959427 → Zenodo DOI + the Nature 2023 CO₂ paper). Every report has a **Citations for data used and conclusions made** section that lists the data references, then maps each conclusion/method (e.g. "4.2–4.4 µm CO₂ band detected", "Blind BLS detection", "RUWE screening", "H–G phase-curve fit", "Hipparcos–Gaia proper-motion anomaly") to the papers that support it, plus software citations (Astropy, NumPy, SciPy, Matplotlib). The registry lives in `astroscout_core/citations.py`; all **45 DOIs were resolved via OpenAlex/DataCite and the doi.org handle API**, and entries without a DOI cite the official archive, ADS bibcode or arXiv/ASCL record. Machine-readable bibliography: [`docs/BIBLIOGRAPHY.md`](docs/BIBLIOGRAPHY.md), [`docs/references.bib`](docs/references.bib) (BibTeX), [`docs/references.json`](docs/references.json). `scripts/verify_citations.py` checks the registry offline (and with `--online` resolves every DOI); CI runs it.
 
 Read the full standard in [`docs/EVIDENCE_STANDARD.md`](docs/EVIDENCE_STANDARD.md) and the architecture in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
@@ -95,12 +113,14 @@ Read the full standard in [`docs/EVIDENCE_STANDARD.md`](docs/EVIDENCE_STANDARD.m
 ## Repository layout
 
 ```
-astroscout_core/      shared library: HTTP cache, evidence store, run logger, report builder,
-                      provenance registry, citation registry, glossary, archive query helpers, partial FITS reads
-projects/             nine independent pipelines (each with run.py, pipeline.py, tests, README)
-scripts/              verify_evidence.py, verify_citations.py, refresh_reports.py, build_docs.py
+astroscout_core/      shared library: HTTP cache, evidence store, negative-evidence store, replay client,
+                      time-audit helpers, run logger, report builder, provenance & citation registries,
+                      glossary, archive query helpers, partial FITS reads
+projects/             fourteen independent pipelines (each with run.py, pipeline.py, tests, README)
+scripts/              verify_evidence.py, verify_citations.py, replay_run.py, build_negative_registry.py,
+                      refresh_reports.py, build_docs.py
 docs/                 ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES, BIBLIOGRAPHY,
-                      references.bib, references.json
+                      REPLAY, NEGATIVE_EVIDENCE, references.bib, references.json
 tests/                shared-core tests (local HTTP server; no external network)
 run_all.py            orchestrator + master index builder
 data/cache/           HTTP cache (gitignored, supports --offline)

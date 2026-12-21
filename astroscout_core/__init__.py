@@ -9,6 +9,9 @@ from .citations import (  # noqa: F401
     references_json, refs_markdown,
 )
 from .evidence import EvidenceRecord, EvidenceStore  # noqa: F401
+from .negatives import NegativeRecord, NegativeStore  # noqa: F401
+from .replay import ReplayClient, ReplayMiss, build_replay_index, compare_results, replay_run  # noqa: F401
+from .time_audit import audit_table as time_audit_table  # noqa: F401
 from .glossary import GLOSSARY, Explanation, explain, explain_text, glossary_markdown  # noqa: F401
 from .net import CacheMissError, HttpClient, HttpError, HttpResponse  # noqa: F401
 from .provenance import SOURCES, Source, source, source_links, sources_markdown, used_sources  # noqa: F401

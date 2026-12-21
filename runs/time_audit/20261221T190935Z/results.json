@@ -1,0 +1,1047 @@
+{
+  "project": "time_audit",
+  "run_id": "20261221T190935Z",
+  "reference_epoch": {
+    "iso": "2026-12-21T00:00:00",
+    "jd_utc": 2461395.5
+  },
+  "time_scale_audit": {
+    "offsets": {
+      "TAI_minus_UTC_s": 37.00000047683716,
+      "TT_minus_UTC_s": 69.18401420116425,
+      "TDB_minus_UTC_s": 69.18361186981201,
+      "TCB_minus_UTC_s": 93.6336100101471,
+      "TDB_minus_TT_s": -0.0004023313522338867
+    },
+    "offset_bars": [
+      {
+        "label": "TAI − UTC",
+        "key": "TAI_minus_UTC_s",
+        "seconds": 37.00000047683716,
+        "note": "atomic time; Rubin midpointMjdTai is MJD(TAI)"
+      },
+      {
+        "label": "TT − UTC",
+        "key": "TT_minus_UTC_s",
+        "seconds": 69.18401420116425,
+        "note": "TT = TAI + 32.184 s"
+      },
+      {
+        "label": "TDB − UTC",
+        "key": "TDB_minus_UTC_s",
+        "seconds": 69.18361186981201,
+        "note": "Horizons / BJD time argument (TDB = TT + periodic ms)"
+      },
+      {
+        "label": "TCB − UTC",
+        "key": "TCB_minus_UTC_s",
+        "seconds": 93.6336100101471,
+        "note": "barycentric coordinate time; Gaia DR3 reference scale"
+      }
+    ],
+    "epoch_constants": {
+      "btjd_offset_days": 2457000.0,
+      "bkjd_offset_days": 2454833.0,
+      "mjd_offset_days": 2400000.5,
+      "btjd_minus_bkjd_days": 2167.0,
+      "gaia_epoch_year": 2016.0,
+      "hipparcos_epoch_year": 1991.25,
+      "gaia_epoch_jd": 2457389.0,
+      "hipparcos_epoch_jd": 2448349.0625,
+      "hipparcos_gaia_baseline_years": 24.75,
+      "hipparcos_gaia_baseline_days": 9039.9375,
+      "days_per_julian_year": 365.25,
+      "gaia_reference_scale": "TCB",
+      "hipparcos_reference_scale": "J1991.25 (catalogue epoch; see van Leeuwen 2007)"
+    },
+    "rows": [
+      {
+        "name": "UTC",
+        "used_by": "MPC observations, ground-based logs, calendar dates",
+        "definition": "Coordinated Universal Time (leap seconds)",
+        "offset_or_epoch": "0 s (reference)",
+        "notes": "All conversions below start from JD(UTC)."
+      },
+      {
+        "name": "TAI",
+        "used_by": "Rubin/LSST alert midpointMjdTai; leap-second-free atomic time",
+        "definition": "International Atomic Time",
+        "offset_or_epoch": "UTC + 37.000 s",
+        "notes": "Rubin midpointMjdTai is MJD(TAI): subtract 37 s (in 2026) to compare with UTC/Horizons."
+      },
+      {
+        "name": "TT",
+        "used_by": "ephemeris time argument, Gaia reference epochs",
+        "definition": "Terrestrial Time = TAI + 32.184 s",
+        "offset_or_epoch": "UTC + 69.184 s",
+        "notes": "TT-UTC = 69.184 s while TAI-UTC = 37 s."
+      },
+      {
+        "name": "TDB",
+        "used_by": "JPL Horizons ephemerides, BJD (TESS BTJD, Kepler BKJD)",
+        "definition": "Barycentric Dynamical Time (TT + periodic ~1.7 ms terms)",
+        "offset_or_epoch": "UTC + 69.184 s (TDB-TT = -0.402 ms at reference epoch)",
+        "notes": "BJD = JD(TDB); BTJD = BJD - 2457000; BKJD = BJD - 2454833."
+      },
+      {
+        "name": "TCB",
+        "used_by": "Gaia astrometry reference epoch J2016.0",
+        "definition": "Barycentric Coordinate Time",
+        "offset_or_epoch": "UTC + 93.634 s",
+        "notes": "Gaia DR3 positions refer to epoch J2016.0 = JD 2457389.0 (TCB); Hipparcos to J1991.25 = JD 2448349.0625."
+      },
+      {
+        "name": "BTJD",
+        "used_by": "TESS SPOC light curves (TIME column)",
+        "definition": "BJD - 2457000",
+        "offset_or_epoch": "BJD = BTJD + 2457000",
+        "notes": "Compare with Exoplanet Archive pl_tranmid (full BJD) only after subtracting 2457000."
+      },
+      {
+        "name": "BKJD",
+        "used_by": "Kepler light curves (TIME column)",
+        "definition": "BJD - 2454833",
+        "offset_or_epoch": "BJD = BKJD + 2454833",
+        "notes": "Kepler archive pl_tranmid is full BJD."
+      },
+      {
+        "name": "MJD",
+        "used_by": "Fink/Rubin detections (MJD TAI), Tractor mjd_min/mjd_max (MJD UTC)",
+        "definition": "JD - 2400000.5",
+        "offset_or_epoch": "JD = MJD + 2400000.5",
+        "notes": "Rubin/Fink midpointMjdTai is TAI; Legacy Survey Tractor mjd_min/mjd_max are UTC."
+      },
+      {
+        "name": "J2016.0",
+        "used_by": "Gaia DR3 astrometry",
+        "definition": "Julian year 2016.0",
+        "offset_or_epoch": "JD 2457389.0",
+        "notes": "Baseline from Hipparcos J1991.25: 24.75 yr = 9039.9375 d (JD 2457389.0 - 2448349.0625)."
+      },
+      {
+        "name": "J1991.25",
+        "used_by": "Hipparcos-2 astrometry",
+        "definition": "Julian year 1991.25",
+        "offset_or_epoch": "JD 2448349.0625",
+        "notes": "Hipparcos-Gaia baseline = (J2016.0 - J1991.25) = 24.75 yr."
+      }
+    ]
+  },
+  "rubin_fink": {
+    "horizons_center": "X05@399",
+    "horizons_quantities": "1,20",
+    "tai_minus_utc_s": 37.0,
+    "objects": [
+      {
+        "name": "2003 BU55",
+        "designation": "2003 BU55",
+        "fink_sso_name": "2003 BU55",
+        "n_detections": 104,
+        "n_valid_astrometry": 104,
+        "n_valid_photometry": 104,
+        "bands": {
+          "g": 12,
+          "i": 18,
+          "r": 21,
+          "u": 32,
+          "z": 21
+        },
+        "mjd_tai_min": 61134.9995345834,
+        "mjd_tai_max": 61189.0334766965,
+        "arc_days": 54.03394211309933,
+        "schema_prefix": "r:",
+        "flux_column": "r:psfFlux",
+        "tai_minus_utc_median_s": 37.00000047683716,
+        "n_horizons_batches": 2,
+        "max_horizons_epoch_echo_offset_s": {
+          "utc_request": 0.0008448958396911621,
+          "naive_request": 0.0008851289749145508
+        },
+        "residuals_uncorrected": {
+          "n": 104,
+          "median_arcsec": 0.14387742396365932,
+          "mean_arcsec": 0.14836177218020388,
+          "rms_arcsec": 0.15893639437858237,
+          "max_arcsec": 0.2973564468004498,
+          "min_arcsec": 0.03024946565429364,
+          "p95_arcsec": 0.23900241426221894,
+          "median_dra_cosdec_arcsec": -0.03130136738606426,
+          "rms_dra_cosdec_arcsec": 0.1488927094602933,
+          "median_ddec_arcsec": 0.020604219999764695,
+          "rms_ddec_arcsec": 0.05560340266840421
+        },
+        "residuals_corrected": {
+          "n": 104,
+          "median_arcsec": 0.01637212965853426,
+          "mean_arcsec": 0.02743739913155597,
+          "rms_arcsec": 0.0410432300227681,
+          "max_arcsec": 0.20606822406749142,
+          "min_arcsec": 0.0017973566485929974,
+          "p95_arcsec": 0.08066275458390405,
+          "median_dra_cosdec_arcsec": 0.005943688588172834,
+          "rms_dra_cosdec_arcsec": 0.03106873413820772,
+          "median_ddec_arcsec": -0.007722540000276723,
+          "rms_ddec_arcsec": 0.0268194052595775
+        },
+        "comparison": {
+          "n": 104,
+          "uncorrected": {
+            "n": 104,
+            "median_arcsec": 0.14387742396365932,
+            "mean_arcsec": 0.14836177218020388,
+            "rms_arcsec": 0.15893639437858237,
+            "max_arcsec": 0.2973564468004498,
+            "min_arcsec": 0.03024946565429364,
+            "p95_arcsec": 0.23900241426221894,
+            "median_dra_cosdec_arcsec": -0.03130136738606426,
+            "rms_dra_cosdec_arcsec": 0.1488927094602933,
+            "median_ddec_arcsec": 0.020604219999764695,
+            "rms_ddec_arcsec": 0.05560340266840421
+          },
+          "corrected": {
+            "n": 104,
+            "median_arcsec": 0.01637212965853426,
+            "mean_arcsec": 0.02743739913155597,
+            "rms_arcsec": 0.0410432300227681,
+            "max_arcsec": 0.20606822406749142,
+            "min_arcsec": 0.0017973566485929974,
+            "p95_arcsec": 0.08066275458390405,
+            "median_dra_cosdec_arcsec": 0.005943688588172834,
+            "rms_dra_cosdec_arcsec": 0.03106873413820772,
+            "median_ddec_arcsec": -0.007722540000276723,
+            "rms_ddec_arcsec": 0.0268194052595775
+          },
+          "median_improvement_arcsec": 0.12750529430512506,
+          "rms_improvement_arcsec": 0.11789316435581426,
+          "median_ratio_corrected_over_uncorrected": 0.11379220733524911,
+          "fraction_detections_improved": 0.9807692307692307,
+          "corrected_is_better": true,
+          "predicted_shift_median_arcsec": 0.14589018431153428,
+          "predicted_rate_deg_per_day": 0.09463147090477897
+        },
+        "predicted_shift_median_arcsec": 0.14589018431153428,
+        "predicted_shift_rms_arcsec": 0.152647995147987,
+        "predicted_shift_max_arcsec": 0.2578508188212702,
+        "predicted_rate_deg_per_day": 0.09463147090477897,
+        "sbdb": {
+          "fullname": "174505 (2003 BU55)",
+          "des": "174505",
+          "orbit_class": "Main-belt Asteroid",
+          "orbit_id": "47",
+          "n_obs_used": 1916,
+          "rms_arcsec": 0.54,
+          "data_arc_days": 9690.0,
+          "first_obs": "1999-09-08",
+          "last_obs": "2026-03-20",
+          "moid_au": 1.36
+        },
+        "fink_ephemeris_comparison": {
+          "available": true,
+          "fink_eph_offset_reported_median_arcsec": 0.018697438,
+          "observed_vs_fink_ephemeris": {
+            "n": 104,
+            "median_arcsec": 0.01869727935091193,
+            "mean_arcsec": 0.03035974891700103,
+            "rms_arcsec": 0.043341888135422196,
+            "max_arcsec": 0.2093659519624867,
+            "min_arcsec": 0.005488458931052827,
+            "p95_arcsec": 0.08484959132609651,
+            "median_dra_cosdec_arcsec": 0.013355455503859033,
+            "rms_dra_cosdec_arcsec": 0.03390576538151618,
+            "median_ddec_arcsec": 0.0031878000007701246,
+            "rms_ddec_arcsec": 0.026998487864970454
+          },
+          "fink_ephemeris_vs_horizons_corrected": {
+            "n": 104,
+            "median_arcsec": 0.0127460425684599,
+            "mean_arcsec": 0.012779286673642242,
+            "rms_arcsec": 0.012848891198598318,
+            "max_arcsec": 0.014568108845681856,
+            "min_arcsec": 0.01075401940365112,
+            "p95_arcsec": 0.014553016173012617,
+            "median_dra_cosdec_arcsec": -0.007367000583921151,
+            "rms_dra_cosdec_arcsec": 0.00721924486269042,
+            "median_ddec_arcsec": -0.010396740000118143,
+            "rms_ddec_arcsec": 0.010629040823272099
+          },
+          "fink_ephemeris_vs_horizons_uncorrected": {
+            "n": 104,
+            "median_arcsec": 0.14278197696413467,
+            "mean_arcsec": 0.14148898375989097,
+            "rms_arcsec": 0.15159297397473911,
+            "max_arcsec": 0.2588474275283326,
+            "min_arcsec": 0.048526189278571476,
+            "p95_arcsec": 0.2387673302975066,
+            "median_dra_cosdec_arcsec": -0.04719010470380364,
+            "rms_dra_cosdec_arcsec": 0.14485232247947702,
+            "median_ddec_arcsec": 0.01320491999985407,
+            "rms_ddec_arcsec": 0.04470161359809971
+          }
+        },
+        "evidence": {
+          "fink_sso": "EV-TIME-0002",
+          "sbdb": "EV-TIME-0003",
+          "horizons_utc": [
+            "EV-TIME-0004",
+            "EV-TIME-0006"
+          ],
+          "horizons_naive": [
+            "EV-TIME-0005",
+            "EV-TIME-0007"
+          ]
+        }
+      },
+      {
+        "name": "2006 KC102",
+        "designation": "2006 KC102",
+        "fink_sso_name": "2006 KC102",
+        "n_detections": 53,
+        "n_valid_astrometry": 53,
+        "n_valid_photometry": 53,
+        "bands": {
+          "i": 46,
+          "r": 2,
+          "z": 5
+        },
+        "mjd_tai_min": 61218.3947659909,
+        "mjd_tai_max": 61357.0296428604,
+        "arc_days": 138.6348768694952,
+        "schema_prefix": "r:",
+        "flux_column": "r:psfFlux",
+        "tai_minus_utc_median_s": 37.00000047683716,
+        "n_horizons_batches": 1,
+        "max_horizons_epoch_echo_offset_s": {
+          "utc_request": 0.0008448958396911621,
+          "naive_request": 0.0008046627044677734
+        },
+        "residuals_uncorrected": {
+          "n": 53,
+          "median_arcsec": 0.20403343032321042,
+          "mean_arcsec": 0.24077792564449896,
+          "rms_arcsec": 0.2689647387467908,
+          "max_arcsec": 0.5578815852227372,
+          "min_arcsec": 0.09002749396949605,
+          "p95_arcsec": 0.5003254088256603,
+          "median_dra_cosdec_arcsec": -0.18833563375102572,
+          "rms_dra_cosdec_arcsec": 0.2630896686233216,
+          "median_ddec_arcsec": -0.023483999999029948,
+          "rms_ddec_arcsec": 0.055909361120516685
+        },
+        "residuals_corrected": {
+          "n": 53,
+          "median_arcsec": 0.0635730981369065,
+          "mean_arcsec": 0.06779642186940778,
+          "rms_arcsec": 0.07612954050887347,
+          "max_arcsec": 0.1912005673496809,
+          "min_arcsec": 0.008516706079071281,
+          "p95_arcsec": 0.13326909870402953,
+          "median_dra_cosdec_arcsec": -0.008454095756502675,
+          "rms_dra_cosdec_arcsec": 0.03408348133042367,
+          "median_ddec_arcsec": 0.05674364000114451,
+          "rms_ddec_arcsec": 0.06807366082509031
+        },
+        "comparison": {
+          "n": 53,
+          "uncorrected": {
+            "n": 53,
+            "median_arcsec": 0.20403343032321042,
+            "mean_arcsec": 0.24077792564449896,
+            "rms_arcsec": 0.2689647387467908,
+            "max_arcsec": 0.5578815852227372,
+            "min_arcsec": 0.09002749396949605,
+            "p95_arcsec": 0.5003254088256603,
+            "median_dra_cosdec_arcsec": -0.18833563375102572,
+            "rms_dra_cosdec_arcsec": 0.2630896686233216,
+            "median_ddec_arcsec": -0.023483999999029948,
+            "rms_ddec_arcsec": 0.055909361120516685
+          },
+          "corrected": {
+            "n": 53,
+            "median_arcsec": 0.0635730981369065,
+            "mean_arcsec": 0.06779642186940778,
+            "rms_arcsec": 0.07612954050887347,
+            "max_arcsec": 0.1912005673496809,
+            "min_arcsec": 0.008516706079071281,
+            "p95_arcsec": 0.13326909870402953,
+            "median_dra_cosdec_arcsec": -0.008454095756502675,
+            "rms_dra_cosdec_arcsec": 0.03408348133042367,
+            "median_ddec_arcsec": 0.05674364000114451,
+            "rms_ddec_arcsec": 0.06807366082509031
+          },
+          "median_improvement_arcsec": 0.14046033218630394,
+          "rms_improvement_arcsec": 0.1928351982379173,
+          "median_ratio_corrected_over_uncorrected": 0.3115817738112819,
+          "fraction_detections_improved": 1.0,
+          "corrected_is_better": true,
+          "predicted_shift_median_arcsec": 0.19663818989891083,
+          "predicted_rate_deg_per_day": 0.12754909615064486
+        },
+        "predicted_shift_median_arcsec": 0.19663818989891083,
+        "predicted_shift_rms_arcsec": 0.2637265350559793,
+        "predicted_shift_max_arcsec": 0.47869465255327265,
+        "predicted_rate_deg_per_day": 0.12754909615064486,
+        "sbdb": {
+          "fullname": "470000 (2006 KC102)",
+          "des": "470000",
+          "orbit_class": "Main-belt Asteroid",
+          "orbit_id": "21",
+          "n_obs_used": 153,
+          "rms_arcsec": 0.6,
+          "data_arc_days": 6859.0,
+          "first_obs": "2006-05-23",
+          "last_obs": "2025-03-03",
+          "moid_au": 0.777
+        },
+        "fink_ephemeris_comparison": {
+          "available": true,
+          "fink_eph_offset_reported_median_arcsec": 0.06487065,
+          "observed_vs_fink_ephemeris": {
+            "n": 53,
+            "median_arcsec": 0.0648706498977057,
+            "mean_arcsec": 0.07148610297590287,
+            "rms_arcsec": 0.08084108383824977,
+            "max_arcsec": 0.19271119745997822,
+            "min_arcsec": 0.011584633767487881,
+            "p95_arcsec": 0.15706141457047496,
+            "median_dra_cosdec_arcsec": -0.03169939583980944,
+            "rms_dra_cosdec_arcsec": 0.049264859506665586,
+            "median_ddec_arcsec": 0.04642235999767763,
+            "rms_ddec_arcsec": 0.0640956668317143
+          },
+          "fink_ephemeris_vs_horizons_corrected": {
+            "n": 53,
+            "median_arcsec": 0.019449466166461416,
+            "mean_arcsec": 0.028144627855519185,
+            "rms_arcsec": 0.03229324807610302,
+            "max_arcsec": 0.06096660762972046,
+            "min_arcsec": 0.019306541552672054,
+            "p95_arcsec": 0.06019682484505223,
+            "median_dra_cosdec_arcsec": 0.013180674336404807,
+            "rms_dra_cosdec_arcsec": 0.02626005807078085,
+            "median_ddec_arcsec": 0.014302360000328918,
+            "rms_ddec_arcsec": 0.01879529789949969
+          },
+          "fink_ephemeris_vs_horizons_uncorrected": {
+            "n": 53,
+            "median_arcsec": 0.1786856980309193,
+            "mean_arcsec": 0.21850794043532848,
+            "rms_arcsec": 0.23985752984345451,
+            "max_arcsec": 0.4426233664138572,
+            "min_arcsec": 0.027368541139388754,
+            "p95_arcsec": 0.4422356105788687,
+            "median_dra_cosdec_arcsec": -0.1663368411641789,
+            "rms_dra_cosdec_arcsec": 0.22536809169714106,
+            "median_ddec_arcsec": -0.06527351999707776,
+            "rms_ddec_arcsec": 0.08210272154082877
+          }
+        },
+        "evidence": {
+          "fink_sso": "EV-TIME-0008",
+          "sbdb": "EV-TIME-0009",
+          "horizons_utc": [
+            "EV-TIME-0010"
+          ],
+          "horizons_naive": [
+            "EV-TIME-0011"
+          ]
+        }
+      },
+      {
+        "name": "2010 LD94",
+        "designation": "2010 LD94",
+        "fink_sso_name": "2010 LD94",
+        "n_detections": 84,
+        "n_valid_astrometry": 84,
+        "n_valid_photometry": 84,
+        "bands": {
+          "g": 20,
+          "i": 25,
+          "r": 21,
+          "z": 18
+        },
+        "mjd_tai_min": 61134.9995345834,
+        "mjd_tai_max": 61185.9799192142,
+        "arc_days": 50.98038463079865,
+        "schema_prefix": "r:",
+        "flux_column": "r:psfFlux",
+        "tai_minus_utc_median_s": 37.00000047683716,
+        "n_horizons_batches": 2,
+        "max_horizons_epoch_echo_offset_s": {
+          "utc_request": 0.0008046627044677734,
+          "naive_request": 0.0008046627044677734
+        },
+        "residuals_uncorrected": {
+          "n": 84,
+          "median_arcsec": 0.1356862672180304,
+          "mean_arcsec": 0.13188027881584238,
+          "rms_arcsec": 0.1418381237227278,
+          "max_arcsec": 0.3061997705346123,
+          "min_arcsec": 0.026707983911970386,
+          "p95_arcsec": 0.21858746321142764,
+          "median_dra_cosdec_arcsec": 0.04248007595907054,
+          "rms_dra_cosdec_arcsec": 0.11681296077693254,
+          "median_ddec_arcsec": -0.041955039999752586,
+          "rms_ddec_arcsec": 0.08045362402576728
+        },
+        "residuals_corrected": {
+          "n": 84,
+          "median_arcsec": 0.05691171132069865,
+          "mean_arcsec": 0.06782337715993603,
+          "rms_arcsec": 0.08129501122244645,
+          "max_arcsec": 0.24870063631924483,
+          "min_arcsec": 0.007005488342023898,
+          "p95_arcsec": 0.1554634130866602,
+          "median_dra_cosdec_arcsec": -0.019801293917018865,
+          "rms_dra_cosdec_arcsec": 0.04981585718734024,
+          "median_ddec_arcsec": -0.0262435599995392,
+          "rms_ddec_arcsec": 0.06424374872463272
+        },
+        "comparison": {
+          "n": 84,
+          "uncorrected": {
+            "n": 84,
+            "median_arcsec": 0.1356862672180304,
+            "mean_arcsec": 0.13188027881584238,
+            "rms_arcsec": 0.1418381237227278,
+            "max_arcsec": 0.3061997705346123,
+            "min_arcsec": 0.026707983911970386,
+            "p95_arcsec": 0.21858746321142764,
+            "median_dra_cosdec_arcsec": 0.04248007595907054,
+            "rms_dra_cosdec_arcsec": 0.11681296077693254,
+            "median_ddec_arcsec": -0.041955039999752586,
+            "rms_ddec_arcsec": 0.08045362402576728
+          },
+          "corrected": {
+            "n": 84,
+            "median_arcsec": 0.05691171132069865,
+            "mean_arcsec": 0.06782337715993603,
+            "rms_arcsec": 0.08129501122244645,
+            "max_arcsec": 0.24870063631924483,
+            "min_arcsec": 0.007005488342023898,
+            "p95_arcsec": 0.1554634130866602,
+            "median_dra_cosdec_arcsec": -0.019801293917018865,
+            "rms_dra_cosdec_arcsec": 0.04981585718734024,
+            "median_ddec_arcsec": -0.0262435599995392,
+            "rms_ddec_arcsec": 0.06424374872463272
+          },
+          "median_improvement_arcsec": 0.07877455589733175,
+          "rms_improvement_arcsec": 0.060543112500281354,
+          "median_ratio_corrected_over_uncorrected": 0.4194360452797249,
+          "fraction_detections_improved": 0.8333333333333334,
+          "corrected_is_better": true,
+          "predicted_shift_median_arcsec": 0.12491960110006962,
+          "predicted_rate_deg_per_day": 0.08102893044328839
+        },
+        "predicted_shift_median_arcsec": 0.12491960110006962,
+        "predicted_shift_rms_arcsec": 0.12664495032852124,
+        "predicted_shift_max_arcsec": 0.1981245783886269,
+        "predicted_rate_deg_per_day": 0.08102893044328839,
+        "sbdb": {
+          "fullname": "833837 (2010 LD94)",
+          "des": "833837",
+          "orbit_class": "Main-belt Asteroid",
+          "orbit_id": "17",
+          "n_obs_used": 93,
+          "rms_arcsec": 0.51,
+          "data_arc_days": 6237.0,
+          "first_obs": "2009-01-26",
+          "last_obs": "2026-02-23",
+          "moid_au": 1.36
+        },
+        "fink_ephemeris_comparison": {
+          "available": true,
+          "fink_eph_offset_reported_median_arcsec": 0.054464330000000005,
+          "observed_vs_fink_ephemeris": {
+            "n": 84,
+            "median_arcsec": 0.0544644726136933,
+            "mean_arcsec": 0.06218882007736134,
+            "rms_arcsec": 0.07598817341442991,
+            "max_arcsec": 0.22427494015996527,
+            "min_arcsec": 0.005305277918271948,
+            "p95_arcsec": 0.144665023976632,
+            "median_dra_cosdec_arcsec": -0.008430856722811936,
+            "rms_dra_cosdec_arcsec": 0.04600959314920554,
+            "median_ddec_arcsec": -0.003139379999961278,
+            "rms_ddec_arcsec": 0.06047577903139094
+          },
+          "fink_ephemeris_vs_horizons_corrected": {
+            "n": 84,
+            "median_arcsec": 0.026518544751162415,
+            "mean_arcsec": 0.026183573048154746,
+            "rms_arcsec": 0.026193086129064416,
+            "max_arcsec": 0.026884288923287245,
+            "min_arcsec": 0.024515268575073582,
+            "p95_arcsec": 0.026862165596226725,
+            "median_dra_cosdec_arcsec": -0.011356077870266254,
+            "rms_dra_cosdec_arcsec": 0.011258636563144495,
+            "median_ddec_arcsec": -0.023978980000016747,
+            "rms_ddec_arcsec": 0.02364996542321648
+          },
+          "fink_ephemeris_vs_horizons_uncorrected": {
+            "n": 84,
+            "median_arcsec": 0.12443033094105396,
+            "mean_arcsec": 0.12164122905446731,
+            "rms_arcsec": 0.12847996008602278,
+            "max_arcsec": 0.2025175538757491,
+            "min_arcsec": 0.041591623826135876,
+            "p95_arcsec": 0.16791646683861508,
+            "median_dra_cosdec_arcsec": 0.08426846654259129,
+            "rms_dra_cosdec_arcsec": 0.11701171917317052,
+            "median_ddec_arcsec": -0.05793676000074299,
+            "rms_ddec_arcsec": 0.053059945744263266
+          }
+        },
+        "evidence": {
+          "fink_sso": "EV-TIME-0012",
+          "sbdb": "EV-TIME-0013",
+          "horizons_utc": [
+            "EV-TIME-0014",
+            "EV-TIME-0016"
+          ],
+          "horizons_naive": [
+            "EV-TIME-0015",
+            "EV-TIME-0017"
+          ]
+        }
+      },
+      {
+        "name": "2015 QM18",
+        "designation": "2015 QM18",
+        "fink_sso_name": "2015 QM18",
+        "n_detections": 12,
+        "n_valid_astrometry": 12,
+        "n_valid_photometry": 12,
+        "bands": {
+          "i": 4,
+          "z": 8
+        },
+        "mjd_tai_min": 61355.1720432448,
+        "mjd_tai_max": 61376.1052186512,
+        "arc_days": 20.93317540640419,
+        "schema_prefix": "r:",
+        "flux_column": "r:psfFlux",
+        "tai_minus_utc_median_s": 37.00000047683716,
+        "n_horizons_batches": 1,
+        "max_horizons_epoch_echo_offset_s": {
+          "utc_request": 0.0006034970283508301,
+          "naive_request": 0.0006034970283508301
+        },
+        "residuals_uncorrected": {
+          "n": 12,
+          "median_arcsec": 0.11426734373543396,
+          "mean_arcsec": 0.11978561788039539,
+          "rms_arcsec": 0.1254823231422558,
+          "max_arcsec": 0.2007791677560846,
+          "min_arcsec": 0.07075140687320701,
+          "p95_arcsec": 0.17483289310253342,
+          "median_dra_cosdec_arcsec": 0.011116699112103532,
+          "rms_dra_cosdec_arcsec": 0.057196556778059196,
+          "median_ddec_arcsec": -0.10949105999937814,
+          "rms_ddec_arcsec": 0.11168870648923186
+        },
+        "residuals_corrected": {
+          "n": 12,
+          "median_arcsec": 0.228246562526163,
+          "mean_arcsec": 0.23645846457617878,
+          "rms_arcsec": 0.23860030518823566,
+          "max_arcsec": 0.3068085595135471,
+          "min_arcsec": 0.19650522478207277,
+          "p95_arcsec": 0.2967952456538676,
+          "median_dra_cosdec_arcsec": -0.21711651555919337,
+          "rms_dra_cosdec_arcsec": 0.2249839924977338,
+          "median_ddec_arcsec": -0.07254305999904176,
+          "rms_ddec_arcsec": 0.0794500274781591
+        },
+        "comparison": {
+          "n": 12,
+          "uncorrected": {
+            "n": 12,
+            "median_arcsec": 0.11426734373543396,
+            "mean_arcsec": 0.11978561788039539,
+            "rms_arcsec": 0.1254823231422558,
+            "max_arcsec": 0.2007791677560846,
+            "min_arcsec": 0.07075140687320701,
+            "p95_arcsec": 0.17483289310253342,
+            "median_dra_cosdec_arcsec": 0.011116699112103532,
+            "rms_dra_cosdec_arcsec": 0.057196556778059196,
+            "median_ddec_arcsec": -0.10949105999937814,
+            "rms_ddec_arcsec": 0.11168870648923186
+          },
+          "corrected": {
+            "n": 12,
+            "median_arcsec": 0.228246562526163,
+            "mean_arcsec": 0.23645846457617878,
+            "rms_arcsec": 0.23860030518823566,
+            "max_arcsec": 0.3068085595135471,
+            "min_arcsec": 0.19650522478207277,
+            "p95_arcsec": 0.2967952456538676,
+            "median_dra_cosdec_arcsec": -0.21711651555919337,
+            "rms_dra_cosdec_arcsec": 0.2249839924977338,
+            "median_ddec_arcsec": -0.07254305999904176,
+            "rms_ddec_arcsec": 0.0794500274781591
+          },
+          "median_improvement_arcsec": -0.11397921879072903,
+          "rms_improvement_arcsec": -0.11311798204597986,
+          "median_ratio_corrected_over_uncorrected": 1.9974785014223133,
+          "fraction_detections_improved": 0.0,
+          "corrected_is_better": false,
+          "predicted_shift_median_arcsec": 0.24153858267941536,
+          "predicted_rate_deg_per_day": 0.15667367525151266
+        },
+        "predicted_shift_median_arcsec": 0.24153858267941536,
+        "predicted_shift_rms_arcsec": 0.24395508238874405,
+        "predicted_shift_max_arcsec": 0.2968220675668731,
+        "predicted_rate_deg_per_day": 0.15667367525151266,
+        "sbdb": {
+          "fullname": "582227 (2015 QM18)",
+          "des": "582227",
+          "orbit_class": "Main-belt Asteroid",
+          "orbit_id": "23",
+          "n_obs_used": 198,
+          "rms_arcsec": 0.58,
+          "data_arc_days": 6733.0,
+          "first_obs": "2005-12-27",
+          "last_obs": "2024-06-03",
+          "moid_au": 1.65
+        },
+        "fink_ephemeris_comparison": {
+          "available": true,
+          "fink_eph_offset_reported_median_arcsec": 0.0567587165,
+          "observed_vs_fink_ephemeris": {
+            "n": 12,
+            "median_arcsec": 0.05675873676647837,
+            "mean_arcsec": 0.06853319901752301,
+            "rms_arcsec": 0.07542443263898453,
+            "max_arcsec": 0.1379197387600676,
+            "min_arcsec": 0.025627505399948534,
+            "p95_arcsec": 0.12887588911065462,
+            "median_dra_cosdec_arcsec": -0.04406674127156774,
+            "rms_dra_cosdec_arcsec": 0.06047009181453745,
+            "median_ddec_arcsec": -0.03498498000098493,
+            "rms_ddec_arcsec": 0.04508007261752345
+          },
+          "fink_ephemeris_vs_horizons_corrected": {
+            "n": 12,
+            "median_arcsec": 0.17412618637230548,
+            "mean_arcsec": 0.17404400801539913,
+            "rms_arcsec": 0.17406756258312478,
+            "max_arcsec": 0.17797703514590782,
+            "min_arcsec": 0.1699510378777516,
+            "p95_arcsec": 0.17768682936713798,
+            "median_dra_cosdec_arcsec": -0.17017353358843773,
+            "rms_dra_cosdec_arcsec": 0.1701098033174159,
+            "median_ddec_arcsec": -0.03689012000034353,
+            "rms_ddec_arcsec": 0.03690759614965175
+          },
+          "fink_ephemeris_vs_horizons_uncorrected": {
+            "n": 12,
+            "median_arcsec": 0.1127861036494711,
+            "mean_arcsec": 0.11313686141273353,
+            "rms_arcsec": 0.11327145060286135,
+            "max_arcsec": 0.1211155459936288,
+            "min_arcsec": 0.10154276651511936,
+            "p95_arcsec": 0.11954118127753825,
+            "median_dra_cosdec_arcsec": 0.06654340807014532,
+            "rms_dra_cosdec_arcsec": 0.0808075837375026,
+            "median_ddec_arcsec": -0.06234582000104183,
+            "rms_ddec_arcsec": 0.07937604095728074
+          }
+        },
+        "evidence": {
+          "fink_sso": "EV-TIME-0018",
+          "sbdb": "EV-TIME-0019",
+          "horizons_utc": [
+            "EV-TIME-0020"
+          ],
+          "horizons_naive": [
+            "EV-TIME-0021"
+          ]
+        }
+      }
+    ],
+    "skipped": [],
+    "n_objects": 4,
+    "n_detections_total": 253,
+    "n_valid_astrometry_total": 253,
+    "median_improvement_range_arcsec": [
+      -0.11397921879072903,
+      0.14046033218630394
+    ],
+    "n_objects_corrected_better": 3,
+    "objects_corrected_better": [
+      "2003 BU55",
+      "2006 KC102",
+      "2010 LD94"
+    ],
+    "objects_corrected_worse": [
+      "2015 QM18"
+    ],
+    "all_objects_corrected_better": false
+  },
+  "epoch_audit": {
+    "rows": [
+      {
+        "object": "pi Men c",
+        "archive_epoch": "pl_tranmid = 2458325.5041 (BJD, TDB); P = 6.267823 d",
+        "archive_time_system": "BJD (TDB) -> TESS BTJD = BJD - 2457000",
+        "converted_epoch": "BTJD 1325.5041",
+        "measured_or_reference": "TESS sector 89 measured BTJD 3719.811745",
+        "predicted_epoch": "cycle 382: BTJD 3719.812486",
+        "measured_minus_predicted": "-0.000741 d = -64.0 s (-0.0178 h)",
+        "offset_if_misconverted": "Kepler offset 2454833: +2167 d -> phase error +1.666 d (+39.98 h); full BJD vs BTJD differs by 2,454,605.7 d",
+        "evidence": "EV-TIME-0023"
+      },
+      {
+        "object": "HAT-P-7 b",
+        "archive_epoch": "pl_tranmid = 2454954.358572 (BJD, TDB); P = 2.20474 d",
+        "archive_time_system": "BJD (TDB) -> Kepler BKJD = BJD - 2454833",
+        "converted_epoch": "BKJD 121.358572",
+        "measured_or_reference": "Kepler Q2 measured BKJD 174.274157",
+        "predicted_epoch": "cycle 24: BKJD 174.272332 (cycle 44: 218.367132)",
+        "measured_minus_predicted": "+0.001825 d = +157.7 s (+0.0438 h)",
+        "offset_if_misconverted": "TESS offset 2457000: -2167 d -> phase error -0.258 d (-6.18 h); full BJD vs BKJD differs by 2,454,780.1 d",
+        "evidence": "EV-TIME-0024"
+      },
+      {
+        "object": "Gaia DR3 - Hipparcos",
+        "archive_epoch": "J2016.0 (TCB) - J1991.25",
+        "archive_time_system": "Julian years -> JD; Gaia TCB, Hipparcos catalogue epoch",
+        "converted_epoch": "JD 2457389.0 - 2448349.0625 = 9039.9375 d",
+        "measured_or_reference": "24.75 Julian yr x 365.25 d",
+        "predicted_epoch": "-",
+        "measured_minus_predicted": "consistent: True",
+        "offset_if_misconverted": "no mis-conversion: J2016.0 = JD 2457389.0 (TCB), J1991.25 = JD 2448349.0625, baseline 9039.9375 d = 24.75 Julian yr; computed and documented values agree",
+        "evidence": "EV-TIME-0025"
+      },
+      {
+        "object": "Rubin/Fink SSOs (2003 BU55, 2006 KC102, 2010 LD94, 2015 QM18)",
+        "archive_epoch": "midpointMjdTai = MJD(TAI)",
+        "archive_time_system": "MJD (TAI) -> JD (UTC) = tai_to_utc_jd(MJD + 2400000.5); Horizons TLIST in JD(UTC)",
+        "converted_epoch": "JD(UTC) = JD(TAI) - 37 s (2026)",
+        "measured_or_reference": "2003 BU55: corrected median 0.016 arcsec; 2006 KC102: corrected median 0.064 arcsec; 2010 LD94: corrected median 0.057 arcsec; 2015 QM18: corrected median 0.228 arcsec",
+        "predicted_epoch": "2003 BU55: uncorrected median 0.144 arcsec; 2006 KC102: uncorrected median 0.204 arcsec; 2010 LD94: uncorrected median 0.136 arcsec; 2015 QM18: uncorrected median 0.114 arcsec",
+        "measured_minus_predicted": "2003 BU55: -37 s = 0.146 arcsec along track; 2006 KC102: -37 s = 0.197 arcsec along track; 2010 LD94: -37 s = 0.125 arcsec along track; 2015 QM18: -37 s = 0.242 arcsec along track",
+        "offset_if_misconverted": "TAI treated as UTC: +37 s epoch error; the predicted shift matches the measured residual improvement for 3 of 4 objects (2003 BU55, 2006 KC102, 2010 LD94); 2015 QM18 is masked by a Fink-vs-JPL orbit offset",
+        "evidence": "EV-TIME-0022"
+      }
+    ],
+    "pi_men_c": {
+      "planet": "pi Men c",
+      "mission": "TESS",
+      "archive_pl_tranmid_bjd": 2458325.5041,
+      "archive_pl_orbper_d": 6.267823,
+      "offset_days": 2457000.0,
+      "wrong_offset_days": 2454833.0,
+      "converted_epoch": 1325.5041000000201,
+      "measured_epoch": 3719.8117451949215,
+      "nearest_cycle": 382,
+      "predicted_epoch_nearest_cycle": 3719.8124860000203,
+      "measured_minus_predicted_days": -0.0007408050987578463,
+      "measured_minus_predicted_hours": -0.01777932237018831,
+      "measured_minus_predicted_seconds": -64.00556053267792,
+      "wrong_converted_epoch": 3492.50410000002,
+      "wrong_minus_correct_epoch_days": 2167.0,
+      "wrong_offset_phase_error_days": 1.666017194901542,
+      "wrong_offset_phase_error_hours": 39.98441267763701,
+      "wrong_offset_predicted_epoch": 3718.14572800002,
+      "raw_bjd_minus_measured_epoch_days": 2454605.6923548053,
+      "run_cycle": 384,
+      "run_predicted_epoch": 3732.34813200002,
+      "run_predicted_epoch_equals_archive_ephemeris": true,
+      "run_predicted_minus_measured_days": 12.536386805098573,
+      "measured_minus_run_predicted_phase_archive_period_days": -0.0007408050985731052,
+      "measured_minus_run_predicted_phase_archive_period_hours": -0.017779322365754524,
+      "measured_minus_run_predicted_phase_archive_period_seconds": -64.00556051671629,
+      "run_reported_diff_hours": 0.005845667680027589,
+      "run_measured_period_d": 6.26831518729262,
+      "phase_with_measured_period_hours": 0.005845667680027589,
+      "run_reported_diff_reproduced": true,
+      "tess_sector": 89,
+      "tess_source_run": "20261221T095710Z"
+    },
+    "hat_p_7_b": {
+      "planet": "HAT-P-7 b",
+      "mission": "Kepler",
+      "archive_pl_tranmid_bjd": 2454954.358572,
+      "archive_pl_orbper_d": 2.20474,
+      "offset_days": 2454833.0,
+      "wrong_offset_days": 2457000.0,
+      "converted_epoch": 121.35857200017199,
+      "measured_epoch": 174.2741571750841,
+      "nearest_cycle": 24,
+      "predicted_epoch_nearest_cycle": 174.27233200017199,
+      "measured_minus_predicted_days": 0.0018251749121134253,
+      "measured_minus_predicted_hours": 0.04380419789072221,
+      "measured_minus_predicted_seconds": 157.69511240659995,
+      "wrong_converted_epoch": -2045.641427999828,
+      "wrong_minus_correct_epoch_days": -2167.0,
+      "wrong_offset_phase_error_days": -0.2575948250881197,
+      "wrong_offset_phase_error_hours": -6.182275802114873,
+      "wrong_offset_predicted_epoch": 174.53175200017222,
+      "raw_bjd_minus_measured_epoch_days": 2454780.0844148253,
+      "run_cycle": 44,
+      "run_predicted_epoch": 218.36713200017198,
+      "run_predicted_epoch_equals_archive_ephemeris": true,
+      "run_predicted_minus_measured_days": 44.09297482508788,
+      "measured_minus_run_predicted_phase_archive_period_days": 0.0018251749121245275,
+      "measured_minus_run_predicted_phase_archive_period_hours": 0.04380419789098866,
+      "measured_minus_run_predicted_phase_archive_period_seconds": 157.69511240755918,
+      "run_reported_diff_hours": -0.021546160415670812,
+      "run_measured_period_d": 2.2046038534201946,
+      "phase_with_measured_period_hours": -0.021546160415670812,
+      "run_reported_diff_reproduced": true,
+      "koi_epoch": 121.3585417,
+      "koi_period_d": 2.204735417,
+      "koi_nearest_cycle": 24,
+      "koi_predicted_epoch": 174.272191708,
+      "measured_minus_koi_predicted_days": 0.001965467084090733,
+      "measured_minus_koi_predicted_hours": 0.04717121001817759,
+      "measured_minus_koi_predicted_seconds": 169.81635606543932,
+      "kepler_quarter": 2,
+      "kepler_source_run": "20261221T095732Z"
+    },
+    "gaia_hipparcos_baseline": {
+      "gaia_epoch_name": "J2016.0",
+      "gaia_epoch_year": 2016.0,
+      "gaia_epoch_jd": 2457389.0,
+      "gaia_time_scale": "TCB",
+      "hipparcos_epoch_name": "J1991.25",
+      "hipparcos_epoch_year": 1991.25,
+      "hipparcos_epoch_jd": 2448349.0625,
+      "baseline_years": 24.75,
+      "baseline_days": 9039.9375,
+      "baseline_days_from_years": 9039.9375,
+      "baseline_consistent": true,
+      "days_per_julian_year": 365.25,
+      "check_gaia_jd_expected": 2457389.0,
+      "check_hipparcos_jd_expected": 2448349.0625,
+      "check_baseline_days_expected": 9039.9375
+    },
+    "gaia_sso_illustration": {
+      "offset_seconds": 69.184,
+      "rate_deg_per_day": 0.6,
+      "rate_arcsec_per_hour": 90.0,
+      "shift_arcsec": 1.7295999999999998,
+      "tai_offset_seconds": 37.0,
+      "tai_shift_arcsec": 0.925,
+      "rate_for_0.05_arcsec_deg_per_day": 0.017345050878815913,
+      "offset_seconds_for_0.05_arcsec": 2.0,
+      "formula": "shift_arcsec = rate_arcsec_per_hour * offset_seconds / 3600"
+    },
+    "shift_examples": [
+      {
+        "offset": "TAI − UTC (Rubin midpointMjdTai)",
+        "offset_seconds": 37.0,
+        "rate_label": "main-belt fast",
+        "rate_deg_per_day": 0.6,
+        "rate_arcsec_per_hour": 90.0,
+        "shift_arcsec": 0.925
+      },
+      {
+        "offset": "TAI − UTC (Rubin midpointMjdTai)",
+        "offset_seconds": 37.0,
+        "rate_label": "main-belt typical",
+        "rate_deg_per_day": 0.3,
+        "rate_arcsec_per_hour": 45.0,
+        "shift_arcsec": 0.4625
+      },
+      {
+        "offset": "TAI − UTC (Rubin midpointMjdTai)",
+        "offset_seconds": 37.0,
+        "rate_label": "main-belt slow",
+        "rate_deg_per_day": 0.1,
+        "rate_arcsec_per_hour": 15.0,
+        "shift_arcsec": 0.15416666666666667
+      },
+      {
+        "offset": "TAI − UTC (Rubin midpointMjdTai)",
+        "offset_seconds": 37.0,
+        "rate_label": "TNO-like",
+        "rate_deg_per_day": 0.02,
+        "rate_arcsec_per_hour": 3.0,
+        "shift_arcsec": 0.030833333333333334
+      },
+      {
+        "offset": "TT − UTC = TAI + 32.184 s",
+        "offset_seconds": 69.184,
+        "rate_label": "main-belt fast",
+        "rate_deg_per_day": 0.6,
+        "rate_arcsec_per_hour": 90.0,
+        "shift_arcsec": 1.7295999999999998
+      },
+      {
+        "offset": "TT − UTC = TAI + 32.184 s",
+        "offset_seconds": 69.184,
+        "rate_label": "main-belt typical",
+        "rate_deg_per_day": 0.3,
+        "rate_arcsec_per_hour": 45.0,
+        "shift_arcsec": 0.8647999999999999
+      },
+      {
+        "offset": "TT − UTC = TAI + 32.184 s",
+        "offset_seconds": 69.184,
+        "rate_label": "main-belt slow",
+        "rate_deg_per_day": 0.1,
+        "rate_arcsec_per_hour": 15.0,
+        "shift_arcsec": 0.28826666666666667
+      },
+      {
+        "offset": "TT − UTC = TAI + 32.184 s",
+        "offset_seconds": 69.184,
+        "rate_label": "TNO-like",
+        "rate_deg_per_day": 0.02,
+        "rate_arcsec_per_hour": 3.0,
+        "shift_arcsec": 0.057653333333333334
+      }
+    ]
+  },
+  "verdict": "time_standard_audit_completed",
+  "artifacts": {
+    "time_offsets_plot": "artifacts/time_offsets.png",
+    "rubin_residuals_plot": "artifacts/rubin_residuals_before_after.png",
+    "rubin_residuals_csv": "artifacts/rubin_residuals.csv"
+  },
+  "evidence_ids": [
+    "EV-TIME-0001",
+    "EV-TIME-0002",
+    "EV-TIME-0003",
+    "EV-TIME-0004",
+    "EV-TIME-0005",
+    "EV-TIME-0006",
+    "EV-TIME-0007",
+    "EV-TIME-0008",
+    "EV-TIME-0009",
+    "EV-TIME-0010",
+    "EV-TIME-0011",
+    "EV-TIME-0012",
+    "EV-TIME-0013",
+    "EV-TIME-0014",
+    "EV-TIME-0015",
+    "EV-TIME-0016",
+    "EV-TIME-0017",
+    "EV-TIME-0018",
+    "EV-TIME-0019",
+    "EV-TIME-0020",
+    "EV-TIME-0021",
+    "EV-TIME-0022",
+    "EV-TIME-0023",
+    "EV-TIME-0024",
+    "EV-TIME-0025",
+    "EV-TIME-0026"
+  ],
+  "source_keys": [
+    "astropy",
+    "fink_sso",
+    "jpl_horizons",
+    "jpl_sbdb",
+    "exoplanet_archive",
+    "tess_mission",
+    "kepler_mission",
+    "gaia",
+    "gaia_archive",
+    "hipparcos",
+    "hip2_catalog",
+    "rubin_alerts",
+    "fink_lsst"
+  ]
+}

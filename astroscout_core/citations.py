@@ -517,6 +517,30 @@ REFERENCES: dict[str, Reference] = {
         None, "https://ssd.jpl.nasa.gov/horizons/", type="archive",
         verified_via="official service (no DOI)",
     ),
+    "arxiv_api": _R(
+        "arxiv_api", "arXiv API",
+        "arXiv (Cornell University)", 2026,
+        "arXiv API: search of preprint metadata (title, abstract, authors) and full-text PDFs",
+        "Service: https://info.arxiv.org/help/api/index.html",
+        None, "https://export.arxiv.org/api/query", type="archive",
+        verified_via="official service (no DOI)",
+    ),
+    "openalex_api": _R(
+        "openalex_api", "OpenAlex",
+        "OpenAlex (OurResearch)", 2026,
+        "OpenAlex API: scholarly works, authors, venues, DOIs and abstracts",
+        "Service: https://docs.openalex.org/",
+        None, "https://api.openalex.org/works", type="archive",
+        verified_via="official service (no DOI)",
+    ),
+    "crossref_api": _R(
+        "crossref_api", "Crossref REST API",
+        "Crossref", 2026,
+        "Crossref REST API: DOI metadata and bibliographic search",
+        "Service: https://api.crossref.org/works",
+        None, "https://api.crossref.org/works", type="archive",
+        verified_via="official service (no DOI)",
+    ),
 }
 
 
@@ -568,6 +592,10 @@ SOURCE_CITATIONS: dict[str, list[str]] = {
     "jpl_horizons": ["jpl_horizons"],
     "simbad": [],
     "sesame": [],
+    "arxiv": ["arxiv_api"],
+    "openalex": ["openalex_api"],
+    "crossref": ["crossref_api"],
+    "astropy": ["astropy2022"],
 }
 
 SOFTWARE_CITATIONS: list[str] = ["astropy2022", "numpy_harris2020", "scipy_virtanen2020", "matplotlib_hunter2007"]
@@ -708,6 +736,66 @@ PROJECT_CITATIONS: dict[str, dict[str, Any]] = {
                    ["fink_moller2021", "rubin_alert_packets_2026", "mast_archive"]),
             _concl("Master candidate ledger aggregates the verdicts and evidence of the other AstroScout projects",
                    ["nasa_exoplanet_archive", "gaia_dr3_2023", "desi_dr1_2026"]),
+        ],
+    },
+    "host_catalog": {
+        "data": ["nasa_exoplanet_archive", "gaia_dr3_2023", "gaia_astrometry_lindegren2021", "hipparcos_vanleeuwen2007",
+                 "legacy_dey2019", "legacysurvey_dr10", "datalab", "mast_archive", "fink_moller2021", "fink_lsst_api"],
+        "conclusions": [
+            _concl("Cross-facility host dossier: stellar properties, RUWE/excess noise, NSS solutions, Hipparcos entry, archival imaging, observation coverage",
+                   ["nasa_exoplanet_archive", "gaia_dr3_2023", "gaia_astrometry_lindegren2021", "hipparcos_vanleeuwen2007", "legacy_dey2019", "mast_archive"]),
+            _concl("Archival blend/dilution estimate from Legacy Survey DR10 neighbours (where covered) and its effect on transit depth",
+                   ["legacy_dey2019", "legacysurvey_dr10", "transit_mandelagol2002"]),
+            _concl("Negative-evidence records (no Gaia NSS solution, no Hipparcos entry, no Legacy Survey counterpart, no Rubin alert) with search footprints and completeness caveats",
+                   ["gaia_dr3_2023", "gaia_nss_halbwachs2023", "hipparcos_vanleeuwen2007", "fink_moller2021"]),
+            _concl("Host-star radius and effective temperature context for planet-radius interpretation",
+                   ["nasa_exoplanet_archive", "gaia_dr3_2023", "transit_mandelagol2002"]),
+        ],
+    },
+    "injection_recovery": {
+        "data": ["tess_ricker2015", "tess_spoc_jenkins2016", "mast_archive", "nasa_exoplanet_archive"],
+        "conclusions": [
+            _concl("Injection-recovery calibration of the BLS transit search: completeness as a function of transit depth and period for the actual TESS light curve",
+                   ["bls_kovacs2002", "tess_ricker2015", "tls_hippke2019"]),
+            _concl("Calibrated sensitivity / minimum detectable planet radius at the period of pi Men c, and where the recovered signal sits on the completeness curve",
+                   ["pimen_c_huang2018", "transit_mandelagol2002", "bls_kovacs2002"]),
+            _concl("Transit depth to Rp/R* conversion and its box-model / limb-darkening caveats",
+                   ["transit_mandelagol2002"]),
+        ],
+    },
+    "time_audit": {
+        "data": ["fink_moller2021", "fink_lsst_api", "rubin_alert_packets_2026", "jpl_horizons", "tess_ricker2015",
+                 "kepler_borucki2010", "gaia_dr3_2023", "hipparcos_vanleeuwen2007", "astropy2022"],
+        "conclusions": [
+            _concl("Time-scale conversions (UTC, TAI, TT, TDB, TCB; BTJD, BKJD, MJD; J2016.0, J1991.25) and their offsets at the reference epoch",
+                   ["astropy2022", "gaia_astrometry_lindegren2021", "hipparcos_vanleeuwen2007"]),
+            _concl("Impact of the 37 s TAI-UTC offset in Rubin/Fink alert epochs on asteroid (O-C) residuals against JPL Horizons",
+                   ["fink_moller2021", "rubin_alert_packets_2026", "jpl_horizons"]),
+            _concl("Epoch audit of TESS/Kepler transit times against Exoplanet Archive BJD ephemerides and of the Hipparcos-Gaia baseline",
+                   ["tess_ricker2015", "kepler_borucki2010", "hipparcos_vanleeuwen2007", "gaia_dr3_2023"]),
+        ],
+    },
+    "alert_dossier": {
+        "data": ["fink_moller2021", "fink_lsst_api", "rubin_alert_packets_2026", "gaia_dr3_2023", "legacy_dey2019",
+                 "legacysurvey_dr10", "datalab", "mast_archive", "nasa_exoplanet_archive", "jpl_sbdb", "mpc"],
+        "conclusions": [
+            _concl("Alert-to-dossier cross-matching: Rubin/Fink alert position vs Gaia DR3, Legacy Survey DR10, known exoplanet hosts, MAST coverage and Solar System catalogues",
+                   ["fink_moller2021", "rubin_alert_packets_2026", "gaia_dr3_2023", "legacy_dey2019", "mast_archive"]),
+            _concl("Alert time normalisation (Rubin MJD TAI to UTC/TDB) for comparison with other archives",
+                   ["fink_moller2021", "astropy2022", "jpl_horizons"]),
+            _concl("Service outputs are positional cross-matches with separations and caveats, not classifications or discoveries",
+                   ["gaia_dr3_2023", "legacy_dey2019", "nasa_exoplanet_archive"]),
+        ],
+    },
+    "literature_prior": {
+        "data": ["arxiv_api", "openalex_api", "crossref_api", "nasa_exoplanet_archive", "jpl_sbdb", "mpc"],
+        "conclusions": [
+            _concl("Literature-prior check: retrieval of prior work from arXiv, OpenAlex and Crossref with sentence-level grounding to retrieved titles/abstract snippets",
+                   ["arxiv_api", "openalex_api", "crossref_api"]),
+            _concl("Catalogue prior check (NASA Exoplanet Archive, JPL SBDB, MPC) alongside the literature search",
+                   ["nasa_exoplanet_archive", "jpl_sbdb", "mpc"]),
+            _concl("Explicit 'not found' handling when a retrieval returns zero results (recorded as negative evidence)",
+                   ["arxiv_api", "openalex_api"]),
         ],
     },
 }

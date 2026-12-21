@@ -51,6 +51,27 @@ def verify_run(evidence_json: Path) -> dict:
         n_fail += 0 if ok else 1
         results.append({"id": r.get("id"), "status": "ok" if ok else "HASH-MISMATCH", "ok": ok,
                         "path": raw_file, "expected": r.get("sha256"), "actual": actual})
+    # also verify the negative-evidence registry (negatives_raw/) when present
+    neg_path = run_dir / "negatives.json"
+    neg_records = json.loads(neg_path.read_text(encoding="utf-8")).get("records", []) if neg_path.exists() else []
+    n_neg_ok = n_neg_fail = 0
+    neg_details: list[dict] = []
+    for n in neg_records:
+        raw_file = n.get("raw_file")
+        if not raw_file:
+            neg_details.append({"id": n.get("id"), "status": "no-raw-file", "ok": True})
+            continue
+        p = ROOT / raw_file
+        if not p.exists():
+            n_neg_fail += 1
+            neg_details.append({"id": n.get("id"), "status": "MISSING", "ok": False, "path": raw_file})
+            continue
+        actual = sha256_file(p)
+        ok = actual == n.get("sha256")
+        n_neg_ok += 1 if ok else 0
+        n_neg_fail += 0 if ok else 1
+        neg_details.append({"id": n.get("id"), "status": "ok" if ok else "HASH-MISMATCH", "ok": ok,
+                            "path": raw_file, "expected": n.get("sha256"), "actual": actual})
     return {
         "project": payload.get("project", run_dir.parent.name),
         "run": run_dir.name,
@@ -60,8 +81,12 @@ def verify_run(evidence_json: Path) -> dict:
         "verified_ok": n_ok,
         "failed": n_fail,
         "no_raw_file": n_no_raw,
+        "negatives": len(neg_records),
+        "negatives_verified_ok": n_neg_ok,
+        "negatives_failed": n_neg_fail,
+        "negatives_details": neg_details,
         "stale_cache_records": sum(1 for r in records if r.get("from_cache") and r.get("stale_reason")),
-        "ok": n_fail == 0,
+        "ok": n_fail == 0 and n_neg_fail == 0,
         "details": results,
     }
 
@@ -101,14 +126,16 @@ def main(argv: list[str] | None = None) -> int:
             status = "OK " if r["ok"] else "FAIL"
             print(f"  [{status}] {r['project']}/{r['run']}: {r['records']} evidence items, "
                   f"{r['verified_ok']} hashes verified, {r['failed']} failed, {r['no_raw_file']} citation-only"
-                  + (f", {r['stale_cache_records']} stale-cache fallback(s)" if r["stale_cache_records"] else ""))
-            for d in r["details"]:
+                  + (f", {r['stale_cache_records']} stale-cache fallback(s)" if r["stale_cache_records"] else "")
+                  + (f"; negatives: {r.get('negatives', 0)} ({r.get('negatives_verified_ok', 0)} verified, {r.get('negatives_failed', 0)} failed)" if r.get("negatives") else ""))
+            for d in list(r["details"]) + list(r.get("negatives_details", [])):
                 if not d.get("ok"):
                     print(f"          -> {d.get('id')}: {d.get('status')} {d.get('path', '')}")
             total_records += r["records"]
             total_ok += r["verified_ok"]
-            total_fail += r["failed"]
-        print(f"Total: {total_records} evidence items across {len(reports)} run(s); "
+            total_fail += r["failed"] + r.get("negatives_failed", 0)
+        total_neg = sum(r.get("negatives", 0) for r in reports if "error" not in r)
+        print(f"Total: {total_records} evidence items (+ {total_neg} negative-evidence records) across {len(reports)} run(s); "
               f"{total_ok} raw-file hashes verified; {total_fail} failure(s).")
     return 0 if reports and all(r.get("ok") for r in reports) else (1 if any(not r.get("ok") for r in reports) else 0)
 

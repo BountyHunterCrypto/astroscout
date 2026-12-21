@@ -37,7 +37,9 @@ from astroscout_core.util import to_jsonable  # noqa: E402
 
 PROJECTS = [
     "tess_exoplanets", "kepler_exoplanets", "jwst_followup", "rubin_asteroids", "legacysurvey_asteroids",
-    "desi_spectra", "gaia_astrometry", "hipparcos_astrometry", "crossmatch_hub",
+    "desi_spectra", "gaia_astrometry", "hipparcos_astrometry",
+    "host_catalog", "injection_recovery", "time_audit", "alert_dossier", "literature_prior",
+    "crossmatch_hub",
 ]
 
 

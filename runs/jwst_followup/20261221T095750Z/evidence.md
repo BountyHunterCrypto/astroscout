@@ -1,6 +1,6 @@
 # Evidence register — jwst_followup
 
-Run directory: `runs/jwst_followup/20261221T095750Z` · 24 evidence items · generated 2026-12-21T14:53:24Z
+Run directory: `runs/jwst_followup/20261221T095750Z` · 24 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 

@@ -1,6 +1,6 @@
 # Evidence register — tess_exoplanets
 
-Run directory: `runs/tess_exoplanets/20261221T095710Z` · 4 evidence items · generated 2026-12-21T14:53:23Z
+Run directory: `runs/tess_exoplanets/20261221T095710Z` · 4 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -68,6 +68,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 - **Source:** TESS Science Processing Operations Center (SPOC) light curves — Jenkins, J. M. et al. 2016, SPIE 9913, 99133E (TESS Science Processing Operations Center)
 - **Citations for this data/source:** [Jenkins et al. 2016](https://doi.org/10.1117/12.2233418); [Stumpe et al. 2012](https://doi.org/10.1086/667698); [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://archive.stsci.edu/missions-and-data/tess>
+- **Request URL (before redirects):** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits>
 - **Exact query / download URL:** <https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0089/0000/0002/6113/6679/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits>
 - **Query parameters:** `{"dataURL": "mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits"}`
 - **Retrieved (UTC):** 2026-12-21T09:57:16Z

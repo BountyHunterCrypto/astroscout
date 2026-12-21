@@ -79,6 +79,14 @@ Citations are a first-class part of the evidence chain, in three layers (all def
 - `python scripts/verify_citations.py` (run in CI) checks the registry offline: required fields, DOI format, duplicate DOIs, every key used exists, every source key is a real provenance source, every project has data and conclusion citations, and every committed report contains the citations section. `--online` additionally resolves every DOI through the doi.org handle API (45/45 resolved on 2026-12-21).
 - `python scripts/refresh_reports.py` re-renders the evidence registers and reports of existing runs (attaching source citations and adding the citations section) without re-querying archives; raw evidence files are untouched, so their SHA-256 hashes remain valid.
 
+## 4c. Negative evidence (non-detections)
+
+Non-detections are recorded with `NegativeStore` (`astroscout_core/negatives.py`) as `NEG-<PREFIX>-NNNN` records in `negatives.json`/`negatives.md`, with raw empty responses in `negatives_raw/`. Each record requires: the question, catalogue, provenance source, exact query URL/parameters, search centre/radius or search description, epoch/date, `n_results = 0` (the store refuses anything else), a byte-exact raw response copy with SHA-256, a **completeness note** stating what the non-detection does and does not imply (footprint, depth, selection function), caveats and automatically attached citations. `scripts/verify_evidence.py` re-hashes `negatives_raw/`; `scripts/build_negative_registry.py` aggregates all runs into `reports/negative_evidence_registry.md`. Full standard: [`docs/NEGATIVE_EVIDENCE.md`](NEGATIVE_EVIDENCE.md).
+
+## 4d. Replayable claims (reproducibility receipts)
+
+Hashes prove the evidence bytes are unchanged; replay proves the numbers follow from them. `scripts/replay_run.py` re-executes a project's `run.py` against a `ReplayClient` that serves every HTTP response from `evidence_raw/` (no network, no cache) and compares the recomputed `results.json` field-by-field with the committed one (numeric tolerance relative 1e-5 / absolute 1e-8; timestamps and provenance flags ignored). A `replay_receipt.json` / `replay_receipt.md` is written into the run directory with status (`reproduced` / `mismatch` / `error`), fields compared, mismatches, evidence hashes verified, requests served from evidence, code commit and package versions. `reports/replay_index.md` summarises all projects; CI runs `python scripts/replay_run.py --all`. Full method: [`docs/REPLAY.md`](REPLAY.md).
+
 ## 5. Astronomer-facing explanations
 
 - Every `log.step` requires a `why` written for an astronomer: what physical quantity or method is involved and why the step matters.
@@ -101,6 +109,8 @@ Citations are a first-class part of the evidence chain, in three layers (all def
 - [ ] Derived evidence (extracted rows, computed tables) is stored with `raw_bytes`.
 - [ ] Every external source used has a `SOURCE_CITATIONS` mapping (data citations attach automatically to evidence).
 - [ ] Every project has `PROJECT_CITATIONS` with data references and conclusion/method citations; `python scripts/verify_citations.py` passes.
+- [ ] Empty cross-matches are recorded with `NegativeStore`, including a completeness note; `negatives.md` is embedded in the report.
+- [ ] `python scripts/replay_run.py --project <name>` reports `reproduced` (results deterministic; all HTTP via the patched `HttpClient`).
 - [ ] Every `log.step` has `why`, `result`, `interpretation`, and `caveats`.
 - [ ] `explanation_keys` only use valid glossary keys.
 - [ ] `ReportBuilder` summary, findings table, methods, comparison, interpretation, limitations, reproduction are filled in.

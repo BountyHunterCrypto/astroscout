@@ -235,7 +235,8 @@ def test_citation_registry_integrity_and_rendering():
         for k in keys:
             get_ref(k)
     projects = {"tess_exoplanets", "kepler_exoplanets", "jwst_followup", "rubin_asteroids", "legacysurvey_asteroids",
-                "desi_spectra", "gaia_astrometry", "hipparcos_astrometry", "crossmatch_hub"}
+                "desi_spectra", "gaia_astrometry", "hipparcos_astrometry", "crossmatch_hub",
+                "host_catalog", "injection_recovery", "time_audit", "alert_dossier", "literature_prior"}
     assert projects <= set(PROJECT_CITATIONS)
     for p in projects:
         spec = PROJECT_CITATIONS[p]
@@ -304,6 +305,98 @@ def test_util_math_and_formatting():
     assert fmt_num(0.000123) == "0.000123" and fmt_num(float("nan")) == "n/a"
     assert to_jsonable({"x": [1, 2], "y": float("nan")}) == {"x": [1, 2], "y": None}
     assert sha256_bytes(b"abc") == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+
+
+def test_time_audit_conversions():
+    from astroscout_core import time_audit as ta
+
+    jd = ta.reference_utc_jd()
+    off = ta.scale_offsets_seconds(jd)
+    assert off["TAI_minus_UTC_s"] == pytest.approx(37.0, abs=1e-4)
+    assert off["TT_minus_UTC_s"] == pytest.approx(69.184, abs=1e-3)  # JD float precision is ~tens of microseconds
+    assert abs(off["TDB_minus_TT_s"]) < 0.002
+    assert ta.bjd_to_btjd(2458325.5041) == pytest.approx(1325.5041)
+    assert ta.bjd_to_bkjd(2454954.358572) == pytest.approx(121.358572)
+    assert ta.julian_year_to_jd(2016.0) == pytest.approx(2457389.0, abs=1e-6)
+    assert ta.julian_year_to_jd(1991.25) == pytest.approx(2448349.0625, abs=1e-6)
+    assert ta.hip_gaia_baseline_years() == pytest.approx(24.75, abs=1e-12)
+    assert ta.julian_year_to_jd(2016.0) - ta.julian_year_to_jd(1991.25) == pytest.approx(9039.9375, abs=1e-6)
+    rows = ta.audit_table(jd)
+    assert any("2457389.0" in r["offset_or_epoch"] for r in rows if r["name"] == "J2016.0")
+    jd_tai = jd + 37.0 / 86400.0
+    assert ta.tai_to_utc_jd(jd_tai) == pytest.approx(jd, abs=1e-8)
+    assert (ta.utc_to_tdb_jd(jd) - jd) * 86400.0 == pytest.approx(off["TDB_minus_UTC_s"], rel=1e-6)
+    # 0.6 deg/day = 90 arcsec/hour; a 37 s time offset shifts such an object by 0.925 arcsec
+    assert ta.shift_arcsec_for_time_offset(37.0, 90.0) == pytest.approx(0.925, rel=1e-9)
+    rows = ta.audit_table(jd)
+    assert len(rows) == 10 and any(r["name"] == "BTJD" for r in rows) and any(r["name"] == "TAI" for r in rows)
+
+
+def test_negative_store_records_and_verifies(tmp_path):
+    from astroscout_core import NegativeStore
+
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    ns = NegativeStore("test_core", run_dir, prefix="TEST", base_dir=tmp_path)
+    with pytest.raises(ValueError):
+        ns.add("q", "cat", "gaia_archive", n_results=1, raw_bytes=b"[]", completeness_note="x")
+    with pytest.raises(ValueError):
+        ns.add("q", "cat", "gaia_archive", n_results=0, raw_bytes=b"[]")  # missing completeness_note
+    rec = ns.add("No Gaia NSS solution", "Gaia NSS", "gaia_archive", raw_bytes=b'{"data":[]}', raw_name="nss.json",
+                 query={"q": "x"}, search_center={"ra": 1.0, "dec": 2.0, "frame": "ICRS"}, search_radius_arcsec=3.0,
+                 epoch_or_date="Gaia DR3", completeness_note="NSS completeness limited to astrometric/spectroscopic binaries.",
+                 interpretation="no NSS solution", caveats="non-detection is not absence")
+    assert rec.id == "NEG-TEST-0001" and rec.n_results == 0
+    assert rec.citations == ["gaia_dr3_2023", "gaia_astrometry_lindegren2021"]
+    payload = ns.save()
+    assert payload["count"] == 1 and (run_dir / "negatives.jsonl").exists()
+    md = (run_dir / "negatives.md").read_text(encoding="utf-8")
+    assert "NEG-TEST-0001" in md and "Completeness note" in md and "NSS completeness limited" in md
+    assert json.loads((run_dir / "negatives.json").read_text(encoding="utf-8"))["records"][0]["sha256"] == sha256_bytes(b'{"data":[]}')
+    assert all(r["ok"] for r in ns.verify(base_dir=tmp_path))
+    assert ns.markdown(detailed=False).count("NEG-TEST-0001") == 1
+
+
+def test_replay_client_and_compare_results(tmp_path):
+    from astroscout_core.evidence import EvidenceRecord
+    from astroscout_core.replay import ReplayClient, ReplayMiss, compare_results
+
+    raw = tmp_path / "raw.json"
+    raw.write_bytes(b'{"ok": true}')
+    rec = EvidenceRecord(
+        id="EV-T-0001", project="p", claim="c", source_key="mast", source_name="MAST", source_url="https://mast.stsci.edu/",
+        query_url="https://example.org/x?b=2&a=1", request_url="https://example.org/x?a=1&b=2", query={"a": 1},
+        raw_file=str(raw), sha256=sha256_bytes(raw.read_bytes()), bytes=11, status_code=200,
+        content_type="application/json", retrieved_at_utc="2026-01-01T00:00:00Z")
+    client = ReplayClient([rec], tmp_path)
+    r = client.get("https://example.org/x", params={"a": 1, "b": 2})
+    assert r.ok and r.json() == {"ok": True} and "a=1&b=2" in r.request_url
+    assert client.served == ["EV-T-0001"]
+    with pytest.raises(ReplayMiss):
+        client.get("https://example.org/other")
+
+    # POST bodies disambiguate records sharing the same URL
+    body1 = {"service": "X", "params": {"a": 1}}
+    body2 = {"service": "Y", "params": {"a": 2}}
+    recs = []
+    for i, b in enumerate((body1, body2), start=1):
+        recs.append(EvidenceRecord(
+            id=f"EV-P-000{i}", project="p", claim="c", source_key="mast", source_name="MAST", source_url="https://mast.stsci.edu/",
+            query_url="https://example.org/api", request_url="https://example.org/api", query=b, raw_file=str(raw),
+            sha256=sha256_bytes(raw.read_bytes()), bytes=11, status_code=200, retrieved_at_utc="2026-01-01T00:00:00Z"))
+    c2 = ReplayClient(recs, tmp_path)
+    c2.post("https://example.org/api", data={"request": json.dumps(body2)})
+    c2.post("https://example.org/api", data={"request": json.dumps(body1)})
+    assert c2.served == ["EV-P-0002", "EV-P-0001"]
+
+    orig = {"a": 1.0, "b": [1, 2], "run_id": "x", "generated_at_utc": "t", "nested": {"x": 2.0, "y": "s"}, "flag": True}
+    same = {"a": 1.0 + 1e-7, "b": [1, 2], "run_id": "y", "generated_at_utc": "other", "nested": {"x": 2.0, "y": "s"}, "flag": True}
+    mm, n = compare_results(orig, same)
+    assert mm == [] and n >= 5
+    diff = {"a": 1.5, "b": [1], "nested": {"x": 2.0, "y": "t"}, "flag": False}
+    mm2, _ = compare_results(orig, diff)
+    paths = {m["path"] for m in mm2}
+    assert {"a", "b", "nested.y", "flag"} <= paths and "nested.x" not in paths
 
 
 def test_crossmatch_parsing_helpers(tmp_path):

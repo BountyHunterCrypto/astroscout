@@ -1,6 +1,6 @@
 # Hipparcos-Gaia proper-motion anomaly screening of known exoplanet hosts
 
-**Project:** `hipparcos_astrometry` · **Run:** `runs/hipparcos_astrometry/20261221T100903Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
+**Project:** `hipparcos_astrometry` · **Run:** `runs/hipparcos_astrometry/20261221T100903Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

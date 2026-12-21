@@ -1,7 +1,7 @@
 {
   "project": "rubin_asteroids",
   "prefix": "RUBIN",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 32,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?schema=True",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?schema=True",
       "query": {
         "endpoint": "https://api.lsst.fink-portal.org/api/v1/ssoft",
         "params": {
@@ -51,6 +52,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Clast_jd%2CH_r%2Cn_obs%2Cmin_phase%2Cmax_phase",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Clast_jd%2CH_r%2Cn_obs%2Cmin_phase%2Cmax_phase",
       "query": {
         "columns": "sso_name,sso_number,last_jd,H_r,n_obs,min_phase,max_phase",
         "output-format": "json"
@@ -89,6 +91,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2006+KC102",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2006+KC102",
       "query": {
         "sso_name": "2006 KC102",
         "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version",
@@ -128,6 +131,7 @@
       "source_name": "Fink/LSST Solar System Object light curves",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/sso",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2006+KC102&output-format=json",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2006+KC102&output-format=json",
       "query": {
         "n_or_d": "2006 KC102",
         "output-format": "json"
@@ -168,6 +172,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=470000&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=470000&phys-par=1&ca-data=1",
       "query": {
         "sstr": "470000",
         "phys-par": 1,
@@ -207,6 +212,7 @@
       "source_name": "Minor Planet Center (IAU)",
       "source_url": "https://www.minorplanetcenter.net/",
       "query_url": "https://data.minorplanetcenter.net/api/get-obs",
+      "request_url": "https://data.minorplanetcenter.net/api/get-obs",
       "query": {
         "desigs": [
           "470000"
@@ -248,6 +254,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894338+2461218.894816+2461218.924265+2461218.924751+2461219.899273+2461219.912670+2461221.866591+2461221.896359+2461233.849339+2461233.849790+2461233.878449+2461233.878894+2461343.565512+2461350.546644+2461350.547099+2461350.547985+2461350.548432+2461354.520745+2461355.663047+2461356.523735+2461356.524589+2461356.525036+2461356.525464+2461356.525884+2461356.526350+2461356.526777+2461356.527198+2461356.527653+2461356.528091+2461356.528511+2461356.528949+2461356.529376+2461356.529798+2461356.530228+2461356.530655+2461356.531081+2461356.531523+2461356.535260+2461356.560825+2461357.523081+2461357.523979+2461357.524397+2461357.524826+2461357.525273+2461357.525699+2461357.526137+2461357.526586+2461357.527023+2461357.527456+2461357.527904+2461357.528325+2461357.528764+2461357.529215%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894338+2461218.894816+2461218.924265+2461218.924751+2461219.899273+2461219.912670+2461221.866591+2461221.896359+2461233.849339+2461233.849790+2461233.878449+2461233.878894+2461343.565512+2461350.546644+2461350.547099+2461350.547985+2461350.548432+2461354.520745+2461355.663047+2461356.523735+2461356.524589+2461356.525036+2461356.525464+2461356.525884+2461356.526350+2461356.526777+2461356.527198+2461356.527653+2461356.528091+2461356.528511+2461356.528949+2461356.529376+2461356.529798+2461356.530228+2461356.530655+2461356.531081+2461356.531523+2461356.535260+2461356.560825+2461357.523081+2461357.523979+2461357.524397+2461357.524826+2461357.525273+2461357.525699+2461357.526137+2461357.526586+2461357.527023+2461357.527456+2461357.527904+2461357.528325+2461357.528764+2461357.529215%27",
       "query": {
         "COMMAND": "470000",
         "CENTER": "X05@399",
@@ -288,6 +295,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894766+2461218.895244+2461218.924693+2461218.925180+2461219.899701+2461219.913098+2461221.867019+2461221.896787+2461233.849767+2461233.850218+2461233.878877+2461233.879322+2461343.565941+2461350.547072+2461350.547527+2461350.548413+2461350.548860+2461354.521173+2461355.663475+2461356.524163%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894766+2461218.895244+2461218.924693+2461218.925180+2461219.899701+2461219.913098+2461221.867019+2461221.896787+2461233.849767+2461233.850218+2461233.878877+2461233.879322+2461343.565941+2461350.547072+2461350.547527+2461350.548413+2461350.548860+2461354.521173+2461355.663475+2461356.524163%27",
       "query": {
         "COMMAND": "470000",
         "CENTER": "X05@399",
@@ -329,6 +337,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2003+BU55",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2003+BU55",
       "query": {
         "sso_name": "2003 BU55",
         "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version",
@@ -368,6 +377,7 @@
       "source_name": "Fink/LSST Solar System Object light curves",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/sso",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2003+BU55&output-format=json",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2003+BU55&output-format=json",
       "query": {
         "n_or_d": "2003 BU55",
         "output-format": "json"
@@ -408,6 +418,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=174505&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=174505&phys-par=1&ca-data=1",
       "query": {
         "sstr": "174505",
         "phys-par": 1,
@@ -447,6 +458,7 @@
       "source_name": "Minor Planet Center (IAU)",
       "source_url": "https://www.minorplanetcenter.net/",
       "query_url": "https://data.minorplanetcenter.net/api/get-obs",
+      "request_url": "https://data.minorplanetcenter.net/api/get-obs",
       "query": {
         "desigs": [
           "174505"
@@ -488,6 +500,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461138.575896+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461142.564715+2461142.565271+2461142.567251+2461142.569689+2461142.570154+2461143.502242+2461143.502800+2461143.503359+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.558773+2461143.559326+2461143.559883+2461144.560090+2461144.563106+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.626296+2461145.628231+2461145.628787+2461145.629345+2461145.630080+2461145.630639+2461146.580392+2461146.591951+2461160.505674+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461161.590614+2461161.591085+2461162.569513+2461172.502342+2461172.504223+2461172.504689%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461138.575896+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461142.564715+2461142.565271+2461142.567251+2461142.569689+2461142.570154+2461143.502242+2461143.502800+2461143.503359+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.558773+2461143.559326+2461143.559883+2461144.560090+2461144.563106+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.626296+2461145.628231+2461145.628787+2461145.629345+2461145.630080+2461145.630639+2461146.580392+2461146.591951+2461160.505674+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461161.590614+2461161.591085+2461162.569513+2461172.502342+2461172.504223+2461172.504689%27",
       "query": {
         "COMMAND": "174505",
         "CENTER": "X05@399",
@@ -528,6 +541,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461173.480362+2461173.480832+2461173.482697+2461173.483252+2461173.483812+2461173.484413+2461173.484978+2461173.485533+2461173.487902+2461177.486414+2461177.486894+2461177.489201+2461177.490119+2461178.495998+2461178.497838+2461178.498593+2461178.499166+2461178.499772+2461178.501735+2461178.504214+2461178.504696+2461179.480768+2461179.482788+2461179.483255+2461179.486467+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.493570+2461180.495643+2461180.496199+2461180.496783+2461180.498732+2461180.499208+2461186.476790+2461186.477257+2461186.479024+2461186.479491+2461187.463543+2461187.475145+2461187.480545+2461187.481023+2461189.533048%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461173.480362+2461173.480832+2461173.482697+2461173.483252+2461173.483812+2461173.484413+2461173.484978+2461173.485533+2461173.487902+2461177.486414+2461177.486894+2461177.489201+2461177.490119+2461178.495998+2461178.497838+2461178.498593+2461178.499166+2461178.499772+2461178.501735+2461178.504214+2461178.504696+2461179.480768+2461179.482788+2461179.483255+2461179.486467+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.493570+2461180.495643+2461180.496199+2461180.496783+2461180.498732+2461180.499208+2461186.476790+2461186.477257+2461186.479024+2461186.479491+2461187.463543+2461187.475145+2461187.480545+2461187.481023+2461189.533048%27",
       "query": {
         "COMMAND": "174505",
         "CENTER": "X05@399",
@@ -568,6 +582,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2010+LD94",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2010+LD94",
       "query": {
         "sso_name": "2010 LD94",
         "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version",
@@ -607,6 +622,7 @@
       "source_name": "Fink/LSST Solar System Object light curves",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/sso",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2010+LD94&output-format=json",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2010+LD94&output-format=json",
       "query": {
         "n_or_d": "2010 LD94",
         "output-format": "json"
@@ -647,6 +663,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=833837&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=833837&phys-par=1&ca-data=1",
       "query": {
         "sstr": "833837",
         "phys-par": 1,
@@ -686,6 +703,7 @@
       "source_name": "Minor Planet Center (IAU)",
       "source_url": "https://www.minorplanetcenter.net/",
       "query_url": "https://data.minorplanetcenter.net/api/get-obs",
+      "request_url": "https://data.minorplanetcenter.net/api/get-obs",
       "query": {
         "desigs": [
           "833837"
@@ -727,6 +745,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542889+2461136.519937+2461136.520405+2461136.522893+2461136.559888+2461136.560330+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607620+2461137.610117+2461137.610584+2461137.665290+2461137.665759+2461137.668477+2461138.575896+2461138.578782+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461140.605541+2461140.629889+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.671771+2461141.685930+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.567945+2461144.568390+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.591951+2461151.527742+2461151.534926+2461151.535392+2461152.582715+2461152.585090+2461152.585562+2461160.505674+2461160.507963+2461160.508437+2461160.570261+2461160.572570%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542889+2461136.519937+2461136.520405+2461136.522893+2461136.559888+2461136.560330+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607620+2461137.610117+2461137.610584+2461137.665290+2461137.665759+2461137.668477+2461138.575896+2461138.578782+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461140.605541+2461140.629889+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.671771+2461141.685930+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.567945+2461144.568390+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.591951+2461151.527742+2461151.534926+2461151.535392+2461152.582715+2461152.585090+2461152.585562+2461160.505674+2461160.507963+2461160.508437+2461160.570261+2461160.572570%27",
       "query": {
         "COMMAND": "833837",
         "CENTER": "X05@399",
@@ -767,6 +786,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461161.591085+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461186.479491%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461161.591085+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461186.479491%27",
       "query": {
         "COMMAND": "833837",
         "CENTER": "X05@399",
@@ -807,6 +827,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+ON57",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+ON57",
       "query": {
         "sso_name": "2001 ON57",
         "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version",
@@ -846,6 +867,7 @@
       "source_name": "Fink/LSST Solar System Object light curves",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/sso",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+ON57&output-format=json",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+ON57&output-format=json",
       "query": {
         "n_or_d": "2001 ON57",
         "output-format": "json"
@@ -886,6 +908,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=249834&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=249834&phys-par=1&ca-data=1",
       "query": {
         "sstr": "249834",
         "phys-par": 1,
@@ -925,6 +948,7 @@
       "source_name": "Minor Planet Center (IAU)",
       "source_url": "https://www.minorplanetcenter.net/",
       "query_url": "https://data.minorplanetcenter.net/api/get-obs",
+      "request_url": "https://data.minorplanetcenter.net/api/get-obs",
       "query": {
         "desigs": [
           "249834"
@@ -966,6 +990,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.610584+2461137.643771+2461137.665759+2461137.668009+2461137.668477+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.569689+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.562409+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.530153+2461151.530712+2461151.531271+2461151.534926%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.610584+2461137.643771+2461137.665759+2461137.668009+2461137.668477+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.569689+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.562409+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.530153+2461151.530712+2461151.531271+2461151.534926%27",
       "query": {
         "COMMAND": "249834",
         "CENTER": "X05@399",
@@ -1006,6 +1031,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461152.583180+2461152.585090+2461152.585562+2461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.565776+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.501735+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.499208%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461152.583180+2461152.585090+2461152.585562+2461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.565776+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.501735+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.499208%27",
       "query": {
         "COMMAND": "249834",
         "CENTER": "X05@399",
@@ -1046,6 +1072,7 @@
       "source_name": "Fink/LSST Solar System Object Fink Table (SSoFT)",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/ssoft",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+TB192",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+TB192",
       "query": {
         "sso_name": "2001 TB192",
         "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version",
@@ -1085,6 +1112,7 @@
       "source_name": "Fink/LSST Solar System Object light curves",
       "source_url": "https://api.lsst.fink-portal.org/api/v1/sso",
       "query_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+TB192&output-format=json",
+      "request_url": "https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+TB192&output-format=json",
       "query": {
         "n_or_d": "2001 TB192",
         "output-format": "json"
@@ -1125,6 +1153,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=252444&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=252444&phys-par=1&ca-data=1",
       "query": {
         "sstr": "252444",
         "phys-par": 1,
@@ -1164,6 +1193,7 @@
       "source_name": "Minor Planet Center (IAU)",
       "source_url": "https://www.minorplanetcenter.net/",
       "query_url": "https://data.minorplanetcenter.net/api/get-obs",
+      "request_url": "https://data.minorplanetcenter.net/api/get-obs",
       "query": {
         "desigs": [
           "252444"
@@ -1205,6 +1235,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.665759+2461137.668009+2461137.668477+2461138.575896+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.531830+2461151.532386+2461151.534926+2461151.535392+2461152.582715+2461152.583180+2461152.585090+2461152.585562%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.665759+2461137.668009+2461137.668477+2461138.575896+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.531830+2461151.532386+2461151.534926+2461151.535392+2461152.582715+2461152.583180+2461152.585090+2461152.585562%27",
       "query": {
         "COMMAND": "252444",
         "CENTER": "X05@399",
@@ -1245,6 +1276,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.563925+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461178.501735+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.498732+2461180.499208%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.563925+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461178.501735+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.498732+2461180.499208%27",
       "query": {
         "COMMAND": "252444",
         "CENTER": "X05@399",

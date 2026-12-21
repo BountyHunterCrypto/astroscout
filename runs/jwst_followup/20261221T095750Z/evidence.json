@@ -1,7 +1,7 @@
 {
   "project": "jwst_followup",
   "prefix": "JWST",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 24,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='WASP-39 b'"
@@ -49,6 +50,7 @@
       "source_name": "Mikulski Archive for Space Telescopes (MAST)",
       "source_url": "https://mast.stsci.edu/",
       "query_url": "https://mast.stsci.edu/api/v0/invoke",
+      "request_url": "https://mast.stsci.edu/api/v0/invoke",
       "query": {
         "service": "Mast.Caom.Filtered",
         "format": "json",
@@ -105,6 +107,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427",
+      "request_url": "https://zenodo.org/api/records/6959427",
       "query": {
         "record": "6959427",
         "api": "https://zenodo.org/api/records/6959427"
@@ -145,6 +148,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "record": "6959427",
         "file": "JWST_ERS_1st_LOOK_PAPER_DATA.zip",
@@ -188,6 +192,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/README"
       },
@@ -224,6 +229,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/EUREKA_REDUCTION.txt"
       },
@@ -261,6 +267,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/FIREFLY_REDUCTION.txt"
       },
@@ -298,6 +305,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/TIBERIUS_REDUCTION.txt"
       },
@@ -335,6 +343,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/TSHIRT_REDUCTION.txt"
       },
@@ -372,6 +381,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL.txt"
       },
@@ -409,6 +419,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO2.txt"
       },
@@ -446,6 +457,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2O.txt"
       },
@@ -483,6 +495,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO.txt"
       },
@@ -520,6 +533,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCH4.txt"
       },
@@ -557,6 +571,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2S.txt"
       },
@@ -594,6 +609,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCloud.txt"
       },
@@ -631,6 +647,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/PICASO_MODEL.txt"
       },
@@ -668,6 +685,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/ATMO_MODEL.txt"
       },
@@ -705,6 +723,7 @@
       "source_name": "Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM)",
       "source_url": "https://zenodo.org/records/6959427",
       "query_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
+      "request_url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content",
       "query": {
         "zip_entry": "ZENODO/MODEL_FITS/PHOENIX_MODEL.txt"
       },
@@ -742,6 +761,7 @@
       "source_name": "'Identification of carbon dioxide in an exoplanet atmosphere' (Nature, 2023)",
       "source_url": "https://www.nature.com/articles/s41586-022-05269-w",
       "query_url": "https://www.nature.com/articles/s41586-022-05269-w",
+      "request_url": "https://www.nature.com/articles/s41586-022-05269-w",
       "query": null,
       "doi": "10.1038/s41586-022-05269-w",
       "citation": "JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649",
@@ -776,6 +796,7 @@
       "source_name": "'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b' (Nature Astronomy, 2024)",
       "source_url": "https://www.nature.com/articles/s41550-024-02292-x",
       "query_url": "https://www.nature.com/articles/s41550-024-02292-x",
+      "request_url": "https://www.nature.com/articles/s41550-024-02292-x",
       "query": null,
       "doi": "10.1038/s41550-024-02292-x",
       "citation": "Carter, A. L. et al. 2024, Nature Astronomy 8, 1008",
@@ -810,6 +831,7 @@
       "source_name": "Products and models for 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b'",
       "source_url": "https://zenodo.org/records/10161743",
       "query_url": "https://zenodo.org/records/10161743",
+      "request_url": "https://zenodo.org/records/10161743",
       "query": null,
       "doi": "10.5281/zenodo.10161743",
       "citation": "Carter, A. L. et al. 2024, Nature Astronomy 8, 1008 -- data via Zenodo",
@@ -845,6 +867,7 @@
       "source_name": "James Webb Space Telescope mission overview (Gardner et al. 2006)",
       "source_url": "https://doi.org/10.1007/s11214-006-8315-7",
       "query_url": "https://doi.org/10.1007/s11214-006-8315-7",
+      "request_url": "https://doi.org/10.1007/s11214-006-8315-7",
       "query": null,
       "doi": "10.1007/s11214-006-8315-7",
       "citation": "Gardner, J. P. et al. 2006, Space Science Reviews 123, 485",
@@ -878,6 +901,7 @@
       "source_name": "JWST Transiting Exoplanet Community ERS programme 1366",
       "source_url": "https://www.stsci.edu/jwst/science-execution/program-information?id=1366",
       "query_url": "https://www.stsci.edu/jwst/science-execution/program-information?id=1366",
+      "request_url": "https://www.stsci.edu/jwst/science-execution/program-information?id=1366",
       "query": null,
       "doi": null,
       "citation": "JWST Transiting Exoplanet Community Early Release Science Team; STScI program 1366",

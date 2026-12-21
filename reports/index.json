@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T10:18:58Z",
-  "orchestrator_run": "20261221T101857Z",
+  "generated_at_utc": "2026-12-21T20:22:09Z",
+  "orchestrator_run": "20261221T202209Z",
   "offline": false,
   "projects": [
     {
@@ -23,6 +23,10 @@
         "verified_ok": 4,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -81,6 +85,10 @@
         "verified_ok": 6,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -153,6 +161,10 @@
         "verified_ok": 19,
         "failed": 0,
         "no_raw_file": 5,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -356,6 +368,10 @@
         "verified_ok": 32,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -639,6 +655,10 @@
         "verified_ok": 36,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -953,6 +973,10 @@
         "verified_ok": 21,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -1148,6 +1172,10 @@
         "verified_ok": 22,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -1351,6 +1379,10 @@
         "verified_ok": 22,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -1534,29 +1566,1134 @@
       }
     },
     {
-      "project": "crossmatch_hub",
-      "run_dir": "runs/crossmatch_hub/20261221T101856Z",
-      "verdict": "dossiers_built_and_ledger_aggregated",
-      "summary": "The hub built **2 object dossiers** and the **master candidate ledger** in one run, recording **17 evidence items** across 10 sources.  **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000\"). Gaia DR3: 3643098875168270592 (0.009\"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009\"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.  **2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000\"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec cone): NASA Exoplanet Archive empty; Gaia DR3 4077169233883044864 (1.746\"); Hipparcos-2 empty; Legacy Survey DR10 empty; Fink alerts empty; MAST 9 observations (PS1 5, HLSP 2, TESS 2).  **Master candidate ledger:** 8 project(s) with results (desi_spectra, gaia_astrometry, hipparcos_astrometry, jwst_followup, kepler_exoplanets, legacysurvey_asteroids, rubin_asteroids, tess_exoplanets); 0 known project(s) without results yet (none). Written to `reports/candidate_ledger.md` and copied into this run directory.  All matches are positional cross-references with quoted separations; the hub makes no discovery claims.",
+      "project": "host_catalog",
+      "run_dir": "runs/host_catalog/20261221T195353Z",
+      "verdict": "host_catalog_built_with_negative_evidence",
+      "summary": "This run builds a cross-facility dossier catalog for **10 bright confirmed transiting exoplanet hosts** (V = 5.65-7.29; NASA Exoplanet Archive pscomppars, deterministic selection) and records every empty cross-match in a negative-evidence registry. **10/10** hosts have a Gaia DR3 counterpart within 3 arcsec (max separation 0.547 arcsec); **0** exceed RUWE 1.4 (RUWE range 0.814-1.070); **0** have a Gaia DR3 NSS two-body solution; **10/10** have a Hipparcos-2 entry within 30 arcsec; **8/10** have a Legacy Survey DR10 Tractor counterpart within 15 arcsec (8 saturated, so the blend fractions are unreliable); and MAST CAOM lists observations for **10/10** hosts. The run records **12 negative-evidence items** (Gaia DR3 non-single-star (nss_two_body_orbit): 10, Legacy Survey DR10 Tractor (ls_dr10.tractor): 2) and **44 evidence items**, each with the exact query URL, raw response and SHA-256. Verdict: `host_catalog_built_with_negative_evidence`.",
+      "evidence_count": 44,
+      "artifacts": [
+        "runs/host_catalog/20261221T195353Z/artifacts/host_catalog.csv",
+        "runs/host_catalog/20261221T195353Z/artifacts/host_catalog.json"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "host_catalog",
+        "run": "20261221T195353Z",
+        "run_dir": "runs/host_catalog/20261221T195353Z",
+        "evidence_json": "runs/host_catalog/20261221T195353Z/evidence.json",
+        "records": 44,
+        "verified_ok": 44,
+        "failed": 0,
+        "no_raw_file": 0,
+        "negatives": 12,
+        "negatives_verified_ok": 12,
+        "negatives_failed": 0,
+        "negatives_details": [
+          {
+            "id": "NEG-HOST-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0001_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0002_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0003_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0004_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0005_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0006_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0007_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0008_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0009_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0010_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "NEG-HOST-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0011_sync.bin",
+            "expected": "7a625a79826a1b1ebb62d9aa3fdfbc09c09a57ef7b207e0fa8d44249b2daf152",
+            "actual": "7a625a79826a1b1ebb62d9aa3fdfbc09c09a57ef7b207e0fa8d44249b2daf152"
+          },
+          {
+            "id": "NEG-HOST-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0012_sync.bin",
+            "expected": "bb8f454769e2e36694d04a843c6d41d199a59eefcf64b0e8604166036580a9f3",
+            "actual": "bb8f454769e2e36694d04a843c6d41d199a59eefcf64b0e8604166036580a9f3"
+          }
+        ],
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-HOST-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0001_sync.bin",
+            "expected": "0e462538f0d5c2f16333dbdaf345df7b07df23275191d9a01a8ae285f920c935",
+            "actual": "0e462538f0d5c2f16333dbdaf345df7b07df23275191d9a01a8ae285f920c935"
+          },
+          {
+            "id": "EV-HOST-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0002_sync.bin",
+            "expected": "3f49930c8420bf0494c24ddc8fb15d3baa88e2b84d3fde73de8801d2785ac5d5",
+            "actual": "3f49930c8420bf0494c24ddc8fb15d3baa88e2b84d3fde73de8801d2785ac5d5"
+          },
+          {
+            "id": "EV-HOST-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0003_sync.bin",
+            "expected": "4bbfd611afea16d084e543c0439354a128f399458215997382d5539d066346cf",
+            "actual": "4bbfd611afea16d084e543c0439354a128f399458215997382d5539d066346cf"
+          },
+          {
+            "id": "EV-HOST-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0004_sync.bin",
+            "expected": "1a34eba959dc79ec37de3c2786a67293a03834e1ac79dbd09ff4d054a35f4fb6",
+            "actual": "1a34eba959dc79ec37de3c2786a67293a03834e1ac79dbd09ff4d054a35f4fb6"
+          },
+          {
+            "id": "EV-HOST-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0005_sync.bin",
+            "expected": "a63950590ad19e83b82539bfa30ca328182f47c5cc90c65d7103bf7ef608cc00",
+            "actual": "a63950590ad19e83b82539bfa30ca328182f47c5cc90c65d7103bf7ef608cc00"
+          },
+          {
+            "id": "EV-HOST-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0006_sync.bin",
+            "expected": "1e8e107761bd266e14810034d4629d1ff55fbad7e12b4da19fccd9f6587aa660",
+            "actual": "1e8e107761bd266e14810034d4629d1ff55fbad7e12b4da19fccd9f6587aa660"
+          },
+          {
+            "id": "EV-HOST-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0007_sync.bin",
+            "expected": "6274995017bd12372f113b7f4b40f653aefe8347cbbd10a7c68c7b0b8dde7bd8",
+            "actual": "6274995017bd12372f113b7f4b40f653aefe8347cbbd10a7c68c7b0b8dde7bd8"
+          },
+          {
+            "id": "EV-HOST-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0008_sync.bin",
+            "expected": "4b830fba09a24fe253bae59f6ceda2fc0193b236576ed9d98a20a46ce9a24db9",
+            "actual": "4b830fba09a24fe253bae59f6ceda2fc0193b236576ed9d98a20a46ce9a24db9"
+          },
+          {
+            "id": "EV-HOST-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0009_sync.bin",
+            "expected": "1d517df04286016012cb502e344aba4747563f6d1b15e4ae7ef9f7a5bbb1db03",
+            "actual": "1d517df04286016012cb502e344aba4747563f6d1b15e4ae7ef9f7a5bbb1db03"
+          },
+          {
+            "id": "EV-HOST-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0010_sync.bin",
+            "expected": "f99a761e64b26af010085e516f2c52d32bce57d7186200951844c4bea93feb7f",
+            "actual": "f99a761e64b26af010085e516f2c52d32bce57d7186200951844c4bea93feb7f"
+          },
+          {
+            "id": "EV-HOST-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0011_sync.bin",
+            "expected": "359c5d7daa0f15a5051b319e27e897a09a121cf488bda16e86770ede61ba12ca",
+            "actual": "359c5d7daa0f15a5051b319e27e897a09a121cf488bda16e86770ede61ba12ca"
+          },
+          {
+            "id": "EV-HOST-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0012_sync.bin",
+            "expected": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+            "actual": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013"
+          },
+          {
+            "id": "EV-HOST-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0013_asu-tsv.bin",
+            "expected": "887b222554898013edc826fb6c550e48822618fcb109340fba64be84e0281993",
+            "actual": "887b222554898013edc826fb6c550e48822618fcb109340fba64be84e0281993"
+          },
+          {
+            "id": "EV-HOST-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0014_asu-tsv.bin",
+            "expected": "8ae57f82b9b8ae0ec27e1ea179be3131350fbdb559e86b0223a59ebe2c349289",
+            "actual": "8ae57f82b9b8ae0ec27e1ea179be3131350fbdb559e86b0223a59ebe2c349289"
+          },
+          {
+            "id": "EV-HOST-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0015_asu-tsv.bin",
+            "expected": "3c847f0c63f088822ec1c55ca7d8716e16b0448172370a181e74445a8c5c5c6f",
+            "actual": "3c847f0c63f088822ec1c55ca7d8716e16b0448172370a181e74445a8c5c5c6f"
+          },
+          {
+            "id": "EV-HOST-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0016_asu-tsv.bin",
+            "expected": "90ab77265dbd2d71a9389374fc728a8f39f00038356f47725e51726e40119a11",
+            "actual": "90ab77265dbd2d71a9389374fc728a8f39f00038356f47725e51726e40119a11"
+          },
+          {
+            "id": "EV-HOST-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0017_asu-tsv.bin",
+            "expected": "6716b76c33401841b46134a54041ee1dc4a5b2204244741df375c7832c3bb7b0",
+            "actual": "6716b76c33401841b46134a54041ee1dc4a5b2204244741df375c7832c3bb7b0"
+          },
+          {
+            "id": "EV-HOST-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0018_asu-tsv.bin",
+            "expected": "36f7a552a99a4bfd8760ffa35c47ef29cb64dffa8056100b49447c1adead4d97",
+            "actual": "36f7a552a99a4bfd8760ffa35c47ef29cb64dffa8056100b49447c1adead4d97"
+          },
+          {
+            "id": "EV-HOST-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0019_asu-tsv.bin",
+            "expected": "be4a6837b5d1e831fae4eaee49d08fa4113f910ee08b3cdea1d5dc8edb857eb1",
+            "actual": "be4a6837b5d1e831fae4eaee49d08fa4113f910ee08b3cdea1d5dc8edb857eb1"
+          },
+          {
+            "id": "EV-HOST-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0020_asu-tsv.bin",
+            "expected": "5e6136e174381ebd99c0e36b606a1bdc6bb3526ad51e3c1996942b629617d4f4",
+            "actual": "5e6136e174381ebd99c0e36b606a1bdc6bb3526ad51e3c1996942b629617d4f4"
+          },
+          {
+            "id": "EV-HOST-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0021_asu-tsv.bin",
+            "expected": "949594688209c78b8b247932b4308eac1f4536c41dbc0a7051bdb7eb7901f7cd",
+            "actual": "949594688209c78b8b247932b4308eac1f4536c41dbc0a7051bdb7eb7901f7cd"
+          },
+          {
+            "id": "EV-HOST-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0022_asu-tsv.bin",
+            "expected": "fdfeef75d5dc21e416b0b46ca6a824bb1ce425a990277bddc24a1b515c1207f3",
+            "actual": "fdfeef75d5dc21e416b0b46ca6a824bb1ce425a990277bddc24a1b515c1207f3"
+          },
+          {
+            "id": "EV-HOST-0023",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0023_sync.bin",
+            "expected": "c7042404b38b5e7f973b612824f1c3e6e98c9e5011e6138e8220e597f9998a87",
+            "actual": "c7042404b38b5e7f973b612824f1c3e6e98c9e5011e6138e8220e597f9998a87"
+          },
+          {
+            "id": "EV-HOST-0024",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0024_sync.bin",
+            "expected": "96fdaf5673677b17deb4f0dc594a7ec605db5fc122ce51ef358e7a7b22b0143a",
+            "actual": "96fdaf5673677b17deb4f0dc594a7ec605db5fc122ce51ef358e7a7b22b0143a"
+          },
+          {
+            "id": "EV-HOST-0025",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0025_sync.bin",
+            "expected": "7a625a79826a1b1ebb62d9aa3fdfbc09c09a57ef7b207e0fa8d44249b2daf152",
+            "actual": "7a625a79826a1b1ebb62d9aa3fdfbc09c09a57ef7b207e0fa8d44249b2daf152"
+          },
+          {
+            "id": "EV-HOST-0026",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0026_sync.bin",
+            "expected": "20b62b41da8209ec92330cd7440f934797ae30812d0e1cc3857d2914981605cd",
+            "actual": "20b62b41da8209ec92330cd7440f934797ae30812d0e1cc3857d2914981605cd"
+          },
+          {
+            "id": "EV-HOST-0027",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0027_sync.bin",
+            "expected": "40952e4fbdfc05fa23bb9ad256ad4e0288b0bfab6b213bdce910500450daa2e2",
+            "actual": "40952e4fbdfc05fa23bb9ad256ad4e0288b0bfab6b213bdce910500450daa2e2"
+          },
+          {
+            "id": "EV-HOST-0028",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0028_sync.bin",
+            "expected": "ff32d35b8e9348036eebfd22d7c44cf9c29fce8e1fd20549464646e06914101a",
+            "actual": "ff32d35b8e9348036eebfd22d7c44cf9c29fce8e1fd20549464646e06914101a"
+          },
+          {
+            "id": "EV-HOST-0029",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0029_sync.bin",
+            "expected": "0241db767ba21142b2e92edd0a998e584b4791a21ae900930cf43ad7c08aeef4",
+            "actual": "0241db767ba21142b2e92edd0a998e584b4791a21ae900930cf43ad7c08aeef4"
+          },
+          {
+            "id": "EV-HOST-0030",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0030_sync.bin",
+            "expected": "e3b3502cf8cf88512e13197916a871a427330c54b8b0a998baa842b79abcee02",
+            "actual": "e3b3502cf8cf88512e13197916a871a427330c54b8b0a998baa842b79abcee02"
+          },
+          {
+            "id": "EV-HOST-0031",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0031_sync.bin",
+            "expected": "08556e71e609c7020d3a2f8581a3927c5b5ce7b96f6ef41af14195f687e011f0",
+            "actual": "08556e71e609c7020d3a2f8581a3927c5b5ce7b96f6ef41af14195f687e011f0"
+          },
+          {
+            "id": "EV-HOST-0032",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0032_sync.bin",
+            "expected": "bb8f454769e2e36694d04a843c6d41d199a59eefcf64b0e8604166036580a9f3",
+            "actual": "bb8f454769e2e36694d04a843c6d41d199a59eefcf64b0e8604166036580a9f3"
+          },
+          {
+            "id": "EV-HOST-0033",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0033_query_error.txt",
+            "expected": "03a84776b7674df2b66a10a30feaf9bbf3faace10e60b13e5f41a64cdc24b67d",
+            "actual": "03a84776b7674df2b66a10a30feaf9bbf3faace10e60b13e5f41a64cdc24b67d"
+          },
+          {
+            "id": "EV-HOST-0034",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0034_invoke.bin",
+            "expected": "19a33d8efe0a8f1edc842559706bdee5d29d5c4a1dfb644998281795cf1220bd",
+            "actual": "19a33d8efe0a8f1edc842559706bdee5d29d5c4a1dfb644998281795cf1220bd"
+          },
+          {
+            "id": "EV-HOST-0035",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0035_invoke.bin",
+            "expected": "3ec81ef887e428e5eeeafdf369f2e8f17b3d350a10b97936f58b0f86539b2b97",
+            "actual": "3ec81ef887e428e5eeeafdf369f2e8f17b3d350a10b97936f58b0f86539b2b97"
+          },
+          {
+            "id": "EV-HOST-0036",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0036_invoke.bin",
+            "expected": "0276aa4fbbcee35619ac9619d0321a69e5b8bf2dad9ad59b27b5036989a9cebc",
+            "actual": "0276aa4fbbcee35619ac9619d0321a69e5b8bf2dad9ad59b27b5036989a9cebc"
+          },
+          {
+            "id": "EV-HOST-0037",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0037_invoke.bin",
+            "expected": "aed499a6965dcbfc4a70457b01f22aeb5315c03feb0b1413abd473ba4840cdb1",
+            "actual": "aed499a6965dcbfc4a70457b01f22aeb5315c03feb0b1413abd473ba4840cdb1"
+          },
+          {
+            "id": "EV-HOST-0038",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0038_invoke.bin",
+            "expected": "daeb6dbad71d84df779d17734e73e1c5e802d4fa2bca42a5fbb4ec43d6e01fba",
+            "actual": "daeb6dbad71d84df779d17734e73e1c5e802d4fa2bca42a5fbb4ec43d6e01fba"
+          },
+          {
+            "id": "EV-HOST-0039",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0039_invoke.bin",
+            "expected": "dc3a27025b34d0f330ac83f6ce55131c9b9b152146704b1b232844ccdad87c4a",
+            "actual": "dc3a27025b34d0f330ac83f6ce55131c9b9b152146704b1b232844ccdad87c4a"
+          },
+          {
+            "id": "EV-HOST-0040",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0040_invoke.bin",
+            "expected": "eb3bc0183c1706883827e73f3e86242824164c5949636e5d1245235fd4ab24a8",
+            "actual": "eb3bc0183c1706883827e73f3e86242824164c5949636e5d1245235fd4ab24a8"
+          },
+          {
+            "id": "EV-HOST-0041",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0041_invoke.bin",
+            "expected": "798b61fec3eee6cb4731ab94622af2bb1808c12e70bc2583d8b6449419a27612",
+            "actual": "798b61fec3eee6cb4731ab94622af2bb1808c12e70bc2583d8b6449419a27612"
+          },
+          {
+            "id": "EV-HOST-0042",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0042_invoke.bin",
+            "expected": "95701443e3df7eebc7664456a2ba8cd0b84261911a4af4da1c490b0a38e7d295",
+            "actual": "95701443e3df7eebc7664456a2ba8cd0b84261911a4af4da1c490b0a38e7d295"
+          },
+          {
+            "id": "EV-HOST-0043",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0043_invoke.bin",
+            "expected": "2b966a4270bd8f289b5ec1ba0e51a66685daf6789ca2178300977185a5913794",
+            "actual": "2b966a4270bd8f289b5ec1ba0e51a66685daf6789ca2178300977185a5913794"
+          },
+          {
+            "id": "EV-HOST-0044",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/host_catalog/20261221T195353Z/evidence_raw/EV-HOST-0044_host_catalog.csv",
+            "expected": "3ad739fd4be885f9e1a05fed0120d5b6d1d2a0c6c838c11306739dba2315474a",
+            "actual": "3ad739fd4be885f9e1a05fed0120d5b6d1d2a0c6c838c11306739dba2315474a"
+          }
+        ]
+      }
+    },
+    {
+      "project": "injection_recovery",
+      "run_dir": "runs/injection_recovery/20261221T190251Z",
+      "verdict": null,
+      "summary": "Two injection-recovery calibrations on the TESS SPOC 2-minute PDCSAP light curve of TIC 261136679 (sector 89, 20250 clean cadences, 28.81 d baseline) calibrate the same local BLS search that recovers **pi Men c** at **P = 6.267722 d** (archive 6.267823 d), box depth **269.4 +/- 4.3 ppm** and depth SNR **62.1**. **Planet present** (light curve as delivered, real pi Men c transits retained): 90 synthetic box transits (9 depths x 10 random epochs, seed 42) at P0 = 6.267823 d and duration 2.969 h give 50% completeness at **231.1 ppm (Rp = 1.97 R_earth)** and 90% completeness at **262.2 ppm (Rp = 2.10 R_earth)**; the real 270 ppm depth bin is recovered in **10/10 (100%)** of injections. **Planet removed** (planet-free sensitivity: 459 cadences, 2.27% of the light curve, masked within +/-0.063938 d of the baseline BLS mid-transit times, leaving 19791 cadences): the identical grid gives 50% completeness at **160.0 ppm (Rp = 1.64 R_earth)** and 90% completeness at **200.0 ppm (Rp = 1.84 R_earth)**; the real 270 ppm depth bin is recovered in 10/10 (100%) injections. Removing the planet lowers the 50% threshold from 231.1 ppm (Rp = 1.97 R_earth) to 160.0 ppm (Rp = 1.64 R_earth) and the 90% threshold from 262.2 ppm (Rp = 2.10 R_earth) to 200.0 ppm (Rp = 1.84 R_earth); the planet-free gain is limited by a residual ~105 ppm, 4.4 h correlated-noise/systematic feature at P ~ 6.72 d (formal SNR 27), which becomes the strongest peak once the planet is masked. The calibrated meaning of the SNR 62 detection is that a pi Men c-like transit at 6.27 d in this sector is recovered essentially every time, while the intrinsic planet-free sensitivity of this light curve and search reaches 50%/90% completeness at 160.0 ppm (Rp = 1.64 R_earth) / 200.0 ppm (Rp = 1.84 R_earth).",
+      "evidence_count": 8,
+      "artifacts": [
+        "runs/injection_recovery/20261221T190251Z/artifacts/completeness_curve.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "injection_recovery",
+        "run": "20261221T190251Z",
+        "run_dir": "runs/injection_recovery/20261221T190251Z",
+        "evidence_json": "runs/injection_recovery/20261221T190251Z/evidence.json",
+        "records": 8,
+        "verified_ok": 8,
+        "failed": 0,
+        "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-INJ-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0001_sync.bin",
+            "expected": "b92df1c67b9d2476b52b94ec38f80caa5027920453da3f3ff42b85994976e416",
+            "actual": "b92df1c67b9d2476b52b94ec38f80caa5027920453da3f3ff42b85994976e416"
+          },
+          {
+            "id": "EV-INJ-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0002_invoke.bin",
+            "expected": "45f100037f8fe75004d8db93818a9ae23bedf60f9e864db4c366d55f9ec5f9c2",
+            "actual": "45f100037f8fe75004d8db93818a9ae23bedf60f9e864db4c366d55f9ec5f9c2"
+          },
+          {
+            "id": "EV-INJ-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0003_tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
+            "expected": "a0689ac12981247a4a33f98fc791fbdd0e599f6acda9277a841bb3a4d06ab08e",
+            "actual": "a0689ac12981247a4a33f98fc791fbdd0e599f6acda9277a841bb3a4d06ab08e"
+          },
+          {
+            "id": "EV-INJ-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0004_injection_recovery_table.csv",
+            "expected": "a366015e1b93f52f9d19616fb5f599e1b7cf4d70f00a79d21d5929cc016ceb3e",
+            "actual": "a366015e1b93f52f9d19616fb5f599e1b7cf4d70f00a79d21d5929cc016ceb3e"
+          },
+          {
+            "id": "EV-INJ-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0005_injection_completeness_summary.json",
+            "expected": "eb45fbf9bb69bf9812c986df7d9833ed85cf0cff3367505bc436a7d83451d49a",
+            "actual": "eb45fbf9bb69bf9812c986df7d9833ed85cf0cff3367505bc436a7d83451d49a"
+          },
+          {
+            "id": "EV-INJ-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0006_injection_recovery_table_planet_removed.csv",
+            "expected": "ed29d6230067f896cd1154488ff95f01def60f851797a19af4ca89155a85ffd3",
+            "actual": "ed29d6230067f896cd1154488ff95f01def60f851797a19af4ca89155a85ffd3"
+          },
+          {
+            "id": "EV-INJ-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0007_injection_completeness_summary_planet_removed.json",
+            "expected": "256b3363767563c67b4020069f5820915840d6dc3b906433ef09b36a8600099a",
+            "actual": "256b3363767563c67b4020069f5820915840d6dc3b906433ef09b36a8600099a"
+          },
+          {
+            "id": "EV-INJ-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/injection_recovery/20261221T190251Z/evidence_raw/EV-INJ-0008_injection_period_probe_table.csv",
+            "expected": "a0b3f4161dcf5868fac3bee499ac957b7325fc127c4a1c6ec5f4a4a031b70289",
+            "actual": "a0b3f4161dcf5868fac3bee499ac957b7325fc127c4a1c6ec5f4a4a031b70289"
+          }
+        ]
+      }
+    },
+    {
+      "project": "time_audit",
+      "run_dir": "runs/time_audit/20261221T190935Z",
+      "verdict": "time_standard_audit_completed",
+      "summary": "This audit quantifies the time scales and epochs used across the archives AstroScout cross-matches and measures their impact on real data. At **2026-12-21T00:00:00 UTC**: **TAI−UTC = 37.000 s**, **TT−UTC = 69.184 s**, **TDB−UTC = 69.184 s** (TDB−TT = -0.402 ms), and **TCB−UTC = 93.634 s** (TCB−TT = 24.450 s at this epoch). **Rubin/Fink TAI→UTC:** for 4 known Solar System objects (253 Fink detections, topocentric JPL Horizons predictions at Rubin X05), treating `midpointMjdTai` (MJD TAI) as UTC gives median (O−C) residuals of 0.144″ (2003 BU55); 0.204″ (2006 KC102); 0.136″ (2010 LD94); 0.114″ (2015 QM18); removing the 37 s offset reduces the median for **3 of 4 objects**: 2003 BU55 0.144″ → 0.016″; 2006 KC102 0.204″ → 0.064″; 2010 LD94 0.136″ → 0.057″ (improvements matching the predicted 37 s sky-plane shifts). The exception is 2015 QM18 0.114″ → 0.228″ (Fink ephemeris vs corrected Horizons 0.174″; SBDB orbit solution 23, 198 obs, last obs 2024-06-03): there a ~0.1–0.2″ orbit-level offset between Fink's Miriade ephemeris and JPL Horizons is comparable to the predicted 37 s shift and masks it in the raw residual. **Transit epochs:** pi Men c `pl_tranmid` 2458325.5041 BJD converts to BTJD 1325.5041; extrapolated with P = 6.267823 d to the TESS sector-89 transit (cycle 382) it predicts BTJD 3719.812486, **-64.0 s** from the measured 3719.811745. HAT-P-7 b `pl_tranmid` 2454954.358572 BJD converts to BKJD 121.358572; cycle 24 predicts BKJD 174.272332 (cycle 44 = 218.367132), **+157.7 s** from the measured 174.274157. Using the wrong mission offset (2457000 vs 2454833, a 2167 d difference) would shift the predicted transits by +39.98 h (TESS) and -6.18 h (Kepler). **Catalogue epochs:** Gaia DR3 J2016.0 = JD 2457389.0 (TCB) and Hipparcos J1991.25 = JD 2448349.0625 give a baseline of **24.75 Julian years = 9039.9375 days**. **Verdict: `time_standard_audit_completed`.**",
+      "evidence_count": 26,
+      "artifacts": [
+        "runs/time_audit/20261221T190935Z/artifacts/time_offsets.png",
+        "runs/time_audit/20261221T190935Z/artifacts/rubin_residuals_before_after.png",
+        "runs/time_audit/20261221T190935Z/artifacts/rubin_residuals.csv"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "time_audit",
+        "run": "20261221T190935Z",
+        "run_dir": "runs/time_audit/20261221T190935Z",
+        "evidence_json": "runs/time_audit/20261221T190935Z/evidence.json",
+        "records": 26,
+        "verified_ok": 26,
+        "failed": 0,
+        "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-TIME-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0001_time_scale_audit.json",
+            "expected": "6fbdf9f936aaabe8b57606d78d551cbc6b2b2c145f894113e6f8c3ddd9473d48",
+            "actual": "6fbdf9f936aaabe8b57606d78d551cbc6b2b2c145f894113e6f8c3ddd9473d48"
+          },
+          {
+            "id": "EV-TIME-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0002_sso.bin",
+            "expected": "48c6f868171382c6314e718126e840174a8692f68bbc1ec823918edb56816908",
+            "actual": "48c6f868171382c6314e718126e840174a8692f68bbc1ec823918edb56816908"
+          },
+          {
+            "id": "EV-TIME-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0003_sbdb.api",
+            "expected": "3168b5c8249f70b3a99e2bff46343396f6be9e890ef0e05f5c364f219964ee47",
+            "actual": "3168b5c8249f70b3a99e2bff46343396f6be9e890ef0e05f5c364f219964ee47"
+          },
+          {
+            "id": "EV-TIME-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0004_horizons.api",
+            "expected": "8c37eea065b13420b1e6328e312557171a3b7a76eda9f837ac3158b92845966a",
+            "actual": "8c37eea065b13420b1e6328e312557171a3b7a76eda9f837ac3158b92845966a"
+          },
+          {
+            "id": "EV-TIME-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0005_horizons.api",
+            "expected": "77a0938dccf7dc4486b5430610af40dbca3f794bcc031d4b6595fa81b4e78689",
+            "actual": "77a0938dccf7dc4486b5430610af40dbca3f794bcc031d4b6595fa81b4e78689"
+          },
+          {
+            "id": "EV-TIME-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0006_horizons.api",
+            "expected": "89a611736f9647b6032d27048abd2b80596cd52e628ceae2bceb7c2f37cfdee5",
+            "actual": "89a611736f9647b6032d27048abd2b80596cd52e628ceae2bceb7c2f37cfdee5"
+          },
+          {
+            "id": "EV-TIME-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0007_horizons.api",
+            "expected": "f430fc1904e7a0ba35d2429202e44a5f89a8ae5fde4a7570ef8db296471e3a66",
+            "actual": "f430fc1904e7a0ba35d2429202e44a5f89a8ae5fde4a7570ef8db296471e3a66"
+          },
+          {
+            "id": "EV-TIME-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0008_sso.bin",
+            "expected": "16b96467705a48b405cfa5b6942386f5b34ee5edab625c3d9a61c23c439de384",
+            "actual": "16b96467705a48b405cfa5b6942386f5b34ee5edab625c3d9a61c23c439de384"
+          },
+          {
+            "id": "EV-TIME-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0009_sbdb.api",
+            "expected": "4dc5fa86a4f2c8ee82d254f3e4c253b92a12302dab2e97d87d51813223b82553",
+            "actual": "4dc5fa86a4f2c8ee82d254f3e4c253b92a12302dab2e97d87d51813223b82553"
+          },
+          {
+            "id": "EV-TIME-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0010_horizons.api",
+            "expected": "ae70c605e66aa044253ff81dbd733dd6928fde18025d429a2ede0bb81a38211d",
+            "actual": "ae70c605e66aa044253ff81dbd733dd6928fde18025d429a2ede0bb81a38211d"
+          },
+          {
+            "id": "EV-TIME-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0011_horizons.api",
+            "expected": "2dab615b340dabb29c3b24b0aee83b490371275fae8318955cb57ec1a88f07d5",
+            "actual": "2dab615b340dabb29c3b24b0aee83b490371275fae8318955cb57ec1a88f07d5"
+          },
+          {
+            "id": "EV-TIME-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0012_sso.bin",
+            "expected": "0ee2f107d7d5e4e1fff9242a3c4721541363ed64a380b974f81f4da41a4264f7",
+            "actual": "0ee2f107d7d5e4e1fff9242a3c4721541363ed64a380b974f81f4da41a4264f7"
+          },
+          {
+            "id": "EV-TIME-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0013_sbdb.api",
+            "expected": "8bc5509c7b76601ccf277d1366b3909ccfbe770b37d3786a9c27274850140c0b",
+            "actual": "8bc5509c7b76601ccf277d1366b3909ccfbe770b37d3786a9c27274850140c0b"
+          },
+          {
+            "id": "EV-TIME-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0014_horizons.api",
+            "expected": "817680bb8f8ca46190ebfc66fcf9a73a9dadc43cd4c0afcdd408959916cf6692",
+            "actual": "817680bb8f8ca46190ebfc66fcf9a73a9dadc43cd4c0afcdd408959916cf6692"
+          },
+          {
+            "id": "EV-TIME-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0015_horizons.api",
+            "expected": "13b202cf78b07c24be49c1f60d912a73a87e47fce678df5fecdfcfa85e7d65d0",
+            "actual": "13b202cf78b07c24be49c1f60d912a73a87e47fce678df5fecdfcfa85e7d65d0"
+          },
+          {
+            "id": "EV-TIME-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0016_horizons.api",
+            "expected": "9408383399478f8175aaf666538aa7b07165d4d774d6467a7bb5d610eeff6d20",
+            "actual": "9408383399478f8175aaf666538aa7b07165d4d774d6467a7bb5d610eeff6d20"
+          },
+          {
+            "id": "EV-TIME-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0017_horizons.api",
+            "expected": "3550b2b7d87b44da6eb9a5e3913ef50326e9ad07c350c7f41bcdbd85698e9438",
+            "actual": "3550b2b7d87b44da6eb9a5e3913ef50326e9ad07c350c7f41bcdbd85698e9438"
+          },
+          {
+            "id": "EV-TIME-0018",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0018_sso.bin",
+            "expected": "568350242406f9137715dc09d7e58582aef95c412274a2572927e33e1b84b760",
+            "actual": "568350242406f9137715dc09d7e58582aef95c412274a2572927e33e1b84b760"
+          },
+          {
+            "id": "EV-TIME-0019",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0019_sbdb.api",
+            "expected": "63614fdf6a6e30bacfb697299e6b2514c7f5a33fcc3611ee3d789d7c6dd17a6c",
+            "actual": "63614fdf6a6e30bacfb697299e6b2514c7f5a33fcc3611ee3d789d7c6dd17a6c"
+          },
+          {
+            "id": "EV-TIME-0020",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0020_horizons.api",
+            "expected": "fe924036e76239ff5de454306f4b12ddc40ebb6b34fa4c8d7740aec0e463c61c",
+            "actual": "fe924036e76239ff5de454306f4b12ddc40ebb6b34fa4c8d7740aec0e463c61c"
+          },
+          {
+            "id": "EV-TIME-0021",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0021_horizons.api",
+            "expected": "7ebb962ec43d73d0019081ddeab4ee9393b1ecdbca417f8aaab861e5680492d3",
+            "actual": "7ebb962ec43d73d0019081ddeab4ee9393b1ecdbca417f8aaab861e5680492d3"
+          },
+          {
+            "id": "EV-TIME-0022",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0022_rubin_residuals.csv",
+            "expected": "cc02c027a157e37b7023356855d88f17d934be4a74188ea02cac4a242f182564",
+            "actual": "cc02c027a157e37b7023356855d88f17d934be4a74188ea02cac4a242f182564"
+          },
+          {
+            "id": "EV-TIME-0023",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0023_sync.bin",
+            "expected": "c595169055a82bf1fabef6769abdd972b48c206ceec8488961b2220053550212",
+            "actual": "c595169055a82bf1fabef6769abdd972b48c206ceec8488961b2220053550212"
+          },
+          {
+            "id": "EV-TIME-0024",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0024_sync.bin",
+            "expected": "06d865062444e7e45bfea1b775727015eea8460aeb5db653d649cec6432f73ef",
+            "actual": "06d865062444e7e45bfea1b775727015eea8460aeb5db653d649cec6432f73ef"
+          },
+          {
+            "id": "EV-TIME-0025",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0025_gaia_hipparcos_baseline.json",
+            "expected": "d6d87c2d5eee49646cba58f06d0cd6517dd1af3d6c5b55e67504626b6bc24cea",
+            "actual": "d6d87c2d5eee49646cba58f06d0cd6517dd1af3d6c5b55e67504626b6bc24cea"
+          },
+          {
+            "id": "EV-TIME-0026",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/time_audit/20261221T190935Z/evidence_raw/EV-TIME-0026_epoch_audit_conversions.json",
+            "expected": "0ae31d93b37cda290a4684f7b025d872e2be4ebf1a4c651b25dbf015e6eee2d0",
+            "actual": "0ae31d93b37cda290a4684f7b025d872e2be4ebf1a4c651b25dbf015e6eee2d0"
+          }
+        ]
+      }
+    },
+    {
+      "project": "alert_dossier",
+      "run_dir": "runs/alert_dossier/20261221T190830Z",
+      "verdict": "alert_dossier_built",
+      "summary": "Built an evidence-backed dossier for the Rubin/LSST alert **diaSource 171369954921152518** (diaObject 171369954607628332) at 09h09m15.49s +01d17m58.2s (137.314525, +1.299509 deg), band **i**, PSF flux 30216.5 nJy (~20.2 AB mag), SNR 7.184. The alert epoch midpointMjdTai = 61395.359215 (MJD TAI) normalises to **2026-12-21 08:36:39.205 UTC** = 2026-12-21 08:37:48.389 TDB (TAI - UTC = 37.000 s; TDB - UTC = 69.184 s). **Archive answers:** Gaia DR3: 2 source(s) within 15 arcsec, nearest source_id 3843602001678679936 at 0.157 arcsec (G = 18.2 mag, RUWE = 0.9807); Legacy Survey DR10: 3 Tractor source(s) within 15 arcsec, nearest ls_id 10995470819133901 at 0.16 arcsec (type PSF, r = 18.24 mag); NASA Exoplanet Archive: no confirmed planet host within 15 arcsec (negative evidence); MAST: 72 observation(s) overlap the 15 arcsec cone (SWIFT 47, GALEX 6, HLSP 6, PS1 5, TESS 5). **1 non-detection(s)** were recorded in the negative-evidence registry and 0 service(s) failed. Every archive response is stored byte-for-byte with its exact query and SHA-256. Verdict: `alert_dossier_built` — a positional cross-match and triage product, not a classification.",
+      "evidence_count": 7,
+      "artifacts": [
+        "runs/alert_dossier/20261221T190830Z/report.md",
+        "runs/alert_dossier/20261221T190830Z/report.json",
+        "runs/alert_dossier/20261221T190830Z/evidence.md",
+        "runs/alert_dossier/20261221T190830Z/evidence.json",
+        "runs/alert_dossier/20261221T190830Z/negatives.md",
+        "runs/alert_dossier/20261221T190830Z/negatives.json",
+        "runs/alert_dossier/20261221T190830Z/log.md",
+        "runs/alert_dossier/20261221T190830Z/results.json"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "alert_dossier",
+        "run": "20261221T190830Z",
+        "run_dir": "runs/alert_dossier/20261221T190830Z",
+        "evidence_json": "runs/alert_dossier/20261221T190830Z/evidence.json",
+        "records": 7,
+        "verified_ok": 7,
+        "failed": 0,
+        "no_raw_file": 0,
+        "negatives": 1,
+        "negatives_verified_ok": 1,
+        "negatives_failed": 0,
+        "negatives_details": [
+          {
+            "id": "NEG-ALERT-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/negatives_raw/NEG-ALERT-0001_nea_pscomppars.json",
+            "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
+            "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+          }
+        ],
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-ALERT-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0001_fink_tags.json",
+            "expected": "ebdea57800c10f1d99f63dc9f54a1b1b48c9a56f61bb5670696a56f6162eaeb3",
+            "actual": "ebdea57800c10f1d99f63dc9f54a1b1b48c9a56f61bb5670696a56f6162eaeb3"
+          },
+          {
+            "id": "EV-ALERT-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0002_fink_alert_extragalactic_new_candidate.json",
+            "expected": "55e89f8512928c0e141a9b09b97017a0e386c1df2a6d28c6ae08c5fcad505543",
+            "actual": "55e89f8512928c0e141a9b09b97017a0e386c1df2a6d28c6ae08c5fcad505543"
+          },
+          {
+            "id": "EV-ALERT-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0003_time_normalisation.json",
+            "expected": "1441095f5ee0b45f3ab6b60452641ec44a86116d69ed97d906ba38929ed26c40",
+            "actual": "1441095f5ee0b45f3ab6b60452641ec44a86116d69ed97d906ba38929ed26c40"
+          },
+          {
+            "id": "EV-ALERT-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0004_gaia_dr3_cone.json",
+            "expected": "051e504b5616d126cad714e0302da4b8d032e7e3f1f4809e0913a8452c9f0c12",
+            "actual": "051e504b5616d126cad714e0302da4b8d032e7e3f1f4809e0913a8452c9f0c12"
+          },
+          {
+            "id": "EV-ALERT-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0005_ls_dr10_tractor.xml",
+            "expected": "2490be8ed44578196ce0c0189c6f3756220cda61e597243a0b441167dbda7fe3",
+            "actual": "2490be8ed44578196ce0c0189c6f3756220cda61e597243a0b441167dbda7fe3"
+          },
+          {
+            "id": "EV-ALERT-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0006_nea_pscomppars.json",
+            "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
+            "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+          },
+          {
+            "id": "EV-ALERT-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/alert_dossier/20261221T190830Z/evidence_raw/EV-ALERT-0007_mast_caom_cone.json",
+            "expected": "5b3a88f3861f2f47d22142467f64dcd2fe44759b55767c6045dcadf91f6c1c11",
+            "actual": "5b3a88f3861f2f47d22142467f64dcd2fe44759b55767c6045dcadf91f6c1c11"
+          }
+        ]
+      }
+    },
+    {
+      "project": "literature_prior",
+      "run_dir": "runs/literature_prior/20261221T190315Z",
+      "verdict": "literature_prior_check_completed",
+      "summary": "A literature-prior check was run for **WASP-39 b**, **pi Men c**, **(433) Eros** against arXiv, OpenAlex and Crossref (metadata search, max 10 results per source per object), with catalogue prior checks (NASA Exoplanet Archive `pscomppars` for planets; JPL SBDB and MPC for asteroids) and a negative control (`AstroScout-99999 b`). **WASP-39 b**: 25 unique works (arXiv 10, OpenAlex 10, Crossref 10), 15 mentioning the object; **pi Men c**: 27 unique works (arXiv 7, OpenAlex 10, Crossref 10), 11 mentioning the object; **(433) Eros**: 25 unique works (arXiv 10, OpenAlex 10, Crossref 10), 25 mentioning the object. Across the 3 object(s), 77 unique works were retrieved and 51 mention the object name or an alias in the title or abstract. The control returned 0 matching works, and 2 zero-result search(es) were recorded in the negative-evidence registry. Every statement in the per-object digests is a [W#] citation to a retrieved title/abstract snippet or an explicit source status. **Verdict: `literature_prior_check_completed`.**",
       "evidence_count": 17,
       "artifacts": [
-        "runs/crossmatch_hub/20261221T101856Z/report.md",
-        "runs/crossmatch_hub/20261221T101856Z/evidence.md",
-        "runs/crossmatch_hub/20261221T101856Z/log.md",
-        "runs/crossmatch_hub/20261221T101856Z/candidate_ledger.md",
-        "runs/crossmatch_hub/20261221T101856Z/reports/candidate_ledger.md"
+        "runs/literature_prior/20261221T190315Z/artifacts/prior_works.csv",
+        "runs/literature_prior/20261221T190315Z/artifacts/prior_works.json",
+        "runs/literature_prior/20261221T190315Z/artifacts/literature_prior.png"
+      ],
+      "ok": true,
+      "executed_this_pass": "not-run",
+      "verification": {
+        "project": "literature_prior",
+        "run": "20261221T190315Z",
+        "run_dir": "runs/literature_prior/20261221T190315Z",
+        "evidence_json": "runs/literature_prior/20261221T190315Z/evidence.json",
+        "records": 17,
+        "verified_ok": 17,
+        "failed": 0,
+        "no_raw_file": 0,
+        "negatives": 2,
+        "negatives_verified_ok": 2,
+        "negatives_failed": 0,
+        "negatives_details": [
+          {
+            "id": "NEG-LIT-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/negatives_raw/NEG-LIT-0001_query.bin",
+            "expected": "c63627f0b9eaca3dbe6903c8458e43ddb815b7fcef5c499b3d3f71e7bdaef4ad",
+            "actual": "c63627f0b9eaca3dbe6903c8458e43ddb815b7fcef5c499b3d3f71e7bdaef4ad"
+          },
+          {
+            "id": "NEG-LIT-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/negatives_raw/NEG-LIT-0002_works.bin",
+            "expected": "4b070f62d41c9c27018f7796da9e40ddfd52361bf41296272a919519bef80723",
+            "actual": "4b070f62d41c9c27018f7796da9e40ddfd52361bf41296272a919519bef80723"
+          }
+        ],
+        "stale_cache_records": 0,
+        "ok": true,
+        "details": [
+          {
+            "id": "EV-LIT-0001",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0001_query.xml",
+            "expected": "f78f0190719246fcd9313da66f67627bffb77bb39fe9f62b6479ff5af4619243",
+            "actual": "f78f0190719246fcd9313da66f67627bffb77bb39fe9f62b6479ff5af4619243"
+          },
+          {
+            "id": "EV-LIT-0002",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0002_works.bin",
+            "expected": "f645c73d360a3d501f554f8244a5b4b8c62edff08ed96a648376f15bd92f83cd",
+            "actual": "f645c73d360a3d501f554f8244a5b4b8c62edff08ed96a648376f15bd92f83cd"
+          },
+          {
+            "id": "EV-LIT-0003",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0003_works.bin",
+            "expected": "8f7d83077ca11a958c0d8e4e1970e78194f457677628042f221dd7e5afb65fed",
+            "actual": "8f7d83077ca11a958c0d8e4e1970e78194f457677628042f221dd7e5afb65fed"
+          },
+          {
+            "id": "EV-LIT-0004",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0004_sync.bin",
+            "expected": "3cf0518ba0e16acb3023646e26af6b289e1fae78bd0302235cb50c844c0f41c1",
+            "actual": "3cf0518ba0e16acb3023646e26af6b289e1fae78bd0302235cb50c844c0f41c1"
+          },
+          {
+            "id": "EV-LIT-0005",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0005_query.xml",
+            "expected": "cd756a1951c4be7f61ffd576c706414ea6084be886fc50475a58ff3a76cf9dd6",
+            "actual": "cd756a1951c4be7f61ffd576c706414ea6084be886fc50475a58ff3a76cf9dd6"
+          },
+          {
+            "id": "EV-LIT-0006",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0006_works.bin",
+            "expected": "f9d9583ecacce55a0c85e826bd7540d5990a2c00d62046f60cb2e138c1b92984",
+            "actual": "f9d9583ecacce55a0c85e826bd7540d5990a2c00d62046f60cb2e138c1b92984"
+          },
+          {
+            "id": "EV-LIT-0007",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0007_works.bin",
+            "expected": "188a75d60f997acfb381f4d60bea237395e09cbad88fe1eb6925847540a69f53",
+            "actual": "188a75d60f997acfb381f4d60bea237395e09cbad88fe1eb6925847540a69f53"
+          },
+          {
+            "id": "EV-LIT-0008",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0008_sync.bin",
+            "expected": "a2bb07e9c4dd59e104109d1a0df13ea0524939954e7dfd4899b14e25a9a5e0ae",
+            "actual": "a2bb07e9c4dd59e104109d1a0df13ea0524939954e7dfd4899b14e25a9a5e0ae"
+          },
+          {
+            "id": "EV-LIT-0009",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0009_query.xml",
+            "expected": "71ac2cad65b8c90f6c5beca7862f4510183b99c9fb14fe5262e428f408103373",
+            "actual": "71ac2cad65b8c90f6c5beca7862f4510183b99c9fb14fe5262e428f408103373"
+          },
+          {
+            "id": "EV-LIT-0010",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0010_works.bin",
+            "expected": "3d7266844fda68ad8c8dab787560bbdb57c8b871c7a386c2a7d6335907c5d7ad",
+            "actual": "3d7266844fda68ad8c8dab787560bbdb57c8b871c7a386c2a7d6335907c5d7ad"
+          },
+          {
+            "id": "EV-LIT-0011",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0011_works.bin",
+            "expected": "27e741ddc9fe905a9f84a4ab08b8b658f1637120c6c7a98b88d932fd22ab39a2",
+            "actual": "27e741ddc9fe905a9f84a4ab08b8b658f1637120c6c7a98b88d932fd22ab39a2"
+          },
+          {
+            "id": "EV-LIT-0012",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0012_sbdb.api",
+            "expected": "e91c7744662792f1d058f064eaa1dc620d22922076e88cbd1e9607ebb5e7716b",
+            "actual": "e91c7744662792f1d058f064eaa1dc620d22922076e88cbd1e9607ebb5e7716b"
+          },
+          {
+            "id": "EV-LIT-0013",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0013_get-obs.bin",
+            "expected": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac",
+            "actual": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac"
+          },
+          {
+            "id": "EV-LIT-0014",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0014_query.xml",
+            "expected": "c63627f0b9eaca3dbe6903c8458e43ddb815b7fcef5c499b3d3f71e7bdaef4ad",
+            "actual": "c63627f0b9eaca3dbe6903c8458e43ddb815b7fcef5c499b3d3f71e7bdaef4ad"
+          },
+          {
+            "id": "EV-LIT-0015",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0015_query.xml",
+            "expected": "4e35a345d69d0b1bbf6bf1bce27caff27d3265b4bc17c2895db89003a5ee790c",
+            "actual": "4e35a345d69d0b1bbf6bf1bce27caff27d3265b4bc17c2895db89003a5ee790c"
+          },
+          {
+            "id": "EV-LIT-0016",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0016_works.bin",
+            "expected": "4b070f62d41c9c27018f7796da9e40ddfd52361bf41296272a919519bef80723",
+            "actual": "4b070f62d41c9c27018f7796da9e40ddfd52361bf41296272a919519bef80723"
+          },
+          {
+            "id": "EV-LIT-0017",
+            "status": "ok",
+            "ok": true,
+            "path": "runs/literature_prior/20261221T190315Z/evidence_raw/EV-LIT-0017_works.bin",
+            "expected": "9f8c7f9a920f3379241d4bc0a2e5d19414940cec427eb96b22c578b261617bf0",
+            "actual": "9f8c7f9a920f3379241d4bc0a2e5d19414940cec427eb96b22c578b261617bf0"
+          }
+        ]
+      }
+    },
+    {
+      "project": "crossmatch_hub",
+      "run_dir": "runs/crossmatch_hub/20261221T200334Z",
+      "verdict": "dossiers_built_and_ledger_aggregated",
+      "summary": "The hub built **2 object dossiers** and the **master candidate ledger** in one run, recording **17 evidence items** across 10 sources.  **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000\"). Gaia DR3: 3643098875168270592 (0.009\"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009\"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.  **2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000\"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec cone): NASA Exoplanet Archive empty; Gaia DR3 4077169233930859008 (3.833\"); Hipparcos-2 empty; Legacy Survey DR10 empty; Fink alerts empty; MAST 9 observations (PS1 5, HLSP 2, TESS 2).  **Master candidate ledger:** 13 project(s) with results (alert_dossier, desi_spectra, gaia_astrometry, hipparcos_astrometry, host_catalog, injection_recovery, jwst_followup, kepler_exoplanets, legacysurvey_asteroids, literature_prior, rubin_asteroids, tess_exoplanets, time_audit); 0 known project(s) without results yet (none). Written to `reports/candidate_ledger.md` and copied into this run directory.  All matches are positional cross-references with quoted separations; the hub makes no discovery claims.",
+      "evidence_count": 17,
+      "artifacts": [
+        "runs/crossmatch_hub/20261221T200334Z/report.md",
+        "runs/crossmatch_hub/20261221T200334Z/evidence.md",
+        "runs/crossmatch_hub/20261221T200334Z/log.md",
+        "runs/crossmatch_hub/20261221T200334Z/candidate_ledger.md",
+        "runs/crossmatch_hub/20261221T200334Z/reports/candidate_ledger.md"
       ],
       "ok": true,
       "executed_this_pass": "not-run",
       "verification": {
         "project": "crossmatch_hub",
-        "run": "20261221T101856Z",
-        "run_dir": "runs/crossmatch_hub/20261221T101856Z",
-        "evidence_json": "runs/crossmatch_hub/20261221T101856Z/evidence.json",
+        "run": "20261221T200334Z",
+        "run_dir": "runs/crossmatch_hub/20261221T200334Z",
+        "evidence_json": "runs/crossmatch_hub/20261221T200334Z/evidence.json",
         "records": 17,
         "verified_ok": 17,
         "failed": 0,
         "no_raw_file": 0,
+        "negatives": 0,
+        "negatives_verified_ok": 0,
+        "negatives_failed": 0,
+        "negatives_details": [],
         "stale_cache_records": 0,
         "ok": true,
         "details": [
@@ -1564,7 +2701,7 @@
             "id": "EV-HUB-0001",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0001_sync.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0001_sync.bin",
             "expected": "1eaf2a5d0ec862c7c01cf0960e555bee7e246c73030100038fb071b94e888cc2",
             "actual": "1eaf2a5d0ec862c7c01cf0960e555bee7e246c73030100038fb071b94e888cc2"
           },
@@ -1572,7 +2709,7 @@
             "id": "EV-HUB-0002",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0002_sync.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0002_sync.bin",
             "expected": "44f5ab7a2f5597578d222f5394717fa9d2382a5a37a420cd55c990225da407fa",
             "actual": "44f5ab7a2f5597578d222f5394717fa9d2382a5a37a420cd55c990225da407fa"
           },
@@ -1580,15 +2717,15 @@
             "id": "EV-HUB-0003",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0003_asu-tsv.bin",
-            "expected": "1e5afadffd85cf8cbe95e9d527712d7863fd89d3844817357eca6d153ed02596",
-            "actual": "1e5afadffd85cf8cbe95e9d527712d7863fd89d3844817357eca6d153ed02596"
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0003_asu-tsv.bin",
+            "expected": "8a54eab38b3f5f2264e2c68611ab7232e0eb42d7f5dc4e464bd01254bb11e4e9",
+            "actual": "8a54eab38b3f5f2264e2c68611ab7232e0eb42d7f5dc4e464bd01254bb11e4e9"
           },
           {
             "id": "EV-HUB-0004",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0004_sync.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0004_sync.bin",
             "expected": "47f48b326712b6b8edf7ca21c0bdce883673ebe624542de35e1f90b322fb648e",
             "actual": "47f48b326712b6b8edf7ca21c0bdce883673ebe624542de35e1f90b322fb648e"
           },
@@ -1596,7 +2733,7 @@
             "id": "EV-HUB-0005",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0005_conesearch.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0005_conesearch.bin",
             "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
             "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
           },
@@ -1604,7 +2741,7 @@
             "id": "EV-HUB-0006",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0006_invoke.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0006_invoke.bin",
             "expected": "bef73ebe2b151ff03ec0b12a9317751aca630431ee50fa7a293dda77cb6a5dbf",
             "actual": "bef73ebe2b151ff03ec0b12a9317751aca630431ee50fa7a293dda77cb6a5dbf"
           },
@@ -1612,23 +2749,23 @@
             "id": "EV-HUB-0007",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0007_sbdb.api",
-            "expected": "5766bb53fb3c55e2110a6742a00dfaa406c278e675713e2f0c54d10a6ffd0689",
-            "actual": "5766bb53fb3c55e2110a6742a00dfaa406c278e675713e2f0c54d10a6ffd0689"
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0007_sbdb.api",
+            "expected": "9d3edf4eaaa4d05974e064a579cf4f94c35f9e7f942da6a536603e08d52ad40e",
+            "actual": "9d3edf4eaaa4d05974e064a579cf4f94c35f9e7f942da6a536603e08d52ad40e"
           },
           {
             "id": "EV-HUB-0008",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0008_horizons.api",
-            "expected": "de96258475b3b4b893e09615f6b70350f4fbe49d31453927ee37c9ea84e4ef33",
-            "actual": "de96258475b3b4b893e09615f6b70350f4fbe49d31453927ee37c9ea84e4ef33"
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0008_horizons.api",
+            "expected": "ab6fe4e958c6cf75989373c365e2f2da8e98b748f91523089e0aa5fd6a395e64",
+            "actual": "ab6fe4e958c6cf75989373c365e2f2da8e98b748f91523089e0aa5fd6a395e64"
           },
           {
             "id": "EV-HUB-0009",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0009_get-obs.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0009_get-obs.bin",
             "expected": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac",
             "actual": "c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac"
           },
@@ -1636,7 +2773,7 @@
             "id": "EV-HUB-0010",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0010_sso.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0010_sso.bin",
             "expected": "e40e926f0dd98c5a9f61047bc731f52ddf349fc270059ad5fab3bf5c68ffdae5",
             "actual": "e40e926f0dd98c5a9f61047bc731f52ddf349fc270059ad5fab3bf5c68ffdae5"
           },
@@ -1644,7 +2781,7 @@
             "id": "EV-HUB-0011",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0011_sso.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0011_sso.bin",
             "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
             "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
           },
@@ -1652,7 +2789,7 @@
             "id": "EV-HUB-0012",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0012_sync.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0012_sync.bin",
             "expected": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865",
             "actual": "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
           },
@@ -1660,23 +2797,23 @@
             "id": "EV-HUB-0013",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0013_sync.bin",
-            "expected": "139b7882bd7641cf85c2ec5b794645c266ccc0c831d0ea050fbe0170a2900d7f",
-            "actual": "139b7882bd7641cf85c2ec5b794645c266ccc0c831d0ea050fbe0170a2900d7f"
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0013_sync.bin",
+            "expected": "176fb75e5e79e02ea736ec088e58756e489f65ed972110e0cb9b61612c4b9d15",
+            "actual": "176fb75e5e79e02ea736ec088e58756e489f65ed972110e0cb9b61612c4b9d15"
           },
           {
             "id": "EV-HUB-0014",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0014_asu-tsv.bin",
-            "expected": "dd9e8c1efc84b75ceb025a97e1113916b481c07e511a00f60215cc2b374eac9c",
-            "actual": "dd9e8c1efc84b75ceb025a97e1113916b481c07e511a00f60215cc2b374eac9c"
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0014_asu-tsv.bin",
+            "expected": "0128b4585cb8d5b34b77b35c62872b2f1acd00b73b4f32a9e4339581c92e59ab",
+            "actual": "0128b4585cb8d5b34b77b35c62872b2f1acd00b73b4f32a9e4339581c92e59ab"
           },
           {
             "id": "EV-HUB-0015",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0015_sync.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0015_sync.bin",
             "expected": "45908416c88e2e7d714fc8586df121e104861f7a71776a75a40ce396f1282e33",
             "actual": "45908416c88e2e7d714fc8586df121e104861f7a71776a75a40ce396f1282e33"
           },
@@ -1684,7 +2821,7 @@
             "id": "EV-HUB-0016",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0016_conesearch.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0016_conesearch.bin",
             "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
             "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
           },
@@ -1692,7 +2829,7 @@
             "id": "EV-HUB-0017",
             "status": "ok",
             "ok": true,
-            "path": "runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0017_invoke.bin",
+            "path": "runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0017_invoke.bin",
             "expected": "3fbd68490e2965ac26f41fdedfd07655652b61fe6126abc5117c0f5d1803b89c",
             "actual": "3fbd68490e2965ac26f41fdedfd07655652b61fe6126abc5117c0f5d1803b89c"
           }

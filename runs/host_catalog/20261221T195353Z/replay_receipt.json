@@ -1,0 +1,49 @@
+{
+  "project": "host_catalog",
+  "run_id": "20261221T195353Z",
+  "run_dir": "runs/host_catalog/20261221T195353Z",
+  "replayed_at_utc": "2026-12-21T20:16:06Z",
+  "code_commit": "57854f4bfe2c3cfc289483fbfccbd2cb9517b72a",
+  "packages": {
+    "python": "3.15.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "pyarrow": "26.0.1",
+    "fsspec": "2026.9.0"
+  },
+  "status": "reproduced",
+  "evidence_items": 44,
+  "evidence_hashes_verified": 44,
+  "evidence_hashes_ok": true,
+  "requests_served_from_evidence": 43,
+  "fields_compared": 1416,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "ignored_keys": [
+    "artifacts_dir",
+    "created_at",
+    "elapsed_s",
+    "from_local_cache",
+    "generated_at",
+    "generated_at_utc",
+    "recorded_at_utc",
+    "replay",
+    "retrieved_at",
+    "retrieved_at_utc",
+    "run_dir",
+    "run_id",
+    "timestamp"
+  ],
+  "notes": [
+    "evidence records not requested during replay: ['EV-HOST-0044']"
+  ],
+  "runtime_s": 12.41,
+  "replay_results_sha256": "e1d3678d49391aa5457a95336bc37acaf90348a078c4ab63b1b0579fce666f57",
+  "original_results_sha256": "e1d3678d49391aa5457a95336bc37acaf90348a078c4ab63b1b0579fce666f57",
+  "replay_evidence_items": 44
+}

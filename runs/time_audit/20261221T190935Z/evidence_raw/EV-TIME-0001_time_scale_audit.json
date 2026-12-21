@@ -1,0 +1,124 @@
+{
+  "reference_epoch_iso": "2026-12-21T00:00:00",
+  "jd_utc": 2461395.5,
+  "offsets": {
+    "TAI_minus_UTC_s": 37.00000047683716,
+    "TT_minus_UTC_s": 69.18401420116425,
+    "TDB_minus_UTC_s": 69.18361186981201,
+    "TCB_minus_UTC_s": 93.6336100101471,
+    "TDB_minus_TT_s": -0.0004023313522338867
+  },
+  "offset_bars": [
+    {
+      "label": "TAI − UTC",
+      "key": "TAI_minus_UTC_s",
+      "seconds": 37.00000047683716,
+      "note": "atomic time; Rubin midpointMjdTai is MJD(TAI)"
+    },
+    {
+      "label": "TT − UTC",
+      "key": "TT_minus_UTC_s",
+      "seconds": 69.18401420116425,
+      "note": "TT = TAI + 32.184 s"
+    },
+    {
+      "label": "TDB − UTC",
+      "key": "TDB_minus_UTC_s",
+      "seconds": 69.18361186981201,
+      "note": "Horizons / BJD time argument (TDB = TT + periodic ms)"
+    },
+    {
+      "label": "TCB − UTC",
+      "key": "TCB_minus_UTC_s",
+      "seconds": 93.6336100101471,
+      "note": "barycentric coordinate time; Gaia DR3 reference scale"
+    }
+  ],
+  "rows": [
+    {
+      "name": "UTC",
+      "used_by": "MPC observations, ground-based logs, calendar dates",
+      "definition": "Coordinated Universal Time (leap seconds)",
+      "offset_or_epoch": "0 s (reference)",
+      "notes": "All conversions below start from JD(UTC)."
+    },
+    {
+      "name": "TAI",
+      "used_by": "Rubin/LSST alert midpointMjdTai; leap-second-free atomic time",
+      "definition": "International Atomic Time",
+      "offset_or_epoch": "UTC + 37.000 s",
+      "notes": "Rubin midpointMjdTai is MJD(TAI): subtract 37 s (in 2026) to compare with UTC/Horizons."
+    },
+    {
+      "name": "TT",
+      "used_by": "ephemeris time argument, Gaia reference epochs",
+      "definition": "Terrestrial Time = TAI + 32.184 s",
+      "offset_or_epoch": "UTC + 69.184 s",
+      "notes": "TT-UTC = 69.184 s while TAI-UTC = 37 s."
+    },
+    {
+      "name": "TDB",
+      "used_by": "JPL Horizons ephemerides, BJD (TESS BTJD, Kepler BKJD)",
+      "definition": "Barycentric Dynamical Time (TT + periodic ~1.7 ms terms)",
+      "offset_or_epoch": "UTC + 69.184 s (TDB-TT = -0.402 ms at reference epoch)",
+      "notes": "BJD = JD(TDB); BTJD = BJD - 2457000; BKJD = BJD - 2454833."
+    },
+    {
+      "name": "TCB",
+      "used_by": "Gaia astrometry reference epoch J2016.0",
+      "definition": "Barycentric Coordinate Time",
+      "offset_or_epoch": "UTC + 93.634 s",
+      "notes": "Gaia DR3 positions refer to epoch J2016.0 = JD 2457389.0 (TCB); Hipparcos to J1991.25 = JD 2448349.0625."
+    },
+    {
+      "name": "BTJD",
+      "used_by": "TESS SPOC light curves (TIME column)",
+      "definition": "BJD - 2457000",
+      "offset_or_epoch": "BJD = BTJD + 2457000",
+      "notes": "Compare with Exoplanet Archive pl_tranmid (full BJD) only after subtracting 2457000."
+    },
+    {
+      "name": "BKJD",
+      "used_by": "Kepler light curves (TIME column)",
+      "definition": "BJD - 2454833",
+      "offset_or_epoch": "BJD = BKJD + 2454833",
+      "notes": "Kepler archive pl_tranmid is full BJD."
+    },
+    {
+      "name": "MJD",
+      "used_by": "Fink/Rubin detections (MJD TAI), Tractor mjd_min/mjd_max (MJD UTC)",
+      "definition": "JD - 2400000.5",
+      "offset_or_epoch": "JD = MJD + 2400000.5",
+      "notes": "Rubin/Fink midpointMjdTai is TAI; Legacy Survey Tractor mjd_min/mjd_max are UTC."
+    },
+    {
+      "name": "J2016.0",
+      "used_by": "Gaia DR3 astrometry",
+      "definition": "Julian year 2016.0",
+      "offset_or_epoch": "JD 2457389.0",
+      "notes": "Baseline from Hipparcos J1991.25: 24.75 yr = 9039.9375 d (JD 2457389.0 - 2448349.0625)."
+    },
+    {
+      "name": "J1991.25",
+      "used_by": "Hipparcos-2 astrometry",
+      "definition": "Julian year 1991.25",
+      "offset_or_epoch": "JD 2448349.0625",
+      "notes": "Hipparcos-Gaia baseline = (J2016.0 - J1991.25) = 24.75 yr."
+    }
+  ],
+  "epoch_constants": {
+    "btjd_offset_days": 2457000.0,
+    "bkjd_offset_days": 2454833.0,
+    "mjd_offset_days": 2400000.5,
+    "btjd_minus_bkjd_days": 2167.0,
+    "gaia_epoch_year": 2016.0,
+    "hipparcos_epoch_year": 1991.25,
+    "gaia_epoch_jd": 2457389.0,
+    "hipparcos_epoch_jd": 2448349.0625,
+    "hipparcos_gaia_baseline_years": 24.75,
+    "hipparcos_gaia_baseline_days": 9039.9375,
+    "days_per_julian_year": 365.25,
+    "gaia_reference_scale": "TCB",
+    "hipparcos_reference_scale": "J1991.25 (catalogue epoch; see van Leeuwen 2007)"
+  }
+}

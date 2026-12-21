@@ -1,6 +1,6 @@
 # Rubin/LSST Solar System objects — Fink light curves, JPL/MPC cross-match, (O−C) astrometric residuals and H-G phase curves
 
-**Project:** `rubin_asteroids` · **Run:** `runs/rubin_asteroids/20261221T095757Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
+**Project:** `rubin_asteroids` · **Run:** `runs/rubin_asteroids/20261221T095757Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

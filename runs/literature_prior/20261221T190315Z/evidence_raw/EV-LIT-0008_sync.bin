@@ -1,0 +1,11 @@
+[
+{"pl_name": "pi Men c",
+"hostname": "HD 39091",
+"ra": 84.2992798,
+"dec": -80.4646041,
+"pl_orbper": 6.26782300000,
+"pl_rade": 2.10728837,
+"pl_trandep": 0.02675900,
+"disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+"discoverymethod": "Transit"}
+]

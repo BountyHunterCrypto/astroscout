@@ -409,6 +409,43 @@ SOURCES: dict[str, Source] = {
         description="CDS name resolver that maps object names to coordinates and cross-identifications.",
         notes="Not reachable from the build environment at time of writing.",
     ),
+    "astropy": _s(
+        key="astropy",
+        name="Astropy (time scales, units, FITS, tables)",
+        url="https://www.astropy.org/",
+        api="https://docs.astropy.org/en/stable/time/",
+        description="Astropy core package used for time-scale conversions (UTC/TAI/TT/TDB/TCB), FITS and table I/O and WCS handling.",
+        citation="Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. 2022, ApJ 935, 167",
+        doi="10.3847/1538-4357/ac7c74",
+    ),
+    # ------------------------------------------------------------------ literature APIs
+    "arxiv": _s(
+        key="arxiv",
+        name="arXiv API",
+        url="https://arxiv.org/",
+        api="https://export.arxiv.org/api/query",
+        description="arXiv Atom API for searching preprints by title/abstract/author; used by the literature-prior check to find prior work on a named object.",
+        citation="arXiv (Cornell University), API: https://info.arxiv.org/help/api/index.html",
+        notes="Queries are rate-limited; the pipeline waits between requests and stores the raw Atom XML as evidence.",
+    ),
+    "openalex": _s(
+        key="openalex",
+        name="OpenAlex",
+        url="https://openalex.org/",
+        api="https://api.openalex.org/works",
+        description="Open scholarly catalogue of works, authors, venues and DOIs; used for literature search and for DOI metadata verification.",
+        citation="OpenAlex (OurResearch), https://openalex.org/",
+        notes="A free API key is recommended for higher daily budgets; without one the shared budget may rate-limit (HTTP 429).",
+    ),
+    "crossref": _s(
+        key="crossref",
+        name="Crossref REST API",
+        url="https://www.crossref.org/",
+        api="https://api.crossref.org/works",
+        description="DOI registration agency metadata API; used as an additional literature/DOI lookup.",
+        citation="Crossref, https://www.crossref.org/",
+        notes="Can rate-limit (HTTP 429) from shared IPs; the pipeline treats 429 as a recorded caveat.",
+    ),
 }
 
 

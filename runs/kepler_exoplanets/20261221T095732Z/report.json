@@ -2,7 +2,7 @@
   "project": "kepler_exoplanets",
   "title": "Kepler exoplanet transit search — recovery of HAT-P-7 b (Kepler-2 b, KIC 10666592)",
   "run_dir": "runs/kepler_exoplanets/20261221T095732Z",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "summary": "A blind Box Least Squares search of the public Kepler long-cadence PDCSAP light curve for KIC 10666592 (Quarter 2, 2037 clean cadences, baseline 84.2 d) recovers a periodic transit signal at **P = 2.204604 d** with a BLS box depth of **5902.9 ppm** (mean in-transit depth 5947.5 +/- 2.1 ppm), duration **3.60 h** and depth SNR **2729**. This matches the NASA Exoplanet Archive entry for the confirmed planet **HAT-P-7 b** (= Kepler-2 b, KOI K00002.01; P = 2.204740 d, depth = 6000.0 ppm, duration = 3.882 h): the period agrees to **-62 ppm**, the depth to **99.1%** of the archive value, the radius to **16.82 R_earth** (archive 16.92559 R_earth) and the mid-transit epoch matches the archive ephemeris extrapolated to this quarter to **-0.02 h**. Odd and even transits have consistent depths (difference -15.2 ppm, 2.55 sigma) and the phase-0.5 secondary check gives 50.3 +/- 2.0 ppm (24.6 sigma, 0.8% of the primary depth) — shallow dip (0.8% of primary, 24.56 sigma): not a stellar eclipsing binary. This is a **validated recovery of a known planet**, not a new discovery.",
   "sections": [
     {

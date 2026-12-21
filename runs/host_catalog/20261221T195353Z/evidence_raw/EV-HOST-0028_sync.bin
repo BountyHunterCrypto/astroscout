@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="xmlns:http://www.ivoa.net/xml/VOTable-1.2.xsd" version="1.2">
+<RESOURCE type="results">
+<DESCRIPTION>DALServer TAP Query</DESCRIPTION>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="select top 500 brickid, brickname, objid, ls_id, ra, dec, type, mag_g, mag_r, mag_i, mag_z, flux_g, flux_r, flux_i, flux_z, fracmasked_r, rchisq_r, psfdepth_r, mjd_min, mjd_max from ls_dr10.tractor where (ra between 117.473370 and 117.485370) and dec between 27.357134 and 27.369134"/>
+<INFO name="TableRows" value="14"/>
+<TABLE>
+<FIELD ID="brickid" name="brickid" datatype="int">
+<DESCRIPTION>Brick ID [1,662174]</DESCRIPTION>
+</FIELD>
+<FIELD ID="brickname" name="brickname" datatype="char" arraysize="8">
+<DESCRIPTION>Name of brick, encoding the brick sky position, eg 1126p222 near RA=112.6, Dec=+22.2</DESCRIPTION>
+</FIELD>
+<FIELD ID="objid" name="objid" datatype="int">
+<DESCRIPTION>Catalog object number within this brick; a unique identifier hash is release,brickid,objid;  objid spans [0,N-1] and is contiguously enumerated within each brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="ls_id" name="ls_id" datatype="long" ucd="meta.id;meta.main">
+<DESCRIPTION>Unique LS object ID</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra" name="ra" datatype="double" ucd="pos.eq.ra;meta.main" unit="deg">
+<DESCRIPTION>Right ascension at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec" name="dec" datatype="double" ucd="pos.eq.dec;meta.main" unit="deg">
+<DESCRIPTION>Declination at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="type" name="type" datatype="char" arraysize="3">
+<DESCRIPTION>Morphological model: PSF=stellar, REX=round exponential galaxy, DEV=deVauc, EXP=exponential, SER=Sersic, DUP=Gaia source fit by different model. See also the larger description_.</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_g" name="mag_g" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_r" name="mag_r" datatype="float">
+<DESCRIPTION>Converted r magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_i" name="mag_i" datatype="float">
+<DESCRIPTION>Converted i magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_z" name="mag_z" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_g" name="flux_g" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in g</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_r" name="flux_r" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_i" name="flux_i" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in i</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_z" name="flux_z" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in z</DESCRIPTION>
+</FIELD>
+<FIELD ID="fracmasked_r" name="fracmasked_r" datatype="float">
+<DESCRIPTION>Profile-weighted fraction of pixels masked from all observations of this object in r, strictly between [0,1]</DESCRIPTION>
+</FIELD>
+<FIELD ID="rchisq_r" name="rchisq_r" datatype="float">
+<DESCRIPTION>Profile-weighted |chi|^2 of model fit normalized by the number of pixels in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="psfdepth_r" name="psfdepth_r" datatype="float" unit="1/nanomaggy^2">
+<DESCRIPTION>For a 5-sigma point source detection limit in r, 5/(sqrt psfdepth_r) gives flux in nanomaggies and -2.5[log10(5 / (sqrt psfdepth_r)) - 9] gives corresponding AB magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_min" name="mjd_min" datatype="double" unit="days">
+<DESCRIPTION>Minimum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_max" name="mjd_max" datatype="double" unit="days">
+<DESCRIPTION>Maximum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2145</TD><TD>10995621857069153</TD><TD>117.4747442813354</TD><TD>27.36726010062389</TD><TD>PSF</TD><TD>21.622663</TD><TD>20.848341</TD><TD>16.697727</TD><TD>20.86335</TD><TD>2.2435431</TD><TD>4.5778737</TD><TD>209.36726</TD><TD>4.5150275</TD><TD>0.0001341857</TD><TD>35.245712</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2224</TD><TD>10995621857069232</TD><TD>117.4778027205591</TD><TD>27.36169710984806</TD><TD>PSF</TD><TD>16.890842</TD><TD>16.514296</TD><TD>13.985341</TD><TD>16.140944</TD><TD>175.25204</TD><TD>247.90314</TD><TD>2546.0305</TD><TD>349.64148</TD><TD>0.2814894</TD><TD>1444.003</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2271</TD><TD>10995621857069279</TD><TD>117.4799283828763</TD><TD>27.36145093288994</TD><TD>PSF</TD><TD>15.887042</TD><TD>15.49477</TD><TD>13.96969</TD><TD>15.353005</TD><TD>441.75677</TD><TD>634.0038</TD><TD>2582.997</TD><TD>722.43317</TD><TD>0.25601697</TD><TD>12075.23</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2256</TD><TD>10995621857069264</TD><TD>117.4793682618587</TD><TD>27.36313269584321</TD><TD>PSF</TD><TD>8.801295</TD><TD>7.908137</TD><TD>Infinity</TD><TD>9.445431</TD><TD>301635.12</TD><TD>686665.6</TD><TD>0</TD><TD>166658.62</TD><TD>0.998064</TD><TD>31.346199</TD><TD>0</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2308</TD><TD>10995621857069316</TD><TD>117.4820781348699</TD><TD>27.35863164540519</TD><TD>PSF</TD><TD>21.384928</TD><TD>19.41413</TD><TD>18.978067</TD><TD>18.66676</TD><TD>2.79273</TD><TD>17.153326</TD><TD>25.631462</TD><TD>34.14259</TD><TD>0</TD><TD>556.58704</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2299</TD><TD>10995621857069307</TD><TD>117.4818788012825</TD><TD>27.36092716003554</TD><TD>PSF</TD><TD>18.484682</TD><TD>17.24315</TD><TD>18.512665</TD><TD>17.40128</TD><TD>40.376373</TD><TD>126.68913</TD><TD>39.349037</TD><TD>109.51868</TD><TD>0.004173717</TD><TD>2463.5076</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2189</TD><TD>10995621857069197</TD><TD>117.4766856615308</TD><TD>27.36547644158152</TD><TD>PSF</TD><TD>20.904608</TD><TD>20.152393</TD><TD>20.47332</TD><TD>20.22612</TD><TD>4.346674</TD><TD>8.690451</TD><TD>6.466542</TD><TD>8.119928</TD><TD>0.0024122975</TD><TD>386.80084</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2176</TD><TD>10995621857069184</TD><TD>117.4759062805878</TD><TD>27.36619809179218</TD><TD>PSF</TD><TD>20.743645</TD><TD>20.090136</TD><TD>20.544067</TD><TD>20.260586</TD><TD>5.0412908</TD><TD>9.203351</TD><TD>6.058612</TD><TD>7.8662066</TD><TD>7.824891e-05</TD><TD>131.88074</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2258</TD><TD>10995621857069266</TD><TD>117.4794991823044</TD><TD>27.36494574068353</TD><TD>PSF</TD><TD>17.292608</TD><TD>16.663832</TD><TD>16.570826</TD><TD>15.942763</TD><TD>121.04778</TD><TD>216.00688</TD><TD>235.326</TD><TD>419.65735</TD><TD>0.038943134</TD><TD>6503.003</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2230</TD><TD>10995621857069238</TD><TD>117.4782127959906</TD><TD>27.36635898302361</TD><TD>PSF</TD><TD>20.279753</TD><TD>19.759855</TD><TD>20.56289</TD><TD>20.907925</TD><TD>7.7285714</TD><TD>12.475505</TD><TD>5.9544907</TD><TD>4.333414</TD><TD>0.00010630707</TD><TD>259.61768</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2257</TD><TD>10995621857069265</TD><TD>117.4794293253864</TD><TD>27.36665546751991</TD><TD>PSF</TD><TD>21.41822</TD><TD>20.450365</TD><TD>22.831036</TD><TD>18.91373</TD><TD>2.7083955</TD><TD>6.604712</TD><TD>0.7372004</TD><TD>27.19616</TD><TD>1.1584149e-05</TD><TD>548.447</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2298</TD><TD>10995621857069306</TD><TD>117.4817846399895</TD><TD>27.36556770483918</TD><TD>PSF</TD><TD>20.209337</TD><TD>19.283167</TD><TD>21.255957</TD><TD>19.573658</TD><TD>8.246411</TD><TD>19.352327</TD><TD>3.1449742</TD><TD>14.809381</TD><TD>0.0017704141</TD><TD>724.94086</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2313</TD><TD>10995621857069321</TD><TD>117.4821927080106</TD><TD>27.36556719063892</TD><TD>PSF</TD><TD>19.067963</TD><TD>18.30822</TD><TD>18.72567</TD><TD>18.26664</TD><TD>23.594717</TD><TD>47.501976</TD><TD>32.33939</TD><TD>49.356445</TD><TD>0.0015216676</TD><TD>656.5843</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+<TR><TD>482158</TD><TD>1175p272</TD><TD>2334</TD><TD>10995621857069342</TD><TD>117.4829907284274</TD><TD>27.3663484020643</TD><TD>PSF</TD><TD>19.734917</TD><TD>18.985302</TD><TD>19.10041</TD><TD>18.639595</TD><TD>12.765375</TD><TD>25.461216</TD><TD>22.899998</TD><TD>35.007553</TD><TD>5.1737657e-06</TD><TD>415.37476</TD><TD>399.54507</TD><TD>57019.23179655259</TD><TD>59252.13486534073</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

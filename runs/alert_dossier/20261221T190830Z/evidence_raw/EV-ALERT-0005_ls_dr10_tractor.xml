@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="xmlns:http://www.ivoa.net/xml/VOTable-1.2.xsd" version="1.2">
+<RESOURCE type="results">
+<DESCRIPTION>DALServer TAP Query</DESCRIPTION>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 137.310358 and 137.318693)) and dec between 1.295343 and 1.303676"/>
+<INFO name="TableRows" value="6"/>
+<TABLE>
+<FIELD ID="brickid" name="brickid" datatype="int">
+<DESCRIPTION>Brick ID [1,662174]</DESCRIPTION>
+</FIELD>
+<FIELD ID="brickname" name="brickname" datatype="char" arraysize="8">
+<DESCRIPTION>Name of brick, encoding the brick sky position, eg 1126p222 near RA=112.6, Dec=+22.2</DESCRIPTION>
+</FIELD>
+<FIELD ID="objid" name="objid" datatype="int">
+<DESCRIPTION>Catalog object number within this brick; a unique identifier hash is release,brickid,objid;  objid spans [0,N-1] and is contiguously enumerated within each brick</DESCRIPTION>
+</FIELD>
+<FIELD ID="ls_id" name="ls_id" datatype="long" ucd="meta.id;meta.main">
+<DESCRIPTION>Unique LS object ID</DESCRIPTION>
+</FIELD>
+<FIELD ID="ra" name="ra" datatype="double" ucd="pos.eq.ra;meta.main" unit="deg">
+<DESCRIPTION>Right ascension at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="dec" name="dec" datatype="double" ucd="pos.eq.dec;meta.main" unit="deg">
+<DESCRIPTION>Declination at equinox J2000</DESCRIPTION>
+</FIELD>
+<FIELD ID="type" name="type" datatype="char" arraysize="3">
+<DESCRIPTION>Morphological model: PSF=stellar, REX=round exponential galaxy, DEV=deVauc, EXP=exponential, SER=Sersic, DUP=Gaia source fit by different model. See also the larger description_.</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_g" name="mag_g" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_r" name="mag_r" datatype="float">
+<DESCRIPTION>Converted r magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_i" name="mag_i" datatype="float">
+<DESCRIPTION>Converted i magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="mag_z" name="mag_z" datatype="float">
+<DESCRIPTION>Converted g magnitude</DESCRIPTION>
+</FIELD>
+<FIELD ID="flux_r" name="flux_r" datatype="float" unit="nanomaggy">
+<DESCRIPTION>model flux in r</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_min" name="mjd_min" datatype="double" unit="days">
+<DESCRIPTION>Minimum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<FIELD ID="mjd_max" name="mjd_max" datatype="double" unit="days">
+<DESCRIPTION>Maximum Modified Julian Date of observations used to construct the model of this object</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2406</TD><TD>10995470819133798</TD><TD>137.3105182655057</TD><TD>1.295478599249579</TD><TD>EXP</TD><TD>22.48829</TD><TD>21.539532</TD><TD>21.043724</TD><TD>20.786688</TD><TD>2.4220748</TD><TD>58146.23270997074</TD><TD>59310.05847307074</TD></TR>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2408</TD><TD>10995470819133800</TD><TD>137.3105867552559</TD><TD>1.296454395175536</TD><TD>PSF</TD><TD>21.788605</TD><TD>20.272524</TD><TD>19.490128</TD><TD>19.14702</TD><TD>7.780197</TD><TD>58146.23270997074</TD><TD>59310.05847307074</TD></TR>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2453</TD><TD>10995470819133845</TD><TD>137.3119848521951</TD><TD>1.29757709263019</TD><TD>PSF</TD><TD>22.00599</TD><TD>20.623648</TD><TD>19.752668</TD><TD>19.374865</TD><TD>5.630421</TD><TD>58146.23270997074</TD><TD>58923.18781646074</TD></TR>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2509</TD><TD>10995470819133901</TD><TD>137.3145070573506</TD><TD>1.299469927937819</TD><TD>PSF</TD><TD>19.670614</TD><TD>18.240562</TD><TD>17.441244</TD><TD>17.100958</TD><TD>50.556244</TD><TD>58146.23270997074</TD><TD>58923.18781646074</TD></TR>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2637</TD><TD>10995470819134029</TD><TD>137.3184537980788</TD><TD>1.296114305910475</TD><TD>PSF</TD><TD>24.607862</TD><TD>24.496262</TD><TD>24.754316</TD><TD>23.980293</TD><TD>0.15903603</TD><TD>58146.23270997074</TD><TD>59333.02260410074</TD></TR>
+<TR><TD>338117</TD><TD>1373p012</TD><TD>2623</TD><TD>10995470819134015</TD><TD>137.3180104569552</TD><TD>1.300832653599414</TD><TD>SER</TD><TD>21.642736</TD><TD>20.377445</TD><TD>19.951954</TD><TD>19.66682</TD><TD>7.063526</TD><TD>58146.23270997074</TD><TD>59246.37068854074</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

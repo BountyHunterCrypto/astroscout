@@ -2,7 +2,7 @@
   "project": "tess_exoplanets",
   "title": "TESS exoplanet transit search — recovery of pi Men c (TOI-144.01, TIC 261136679)",
   "run_dir": "runs/tess_exoplanets/20261221T095710Z",
-  "generated_at_utc": "2026-12-21T14:53:23Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "summary": "A blind Box Least Squares search of the public TESS SPOC 2-minute light curve for TIC 261136679 (sector 89, 20250 clean cadences) recovers a periodic transit signal at **P = 6.268315 d** with depth **270.9 +/- 4.3 ppm** and duration **2.88 h**. This matches the NASA Exoplanet Archive entry for the confirmed planet **pi Men c** (P = 6.267823 d, depth = 267.6 ppm, TOI 144.01, disposition CP) to +79 ppm in period and the mid-transit epoch matches the archive ephemeris to +0.01 h. The odd-even depth difference is 2.18 sigma (no evidence for alternating depths), and the phase-0.5 secondary check gives 14.7 ppm at 3.08 sigma — marginal shallow dip (5.4% of primary, 3.08 sigma), i.e. no stellar-companion signature. This is a **validated recovery of a known planet**, not a new discovery.",
   "sections": [
     {

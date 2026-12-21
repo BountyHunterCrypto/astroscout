@@ -1,6 +1,6 @@
 # AstroScout master candidate ledger
 
-*Generated (UTC): 2026-12-21T10:18:57Z* · 8 project(s) with results · 0 project(s) without results yet
+*Generated (UTC): 2026-12-21T20:13:30Z* · 13 project(s) with results · 0 project(s) without results yet
 
 This ledger is assembled automatically by `projects/crossmatch_hub` from the **latest** `runs/<project>/<run_id>/results.json` of every other AstroScout project. Values are copied from each project's own results file; verdict labels are project-specific and are **not** endorsements or discovery claims. `crossmatch_hub`'s own runs are excluded. Run directories are ordered by name (UTC timestamps), so the latest run per project wins.
 
@@ -8,16 +8,30 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 
 | Project | Latest run (UTC) | Verdict | Object(s) / candidate(s) | Key metrics | Evidence items | Run links |
 | --- | --- | --- | --- | --- | --- | --- |
+| `alert_dossier` | 20261221T190830Z | alert_dossier_built | — | snr=7.184; ruwe=0.9807; parallax_mas=1.088; radius=15 | 7 | [report](../runs/alert_dossier/20261221T190830Z/report.md) · [evidence](../runs/alert_dossier/20261221T190830Z/evidence.md) · [log](../runs/alert_dossier/20261221T190830Z/log.md) |
 | `desi_spectra` | 20261221T100714Z | no_known_exoplanet_host_in_tile (exoplanet_hosts.verdict); consistent (targets.qso.verdict) | qso, galaxy, star | chi2=3.118e+04; redshift=2.252 | 21 | [report](../runs/desi_spectra/20261221T100714Z/report.md) · [evidence](../runs/desi_spectra/20261221T100714Z/evidence.md) · [log](../runs/desi_spectra/20261221T100714Z/log.md) |
 | `gaia_astrometry` | 20261221T100743Z | n/a | 51 Peg, 55 Cnc, HD 142, HD 162020, HD 189733, HD 206893, HD 209458, HD 39091 | residuals=0.3487; n_flagged=7; n_hosts=16 | 22 | [report](../runs/gaia_astrometry/20261221T100743Z/report.md) · [evidence](../runs/gaia_astrometry/20261221T100743Z/evidence.md) · [log](../runs/gaia_astrometry/20261221T100743Z/log.md) |
 | `hipparcos_astrometry` | 20261221T100903Z | screening_of_known_hosts_acceleration_candidates_no_new_discoveries | gam Cep, tau Boo, HD 206893, HD 39091, eps Eri, HR 8799, bet Pic, ups And | n_flagged=8; n_hosts=15 | 22 | [report](../runs/hipparcos_astrometry/20261221T100903Z/report.md) · [evidence](../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) · [log](../runs/hipparcos_astrometry/20261221T100903Z/log.md) |
+| `host_catalog` | 20261221T195353Z | host_catalog_built_with_negative_evidence | pi Men c, HD 39091, HR 858 b, HR 858, HD 50554 d, HD 50554, HD 73344 b, HD 73344 | n_flagged=0; n_hosts=10 | 44 | [report](../runs/host_catalog/20261221T195353Z/report.md) · [evidence](../runs/host_catalog/20261221T195353Z/evidence.md) · [log](../runs/host_catalog/20261221T195353Z/log.md) |
+| `injection_recovery` | 20261221T190251Z | n/a | pi Men c, HD 39091 | period=6.268; depth=269.4; snr=62.09; duration=0.12; radius=2.107 | 8 | [report](../runs/injection_recovery/20261221T190251Z/report.md) · [evidence](../runs/injection_recovery/20261221T190251Z/evidence.md) · [log](../runs/injection_recovery/20261221T190251Z/log.md) |
 | `jwst_followup` | 20261221T095750Z | co2_band_detected_characterisation_of_known_planet | WASP-39 b, WASP-39 | period=4.055; depth=2.343; duration=2.803; radius=14.34 | 24 | [report](../runs/jwst_followup/20261221T095750Z/report.md) · [evidence](../runs/jwst_followup/20261221T095750Z/evidence.md) · [log](../runs/jwst_followup/20261221T095750Z/log.md) |
 | `kepler_exoplanets` | 20261221T095732Z | recovered_known_planet | Kepler-2 b, HAT-P-7 b, HAT-P-7 | period=2.205; depth=5903; snr=2729; residuals=1529; duration=0.15; radius=16.93 | 6 | [report](../runs/kepler_exoplanets/20261221T095732Z/report.md) · [evidence](../runs/kepler_exoplanets/20261221T095732Z/evidence.md) · [log](../runs/kepler_exoplanets/20261221T095732Z/log.md) |
 | `legacysurvey_asteroids` | 20261221T095826Z | host_identified_in_dr10_saturated_photometry_approximate_dilution_neg… (wasp39.verdict); non_detection_expected_no_cont… | — | period=4.055; depth=2.343; ruwe=1.059; redshift=21; parallax_mas=4.643; duration=2.803; radius=14.34 | 36 | [report](../runs/legacysurvey_asteroids/20261221T095826Z/report.md) · [evidence](../runs/legacysurvey_asteroids/20261221T095826Z/evidence.md) · [log](../runs/legacysurvey_asteroids/20261221T095826Z/log.md) |
+| `literature_prior` | 20261221T190315Z | literature_prior_check_completed | WASP-39 b, pi Men c, (433) Eros | — | 17 | [report](../runs/literature_prior/20261221T190315Z/report.md) · [evidence](../runs/literature_prior/20261221T190315Z/evidence.md) · [log](../runs/literature_prior/20261221T190315Z/log.md) |
 | `rubin_asteroids` | 20261221T095757Z | verified_known_solar_system_objects | 2006 KC102, 2003 BU55, 2010 LD94, 2001 ON57, 2001 TB192 | residuals=0.2694; n_targets=5; n_detections=437 | 32 | [report](../runs/rubin_asteroids/20261221T095757Z/report.md) · [evidence](../runs/rubin_asteroids/20261221T095757Z/evidence.md) · [log](../runs/rubin_asteroids/20261221T095757Z/log.md) |
 | `tess_exoplanets` | 20261221T095710Z | recovered_known_planet | pi Men c, HD 39091 | period=6.268; depth=270.3; snr=62.22; duration=0.12; radius=2.107 | 4 | [report](../runs/tess_exoplanets/20261221T095710Z/report.md) · [evidence](../runs/tess_exoplanets/20261221T095710Z/evidence.md) · [log](../runs/tess_exoplanets/20261221T095710Z/log.md) |
+| `time_audit` | 20261221T190935Z | time_standard_audit_completed | — | n_targets=4; n_detections=253 | 26 | [report](../runs/time_audit/20261221T190935Z/report.md) · [evidence](../runs/time_audit/20261221T190935Z/evidence.md) · [log](../runs/time_audit/20261221T190935Z/log.md) |
 
 ## Per-project details
+
+### `alert_dossier` — latest run `20261221T190830Z`
+
+- **Verdict:** `alert_dossier_built`
+- **Object(s) / candidate(s):** —
+- **Target record:** `{"ra": 137.3145254741, "dec": 1.2995094105, "frame": "ICRS", "radius_arcsec": 15.0, "ra_hms": "09h09m15.49s", "dec_dms": "+01d17m58.2s", "label": "RA 137.314525, Dec +1.299509 (ICRS)"}`
+- **Evidence items:** 7
+- **Run links:** [report](../runs/alert_dossier/20261221T190830Z/report.md) · [evidence](../runs/alert_dossier/20261221T190830Z/evidence.md) · [log](../runs/alert_dossier/20261221T190830Z/log.md) · [results](../runs/alert_dossier/20261221T190830Z/results.json)
+- **Key metrics:** snr = 7.1842 (`alert.snr`); ruwe = 0.98067 (`services.gaia_archive.nearest.properties.ruwe`); parallax_mas = 1.0885 (`services.gaia_archive.nearest.properties.parallax`); radius = 15 (`target.radius_arcsec`)
 
 ### `desi_spectra` — latest run `20261221T100714Z`
 
@@ -43,6 +57,24 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 - **Evidence items:** 22
 - **Run links:** [report](../runs/hipparcos_astrometry/20261221T100903Z/report.md) · [evidence](../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) · [log](../runs/hipparcos_astrometry/20261221T100903Z/log.md) · [results](../runs/hipparcos_astrometry/20261221T100903Z/results.json)
 - **Key metrics:** n_flagged = 8 (`counts.n_flagged`); n_hosts = 15 (`counts.n_hosts_sample`)
+
+### `host_catalog` — latest run `20261221T195353Z`
+
+- **Verdict:** `host_catalog_built_with_negative_evidence`
+- **Title:** Cross-facility exoplanet-host dossier catalog and negative-evidence registry
+- **Object(s) / candidate(s):** pi Men c, HD 39091, HR 858 b, HR 858, HD 50554 d, HD 50554, HD 73344 b, HD 73344
+- **Evidence items:** 44
+- **Run links:** [report](../runs/host_catalog/20261221T195353Z/report.md) · [evidence](../runs/host_catalog/20261221T195353Z/evidence.md) · [log](../runs/host_catalog/20261221T195353Z/log.md) · [results](../runs/host_catalog/20261221T195353Z/results.json)
+- **Key metrics:** n_flagged = 0 (`summary_stats.n_ruwe_flagged`); n_hosts = 10 (`sample.n_hosts`)
+
+### `injection_recovery` — latest run `20261221T190251Z`
+
+- **Verdict:** `n/a`
+- **Object(s) / candidate(s):** pi Men c, HD 39091
+- **Target record:** `{"planet": "pi Men c", "host": "HD 39091", "tic": 261136679, "sector": 89}`
+- **Evidence items:** 8
+- **Run links:** [report](../runs/injection_recovery/20261221T190251Z/report.md) · [evidence](../runs/injection_recovery/20261221T190251Z/evidence.md) · [log](../runs/injection_recovery/20261221T190251Z/log.md) · [results](../runs/injection_recovery/20261221T190251Z/results.json)
+- **Key metrics:** period = 6.2677 (`bls_baseline.period`); depth = 269.39 (`bls_baseline.depth_ppm`); snr = 62.091 (`bls_baseline.snr_depth`); duration = 0.12 (`bls_baseline.duration_days`); radius = 2.1073 (`archive.planet.pl_rade`)
 
 ### `jwst_followup` — latest run `20261221T095750Z`
 
@@ -80,6 +112,15 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 - **Run links:** [report](../runs/legacysurvey_asteroids/20261221T095826Z/report.md) · [evidence](../runs/legacysurvey_asteroids/20261221T095826Z/evidence.md) · [log](../runs/legacysurvey_asteroids/20261221T095826Z/log.md) · [results](../runs/legacysurvey_asteroids/20261221T095826Z/results.json)
 - **Key metrics:** period = 4.0553 (`wasp39.nea.pl_orbper`); depth = 2.3435 (`wasp39.nea.pl_trandep`); ruwe = 1.0595 (`wasp39.gaia.ruwe`); redshift = 21 (`wasp39.cutout.n_detections_per_band.z`); parallax_mas = 4.6435 (`wasp39.gaia.parallax`); duration = 2.8032 (`wasp39.nea.pl_trandur`); radius = 14.336 (`wasp39.nea.pl_rade`)
 
+### `literature_prior` — latest run `20261221T190315Z`
+
+- **Verdict:** `literature_prior_check_completed`
+- **Object(s) / candidate(s):** WASP-39 b, pi Men c, (433) Eros
+- **Target record:** `[{"name": "WASP-39 b", "kind": "planet", "aliases": ["WASP-39 b", "WASP-39b"], "sources_status": {"arxiv": "ok", "openalex": "ok", "crossref": "ok"}, "counts": {"arxiv": 10, "openalex": 10, "crossref": 10, "unique_works": 25, "matched_titl…`
+- **Evidence items:** 17
+- **Run links:** [report](../runs/literature_prior/20261221T190315Z/report.md) · [evidence](../runs/literature_prior/20261221T190315Z/evidence.md) · [log](../runs/literature_prior/20261221T190315Z/log.md) · [results](../runs/literature_prior/20261221T190315Z/results.json)
+- **Key metrics:** none of the selected numeric fields were found in `results.json`
+
 ### `rubin_asteroids` — latest run `20261221T095757Z`
 
 - **Verdict:** `verified_known_solar_system_objects`
@@ -107,6 +148,14 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 | Period vs archive | measured 6.268315 d vs archive 6.267823 d (difference 79 ppm) | consistent |
 | Mid-transit time vs archive ephemeris | measured BTJD 3719.8117 vs predicted 3732.3481 (cycle 384); difference +0.01 h | consistent with archive ephemeris |
 | Planet radius from depth | Rp = 2.14 R_earth (direct depth) / 2.13 R_earth (BLS box depth) vs archive 2.11 R_earth | consistent within limb-darkening/box-depth approximations |
+
+### `time_audit` — latest run `20261221T190935Z`
+
+- **Verdict:** `time_standard_audit_completed`
+- **Object(s) / candidate(s):** —
+- **Evidence items:** 26
+- **Run links:** [report](../runs/time_audit/20261221T190935Z/report.md) · [evidence](../runs/time_audit/20261221T190935Z/evidence.md) · [log](../runs/time_audit/20261221T190935Z/log.md) · [results](../runs/time_audit/20261221T190935Z/results.json)
+- **Key metrics:** n_targets = 4 (`rubin_fink.n_objects`); n_detections = 253 (`rubin_fink.n_detections_total`)
 
 ## How this ledger is built
 

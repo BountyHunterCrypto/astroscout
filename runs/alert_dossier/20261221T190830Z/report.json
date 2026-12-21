@@ -1,0 +1,1269 @@
+{
+  "project": "alert_dossier",
+  "title": "Alert dossier - Rubin/LSST alert diaSource 171369954921152518 (diaObject 171369954607628332) from Fink tag 'extragalactic_new_candidate'",
+  "run_dir": "runs/alert_dossier/20261221T190830Z",
+  "generated_at_utc": "2026-12-21T19:08:47Z",
+  "summary": "Built an evidence-backed dossier for the Rubin/LSST alert **diaSource 171369954921152518** (diaObject 171369954607628332) at 09h09m15.49s +01d17m58.2s (137.314525, +1.299509 deg), band **i**, PSF flux 30216.5 nJy (~20.2 AB mag), SNR 7.184. The alert epoch midpointMjdTai = 61395.359215 (MJD TAI) normalises to **2026-12-21 08:36:39.205 UTC** = 2026-12-21 08:37:48.389 TDB (TAI - UTC = 37.000 s; TDB - UTC = 69.184 s). **Archive answers:** Gaia DR3: 2 source(s) within 15 arcsec, nearest source_id 3843602001678679936 at 0.157 arcsec (G = 18.2 mag, RUWE = 0.9807); Legacy Survey DR10: 3 Tractor source(s) within 15 arcsec, nearest ls_id 10995470819133901 at 0.16 arcsec (type PSF, r = 18.24 mag); NASA Exoplanet Archive: no confirmed planet host within 15 arcsec (negative evidence); MAST: 72 observation(s) overlap the 15 arcsec cone (SWIFT 47, GALEX 6, HLSP 6, PS1 5, TESS 5). **1 non-detection(s)** were recorded in the negative-evidence registry and 0 service(s) failed. Every archive response is stored byte-for-byte with its exact query and SHA-256. Verdict: `alert_dossier_built` — a positional cross-match and triage product, not a classification.",
+  "sections": [
+    {
+      "title": "Alert metadata (Fink/LSST alert packet)",
+      "markdown": "| Field | Value |\n| --- | --- |\n| diaObjectId | 171369954607628332 |\n| diaSourceId | 171369954921152518 |\n| RA, Dec (ICRS, deg) | 137.3145255, +1.2995094  (09h09m15.49s, +01d17m58.2s) |\n| Position uncertainty (deg) | 1.56e-05 (RA), 1.74e-05 (Dec) |\n| midpointMjdTai (MJD TAI) | 61395.359215336 |\n| Band | i |\n| PSF flux (nJy) | 30216.5 +/- 4044 |\n| PSF AB magnitude (from nJy) | 20.2 +/- 0.145 |\n| SNR | 7.184 (r:snr (provided in alert)) |\n| Aperture flux (nJy) | 11926.2 +/- 9328 |\n| Visit / detector / exposure | 2026122000541 / 8 / 30 s |\n| Observation reason | singles_i |\n| Reliability (version) | 0.999958 (v0.3) |\n| Extendedness / dipole / negative | 0.4475 / False / False |\n| SSObject association | ssObjectId = 0 (no known Solar System object) |\n| Fink selection tag | extragalactic_new_candidate |\n| Schema prefixes / keys | f, r (144 keys) |\n| Fink versions | broker 5.0rc0, science 9.7.0, LSST schema lsst.v11_2 |\n| Fink portal | <https://lsst.fink-portal.org/> |\n\n**Broker classifier scores** (probabilistic outputs recorded as metadata, not classifications)\n\n| Classifier (f:clf_*) | Class index | Score | Note |\n| --- | --- | --- | --- |\n| cats | 11 | 0.7856 |  |\n| earlySNIa | — | -1 | sentinel -1.0: classifier did not run / not applicable |\n| snnSnVsOthers | — | 0.7659 |  |\n\n**Rubin Observatory and the LSST alert stream.** The Vera C. Rubin Observatory is an 8.4 m telescope on Cerro Pachon, Chile, carrying a 3.2 gigapixel camera that images the southern sky repeatedly over 10 years (LSST). Each visit is difference-imaged against a deep template; sources detected at >=5 sigma become alert packets streamed to community brokers within 60 s. Alerts are world-public and include variable stars, supernovae, and moving Solar System objects (asteroids, comets, TNOs). The Rubin Science Platform (PPDB, DP1/DP2) requires a data-rights account, whereas brokers such as Fink expose public APIs. [ref](https://rubinobservatory.org/for-scientists/data-products/alerts-and-brokers) [ref](https://doi.org/10.3847/1538-4357/ab042c)\n\n**Alert packets and diaSources.** An alert packet is produced for each difference-image detection (diaSource): it contains the source's position, flux and shape measurements, the visit metadata (exposure time, band, seeing), a 12-month history of previous detections of the same diaObject, and postage-stamp cutouts. For Solar System objects, Rubin's Solar System Processing links detections to known orbits and attaches an SSObject record; Fink mirrors these as SSO light curves keyed by IAU number or designation. [ref](https://prompt-products.lsst.io/)\n\n**Solar System objects (SSOs) and designations.** SSOs are asteroids, comets, TNOs and other bodies orbiting the Sun; they are identified by a numbered designation (e.g. (433) Eros), a provisional designation (e.g. 2015 QM18), or both. Because they move relative to the stars (typically 0.1-1 deg/day for main-belt asteroids, more for NEOs), they appear in difference images as moving sources and must be cross-matched against orbit catalogues (MPC, JPL SBDB) at the epoch of observation. Fink's SSoFT table lists ~79,000 SSOs detected in Rubin alerts with fitted absolute magnitudes. [ref](https://www.minorplanetcenter.net/) [ref](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html)",
+      "level": 2
+    },
+    {
+      "title": "Broker cross-match annotations carried by the alert",
+      "markdown": "| Fink annotation (f:xm_*) | Value |\n| --- | --- |\n| f:xm_gaiadr3_DR3Name | Fail |\n| f:xm_gaiadr3_VarFlag | 0 |\n| f:xm_simbad_otype | Fail |\n\nThese are Fink's own cross-match annotations attached at alert-emission time (e.g. `Fail` means the broker's cross-match did not return a match). They are recorded verbatim and are **not** used as inputs to the independent archive queries below; compare them with the dossier table, and treat broker annotations as advisory. Here the broker's Gaia DR3 annotation is 'Fail' (no broker match), whereas the independent Gaia DR3 cone search finds source_id 3843602001678679936 at 0.157 arcsec; the broker annotation and the cone search answer different questions (broker cross-match criteria vs a positional cone), so both are reported.",
+      "level": 2
+    },
+    {
+      "title": "Time normalisation (MJD TAI -> UTC / TDB)",
+      "markdown": "| Quantity | Value | Note |\n| --- | --- | --- |\n| MJD (TAI) | 61395.359215336 | Input: alert midpointMjdTai (Rubin/Fink alert times are MJD TAI) |\n| JD (TAI) | 2461395.859215336 | MJD(TAI) + 2400000.5 |\n| JD (UTC) | 2461395.858787095 | TAI -> UTC (TAI - UTC = 37.000 s) |\n| MJD (UTC) | 61395.358787095 | JD(UTC) - 2400000.5 |\n| UTC (ISO) | 2026-12-21 08:36:39.205 | Calendar date in UTC |\n| JD (TDB) | 2461395.859587831 | UTC -> TDB (TDB - UTC = 69.184 s; TDB - TT = -0.402 ms) |\n| MJD (TDB) | 61395.359587831 | JD(TDB) - 2400000.5 |\n| TDB (ISO) | 2026-12-21 08:37:48.389 | Calendar date in TDB (for comparison with BJD/TDB ephemerides) |\n| TT - UTC | 69.184014 s | TT = TAI + 32.184 s |\n| TDB - UTC | 69.183612 s | TDB = TT + periodic terms (~1.7 ms amplitude) |\n\nEvidence: [EV-ALERT-0003](https://www.astropy.org/). The 37 s TAI-UTC offset matters whenever alert epochs are compared with UTC-based archives (MAST, MPC, Legacy Survey mjd_min/mjd_max) or TDB-based ephemerides (JPL Horizons, BJD): using MJD(TAI) as if it were UTC would shift the epoch by 37 s.",
+      "level": 2
+    },
+    {
+      "title": "Dossier: per-service results",
+      "markdown": "| Service | Status | Matches / rows | Nearest match (RA, Dec deg) | Sep (arcsec) | Key properties | Link |\n| --- | --- | --- | --- | --- | --- | --- |\n| Gaia DR3 (gaiadr3.gaia_source) | ok | 2 / 2 | 3843602001678679936 (137.314507, +1.299470) | 0.16 | parallax=1.088; parallax_error=0.1566; pmra=-2.637; pmdec=7.99; ruwe=0.9807 | [open](https://gea.esac.esa.int/archive/) |\n| Legacy Survey DR10 (Data Lab Tractor) | ok | 3 / 6 | 10995470819133901 (137.314507, +1.299470) | 0.16 | brickname=1373p012; objid=2509; type=PSF; mag_g=19.67; mag_r=18.24 | [open](https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10) |\n| NASA Exoplanet Archive (pscomppars) | empty | 0 / 0 | — | — | non-detection recorded as negative evidence (NEG-ALERT-0001) | [open](https://exoplanetarchive.ipac.caltech.edu/) |\n| MAST observations (CAOM cone) | ok | 72 / 72 | sdss_image_000308-6-0207 (137.310074, +1.320255) | 76.38 | collections: SWIFT 47, GALEX 6, HLSP 6, PS1 5, TESS 5, SDSS 3 | [open](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html) |\n\n*Matches / rows* = rows inside the search radius / raw rows returned by the archive. Separations are great-circle angles from the search centre. For MAST, rows are observations whose footprint overlaps the cone and the separation is that of the observation's field centre. Links: [fink_portal](https://lsst.fink-portal.org/) · [gaia_archive](https://gea.esac.esa.int/archive/) · [legacysurvey_viewer](https://www.legacysurvey.org/viewer?ra=137.3145255&dec=1.2995094&layer=ls-dr10) · [exoplanet_archive](https://exoplanetarchive.ipac.caltech.edu/) · [nea_overview](https://exoplanetarchive.ipac.caltech.edu/) · [mast_portal](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html)\n\n**Cross-matching across archives.** Cross-matching means finding the same physical object in independent catalogues using sky position (and optionally proper motion or colour). Because catalogues have different epochs, resolutions and uncertainties, a match is only as trustworthy as its separation relative to the combined astrometric errors and the local source density. AstroScout always reports the separation and the number of candidate counterparts so that chance alignments can be judged rather than assumed away. [ref](https://www.ivoa.net/documents/)\n\n**Cone searches and matching radii.** A cone search returns catalogue rows within an angular radius of a sky position. The radius must reflect the astrometric uncertainty of both catalogues, not be chosen to make a match appear: 1-2 arcsec is typical for matching a Gaia or Legacy Survey optical source to a star with a good position, while matching to a coarse catalogue (Hipparcos, ~1 mas-level formal but with epoch propagation over 25 yr) needs a few arcsec. AstroScout reports the actual angular separation for every match and never hides a mismatch behind the radius. [ref](https://gea.esac.esa.int/archive/)",
+      "level": 2
+    },
+    {
+      "title": "Gaia DR3 counterparts",
+      "markdown": "| source_id | Sep (arcsec) | RA (deg) | Dec (deg) | G (mag) | BP-RP | Parallax (mas) | pmRA (mas/yr) | pmDec (mas/yr) | RUWE |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 3843602001678679936 | 0.157 | 137.314507 | +1.299470 | 18.2 | 2 | 1.09 +/- 0.157 | -2.64 | 7.99 | 0.981 |\n| 3843601967318940288 | 11.489 | 137.311985 | +1.297577 | 20.54 | 1.25 | -0.799 +/- 1.1 | 3.14 | -3.34 | 1.08 |\n\n**Proper-motion propagation to the alert epoch.** Linear propagation of the nearest source from the Gaia DR3 reference epoch J2016.0 (JD 2457389.0) to the alert epoch (dt = +10.970 yr, total proper motion 92.3 mas) gives RA 137.3144990, Dec +1.2994943, i.e. a separation of **0.110 arcsec** from the alert position at the alert epoch (versus 0.157 arcsec at J2016.0). This is a diagnostic only: no perspective acceleration or parallax is applied, and the alert centroid has its own uncertainty.\n\nLink: <https://gea.esac.esa.int/archive/>. **Gaia astrometry.** Gaia measures parallaxes and proper motions of ~1.5 billion stars by scanning the sky repeatedly from the Sun-Earth L2 point; DR3 is based on 34 months of data. The five-parameter astrometric solution (RA, Dec, parallax, pmRA, pmDec) is accompanied by quality indicators: RUWE, astrometric excess noise, and the number of visibility periods. Gaia's microarcsecond-level astrometry reveals the reflex motion of stars orbited by massive companions, making it a powerful tool for brown-dwarf and giant-planet companion searches, though short-period small planets induce signals below Gaia's sensitivity. [ref](https://doi.org/10.1051/0004-6361/202243940) [ref](https://gea.esac.esa.int/archive/) **RUWE (renormalised unit-weight error).** RUWE is the square root of the reduced chi-square of the astrometric fit, renormalised so that a typical single star has RUWE ~ 1.0. Values above ~1.4 indicate that the five-parameter single-star model fits poorly, which is commonly caused by an unresolved binary companion (or occasionally by a crowded/blended source or poor astrometry). RUWE > 1.4 is a useful screening flag, not proof of a companion: follow-up with radial velocities, imaging or Hipparcos-Gaia acceleration analysis is needed to confirm one. [ref](https://www.cosmos.esa.int/web/gaia/dr3)",
+      "level": 3
+    },
+    {
+      "title": "Legacy Survey DR10 Tractor sources",
+      "markdown": "| ls_id | Sep (arcsec) | RA (deg) | Dec (deg) | Type | g | r | i | z | Brick | Coadd MJD range (UTC) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 10995470819133901 | 0.16 | 137.314507 | +1.299470 | PSF | 19.67 | 18.24 | 17.44 | 17.1 | 1373p012 | 58146.2 - 58923.2 |\n| 10995470819133845 | 11.49 | 137.311985 | +1.297577 | PSF | 22.01 | 20.62 | 19.75 | 19.37 | 1373p012 | 58146.2 - 58923.2 |\n| 10995470819134015 | 13.42 | 137.318010 | +1.300833 | SER | 21.64 | 20.38 | 19.95 | 19.67 | 1373p012 | 58146.2 - 59246.4 |\n\n6 Tractor row(s) were returned in the RA/Dec search box and 3 lie within 15 arcsec. The viewer link opens the DR10 griz layer at the alert position; each row's link opens the viewer at that source.\n\nViewer: <https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10>. **Legacy Survey DR10.** The DESI Legacy Imaging Surveys (BASS, MzLS, DECaLS) have been combined into public Data Releases; DR10 provides griz optical coadds and Tractor source catalogs over about 20,000 deg^2 at ~1 arcsec resolution, with depths of roughly 24-25 mag (AB) in g/r/z and ~23 in i. It is a static imaging survey (not a time-domain alert stream), so asteroids appear as occasional moving sources or streaks in individual exposures rather than as tracked light curves. Cutouts are served as FITS cubes with a TAN WCS; catalogs are hosted by NOIRLab Astro Data Lab. [ref](https://www.legacysurvey.org/dr10/description/) [ref](https://doi.org/10.3847/1538-3881/ab089d) **The Tractor source catalog.** The Tractor is the forward-modelling photometric pipeline used by the Legacy Survey: every source in a brick is modelled simultaneously (point sources, galaxies, and their blends) and fitted fluxes in g, r, i, z are stored as flux_g, flux_r, flux_i, flux_z (nanomaggies) and mag_g, mag_r, mag_i, mag_z (AB). Because sources are fitted jointly, Tractor photometry handles blending better than simple aperture photometry. Brick tables also provide the RA/Dec, type (PSF/DEV/EXP/REX), and quality flags. [ref](https://www.legacysurvey.org/dr10/description/)",
+      "level": 3
+    },
+    {
+      "title": "Known exoplanet host check (NASA Exoplanet Archive)",
+      "markdown": "**No confirmed exoplanet host within 15 arcsec.** pscomppars returned zero rows for the cone; the non-detection is recorded in the negative-evidence registry as `NEG-ALERT-0001`.\n\nArchive: <https://exoplanetarchive.ipac.caltech.edu/>. Query: `select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,sy_vmag,discoverymethod from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 137.3145255, 1.2995094, 0.0041667))`",
+      "level": 3
+    },
+    {
+      "title": "MAST observation coverage",
+      "markdown": "**Observations by collection**\n\n| obs_collection | Observations |\n| --- | --- |\n| SWIFT | 47 |\n| GALEX | 6 |\n| HLSP | 6 |\n| PS1 | 5 |\n| TESS | 5 |\n| SDSS | 3 |\n\n**Nearest distinct observations** (72 CAOM rows overlap the cone; field-centre separation from the alert position)\n\n| obs_id | Collection | Instrument | Target | Exptime (s) | Product | t_min (MJD) | t_max (MJD) | Field-centre sep (arcsec) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| sdss_image_000308-6-0207 | SDSS | SDSS Camera | 000308-6-0207 | 53.907 | image | 51140.501 | 51140.505 | 76.383 |\n| 00036200007 | SWIFT | UVOT | MOJB0906+015 | 203.26 | cube | 55265.513 | 55265.515 | 188.57 |\n| 00091939006 | SWIFT | UVOT | SDSS090910.09+012135 | 163.93 | cube | 56931.057 | 56931.801 | 195.91 |\n| 00036200006 | SWIFT | UVOT | MOJB0906+015 | 1574.2 | cube | 55264.165 | 55264.635 | 204.74 |\n| 00036200004 | SWIFT | UVOT | MOJB0906+015 | 8.5786 | cube | 55260.485 | 55260.486 | 215.05 |\n| hlsp_eleanor_tess_ffi_postcard-s0008-1-4-cal-1098-1510_tess_v2_pc | HLSP | Photometer | postcard-s0008-1-4-cal-1098-1510 | 1800 | image | 58516.86 | 58541.506 | 226.97 |\n\nService used: `Mast.Caom.Cone`. Counts are observation-level CAOM rows whose footprint overlaps the 15 arcsec cone; wide-field images (TESS FFIs, PS1 skycells, ...) overlap the cone without being targeted at this position.\n\nPortal: <https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html>",
+      "level": 3
+    },
+    {
+      "title": "Negative-evidence registry (this run)",
+      "markdown": "### NEG-ALERT-0001 — NASA Exoplanet Archive (pscomppars, confirmed planets): Is the search centre within 15 arcsec of a known confirmed exoplanet host star?\n\n- **Catalogue / source:** NASA Exoplanet Archive (https://exoplanetarchive.ipac.caltech.edu/)\n- **Citations:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)\n- **Search centre:** RA 137.3145254741, Dec 1.2995094105 (ICRS) · radius 15 arcsec\n- **Epoch / date of search:** 2026-12-21 08:36:39.205 UTC (alert midpointMjdTai; TAI - UTC = 37.000 s)\n- **Results returned:** 0\n- **Exact query URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Csy_vmag%2Cdiscoverymethod+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+137.3145255%2C+1.2995094%2C+0.0041667%29%29&format=json>\n- **Query parameters:** `{\"table\": \"pscomppars\", \"ADQL\": \"select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,sy_vmag,discoverymethod from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 137.3145255, 1.2995094, 0.0041667))\"}`\n- **Retrieved (UTC):** 2026-12-21T19:08:41Z\n- **Raw empty response:** `runs/alert_dossier/20261221T190830Z/negatives_raw/NEG-ALERT-0001_nea_pscomppars.json` · 4 bytes · SHA-256 `3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865`\n- **Excerpt:** `[]`\n- **Completeness note (what this non-detection implies):** pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive.\n- **Interpretation:** No confirmed exoplanet host within the search radius: the alert position is not coincident with a known confirmed planet host in the NASA Exoplanet Archive (pscomppars).\n- **Caveats:** The archive is updated as planets are confirmed; the cone is only a few arcseconds wide, so wide-separation companions and chance alignments are not probed.\n- **Links:** <https://exoplanetarchive.ipac.caltech.edu/>\n\nEach record above is a search that returned **zero** matches inside the cone. It stores the exact query URL, the search centre (ICRS), radius, epoch/date, a byte-exact copy of the raw empty response with its SHA-256, and a completeness note stating what the non-detection does and does not imply. Failed queries are never recorded as non-detections.",
+      "level": 2
+    },
+    {
+      "title": "Interpretation for astronomers",
+      "markdown": "- **Alert and epoch.** The alert diaSource 171369954921152518 (diaObject 171369954607628332) was detected in band i at MJD(TAI) 61395.359215 = 2026-12-21 08:36:39.205 UTC = 2026-12-21 08:37:48.389 TDB, 09h09m15.49s +01d17m58.2s (137.314525, +1.299509 deg), with PSF flux 30216.5 nJy (~20.2 AB mag) at SNR 7.184.\n- **Optical counterpart (Gaia DR3).** The nearest Gaia DR3 source (source_id 3843602001678679936, G = 18.2 mag, BP-RP = 2, parallax = 1.088 +/- 0.1566 mas, RUWE = 0.9807) lies 0.157 arcsec from the alert position. Linear proper-motion propagation from the Gaia epoch J2016.0 to the alert epoch (+10.97 yr, 92.3 mas total motion) changes the separation to 0.110 arcsec. RUWE <= 1.4 is consistent with a single-star astrometric solution. A sub-arcsecond coincidence with a star makes that star the natural candidate host/association for the alert, but positional coincidence alone does not prove it: check the difference-image centroid, proper motion and the alert's light curve.\n- **Archival imaging (Legacy Survey DR10).** 3 Tractor source(s) lie within 15 arcsec; the nearest (ls_id 10995470819133901, type PSF, g = 19.67, r = 18.24, i = 17.44, z = 17.1 mag) is 0.16 arcsec away. The DR10 coadds are static imaging from MJD 58146.2-58923.2 (UTC), years before the alert, so this is the quiescent field / possible host rather than a detection of the alert source. The Gaia DR3 and Legacy Survey DR10 nearest counterparts coincide (mutual separation 0.000 arcsec), so two independent catalogues identify the same source: Gaia G = 18.2 with BP-RP = 2 (a red star), Tractor r = 18.24 mag, type PSF.\n- **Known exoplanet host (NASA Exoplanet Archive).** No confirmed planet host in pscomppars lies within 15 arcsec (negative evidence); the position is not a known confirmed-planet system in the archive.\n- **Archival coverage (MAST).** 72 CAOM observation(s) have footprints overlapping the 15 arcsec cone (SWIFT 47, GALEX 6, HLSP 6, PS1 5, TESS 5, SDSS 3). These are archival observations of the field (wide-field survey images or nearby pointings), not detections of the alert source; no data products were downloaded in this run.\n- **Broker annotations.** Fink classifier scores carried by the alert: cats = 0.786, earlySNIa = -1.000 (not available), snnSnVsOthers = 0.766; selection tag 'extragalactic_new_candidate'. These are probabilistic broker outputs recorded as metadata, not classifications; the dossier does not use them to label the source.\n- **Broker cross-match annotations.** The alert carries Fink's own annotations (gaiadr3_DR3Name = 'Fail', gaiadr3_VarFlag = '0', simbad_otype = 'Fail'). They are recorded verbatim and are not used as inputs to the independent archive queries above; where they disagree with the cone searches, treat the broker annotation as advisory and inspect the archive rows. Here the broker's Gaia DR3 annotation is 'Fail' (no broker match), whereas the independent Gaia DR3 cone search finds source_id 3843602001678679936 at 0.157 arcsec; the broker annotation and the cone search answer different questions (broker cross-match criteria vs a positional cone), so both are reported.\n- **Solar System object.** alert metadata does not associate this alert with a known Solar System object (no ssObjectId); no SBDB/MPC cross-match is performed for a generic sky position. This is recorded as 'not queried', not as a negative result.\n- **What this dossier is and is not.** It is an evidence-backed positional cross-match: every archive answer, including empty ones, is preserved with its exact query, raw response and SHA-256. It is a triage starting point for follow-up (image inspection, light-curve extraction, spectroscopy), not a classification or a discovery.",
+      "level": 2
+    }
+  ],
+  "findings": {
+    "headers": [
+      "Service",
+      "Status",
+      "Matches / rows",
+      "Nearest",
+      "Sep (arcsec)",
+      "Key properties / note"
+    ],
+    "rows": [
+      [
+        "Gaia DR3 (gaiadr3.gaia_source)",
+        "ok",
+        "2 / 2",
+        "3843602001678679936",
+        "0.157",
+        "parallax=1.088; parallax_error=0.1566; pmra=-2.637; pmdec=7.99; ruwe=0.9807"
+      ],
+      [
+        "Legacy Survey DR10 (Data Lab Tractor)",
+        "ok",
+        "3 / 6",
+        "10995470819133901",
+        "0.157",
+        "brickname=1373p012; objid=2509; type=PSF; mag_g=19.67; mag_r=18.24"
+      ],
+      [
+        "NASA Exoplanet Archive (pscomppars)",
+        "empty",
+        "0 / 0",
+        "—",
+        "—",
+        "non-detection recorded as negative evidence (NEG-ALERT-0001)"
+      ],
+      [
+        "MAST observations (CAOM cone)",
+        "ok",
+        "72 / 72",
+        "nearest field centre: sdss_image_000308-6-0207 (SDSS)",
+        "76.4 (field centre)",
+        "collections: SWIFT 47, GALEX 6, HLSP 6, PS1 5, TESS 5, SDSS 3"
+      ]
+    ]
+  },
+  "limitations": [
+    "This dossier is a positional cross-match and triage product: it makes no classification or discovery claim, and a match (or non-match) is not proof of physical association or absence.",
+    "Broker classifier scores and tags are probabilistic Fink outputs recorded as metadata; a score of -1.0 means the classifier did not run / is not applicable.",
+    "Gaia DR3 positions refer to epoch J2016.0 (separation at J2016.0 is quoted first; linear proper-motion propagation to the alert epoch is a secondary diagnostic without perspective acceleration or parallax). The Gaia TAP query is capped at TOP 10 rows without ORDER BY distance.",
+    "Legacy Survey DR10 is static coadd imaging from an earlier epoch with no Galactic-plane coverage; a missing source can mean outside-footprint rather than faint. Data Lab TAP is slow and occasionally fails; failures are recorded, not hidden.",
+    "NASA Exoplanet Archive pscomppars lists confirmed planets only and stores host-star coordinates; no match does not exclude unconfirmed candidates or planets outside the cone.",
+    "MAST CAOM rows are archival observations whose footprints overlap the cone (including wide-field survey images not targeted at this position); no data products were downloaded or analysed, and counts are observation-level rows.",
+    "Alert metadata, fluxes and times are taken verbatim from the Fink alert payload at retrieval time; alerts can be revised by the broker, and the PSF flux is a difference-image flux, not a calibrated total flux.",
+    "No Solar System object cross-match (SBDB/MPC) is performed for a generic sky position; absence of ssObjectId in the alert is recorded as 'not queried', not as a negative result."
+  ],
+  "reproduction": [
+    "`python projects/alert_dossier/run.py` builds the demo dossier from the most recent Fink/LSST alert for the default tag (add `--offline` to reuse cached HTTP responses; `--tag TAG` selects another Fink tag).",
+    "`python projects/alert_dossier/run.py --ra RA --dec DEC --radius 15` builds a position-only dossier; `--alert-json FILE` builds one from a saved alert JSON.",
+    "`python projects/alert_dossier/run.py --serve 8765` exposes the same queries as `GET /health` and `GET /dossier?ra=<deg>&dec=<deg>&radius=<arcsec>`.",
+    "`python -m pytest projects/alert_dossier/tests -q` runs the synthetic unit tests and the HTTP API tests.",
+    "`python scripts/replay_run.py --project alert_dossier` re-executes the pipeline from `evidence_raw/` and compares `results.json` field by field; `python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "alert_dossier",
+    "data": [
+      {
+        "key": "fink_moller2021",
+        "short": "Moller et al. 2021",
+        "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+        "year": 2021,
+        "title": "fink, a new generation of broker for the LSST community",
+        "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+        "doi": "10.1093/mnras/staa3602",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1093/mnras/staa3602"
+      },
+      {
+        "key": "fink_lsst_api",
+        "short": "Fink/LSST API",
+        "authors": "Fink broker collaboration",
+        "year": 2026,
+        "title": "Fink/LSST public REST API (objects, sources, conesearch, SSO, SSoFT)",
+        "venue": "API documentation: https://api.lsst.fink-portal.org/",
+        "doi": null,
+        "url": "https://api.lsst.fink-portal.org/",
+        "type": "archive",
+        "verified_via": "official API endpoint (no DOI)",
+        "note": null,
+        "link": "https://api.lsst.fink-portal.org/"
+      },
+      {
+        "key": "rubin_alert_packets_2026",
+        "short": "Rubin Observatory 2026 (alert packets)",
+        "authors": "NSF-DOE Vera C. Rubin Observatory",
+        "year": 2026,
+        "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+        "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+        "doi": "10.71929/rubin/3020139",
+        "url": null,
+        "type": "data",
+        "verified_via": "DataCite DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.71929/rubin/3020139"
+      },
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      },
+      {
+        "key": "legacy_dey2019",
+        "short": "Dey et al. 2019",
+        "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+        "year": 2019,
+        "title": "Overview of the DESI Legacy Imaging Surveys",
+        "venue": "The Astronomical Journal 157, 168",
+        "doi": "10.3847/1538-3881/ab089d",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-3881/ab089d"
+      },
+      {
+        "key": "legacysurvey_dr10",
+        "short": "Legacy Survey DR10",
+        "authors": "Legacy Surveys project",
+        "year": 2023,
+        "title": "DESI Legacy Imaging Surveys Data Release 10 (griz imaging, Tractor catalogs, viewer and cutout service)",
+        "venue": "Data release: https://www.legacysurvey.org/dr10/description/",
+        "doi": null,
+        "url": "https://www.legacysurvey.org/dr10/description/",
+        "type": "data",
+        "verified_via": "official data release page (no DOI)",
+        "note": null,
+        "link": "https://www.legacysurvey.org/dr10/description/"
+      },
+      {
+        "key": "datalab",
+        "short": "NOIRLab Astro Data Lab",
+        "authors": "NOIRLab Astro Data Lab",
+        "year": 2026,
+        "title": "NOIRLab Astro Data Lab TAP service (Legacy Survey DR10 tables and cross-matches)",
+        "venue": "Service: https://datalab.noirlab.edu/",
+        "doi": null,
+        "url": "https://datalab.noirlab.edu/",
+        "type": "archive",
+        "verified_via": "official service page (no DOI)",
+        "note": null,
+        "link": "https://datalab.noirlab.edu/"
+      },
+      {
+        "key": "mast_archive",
+        "short": "MAST",
+        "authors": "Mikulski Archive for Space Telescopes (STScI)",
+        "year": 2026,
+        "title": "Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products",
+        "venue": "Archive: https://mast.stsci.edu/",
+        "doi": null,
+        "url": "https://mast.stsci.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI)",
+        "note": null,
+        "link": "https://mast.stsci.edu/"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "key": "jpl_sbdb",
+        "short": "JPL Small-Body Database",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+        "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "key": "mpc",
+        "short": "Minor Planet Center",
+        "authors": "Minor Planet Center (IAU)",
+        "year": 2026,
+        "title": "Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)",
+        "venue": "Service: https://www.minorplanetcenter.net/",
+        "doi": null,
+        "url": "https://www.minorplanetcenter.net/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://www.minorplanetcenter.net/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Alert-to-dossier cross-matching: Rubin/Fink alert position vs Gaia DR3, Legacy Survey DR10, known exoplanet hosts, MAST coverage and Solar System catalogues",
+        "refs": [
+          {
+            "key": "fink_moller2021",
+            "short": "Moller et al. 2021",
+            "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+            "year": 2021,
+            "title": "fink, a new generation of broker for the LSST community",
+            "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+            "doi": "10.1093/mnras/staa3602",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1093/mnras/staa3602"
+          },
+          {
+            "key": "rubin_alert_packets_2026",
+            "short": "Rubin Observatory 2026 (alert packets)",
+            "authors": "NSF-DOE Vera C. Rubin Observatory",
+            "year": 2026,
+            "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+            "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+            "doi": "10.71929/rubin/3020139",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.71929/rubin/3020139"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "mast_archive",
+            "short": "MAST",
+            "authors": "Mikulski Archive for Space Telescopes (STScI)",
+            "year": 2026,
+            "title": "Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products",
+            "venue": "Archive: https://mast.stsci.edu/",
+            "doi": null,
+            "url": "https://mast.stsci.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI)",
+            "note": null,
+            "link": "https://mast.stsci.edu/"
+          }
+        ]
+      },
+      {
+        "claim": "Alert time normalisation (Rubin MJD TAI to UTC/TDB) for comparison with other archives",
+        "refs": [
+          {
+            "key": "fink_moller2021",
+            "short": "Moller et al. 2021",
+            "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+            "year": 2021,
+            "title": "fink, a new generation of broker for the LSST community",
+            "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+            "doi": "10.1093/mnras/staa3602",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1093/mnras/staa3602"
+          },
+          {
+            "key": "astropy2022",
+            "short": "Astropy Collaboration 2022",
+            "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+            "year": 2022,
+            "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+            "venue": "The Astrophysical Journal 935, 167",
+            "doi": "10.3847/1538-4357/ac7c74",
+            "url": null,
+            "type": "software",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+          },
+          {
+            "key": "jpl_horizons",
+            "short": "JPL Horizons",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Horizons ephemeris system and API",
+            "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          }
+        ]
+      },
+      {
+        "claim": "Service outputs are positional cross-matches with separations and caveats, not classifications or discoveries",
+        "refs": [
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "fink_moller2021",
+      "fink_lsst_api",
+      "rubin_alert_packets_2026",
+      "gaia_dr3_2023",
+      "legacy_dey2019",
+      "legacysurvey_dr10",
+      "datalab",
+      "mast_archive",
+      "nasa_exoplanet_archive",
+      "jpl_sbdb",
+      "mpc",
+      "astropy2022",
+      "jpl_horizons",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
+  "sources": [
+    {
+      "key": "astropy",
+      "name": "Astropy (time scales, units, FITS, tables)",
+      "url": "https://www.astropy.org/",
+      "description": "Astropy core package used for time-scale conversions (UTC/TAI/TT/TDB/TCB), FITS and table I/O and WCS handling.",
+      "api": "https://docs.astropy.org/en/stable/time/",
+      "citation": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. 2022, ApJ 935, 167",
+      "doi": "10.3847/1538-4357/ac7c74",
+      "notes": null
+    },
+    {
+      "key": "datalab",
+      "name": "NOIRLab Astro Data Lab",
+      "url": "https://datalab.noirlab.edu/",
+      "description": "NOIRLab's science platform hosting the Legacy Survey DR10 Tractor catalogs (ls_dr10.tractor, ls_dr10.bricks, ...) and pre-computed cross-match tables (e.g. ls_dr10.x1p5__tractor__gaia_dr3__gaia_source) via TAP.",
+      "api": "https://datalab.noirlab.edu/tap/sync",
+      "citation": "NOIRLab Astro Data Lab (Legacy Survey DR10 tables)",
+      "doi": null,
+      "notes": "TAP requires REQUEST=doQuery&LANG=ADQL; JSON output is not supported -- use FORMAT=votable and parse the VOTable."
+    },
+    {
+      "key": "exoplanet_archive",
+      "name": "NASA Exoplanet Archive",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "description": "NASA's authoritative archive of confirmed exoplanets, candidates (TESS TOI, Kepler KOI) and host-star properties. The `ps` table is the confirmed-planet table; `toi` is the TESS Project Candidates table; `CUMULATIVE` is the cumulative Kepler KOI table.",
+      "api": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "citation": "NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)",
+      "doi": null,
+      "notes": "TAP queries use ?query=<ADQL>&format=json. The archive is updated continuously; record retrieval timestamps with every result."
+    },
+    {
+      "key": "fink_lsst",
+      "name": "Fink/LSST public API",
+      "url": "https://api.lsst.fink-portal.org/",
+      "description": "Community alert broker Fink's public REST API for Rubin/LSST alerts: /api/v1/objects, /sources, /conesearch, /explore, /tags, /sso, /ssoft, /resolver. No authentication is required for the read endpoints used here.",
+      "api": "https://api.lsst.fink-portal.org/swagger.json",
+      "citation": "Fink broker (Moller et al. 2021, MNRAS 501, 3272) -- Fink/LSST API",
+      "doi": "10.1093/mnras/staa3385",
+      "notes": "Read endpoints are public. Some endpoints are slow or return the doc string when called without required parameters; always check the response content type."
+    },
+    {
+      "key": "gaia_archive",
+      "name": "Gaia Archive (ESA/DPAC)",
+      "url": "https://gea.esac.esa.int/archive/",
+      "description": "Official Gaia TAP archive. Tables used: gaiadr3.gaia_source (5-parameter astrometric solutions, RUWE, excess noise), gaiadr3.nss_two_body_orbit (astrometric/orbital non-single-star solutions), gaiadr3.sso_observation (Solar System object astrometry), gaiadr3.hipparcos2_best_neighbour (Hipparcos-2 cross-match).",
+      "api": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "citation": "Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/",
+      "doi": null,
+      "notes": "TAP queries use REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=<adql>. Long queries may time out; filter with TOP and indexed columns."
+    },
+    {
+      "key": "mast",
+      "name": "Mikulski Archive for Space Telescopes (MAST)",
+      "url": "https://mast.stsci.edu/",
+      "description": "STScI archive hosting TESS, Kepler, JWST and Hubble data products. The CAOM API (Mast.Caom.Filtered) lists observations and the Download API returns FITS products.",
+      "api": "https://mast.stsci.edu/api/v0/invoke",
+      "citation": "Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute",
+      "doi": null,
+      "notes": "API requests are JSON POSTs to /api/v0/invoke with {'request': <json string>}. Product files are fetched from https://mast.stsci.edu/api/v0.1/Download/file?uri=<dataURL>."
+    }
+  ],
+  "evidence_count": 7,
+  "results": {
+    "project": "alert_dossier",
+    "run_id": "20261221T190830Z",
+    "mode": "alert",
+    "verdict": "alert_dossier_built",
+    "target": {
+      "ra": 137.3145254741,
+      "dec": 1.2995094105,
+      "frame": "ICRS",
+      "radius_arcsec": 15.0,
+      "ra_hms": "09h09m15.49s",
+      "dec_dms": "+01d17m58.2s",
+      "label": "RA 137.314525, Dec +1.299509 (ICRS)"
+    },
+    "alert": {
+      "dia_object_id": 171369954607628332,
+      "dia_source_id": 171369954921152518,
+      "ra": 137.3145254741,
+      "dec": 1.2995094105,
+      "ra_err_deg": 1.56135e-05,
+      "dec_err_deg": 1.73598e-05,
+      "midpoint_mjd_tai": 61395.3592153359,
+      "band": "i",
+      "psf_flux_njy": 30216.494,
+      "psf_flux_err_njy": 4043.5833,
+      "psf_ab_mag": 20.199389819944948,
+      "psf_ab_mag_err": 0.14529365272375253,
+      "ap_flux_njy": 11926.153,
+      "ap_flux_err_njy": 9327.586,
+      "snr": 7.1841574,
+      "snr_definition": "r:snr (provided in alert)",
+      "visit": 2026122000541,
+      "detector": 8,
+      "exposure_time_s": 30.0,
+      "observation_reason": "singles_i",
+      "reliability": 0.9999578,
+      "reliability_version": "0.3",
+      "extendedness": 0.44754547,
+      "is_dipole": false,
+      "is_negative": false,
+      "glint_trail": false,
+      "ss_object_id": 0,
+      "has_sso_association": false,
+      "classifiers": {
+        "cats": {
+          "class": 11,
+          "score": 0.7855969
+        },
+        "earlySNIa": {
+          "score": -1.0
+        },
+        "snnSnVsOthers": {
+          "score": 0.76589745
+        }
+      },
+      "classification_scores": {
+        "cats": 0.7855969,
+        "earlySNIa": -1.0,
+        "snnSnVsOthers": 0.76589745
+      },
+      "classification_labels": {
+        "cats": 11
+      },
+      "scores_not_available": [
+        "earlySNIa"
+      ],
+      "broker_crossmatches": {
+        "gaiadr3_DR3Name": "Fail",
+        "gaiadr3_VarFlag": "0",
+        "simbad_otype": "Fail"
+      },
+      "tags": [],
+      "source_tag": "extragalactic_new_candidate",
+      "schema_prefixes": [
+        "f",
+        "r"
+      ],
+      "n_keys": 144,
+      "fink_versions": {
+        "broker": "5.0rc0",
+        "science": "9.7.0",
+        "lsst_schema": "lsst.v11_2"
+      },
+      "field_keys": {
+        "ra": "r:ra",
+        "dec": "r:dec",
+        "midpointMjdTai": "r:midpointMjdTai",
+        "diaObjectId": "r:diaObjectId",
+        "diaSourceId": "r:diaSourceId",
+        "band": "r:band",
+        "psfFlux": "r:psfFlux",
+        "psfFluxErr": "r:psfFluxErr",
+        "apFlux": "r:apFlux",
+        "snr": "r:snr",
+        "ssObjectId": "r:ssObjectId"
+      }
+    },
+    "time_normalisation": {
+      "input_scale": "MJD(TAI)",
+      "mjd_tai": 61395.3592153359,
+      "tai_jd": 2461395.859215336,
+      "utc_jd": 2461395.858787095,
+      "tdb_jd": 2461395.8595878314,
+      "utc_mjd": 61395.358787095174,
+      "tdb_mjd": 61395.35958783142,
+      "utc_iso": "2026-12-21 08:36:39.205",
+      "tdb_iso": "2026-12-21 08:37:48.389",
+      "tai_minus_utc_s": 37.0,
+      "tt_minus_utc_s": 69.184014,
+      "tdb_minus_utc_s": 69.183612,
+      "tdb_minus_tt_ms": -0.402331,
+      "utc_minus_tai_s": -37.0,
+      "mjd_tai_minus_mjd_utc": 0.00042824074625968933,
+      "conversion": "JD(TAI) = MJD(TAI) + 2400000.5; JD(UTC) = tai_to_utc_jd(JD TAI); JD(TDB) = utc_to_tdb_jd(JD UTC)  [astroscout_core.time_audit / astropy.time]"
+    },
+    "services": {
+      "gaia_archive": {
+        "label": "Gaia DR3 (gaiadr3.gaia_source)",
+        "status": "ok",
+        "n_results": 2,
+        "n_matches": 2,
+        "radius_arcsec": 15.0,
+        "nearest": {
+          "id": "3843602001678679936",
+          "ra": 137.3145070573506,
+          "dec": 1.2994699279378186,
+          "separation_arcsec": 0.1568,
+          "properties": {
+            "parallax": 1.0884995189668178,
+            "parallax_error": 0.15655078,
+            "pmra": -2.6366282866285866,
+            "pmdec": 7.990183682220886,
+            "ruwe": 0.9806689,
+            "phot_g_mean_mag": 18.200684,
+            "bp_rp": 1.9997978
+          },
+          "link": null
+        },
+        "matches": [
+          {
+            "id": "3843602001678679936",
+            "ra": 137.3145070573506,
+            "dec": 1.2994699279378186,
+            "separation_arcsec": 0.1568,
+            "properties": {
+              "parallax": 1.0884995189668178,
+              "parallax_error": 0.15655078,
+              "pmra": -2.6366282866285866,
+              "pmdec": 7.990183682220886,
+              "ruwe": 0.9806689,
+              "phot_g_mean_mag": 18.200684,
+              "bp_rp": 1.9997978
+            },
+            "link": null
+          },
+          {
+            "id": "3843601967318940288",
+            "ra": 137.31198485219508,
+            "dec": 1.2975770926301897,
+            "separation_arcsec": 11.4892,
+            "properties": {
+              "parallax": -0.7994510702452339,
+              "parallax_error": 1.1026701,
+              "pmra": 3.1371994164712538,
+              "pmdec": -3.3443326415976937,
+              "ruwe": 1.0765146,
+              "phot_g_mean_mag": 20.53665,
+              "bp_rp": 1.2536812
+            },
+            "link": null
+          }
+        ],
+        "link": "https://gea.esac.esa.int/archive/",
+        "negative": false,
+        "negative_id": null,
+        "epoch_propagation": {
+          "gaia_epoch_year": 2016.0,
+          "gaia_epoch_jd": 2457389.0,
+          "dt_yr": 10.9702,
+          "ra_at_alert_epoch": 137.31449902075852,
+          "dec_at_alert_epoch": 1.299494276205898,
+          "displacement_mas": 92.303,
+          "separation_at_alert_epoch_arcsec": 0.1097
+        }
+      },
+      "datalab": {
+        "label": "Legacy Survey DR10 (Data Lab Tractor)",
+        "status": "ok",
+        "n_results": 6,
+        "n_matches": 3,
+        "radius_arcsec": 15.0,
+        "nearest": {
+          "id": "10995470819133901",
+          "ra": 137.3145070573506,
+          "dec": 1.299469927937819,
+          "separation_arcsec": 0.1568,
+          "properties": {
+            "brickname": "1373p012",
+            "objid": 2509,
+            "type": "PSF",
+            "mag_g": 19.67061424255371,
+            "mag_r": 18.240562438964844,
+            "mag_i": 17.44124412536621,
+            "mag_z": 17.1009578704834,
+            "flux_r": 50.556243896484375,
+            "mjd_min": 58146.23270997074,
+            "mjd_max": 58923.18781646074
+          },
+          "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10"
+        },
+        "matches": [
+          {
+            "id": "10995470819133901",
+            "ra": 137.3145070573506,
+            "dec": 1.299469927937819,
+            "separation_arcsec": 0.1568,
+            "properties": {
+              "brickname": "1373p012",
+              "objid": 2509,
+              "type": "PSF",
+              "mag_g": 19.67061424255371,
+              "mag_r": 18.240562438964844,
+              "mag_i": 17.44124412536621,
+              "mag_z": 17.1009578704834,
+              "flux_r": 50.556243896484375,
+              "mjd_min": 58146.23270997074,
+              "mjd_max": 58923.18781646074
+            },
+            "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10"
+          },
+          {
+            "id": "10995470819133845",
+            "ra": 137.3119848521951,
+            "dec": 1.29757709263019,
+            "separation_arcsec": 11.4892,
+            "properties": {
+              "brickname": "1373p012",
+              "objid": 2453,
+              "type": "PSF",
+              "mag_g": 22.00598907470703,
+              "mag_r": 20.623647689819336,
+              "mag_i": 19.752668380737305,
+              "mag_z": 19.37486457824707,
+              "flux_r": 5.630421161651611,
+              "mjd_min": 58146.23270997074,
+              "mjd_max": 58923.18781646074
+            },
+            "link": "https://www.legacysurvey.org/viewer?ra=137.3119849&dec=1.2975771&layer=ls-dr10"
+          },
+          {
+            "id": "10995470819134015",
+            "ra": 137.3180104569552,
+            "dec": 1.300832653599414,
+            "separation_arcsec": 13.4169,
+            "properties": {
+              "brickname": "1373p012",
+              "objid": 2623,
+              "type": "SER",
+              "mag_g": 21.642736434936523,
+              "mag_r": 20.377445220947266,
+              "mag_i": 19.951953887939453,
+              "mag_z": 19.666820526123047,
+              "flux_r": 7.063526153564453,
+              "mjd_min": 58146.23270997074,
+              "mjd_max": 59246.37068854074
+            },
+            "link": "https://www.legacysurvey.org/viewer?ra=137.3180105&dec=1.3008327&layer=ls-dr10"
+          }
+        ],
+        "link": "https://www.legacysurvey.org/viewer?ra=137.3145071&dec=1.2994699&layer=ls-dr10",
+        "negative": false,
+        "negative_id": null
+      },
+      "exoplanet_archive": {
+        "label": "NASA Exoplanet Archive (pscomppars)",
+        "status": "empty",
+        "n_results": 0,
+        "n_matches": 0,
+        "radius_arcsec": 15.0,
+        "nearest": null,
+        "matches": [],
+        "link": "https://exoplanetarchive.ipac.caltech.edu/",
+        "negative": true,
+        "negative_id": "NEG-ALERT-0001",
+        "negative_question": "Is the search centre within 15 arcsec of a known confirmed exoplanet host star?",
+        "negative_completeness_note": "pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive."
+      },
+      "mast": {
+        "label": "MAST observations (CAOM cone)",
+        "status": "ok",
+        "n_results": 72,
+        "n_matches": 72,
+        "radius_arcsec": 15.0,
+        "nearest": {
+          "id": "sdss_image_000308-6-0207",
+          "ra": 137.310074218,
+          "dec": 1.32025484925,
+          "separation_arcsec": 76.3825,
+          "properties": {
+            "obs_collection": "SDSS",
+            "instrument_name": "SDSS Camera",
+            "target_name": "000308-6-0207",
+            "t_exptime": 53.907456,
+            "proposal_id": "N/A",
+            "dataproduct_type": "image"
+          },
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+        },
+        "matches": [
+          {
+            "id": "sdss_image_000308-6-0207",
+            "ra": 137.310074218,
+            "dec": 1.32025484925,
+            "separation_arcsec": 76.3825,
+            "properties": {
+              "obs_collection": "SDSS",
+              "instrument_name": "SDSS Camera",
+              "target_name": "000308-6-0207",
+              "t_exptime": 53.907456,
+              "proposal_id": "N/A",
+              "dataproduct_type": "image"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 203.257035706923,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 70.6480817687954,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 70.6263500106901,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 283.232921714303,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 70.637215919075,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00036200007",
+            "ra": 137.285478364214,
+            "dec": 1.34310491147967,
+            "separation_arcsec": 188.5745,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "MOJB0906+015",
+              "t_exptime": 141.50243804329,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00091939006",
+            "ra": 137.29890057485102,
+            "dec": 1.35163832688313,
+            "separation_arcsec": 195.9085,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "SDSS090910.09+012135",
+              "t_exptime": 163.9260451921458,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00091939006",
+            "ra": 137.29890057485102,
+            "dec": 1.35163832688313,
+            "separation_arcsec": 195.9085,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "SDSS090910.09+012135",
+              "t_exptime": 163.9477966615431,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          {
+            "id": "00091939006",
+            "ra": 137.29890057485102,
+            "dec": 1.35163832688313,
+            "separation_arcsec": 195.9085,
+            "properties": {
+              "obs_collection": "SWIFT",
+              "instrument_name": "UVOT",
+              "target_name": "SDSS090910.09+012135",
+              "t_exptime": 163.90435279795977,
+              "proposal_id": null,
+              "dataproduct_type": "cube"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          }
+        ],
+        "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html",
+        "negative": false,
+        "negative_id": null,
+        "n_observations": 72,
+        "by_collection": [
+          [
+            "SWIFT",
+            47
+          ],
+          [
+            "GALEX",
+            6
+          ],
+          [
+            "HLSP",
+            6
+          ],
+          [
+            "PS1",
+            5
+          ],
+          [
+            "TESS",
+            5
+          ],
+          [
+            "SDSS",
+            3
+          ]
+        ],
+        "examples": [
+          {
+            "obs_id": "sdss_image_000308-6-0207",
+            "obs_collection": "SDSS",
+            "target_name": "000308-6-0207",
+            "instrument_name": "SDSS Camera",
+            "proposal_id": "N/A",
+            "t_exptime": 53.907456,
+            "dataproduct_type": "image",
+            "t_min": 51140.50120601852,
+            "t_max": 51140.505147077034,
+            "s_ra": 137.310074218,
+            "s_dec": 1.32025484925,
+            "separation_arcsec": 76.383
+          },
+          {
+            "obs_id": "00036200007",
+            "obs_collection": "SWIFT",
+            "target_name": "MOJB0906+015",
+            "instrument_name": "UVOT",
+            "proposal_id": null,
+            "t_exptime": 203.257035706923,
+            "dataproduct_type": "cube",
+            "t_min": 55265.5128819,
+            "t_max": 55265.5152662,
+            "s_ra": 137.285478364214,
+            "s_dec": 1.34310491147967,
+            "separation_arcsec": 188.575
+          },
+          {
+            "obs_id": "00091939006",
+            "obs_collection": "SWIFT",
+            "target_name": "SDSS090910.09+012135",
+            "instrument_name": "UVOT",
+            "proposal_id": null,
+            "t_exptime": 163.9260451921458,
+            "dataproduct_type": "cube",
+            "t_min": 56931.056794,
+            "t_max": 56931.8010069,
+            "s_ra": 137.29890057485102,
+            "s_dec": 1.35163832688313,
+            "separation_arcsec": 195.909
+          },
+          {
+            "obs_id": "00036200006",
+            "obs_collection": "SWIFT",
+            "target_name": "MOJB0906+015",
+            "instrument_name": "UVOT",
+            "proposal_id": null,
+            "t_exptime": 1574.2488471310098,
+            "dataproduct_type": "cube",
+            "t_min": 55264.1652894,
+            "t_max": 55264.6354051,
+            "s_ra": 137.285041215315,
+            "s_dec": 1.34814744511582,
+            "separation_arcsec": 204.742
+          },
+          {
+            "obs_id": "00036200004",
+            "obs_collection": "SWIFT",
+            "target_name": "MOJB0906+015",
+            "instrument_name": "UVOT",
+            "proposal_id": null,
+            "t_exptime": 8.57855080893684,
+            "dataproduct_type": "cube",
+            "t_min": 55260.4854167,
+            "t_max": 55260.4855208,
+            "s_ra": 137.28400520255298,
+            "s_dec": 1.3508665048922,
+            "separation_arcsec": 215.054
+          },
+          {
+            "obs_id": "hlsp_eleanor_tess_ffi_postcard-s0008-1-4-cal-1098-1510_tess_v2_pc",
+            "obs_collection": "HLSP",
+            "target_name": "postcard-s0008-1-4-cal-1098-1510",
+            "instrument_name": "Photometer",
+            "proposal_id": "",
+            "t_exptime": 1800.0,
+            "dataproduct_type": "image",
+            "t_min": 58516.86026016,
+            "t_max": 58541.50585597,
+            "s_ra": 137.338931809466,
+            "s_dec": 1.24137614871355,
+            "separation_arcsec": 226.967
+          }
+        ],
+        "service_used": "Mast.Caom.Cone"
+      }
+    },
+    "service_counts": {
+      "ok": 3,
+      "empty": 1,
+      "failed": 0,
+      "total": 4
+    },
+    "links": {
+      "fink_portal": "https://lsst.fink-portal.org/",
+      "gaia_archive": "https://gea.esac.esa.int/archive/",
+      "legacysurvey_viewer": "https://www.legacysurvey.org/viewer?ra=137.3145255&dec=1.2995094&layer=ls-dr10",
+      "exoplanet_archive": "https://exoplanetarchive.ipac.caltech.edu/",
+      "nea_overview": "https://exoplanetarchive.ipac.caltech.edu/",
+      "mast_portal": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+    },
+    "negatives": [
+      {
+        "service": "exoplanet_archive",
+        "catalogue": "NASA Exoplanet Archive (pscomppars, confirmed planets)",
+        "question": "Is the search centre within 15 arcsec of a known confirmed exoplanet host star?",
+        "radius_arcsec": 15.0,
+        "completeness_note": "pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive."
+      }
+    ],
+    "negative_ids": [
+      "NEG-ALERT-0001"
+    ],
+    "n_negatives": 1,
+    "not_queried": [
+      {
+        "item": "solar_system_crossmatch",
+        "status": "not_queried",
+        "reason": "alert metadata does not associate this alert with a known Solar System object (no ssObjectId); no SBDB/MPC cross-match is performed for a generic sky position"
+      },
+      {
+        "item": "other_fink_alerts",
+        "status": "not_queried",
+        "reason": "no Fink conesearch for other alerts at this position is performed; only the supplied alert (if any) is used"
+      }
+    ],
+    "caveats": [
+      "Broker classifier scores and tags are probabilistic outputs of Fink's science modules; they are recorded as metadata and are not treated as classifications or confirmed nature.",
+      "A classifier score of -1.0 is Fink's sentinel for a classifier that did not run or is not applicable at this epoch.",
+      "Positional coincidence (a small separation in arcseconds) is not proof of physical association; judge each match against the astrometric uncertainties and the local source density.",
+      "Gaia DR3 positions refer to epoch J2016.0; Legacy Survey DR10 is static coadd imaging from an earlier epoch; MAST rows are archival observations whose footprints overlap the cone, not detections of the alert source.",
+      "Non-detections are recorded in the negative-evidence registry with their search footprints and completeness notes; an empty result reflects catalogue limits (Gaia depth, Legacy Survey footprint, confirmed-planet-only archive) rather than a failed query.",
+      "This dossier is a cross-match and triage product: it makes no classification or discovery claim.",
+      "Alert metadata (position, flux, time) is taken verbatim from the Fink alert payload; the PSF flux is a difference-image flux in nJy, not a calibrated total flux of a static source, and the alert is a single-epoch detection whose reality and nature require independent vetting."
+    ],
+    "evidence_ids": [
+      "EV-ALERT-0001",
+      "EV-ALERT-0002",
+      "EV-ALERT-0003",
+      "EV-ALERT-0004",
+      "EV-ALERT-0005",
+      "EV-ALERT-0006",
+      "EV-ALERT-0007"
+    ],
+    "source_keys": [
+      "astropy",
+      "datalab",
+      "exoplanet_archive",
+      "fink_lsst",
+      "gaia_archive",
+      "mast"
+    ],
+    "artifacts": {
+      "report": "report.md",
+      "report_json": "report.json",
+      "evidence": "evidence.md",
+      "evidence_register": "evidence.json",
+      "negatives": "negatives.md",
+      "negatives_registry": "negatives.json",
+      "log": "log.md",
+      "results": "results.json"
+    }
+  },
+  "extra": {
+    "verdict": "alert_dossier_built",
+    "negatives": [
+      {
+        "negative_id": "NEG-ALERT-0001",
+        "service": "exoplanet_archive",
+        "catalogue": "NASA Exoplanet Archive (pscomppars, confirmed planets)",
+        "question": "Is the search centre within 15 arcsec of a known confirmed exoplanet host star?",
+        "radius_arcsec": 15.0,
+        "completeness_note": "pscomppars contains only confirmed planets with published composite parameters; unconfirmed candidates (TESS TOI, Kepler KOI) and hosts not yet in the archive are not included, and the stored coordinates are host-star positions. A non-detection means this position is not a known confirmed-planet system in the archive."
+      }
+    ],
+    "not_queried": [
+      {
+        "item": "solar_system_crossmatch",
+        "status": "not_queried",
+        "reason": "alert metadata does not associate this alert with a known Solar System object (no ssObjectId); no SBDB/MPC cross-match is performed for a generic sky position"
+      },
+      {
+        "item": "other_fink_alerts",
+        "status": "not_queried",
+        "reason": "no Fink conesearch for other alerts at this position is performed; only the supplied alert (if any) is used"
+      }
+    ]
+  }
+}

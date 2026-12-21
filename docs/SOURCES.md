@@ -310,3 +310,35 @@ Every evidence record cites one of these sources. The registry is defined in `as
 - **Landing page:** <https://cds.unistra.fr/cgi-bin/nph-sesame>
 - **What it is:** CDS name resolver that maps object names to coordinates and cross-identifications.
 - **Access notes:** Not reachable from the build environment at time of writing.
+
+## `astropy` — Astropy (time scales, units, FITS, tables)
+
+- **Landing page:** <https://www.astropy.org/>
+- **API endpoint used:** `https://docs.astropy.org/en/stable/time/`
+- **Citation:** Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. 2022, ApJ 935, 167
+- **DOI:** [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- **What it is:** Astropy core package used for time-scale conversions (UTC/TAI/TT/TDB/TCB), FITS and table I/O and WCS handling.
+
+## `arxiv` — arXiv API
+
+- **Landing page:** <https://arxiv.org/>
+- **API endpoint used:** `https://export.arxiv.org/api/query`
+- **Citation:** arXiv (Cornell University), API: https://info.arxiv.org/help/api/index.html
+- **What it is:** arXiv Atom API for searching preprints by title/abstract/author; used by the literature-prior check to find prior work on a named object.
+- **Access notes:** Queries are rate-limited; the pipeline waits between requests and stores the raw Atom XML as evidence.
+
+## `openalex` — OpenAlex
+
+- **Landing page:** <https://openalex.org/>
+- **API endpoint used:** `https://api.openalex.org/works`
+- **Citation:** OpenAlex (OurResearch), https://openalex.org/
+- **What it is:** Open scholarly catalogue of works, authors, venues and DOIs; used for literature search and for DOI metadata verification.
+- **Access notes:** A free API key is recommended for higher daily budgets; without one the shared budget may rate-limit (HTTP 429).
+
+## `crossref` — Crossref REST API
+
+- **Landing page:** <https://www.crossref.org/>
+- **API endpoint used:** `https://api.crossref.org/works`
+- **Citation:** Crossref, https://www.crossref.org/
+- **What it is:** DOI registration agency metadata API; used as an additional literature/DOI lookup.
+- **Access notes:** Can rate-limit (HTTP 429) from shared IPs; the pipeline treats 429 as a recorded caveat.

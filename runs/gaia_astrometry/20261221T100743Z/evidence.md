@@ -1,6 +1,6 @@
 # Evidence register — gaia_astrometry
 
-Run directory: `runs/gaia_astrometry/20261221T100743Z` · 22 evidence items · generated 2026-12-21T14:53:25Z
+Run directory: `runs/gaia_astrometry/20261221T100743Z` · 22 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 

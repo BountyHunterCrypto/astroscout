@@ -1,6 +1,6 @@
 # Evidence register — legacysurvey_asteroids
 
-Run directory: `runs/legacysurvey_asteroids/20261221T095826Z` · 36 evidence items · generated 2026-12-21T14:53:24Z
+Run directory: `runs/legacysurvey_asteroids/20261221T095826Z` · 36 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 

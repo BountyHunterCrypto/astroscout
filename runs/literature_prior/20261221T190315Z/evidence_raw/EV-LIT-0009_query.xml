@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/P3wvQL3bMb+2D4O6gS412QkwRjU</id>
+  <title>arXiv Query: search_query=all:"(433) Eros"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-21T18:49:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22(433)+Eros%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>30</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1609.06909v1</id>
+    <title>The Surface Roughness of (433) Eros as Measured by Thermal-Infrared Beaming</title>
+    <updated>2016-09-22T10:53:30Z</updated>
+    <link href="https://arxiv.org/abs/1609.06909v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.06909v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In planetary science, surface roughness is regarded to be a measure of surface irregularity at small spatial scales, and causes the thermal-infrared beaming effect (i.e. re-radiation of absorbed sunlight back towards to the Sun). Typically, surface roughness exhibits a degeneracy with thermal inertia when thermophysical models are fitted to disc-integrated thermal-infrared observations of asteroids because of this effect. In this work, it is demonstrated how surface roughness can be constrained for near-Earth asteroid (433) Eros (i.e. the target of NASA's NEAR Shoemaker mission) when using the Advanced Thermophysical Model with thermal-infrared observations taken during an "almost pole-on" illumination and viewing geometry. It is found that the surface roughness of (433) Eros is characterised by an RMS slope of 38 $\pm$ 8° at the 0.5-cm spatial scale associated with its thermal-infrared beaming effect. This is slightly greater than the RMS slope of 25 $\pm$ 5° implied by the NEAR Shoemaker laser ranging results when extrapolated to this spatial scale, and indicates that other surface shaping processes might operate, in addition to collisions and gravity, at spatial scales under one metre in order to make asteroid surfaces rougher. For other high obliquity asteroids observed during "pole-on" illumination conditions, the thermal-infrared beaming effect allows surface roughness to be constrained when the sub-solar latitude is greater than 60°, and if the asteroids are observed at phase angles of less than 40°. They will likely exhibit NEATM beaming parameters that are lower than expected for a typical asteroid at all phase angles up to 100°.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-09-22T10:53:30Z</published>
+    <arxiv:comment>23 pages, 8 figures, 2 tables. Accepted by MNRAS</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Ben Rozitis</name>
+    </author>
+    <arxiv:doi>10.1093/mnras/stw2400</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/stw2400" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/9812235v1</id>
+    <title>1620 Geographos and 433 Eros: Shaped by Planetary Tides?</title>
+    <updated>1998-12-11T20:04:05Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/9812235v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/9812235v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Until recently, most asteroids were thought to be solid bodies whose shapes were determined largely by collisions with other asteroids. It now seems that many asteroids are little more than rubble piles, held together by self-gravity; this means that their shapes may be strongly distorted by tides during close encounters with planets. Here we report on numerical simulations of encounters between a ellipsoid-shaped rubble-pile asteroid and the Earth. After an encounter, many of the simulated asteroids develop the same rotation rate and distinctive shape (i.e., highly elongated with a single convex side, tapered ends, and small protuberances swept back against the rotation direction) as 1620 Geographos. Since our numerical studies show that these events occur with some frequency, we suggest that Geographos may be a tidally distorted object. In addition, our work shows that 433 Eros, which will be visited by the NEAR spacecraft in 1999, is much like Geographos, which suggests that it too may have been molded by tides in the past.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-12-11T20:04:05Z</published>
+    <arxiv:comment>Accepted to AJ, 30 pages, 5 postscript figures, LaTeX, aasms4.sty</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <author>
+      <name>W. F. Bottke,</name>
+      <arxiv:affiliation>Cornell</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. C. Richardson</name>
+    </author>
+    <author>
+      <name>P. Michel</name>
+    </author>
+    <author>
+      <name>S. Love</name>
+    </author>
+    <arxiv:doi>10.1086/300811</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1086/300811" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.04017v1</id>
+    <title>Capillary Action in a Crack on the Surface of Asteroids with an Application to 433 Eros</title>
+    <updated>2016-04-14T02:33:15Z</updated>
+    <link href="https://arxiv.org/abs/1604.04017v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.04017v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Some asteroids contain water ice, and a space mission landing on an asteroid may take liquid to the surface of the asteroid. Gas pressure is very weak on the surface of asteroids. Here we consider the capillary action in a crack on the surface of irregular asteroids. The crack is modelled as a capillary which has a fixed radius. An asteroid s irregular gravitational potential influences the height of the liquid in the capillary. The height of the liquid in the capillary on the surface of such asteroids is derived from the asteroid s irregular gravitational potential. Capillary mechanisms are expected to produce an inhomogeneaous distribution of emergent liquid on the surface. This result is applied to asteroid 433 Eros, which has an irregular, elongated, and concave shape. Two cases are considered 1) we calculate the height of the liquid in the capillary when the direction of the capillary is perpendicular to the local surface of the asteroid; 2) we calculate the height of the liquid in the capillary when the direction of the capillary is parallel to the vector from the center of mass to the surface position. The projected height in the capillary on the local surface of the asteroid seems to depend on the assumed direction of the capillary.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-14T02:33:15Z</published>
+    <arxiv:comment>4 figures in New Astronomy (2016)</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Yu Jiang</name>
+    </author>
+    <author>
+      <name>Hexi Baoyin</name>
+    </author>
+    <arxiv:doi>10.1016/j.newast.2016.03.001</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.newast.2016.03.001" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.04776v1</id>
+    <title>Evidence for OH or H2O on the surface of 433 Eros and 1036 Ganymed</title>
+    <updated>2017-04-16T13:33:44Z</updated>
+    <link href="https://arxiv.org/abs/1704.04776v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.04776v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Water and hydroxyl, once thought to be found only in the primitive airless bodies that formed beyond roughly 2.5-3 AU, have recently been detected on the Moon and Vesta, which both have surfaces dominated by evolved, non-primitive compositions. In both these cases, the water/OH is thought to be exogenic, either brought in via impacts with comets or hydrated asteroids or created via solar wind interactions with silicates in the regolith or both. Such exogenic processes should also be occurring on other airless body surfaces. To test this hypothesis, we used the NASA Infrared Telescope Facility (IRTF) to measure reflectance spectra (2.0 to 4.1 μm) of two large near-Earth asteroids (NEAs) with compositions generally interpreted as anhydrous: 433 Eros and 1036 Ganymed. OH is detected on both of these bodies in the form of absorption features near 3 μm. The spectra contain a component of thermal emission at longer wavelengths, from which we estimate thermal of 167+/- 98 J m-2s-1/2K-1 for Eros (consistent with previous estimates) and 214+/- 80 J m-2s-1/2K-1 for Ganymed, the first reported measurement of thermal inertia for this object. These observations demonstrate that processes responsible for water/OH creation on large airless bodies also act on much smaller bodies.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-16T13:33:44Z</published>
+    <arxiv:comment>24 pages, 6 figures, 5 tables. Accepted to Icarus</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Andrew S. Rivkin</name>
+    </author>
+    <author>
+      <name>Ellen S. Howell</name>
+    </author>
+    <author>
+      <name>Joshua P. Emery</name>
+    </author>
+    <author>
+      <name>Jessica Sunshine</name>
+    </author>
+    <arxiv:doi>10.1016/j.icarus.2017.04.006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.icarus.2017.04.006" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.02915v1</id>
+    <title>The (Non-)Magnetization of 433 Eros: Possible Mechanisms for the Lack of Magnetism as Measured by NEAR</title>
+    <updated>2018-09-09T03:18:59Z</updated>
+    <link href="https://arxiv.org/abs/1809.02915v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.02915v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Near Earth Asteroid Rendezvous-Shoemaker ("NEAR") spacecraft orbited and ultimately landed on the near-Earth asteroid 433 Eros. One of the primary science objectives of NEAR was the MAG experiment, which measured the magnetic field in the vicinity of Eros during orbit and after landing. Eros is therefore at the present the best characterized asteroid using in situ measurement of magnetism. MAG results suggested that Eros was very unmagnetized-with an upper bound on the natural remanent magnetism (NRM) placed at $1.9\times 10^{-6}\mathrm{A\cdot m^2 \cdot kg^{-1}}$-especially when compared to meteorite samples of analogous composition. Since meteorites and asteroids are typically believed to represent the remnants of disrupted parent bodies, the ramifications of the low level of magnetization of Eros are considerable, since it could imply disparate origins for objects of similar composition. In this paper, we explore whether there are any systematic effects related to the actual process of measurement and derivation of the Erotian NRM, and whether such effects played a role in the low levels of NRM derived for Eros. By simulating the orbit of NEAR around Eros and using the field strength values measured by NEAR, we find that we are able to place a higher bound on the NRM of Eros by a factor of at least an order of magnitude higher than that originally suggested by Acuña, et al. (2002). We find that if we suppose Eros to be made up of constituents that have roughly uniform magnetization directionally, that it is possible to infer an L or LL chondrite-type composition for Eros within the bounds of values for remanent magnetism reported in the meteorite record. The results provide a more rigorous confirmation of the suggestion by Wasilewski, et al. (2002) that Eros cannot be ruled out as an L- or LL-type analogue.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-09T03:18:59Z</published>
+    <arxiv:comment>23 pages, 15 figures. From December 2013</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Niraj K. Inamdar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.05700v1</id>
+    <title>(433) Eros and (25143) Itokawa surface properties from reflectance spectra</title>
+    <updated>2023-05-09T18:09:06Z</updated>
+    <link href="https://arxiv.org/abs/2305.05700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.05700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Context. Upcoming space missions will provide us with surface-resolved NEA reflectance spectra. Neural networks are useful tools for analysing reflectance spectra and determining material composition with high precision and low processing time. Aims. We applied neural-network models on disk-resolved spectra of the Eros and Itokawa asteroids observed by the NEAR Shoemaker and Hayabusa spacecraft. With this approach, the mineral variations or intensity of space weathering can be mapped. Methods. We tested two types of convolutional neural networks. The first one was trained using asteroid reflectance spectra with known taxonomy classes. The other one used silicate reflectance spectra with assigned mineral abundances and compositions. Results. The reliability of the classification model depends on the resolution of reflectance spectra. Typical F1 score and Cohen's $κ_C$ values decrease from about 0.90 for high-resolution spectra to about 0.70 for low-resolution spectra. The predicted silicate composition does not strongly depend on spectrum resolution and coverage of the 2$μ$m band of pyroxene. The typical root mean square error is between 6 and 10 percentage points. For the Eros and Itokawa asteroids, the predicted taxonomy classes favour the S-type and the predicted surface compositions are homogeneous and correspond to the composition of L/LL and LL ordinary chondrites, respectively. On the Itokawa surface, the model identified fresh spots that were connected with craters or coarse-grain areas. Conclusions. The neural network models trained with measured spectra of asteroids and silicate samples are suitable for deriving surface silicate mineralogy with a reasonable level of accuracy. The predicted surface mineralogy is comparable to the mineralogy of returned samples measured in the laboratory. Moreover, the taxonomical predictions can point out locations of fresher areas.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-09T18:09:06Z</published>
+    <arxiv:comment>14 pages, 12 figures, 4 tables; plus appendices</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>A&amp;A 675, A50 (2023)</arxiv:journal_ref>
+    <author>
+      <name>David Korda</name>
+    </author>
+    <author>
+      <name>Tomáš Kohout</name>
+    </author>
+    <author>
+      <name>Kateřina Flanderová</name>
+    </author>
+    <author>
+      <name>Jean-Baptiste Vincent</name>
+    </author>
+    <author>
+      <name>Antti Penttilä</name>
+    </author>
+    <arxiv:doi>10.1051/0004-6361/202346290</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1051/0004-6361/202346290" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15271v1</id>
+    <title>Gradient based reachability analysis for goal-oriented guidance. Application to Eros proximity operations</title>
+    <updated>2024-08-12T16:19:25Z</updated>
+    <link href="https://arxiv.org/abs/2408.15271v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15271v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent growing interest in small solar system bodies such as asteroids and comets for scientific inspection, exploitation of resources, and planetary defense reasons is pushing the development of innovative engineering solutions to better investigate these celestial bodies. Current approaches for autonomous proximity operations often relies on tracking a reference trajectory previously designed and optimized on-ground. An innovative concept developed in recent years is proposing a paradigm shift towards autonomous goal-oriented strategies, providing the probe with high-level tasks and enabling replanning capability on-board. A gradient base reachability exploration scheme is introduced in this work to efficiently compute high reward paths with limited computational resource. The methodology is tested in a case study involving proximity operations to asteroid (433) Eros, comparing the proposed approach with other exploration techniques and showing promising results.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-12T16:19:25Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Antonio Rizza</name>
+    </author>
+    <author>
+      <name>Francesco Topputo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.03192v2</id>
+    <title>An Open-Access Web Tool for Light Curve Simulation and Analysis of Small Solar System Objects</title>
+    <updated>2025-10-08T18:01:26Z</updated>
+    <link href="https://arxiv.org/abs/2510.03192v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.03192v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a web-based application designed to simulate rotational light curves of small airless Solar System bodies under user-defined geometrical and physical conditions. The tool integrates both physical and empirical photometric models and enables users to input custom shape models, surface properties, and viewing geometries. A dedicated module also computes projected silhouettes at the epoch of stellar occultations, allowing direct comparison with observed chords. The application, developed in Python and Django, has been validated using well-characterized targets such as (136108) Haumea, (101955) Bennu, and (433) Eros, showing excellent agreement between synthetic and observed light curves and silhouettes. Beyond standard light curve simulations, the tool supports scenarios including surface heterogeneity, non-principal axis rotation (tumbling), and phase-angle effects. This flexible and accessible platform provides a powerful resource for interpreting photometric data, supporting ongoing observation campaigns, and aiding future mission planning.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-03T17:24:09Z</published>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>A&amp;A 703, A178 (2025)</arxiv:journal_ref>
+    <author>
+      <name>J. L. Rizos</name>
+    </author>
+    <author>
+      <name>J. L. Ortiz</name>
+    </author>
+    <author>
+      <name>P. J. Gutierrez</name>
+    </author>
+    <author>
+      <name>I. M. Navajas</name>
+    </author>
+    <author>
+      <name>L. M. Lara</name>
+    </author>
+    <arxiv:doi>10.1051/0004-6361/202556525</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1051/0004-6361/202556525" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.08940v1</id>
+    <title>Shaping Asteroids with Genetic Evolution (SAGE)</title>
+    <updated>2019-04-18T15:52:15Z</updated>
+    <link href="https://arxiv.org/abs/1904.08940v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.08940v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we present SAGE (Shaping Asteroid models using Genetic Evolution) asteroid modelling algorithm based solely on photometric lightcurve data. It produces non-convex shapes, rotation axes orientati and rotational periods of asteroids. The main concept behind a genetic evolution algorithm is to produce random populations of shapes and spin orientations by mutating a seed shape and iterating the process until it converges to a stable global minimum. To test SAGE we have performed tes on five artificial shapes. We have also modelled (433) Eros and (9) Meti asteroids, as ground truth observations for them exist, allowing us to validate the models. We have compared derived Eros shape with NEAR Shoem model and Metis shape with adaptive optics and stellar occultation observations as with other available Metis models from various inversion methods.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-18T15:52:15Z</published>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>Monthly Notices of the Royal Astronomical Society, 02/2018, Volume 473, Issue 4, p.5050-5065</arxiv:journal_ref>
+    <author>
+      <name>P. Bartczak</name>
+    </author>
+    <author>
+      <name>G. Dudziński</name>
+    </author>
+    <arxiv:doi>10.1093/mnras/stx2535</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/stx2535" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0909.3827v1</id>
+    <title>The effect of the dust size distribution on asteroid polarization</title>
+    <updated>2009-09-21T18:06:35Z</updated>
+    <link href="https://arxiv.org/abs/0909.3827v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0909.3827v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We have developed a theoretical description of how of an asteroid's polarization-phase curve will be affected by the removal of the dust from the surface due to a size-dependent phenomenon such as radiation pressure-driven escape of levitated particles. We test our calculations against new observations of four small (D ~ 1 km) near-Earth asteroids [(85236), (142348), (162900) and 2006 SZ_217] obtained with the Dual Beam Imaging Polarimeter on the University of Hawaii's 2.2 m telescope, as well as previous observations of (25143) Itokawa and (433) Eros. We find that the polarization of the light reflected from an asteroid is controlled by the mineralogical and chemical composition of the surface and is independent of dust particle. The relation between the slope of the polarization-phase curve beyond the inversion angle and the albedo of an asteroid is thus independent of the surface regolith size distribution and is valid for both Main Belt and Near-Earth asteroids.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-09-21T18:06:35Z</published>
+    <arxiv:comment>accepted to AJ</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Joseph Masiero</name>
+      <arxiv:affiliation>IfA, Hawaii</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christine Hartzell</name>
+      <arxiv:affiliation>CU, Boulder</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dan Scheeres</name>
+      <arxiv:affiliation>CU, Boulder</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1088/0004-6256/138/6/1557</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0004-6256/138/6/1557" title="doi"/>
+  </entry>
+</feed>

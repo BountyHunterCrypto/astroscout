@@ -1,6 +1,6 @@
 # DESI DR1 spectroscopic cross-match — tile 1 spectra, Redrock verification and exoplanet-host search
 
-**Project:** `desi_spectra` · **Run:** `runs/desi_spectra/20261221T100714Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
+**Project:** `desi_spectra` · **Run:** `runs/desi_spectra/20261221T100714Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

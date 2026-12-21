@@ -1,6 +1,6 @@
 # Crossmatch hub — object dossiers for WASP-39 b and (433) Eros, and the master candidate ledger
 
-**Project:** `crossmatch_hub` · **Run:** `runs/crossmatch_hub/20261221T101856Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
+**Project:** `crossmatch_hub` · **Run:** `runs/crossmatch_hub/20261221T200334Z` · **Generated (UTC):** 2026-12-21T20:13:30Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -10,9 +10,9 @@ The hub built **2 object dossiers** and the **master candidate ledger** in one r
 
 **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000"). Gaia DR3: 3643098875168270592 (0.009"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.
 
-**2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec cone): NASA Exoplanet Archive empty; Gaia DR3 4077169233883044864 (1.746"); Hipparcos-2 empty; Legacy Survey DR10 empty; Fink alerts empty; MAST 9 observations (PS1 5, HLSP 2, TESS 2).
+**2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec cone): NASA Exoplanet Archive empty; Gaia DR3 4077169233930859008 (3.833"); Hipparcos-2 empty; Legacy Survey DR10 empty; Fink alerts empty; MAST 9 observations (PS1 5, HLSP 2, TESS 2).
 
-**Master candidate ledger:** 8 project(s) with results (desi_spectra, gaia_astrometry, hipparcos_astrometry, jwst_followup, kepler_exoplanets, legacysurvey_asteroids, rubin_asteroids, tess_exoplanets); 0 known project(s) without results yet (none). Written to `reports/candidate_ledger.md` and copied into this run directory.
+**Master candidate ledger:** 13 project(s) with results (alert_dossier, desi_spectra, gaia_astrometry, hipparcos_astrometry, host_catalog, injection_recovery, jwst_followup, kepler_exoplanets, legacysurvey_asteroids, literature_prior, rubin_asteroids, tess_exoplanets, time_audit); 0 known project(s) without results yet (none). Written to `reports/candidate_ledger.md` and copied into this run directory.
 
 All matches are positional cross-references with quoted separations; the hub makes no discovery claims.
 
@@ -21,7 +21,7 @@ All matches are positional cross-references with quoted separations; the hub mak
 | Dossier | Object (kind) | Cone centre (ICRS) | Radius | Services ok / empty / failed / n.q. | Nearest counterparts (separation) |
 | --- | --- | --- | --- | --- | --- |
 | WASP-39 b | exoplanet_host | 14:29:18.40 -03:26:40.2 (217.326648, -3.444499 deg) | 20" | 4 / 2 / 0 / 1 | NASA Exoplanet Archive WASP-39 b (0.00"); Gaia DR3 3643098875168270592 (0.01"); Legacy Survey DR10 10995442468783549 (0… |
-| 433 Eros | asteroid · epoch 2026-12-01T00:00 UTC | 18:25:30.51 -25:04:42.1 (276.377125, -25.078361 deg) | 20" | 5 / 5 / 0 / 1 | Gaia DR3 4077169233883044864 (1.75"); MAST 9 obs (PS1 5/HLSP 2/TESS 2); JPL Small-Body Database 433 Eros; JPL Horizons … |
+| 433 Eros | asteroid · epoch 2026-12-01T00:00 UTC | 18:25:30.51 -25:04:42.1 (276.377125, -25.078361 deg) | 20" | 5 / 5 / 0 / 1 | Gaia DR3 4077169233930859008 (3.83"); MAST 9 obs (PS1 5/HLSP 2/TESS 2); JPL Small-Body Database 433 Eros; JPL Horizons … |
 
 ## Dossier 1: WASP-39 b / WASP-39
 
@@ -55,7 +55,7 @@ Evidence for this dossier: EV-HUB-0001, EV-HUB-0002, EV-HUB-0003, EV-HUB-0004, E
 | Service | Status | Matches / rows | Nearest match (RA, Dec deg) | Sep (arcsec) | Key properties | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | NASA Exoplanet Archive (pscomppars) | empty | 0 / 0 | — | — |  | [open](https://exoplanetarchive.ipac.caltech.edu/) |
-| Gaia DR3 (gaiadr3.gaia_source) | ok | 10 / 10 | 4077169233883044864 (276.376811, -25.077969) | 1.75 | phot_g_mean_mag=20.32 | [open](https://gea.esac.esa.int/archive/) |
+| Gaia DR3 (gaiadr3.gaia_source) | ok | 10 / 10 | 4077169233930859008 (276.377504, -25.077353) | 3.83 | parallax=0.2728; parallax_error=0.6371; pmra=4.03; pmdec=-4.008; ruwe=0.9391 | [open](https://gea.esac.esa.int/archive/) |
 | Hipparcos-2 (VizieR I/311/hip2) | empty | 0 / 0 | — | — |  | [open](https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2) |
 | Legacy Survey DR10 (Data Lab Tractor) | empty | 0 / 0 | — | — |  | [open](https://www.legacysurvey.org/viewer?ra=276.3771250&dec=-25.0783611&layer=ls-dr10&zoom=15) |
 | Fink/LSST alert conesearch | empty | 0 / 0 | — | — |  | [open](https://lsst.fink-portal.org/) |
@@ -81,7 +81,7 @@ Evidence for this dossier: EV-HUB-0012, EV-HUB-0013, EV-HUB-0014, EV-HUB-0015, E
 - Agreement in position is not proof of physical association: judge each separation against the astrometric uncertainties and the local source density, and remember that archive values change over time.
 **433 Eros**
 
-- Positional counterparts (nearest per archive): Gaia DR3 → 4077169233883044864 at 1.75".
+- Positional counterparts (nearest per archive): Gaia DR3 → 4077169233930859008 at 3.83".
 - MAST CAOM lists 9 observation(s) whose footprint overlaps the cone (PS1 5, HLSP 2, TESS 2). These are archival observations of the field or target, not positional counterparts; wide-field images (TESS FFIs, PS1 skycells, ...) can have field centres far from the cone centre.
 - The cone centre is the Horizons-predicted position at 2026-12-01T00:00 UTC. Gaia/Legacy Survey stars and MAST observations in the cone are field context at that epoch; they are not counterparts of the moving asteroid.
 - SBDB identifies the object as 433 Eros (Amor-class, NEO = True, PHA = False, H = 10.40, diameter = 16.84 km). SBDB, Horizons, MPC and Fink SSO describe the asteroid itself; the generic cone services are field context.
@@ -94,20 +94,25 @@ Evidence for this dossier: EV-HUB-0012, EV-HUB-0013, EV-HUB-0014, EV-HUB-0015, E
 
 | Project | Latest run (UTC) | Verdict | Object(s) / candidate(s) | Key metrics | Evidence items | Run links |
 | --- | --- | --- | --- | --- | --- | --- |
+| `alert_dossier` | 20261221T190830Z | alert_dossier_built | — | snr=7.184; ruwe=0.9807; parallax_mas=1.088; radius=15 | 7 | [report](../../../runs/alert_dossier/20261221T190830Z/report.md) · [evidence](../../../runs/alert_dossier/20261221T190830Z/evidence.md) · [log](../../../runs/alert_dossier/20261221T190830Z/log.md) |
 | `desi_spectra` | 20261221T100714Z | no_known_exoplanet_host_in_tile (exoplanet_hosts.verdict); consistent (targets.qso.verdict) | qso, galaxy, star | chi2=3.118e+04; redshift=2.252 | 21 | [report](../../../runs/desi_spectra/20261221T100714Z/report.md) · [evidence](../../../runs/desi_spectra/20261221T100714Z/evidence.md) · [log](../../../runs/desi_spectra/20261221T100714Z/log.md) |
 | `gaia_astrometry` | 20261221T100743Z | n/a | 51 Peg, 55 Cnc, HD 142, HD 162020, HD 189733, HD 206893, HD 209458, HD 39091 | residuals=0.3487; n_flagged=7; n_hosts=16 | 22 | [report](../../../runs/gaia_astrometry/20261221T100743Z/report.md) · [evidence](../../../runs/gaia_astrometry/20261221T100743Z/evidence.md) · [log](../../../runs/gaia_astrometry/20261221T100743Z/log.md) |
 | `hipparcos_astrometry` | 20261221T100903Z | screening_of_known_hosts_acceleration_candidates_no_new_discoveries | gam Cep, tau Boo, HD 206893, HD 39091, eps Eri, HR 8799, bet Pic, ups And | n_flagged=8; n_hosts=15 | 22 | [report](../../../runs/hipparcos_astrometry/20261221T100903Z/report.md) · [evidence](../../../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) · [log](../../../runs/hipparcos_astrometry/20261221T100903Z/log.md) |
+| `host_catalog` | 20261221T195353Z | host_catalog_built_with_negative_evidence | pi Men c, HD 39091, HR 858 b, HR 858, HD 50554 d, HD 50554, HD 73344 b, HD 73344 | n_flagged=0; n_hosts=10 | 44 | [report](../../../runs/host_catalog/20261221T195353Z/report.md) · [evidence](../../../runs/host_catalog/20261221T195353Z/evidence.md) · [log](../../../runs/host_catalog/20261221T195353Z/log.md) |
+| `injection_recovery` | 20261221T190251Z | n/a | pi Men c, HD 39091 | period=6.268; depth=269.4; snr=62.09; duration=0.12; radius=2.107 | 8 | [report](../../../runs/injection_recovery/20261221T190251Z/report.md) · [evidence](../../../runs/injection_recovery/20261221T190251Z/evidence.md) · [log](../../../runs/injection_recovery/20261221T190251Z/log.md) |
 | `jwst_followup` | 20261221T095750Z | co2_band_detected_characterisation_of_known_planet | WASP-39 b, WASP-39 | period=4.055; depth=2.343; duration=2.803; radius=14.34 | 24 | [report](../../../runs/jwst_followup/20261221T095750Z/report.md) · [evidence](../../../runs/jwst_followup/20261221T095750Z/evidence.md) · [log](../../../runs/jwst_followup/20261221T095750Z/log.md) |
 | `kepler_exoplanets` | 20261221T095732Z | recovered_known_planet | Kepler-2 b, HAT-P-7 b, HAT-P-7 | period=2.205; depth=5903; snr=2729; residuals=1529; duration=0.15; radius=16.93 | 6 | [report](../../../runs/kepler_exoplanets/20261221T095732Z/report.md) · [evidence](../../../runs/kepler_exoplanets/20261221T095732Z/evidence.md) · [log](../../../runs/kepler_exoplanets/20261221T095732Z/log.md) |
 | `legacysurvey_asteroids` | 20261221T095826Z | host_identified_in_dr10_saturated_photometry_approximate_dilution_neg… (wasp39.verdict); non_detection_expected_no_cont… | — | period=4.055; depth=2.343; ruwe=1.059; redshift=21; parallax_mas=4.643; duration=2.803; radius=14.34 | 36 | [report](../../../runs/legacysurvey_asteroids/20261221T095826Z/report.md) · [evidence](../../../runs/legacysurvey_asteroids/20261221T095826Z/evidence.md) · [log](../../../runs/legacysurvey_asteroids/20261221T095826Z/log.md) |
+| `literature_prior` | 20261221T190315Z | literature_prior_check_completed | WASP-39 b, pi Men c, (433) Eros | — | 17 | [report](../../../runs/literature_prior/20261221T190315Z/report.md) · [evidence](../../../runs/literature_prior/20261221T190315Z/evidence.md) · [log](../../../runs/literature_prior/20261221T190315Z/log.md) |
 | `rubin_asteroids` | 20261221T095757Z | verified_known_solar_system_objects | 2006 KC102, 2003 BU55, 2010 LD94, 2001 ON57, 2001 TB192 | residuals=0.2694; n_targets=5; n_detections=437 | 32 | [report](../../../runs/rubin_asteroids/20261221T095757Z/report.md) · [evidence](../../../runs/rubin_asteroids/20261221T095757Z/evidence.md) · [log](../../../runs/rubin_asteroids/20261221T095757Z/log.md) |
 | `tess_exoplanets` | 20261221T095710Z | recovered_known_planet | pi Men c, HD 39091 | period=6.268; depth=270.3; snr=62.22; duration=0.12; radius=2.107 | 4 | [report](../../../runs/tess_exoplanets/20261221T095710Z/report.md) · [evidence](../../../runs/tess_exoplanets/20261221T095710Z/evidence.md) · [log](../../../runs/tess_exoplanets/20261221T095710Z/log.md) |
+| `time_audit` | 20261221T190935Z | time_standard_audit_completed | — | n_targets=4; n_detections=253 | 26 | [report](../../../runs/time_audit/20261221T190935Z/report.md) · [evidence](../../../runs/time_audit/20261221T190935Z/evidence.md) · [log](../../../runs/time_audit/20261221T190935Z/log.md) |
 
 The full per-project details (metrics with their JSON paths and normalised vetting checks) are in [`reports/candidate_ledger.md`](../../../reports/candidate_ledger.md) and in the run-directory copy `candidate_ledger.md`.
 
 ### Master candidate ledger (full detail as written to reports/candidate_ledger.md)
 
-*Generated (UTC): 2026-12-21T10:18:57Z* · 8 project(s) with results · 0 project(s) without results yet
+*Generated (UTC): 2026-12-21T20:13:30Z* · 13 project(s) with results · 0 project(s) without results yet
 
 This ledger is assembled automatically by `projects/crossmatch_hub` from the **latest** `runs/<project>/<run_id>/results.json` of every other AstroScout project. Values are copied from each project's own results file; verdict labels are project-specific and are **not** endorsements or discovery claims. `crossmatch_hub`'s own runs are excluded. Run directories are ordered by name (UTC timestamps), so the latest run per project wins.
 
@@ -115,16 +120,30 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 
 | Project | Latest run (UTC) | Verdict | Object(s) / candidate(s) | Key metrics | Evidence items | Run links |
 | --- | --- | --- | --- | --- | --- | --- |
+| `alert_dossier` | 20261221T190830Z | alert_dossier_built | — | snr=7.184; ruwe=0.9807; parallax_mas=1.088; radius=15 | 7 | [report](../../../runs/alert_dossier/20261221T190830Z/report.md) · [evidence](../../../runs/alert_dossier/20261221T190830Z/evidence.md) · [log](../../../runs/alert_dossier/20261221T190830Z/log.md) |
 | `desi_spectra` | 20261221T100714Z | no_known_exoplanet_host_in_tile (exoplanet_hosts.verdict); consistent (targets.qso.verdict) | qso, galaxy, star | chi2=3.118e+04; redshift=2.252 | 21 | [report](../../../runs/desi_spectra/20261221T100714Z/report.md) · [evidence](../../../runs/desi_spectra/20261221T100714Z/evidence.md) · [log](../../../runs/desi_spectra/20261221T100714Z/log.md) |
 | `gaia_astrometry` | 20261221T100743Z | n/a | 51 Peg, 55 Cnc, HD 142, HD 162020, HD 189733, HD 206893, HD 209458, HD 39091 | residuals=0.3487; n_flagged=7; n_hosts=16 | 22 | [report](../../../runs/gaia_astrometry/20261221T100743Z/report.md) · [evidence](../../../runs/gaia_astrometry/20261221T100743Z/evidence.md) · [log](../../../runs/gaia_astrometry/20261221T100743Z/log.md) |
 | `hipparcos_astrometry` | 20261221T100903Z | screening_of_known_hosts_acceleration_candidates_no_new_discoveries | gam Cep, tau Boo, HD 206893, HD 39091, eps Eri, HR 8799, bet Pic, ups And | n_flagged=8; n_hosts=15 | 22 | [report](../../../runs/hipparcos_astrometry/20261221T100903Z/report.md) · [evidence](../../../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) · [log](../../../runs/hipparcos_astrometry/20261221T100903Z/log.md) |
+| `host_catalog` | 20261221T195353Z | host_catalog_built_with_negative_evidence | pi Men c, HD 39091, HR 858 b, HR 858, HD 50554 d, HD 50554, HD 73344 b, HD 73344 | n_flagged=0; n_hosts=10 | 44 | [report](../../../runs/host_catalog/20261221T195353Z/report.md) · [evidence](../../../runs/host_catalog/20261221T195353Z/evidence.md) · [log](../../../runs/host_catalog/20261221T195353Z/log.md) |
+| `injection_recovery` | 20261221T190251Z | n/a | pi Men c, HD 39091 | period=6.268; depth=269.4; snr=62.09; duration=0.12; radius=2.107 | 8 | [report](../../../runs/injection_recovery/20261221T190251Z/report.md) · [evidence](../../../runs/injection_recovery/20261221T190251Z/evidence.md) · [log](../../../runs/injection_recovery/20261221T190251Z/log.md) |
 | `jwst_followup` | 20261221T095750Z | co2_band_detected_characterisation_of_known_planet | WASP-39 b, WASP-39 | period=4.055; depth=2.343; duration=2.803; radius=14.34 | 24 | [report](../../../runs/jwst_followup/20261221T095750Z/report.md) · [evidence](../../../runs/jwst_followup/20261221T095750Z/evidence.md) · [log](../../../runs/jwst_followup/20261221T095750Z/log.md) |
 | `kepler_exoplanets` | 20261221T095732Z | recovered_known_planet | Kepler-2 b, HAT-P-7 b, HAT-P-7 | period=2.205; depth=5903; snr=2729; residuals=1529; duration=0.15; radius=16.93 | 6 | [report](../../../runs/kepler_exoplanets/20261221T095732Z/report.md) · [evidence](../../../runs/kepler_exoplanets/20261221T095732Z/evidence.md) · [log](../../../runs/kepler_exoplanets/20261221T095732Z/log.md) |
 | `legacysurvey_asteroids` | 20261221T095826Z | host_identified_in_dr10_saturated_photometry_approximate_dilution_neg… (wasp39.verdict); non_detection_expected_no_cont… | — | period=4.055; depth=2.343; ruwe=1.059; redshift=21; parallax_mas=4.643; duration=2.803; radius=14.34 | 36 | [report](../../../runs/legacysurvey_asteroids/20261221T095826Z/report.md) · [evidence](../../../runs/legacysurvey_asteroids/20261221T095826Z/evidence.md) · [log](../../../runs/legacysurvey_asteroids/20261221T095826Z/log.md) |
+| `literature_prior` | 20261221T190315Z | literature_prior_check_completed | WASP-39 b, pi Men c, (433) Eros | — | 17 | [report](../../../runs/literature_prior/20261221T190315Z/report.md) · [evidence](../../../runs/literature_prior/20261221T190315Z/evidence.md) · [log](../../../runs/literature_prior/20261221T190315Z/log.md) |
 | `rubin_asteroids` | 20261221T095757Z | verified_known_solar_system_objects | 2006 KC102, 2003 BU55, 2010 LD94, 2001 ON57, 2001 TB192 | residuals=0.2694; n_targets=5; n_detections=437 | 32 | [report](../../../runs/rubin_asteroids/20261221T095757Z/report.md) · [evidence](../../../runs/rubin_asteroids/20261221T095757Z/evidence.md) · [log](../../../runs/rubin_asteroids/20261221T095757Z/log.md) |
 | `tess_exoplanets` | 20261221T095710Z | recovered_known_planet | pi Men c, HD 39091 | period=6.268; depth=270.3; snr=62.22; duration=0.12; radius=2.107 | 4 | [report](../../../runs/tess_exoplanets/20261221T095710Z/report.md) · [evidence](../../../runs/tess_exoplanets/20261221T095710Z/evidence.md) · [log](../../../runs/tess_exoplanets/20261221T095710Z/log.md) |
+| `time_audit` | 20261221T190935Z | time_standard_audit_completed | — | n_targets=4; n_detections=253 | 26 | [report](../../../runs/time_audit/20261221T190935Z/report.md) · [evidence](../../../runs/time_audit/20261221T190935Z/evidence.md) · [log](../../../runs/time_audit/20261221T190935Z/log.md) |
 
 #### Per-project details
+
+##### `alert_dossier` — latest run `20261221T190830Z`
+
+- **Verdict:** `alert_dossier_built`
+- **Object(s) / candidate(s):** —
+- **Target record:** `{"ra": 137.3145254741, "dec": 1.2995094105, "frame": "ICRS", "radius_arcsec": 15.0, "ra_hms": "09h09m15.49s", "dec_dms": "+01d17m58.2s", "label": "RA 137.314525, Dec +1.299509 (ICRS)"}`
+- **Evidence items:** 7
+- **Run links:** [report](../../../runs/alert_dossier/20261221T190830Z/report.md) · [evidence](../../../runs/alert_dossier/20261221T190830Z/evidence.md) · [log](../../../runs/alert_dossier/20261221T190830Z/log.md) · [results](../../../runs/alert_dossier/20261221T190830Z/results.json)
+- **Key metrics:** snr = 7.1842 (`alert.snr`); ruwe = 0.98067 (`services.gaia_archive.nearest.properties.ruwe`); parallax_mas = 1.0885 (`services.gaia_archive.nearest.properties.parallax`); radius = 15 (`target.radius_arcsec`)
 
 ##### `desi_spectra` — latest run `20261221T100714Z`
 
@@ -150,6 +169,24 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 - **Evidence items:** 22
 - **Run links:** [report](../../../runs/hipparcos_astrometry/20261221T100903Z/report.md) · [evidence](../../../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) · [log](../../../runs/hipparcos_astrometry/20261221T100903Z/log.md) · [results](../../../runs/hipparcos_astrometry/20261221T100903Z/results.json)
 - **Key metrics:** n_flagged = 8 (`counts.n_flagged`); n_hosts = 15 (`counts.n_hosts_sample`)
+
+##### `host_catalog` — latest run `20261221T195353Z`
+
+- **Verdict:** `host_catalog_built_with_negative_evidence`
+- **Title:** Cross-facility exoplanet-host dossier catalog and negative-evidence registry
+- **Object(s) / candidate(s):** pi Men c, HD 39091, HR 858 b, HR 858, HD 50554 d, HD 50554, HD 73344 b, HD 73344
+- **Evidence items:** 44
+- **Run links:** [report](../../../runs/host_catalog/20261221T195353Z/report.md) · [evidence](../../../runs/host_catalog/20261221T195353Z/evidence.md) · [log](../../../runs/host_catalog/20261221T195353Z/log.md) · [results](../../../runs/host_catalog/20261221T195353Z/results.json)
+- **Key metrics:** n_flagged = 0 (`summary_stats.n_ruwe_flagged`); n_hosts = 10 (`sample.n_hosts`)
+
+##### `injection_recovery` — latest run `20261221T190251Z`
+
+- **Verdict:** `n/a`
+- **Object(s) / candidate(s):** pi Men c, HD 39091
+- **Target record:** `{"planet": "pi Men c", "host": "HD 39091", "tic": 261136679, "sector": 89}`
+- **Evidence items:** 8
+- **Run links:** [report](../../../runs/injection_recovery/20261221T190251Z/report.md) · [evidence](../../../runs/injection_recovery/20261221T190251Z/evidence.md) · [log](../../../runs/injection_recovery/20261221T190251Z/log.md) · [results](../../../runs/injection_recovery/20261221T190251Z/results.json)
+- **Key metrics:** period = 6.2677 (`bls_baseline.period`); depth = 269.39 (`bls_baseline.depth_ppm`); snr = 62.091 (`bls_baseline.snr_depth`); duration = 0.12 (`bls_baseline.duration_days`); radius = 2.1073 (`archive.planet.pl_rade`)
 
 ##### `jwst_followup` — latest run `20261221T095750Z`
 
@@ -187,6 +224,15 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 - **Run links:** [report](../../../runs/legacysurvey_asteroids/20261221T095826Z/report.md) · [evidence](../../../runs/legacysurvey_asteroids/20261221T095826Z/evidence.md) · [log](../../../runs/legacysurvey_asteroids/20261221T095826Z/log.md) · [results](../../../runs/legacysurvey_asteroids/20261221T095826Z/results.json)
 - **Key metrics:** period = 4.0553 (`wasp39.nea.pl_orbper`); depth = 2.3435 (`wasp39.nea.pl_trandep`); ruwe = 1.0595 (`wasp39.gaia.ruwe`); redshift = 21 (`wasp39.cutout.n_detections_per_band.z`); parallax_mas = 4.6435 (`wasp39.gaia.parallax`); duration = 2.8032 (`wasp39.nea.pl_trandur`); radius = 14.336 (`wasp39.nea.pl_rade`)
 
+##### `literature_prior` — latest run `20261221T190315Z`
+
+- **Verdict:** `literature_prior_check_completed`
+- **Object(s) / candidate(s):** WASP-39 b, pi Men c, (433) Eros
+- **Target record:** `[{"name": "WASP-39 b", "kind": "planet", "aliases": ["WASP-39 b", "WASP-39b"], "sources_status": {"arxiv": "ok", "openalex": "ok", "crossref": "ok"}, "counts": {"arxiv": 10, "openalex": 10, "crossref": 10, "unique_works": 25, "matched_titl…`
+- **Evidence items:** 17
+- **Run links:** [report](../../../runs/literature_prior/20261221T190315Z/report.md) · [evidence](../../../runs/literature_prior/20261221T190315Z/evidence.md) · [log](../../../runs/literature_prior/20261221T190315Z/log.md) · [results](../../../runs/literature_prior/20261221T190315Z/results.json)
+- **Key metrics:** none of the selected numeric fields were found in `results.json`
+
 ##### `rubin_asteroids` — latest run `20261221T095757Z`
 
 - **Verdict:** `verified_known_solar_system_objects`
@@ -214,6 +260,14 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 | Period vs archive | measured 6.268315 d vs archive 6.267823 d (difference 79 ppm) | consistent |
 | Mid-transit time vs archive ephemeris | measured BTJD 3719.8117 vs predicted 3732.3481 (cycle 384); difference +0.01 h | consistent with archive ephemeris |
 | Planet radius from depth | Rp = 2.14 R_earth (direct depth) / 2.13 R_earth (BLS box depth) vs archive 2.11 R_earth | consistent within limb-darkening/box-depth approximations |
+
+##### `time_audit` — latest run `20261221T190935Z`
+
+- **Verdict:** `time_standard_audit_completed`
+- **Object(s) / candidate(s):** —
+- **Evidence items:** 26
+- **Run links:** [report](../../../runs/time_audit/20261221T190935Z/report.md) · [evidence](../../../runs/time_audit/20261221T190935Z/evidence.md) · [log](../../../runs/time_audit/20261221T190935Z/log.md) · [results](../../../runs/time_audit/20261221T190935Z/results.json)
+- **Key metrics:** n_targets = 4 (`rubin_fink.n_objects`); n_detections = 253 (`rubin_fink.n_detections_total`)
 
 #### How this ledger is built
 
@@ -297,7 +351,7 @@ Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/referen
 
 ## Reproducibility
 
-All raw responses are cached under `data/cache/<project>/` and copied byte-for-byte into `runs/crossmatch_hub/20261221T101856Z/evidence_raw/`. The SHA-256 of every evidence file is recorded in `evidence.json` and can be re-verified with `python scripts/verify_evidence.py`.
+All raw responses are cached under `data/cache/<project>/` and copied byte-for-byte into `runs/crossmatch_hub/20261221T200334Z/evidence_raw/`. The SHA-256 of every evidence file is recorded in `evidence.json` and can be re-verified with `python scripts/verify_evidence.py`.
 
 - `python projects/crossmatch_hub/run.py` (demo; add `--offline` to reuse the HTTP cache without network access).
 - `python projects/crossmatch_hub/run.py cone --ra 217.3266477 --dec -3.4444994 --radius 20` for an arbitrary position.
@@ -317,9 +371,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.0055556%29%29&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))"}`
-- **Retrieved (UTC):** 2026-12-21T10:09:50Z
+- **Retrieved (UTC):** 2026-12-21T20:03:35Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0001_sync.bin` · 246 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0001_sync.bin` · 246 bytes · `unknown`
 - **SHA-256:** `1eaf2a5d0ec862c7c01cf0960e555bee7e246c73030100038fb071b94e888cc2`
 - **Excerpt from the raw response:** `[{"pl_name": "WASP-39 b", "hostname": "WASP-39", "ra": 217.3266477, "dec": -3.4444994, "pl_orbper": 4.0552941, "pl_trandep": 2.34348052, "pl_trandur": 2.8032, "pl_rade": 14.336311, "discoverymethod": "Transit", "sy_vmag": 12.095}]`
 - **Interpretation (why this is evidence):** pscomppars holds one composite row per confirmed planet with host-star coordinates and literature-composite parameters. A positional match identifies the system and supplies planet parameters for the dossier; it is a cross-reference, not a new detection.
@@ -333,9 +387,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+10+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+ruwe%2C+phot_g_mean_mag%2C+bp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.0055556%29%29>
 - **Query parameters:** `{"ADQL": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))"}`
-- **Retrieved (UTC):** 2026-12-21T10:09:53Z
+- **Retrieved (UTC):** 2026-12-21T20:03:39Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0002_sync.bin` · 2,150 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0002_sync.bin` · 2,150 bytes · `unknown`
 - **SHA-256:** `44f5ab7a2f5597578d222f5394717fa9d2382a5a37a420cd55c990225da407fa`
 - **Excerpt from the raw response:** `[{"source_id": 3643098875168270592, "ra": 217.32664509187305, "dec": -3.4444993012145813, "parallax": 4.643469078192418, "parallax_error": 0.014352859, "pmra": -19.040859819447252, "pmdec": 0.4372539555508002, "ruwe": 1.0594568, "phot_g_mean_mag": 11.880778, "bp_rp": 0.9642458}]`
 - **Interpretation (why this is evidence):** Gaia DR3 supplies sub-milliarcsecond optical astrometry and quality indicators (RUWE, parallax, proper motion) for the nearest star(s). For an exoplanet host the nearest Gaia source should be the host star itself; RUWE > 1.4 would flag a poor single-star astrometric fit worth follow-up. For an asteroid cone the Gaia stars are line-of-sight field stars.
@@ -350,10 +404,10 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=217.326648+-3.444499&-c.rs=20&-out=HIP%2CRArad%2CDErad%2CPlx%2CpmRA%2CpmDE%2CHpmag&-out.max=5>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "217.326648 -3.444499", "-c.rs": "20", "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag", "-out.max": "5"}`
-- **Retrieved (UTC):** 2026-12-21T10:09:54Z
+- **Retrieved (UTC):** 2026-12-21T20:03:39Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0003_asu-tsv.bin` · 2,131 bytes · `unknown`
-- **SHA-256:** `1e5afadffd85cf8cbe95e9d527712d7863fd89d3844817357eca6d153ed02596`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0003_asu-tsv.bin` · 2,131 bytes · `unknown`
+- **SHA-256:** `8a54eab38b3f5f2264e2c68611ab7232e0eb42d7f5dc4e464bd01254bb11e4e9`
 - **Excerpt from the raw response:** `VizieR ASU response with header comments only: zero data rows.`
 - **Interpretation (why this is evidence):** Hipparcos-2 is the historical space-astrometry catalogue (epoch J1991.25, 117,955 stars, complete to about V ~ 7-9). An empty result for a V ~ 12 exoplanet host is expected and is recorded as an honest non-match; it means the star is too faint for Hipparcos, not that the query failed.
 - **Caveats:** Hipparcos is magnitude-limited and its positions refer to J1991.25; without proper-motion propagation the separation from a J2000 position grows with the star's motion.
@@ -366,9 +420,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+200+brickid%2Cbrickname%2Cobjid%2Cls_id%2Cra%2Cdec%2Ctype%2Cmag_g%2Cmag_r%2Cmag_i%2Cmag_z%2Cflux_r%2Cref_cat%2Cref_id%2Cmjd_min%2Cmjd_max+from+ls_dr10.tractor+where+%28%28ra+between+217.321082+and+217.332213%29%29+and+dec+between+-3.450055+and+-3.438944>
 - **Query parameters:** `{"ADQL": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 217.321082 and 217.332213)) and dec between -3.450055 and -3.438944"}`
-- **Retrieved (UTC):** 2026-12-21T10:11:01Z
+- **Retrieved (UTC):** 2026-12-21T20:03:43Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0004_sync.bin` · 8,804 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0004_sync.bin` · 8,804 bytes · `unknown`
 - **SHA-256:** `47f48b326712b6b8edf7ca21c0bdce883673ebe624542de35e1f90b322fb648e`
 - **Excerpt from the raw response:** `[{"brickid": 311080, "brickname": "2174m035", "objid": 1199, "ls_id": 10995442468783279, "ra": 217.3214146502476, "dec": -3.448452923291746, "type": "REX", "mag_g": 24.500364303588867, "mag_r": 23.99522590637207, "mag_i": 23.094892501831055, "mag_z": 23.198871612548828, "flux_r": 0.2522956430912018, "ref_cat": "", "ref_id": 0, "mjd_min": 57123.24507838259, "mjd_max": 59352.28944749074}, {"brickid": 311080, "brickname": "2174m035", "objid": 1250, "ls_id": 10995442468783330, "ra": 217.3224662021577, "dec": -3.449483095988331, "type": "REX", "mag_g": 24.47218894958496, "mag_r": 23.971847534179688, "mag_i": 24.135910034179688, "mag_z": 24.38189125061035, "flux_r": 0.25778713822364807, "ref_cat": "", "ref_id": 0, "mjd_min": 57123.24507838259, "mjd_max": 59352.28944749074}, {"brickid": 311080, "brickname": "2174m035", "objid": 1253, "ls_id": 10995442468783333, "ra": 217.3224728402546, "dec": -3.448707414010528, "type": "REX", "mag_g": 24.481201171875, "mag_r": 24.074119567871094, "mag_i": 23.98469352722168, "mag_z": 23.464799880981445, "flux_r": 0.2346128523349762, "ref_cat": "", "ref_id": 0, "mjd_min": 57123.24507838259, "mjd_max": 59352.28944749074}]`
 - **Interpretation (why this is evidence):** The Legacy Survey DR10 Tractor catalogue gives deep griz optical imaging sources near the position. For a stellar target the nearest Tractor source is the optical counterpart of the star and its magnitudes and type (PSF/REX/DEV/EXP) describe the light; for an asteroid cone the Tractor sources are static field stars/galaxies at that epoch, not the moving object.
@@ -383,9 +437,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://api.lsst.fink-portal.org/>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/conesearch?ra=217.3266477&dec=-3.4444994&radius=60.0&n=20&output-format=json>
 - **Query parameters:** `{"ra": 217.3266477, "dec": -3.4444994, "radius": 60.0, "n": 20, "output-format": "json"}`
-- **Retrieved (UTC):** 2026-12-21T10:11:02Z
+- **Retrieved (UTC):** 2026-12-21T20:03:44Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0005_conesearch.bin` · 2 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0005_conesearch.bin` · 2 bytes · `unknown`
 - **SHA-256:** `4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945`
 - **Excerpt from the raw response:** `[]`
 - **Interpretation (why this is evidence):** Fink serves Rubin/LSST difference-imaging alerts (transients, variables and moving objects). A cone match would be a time-domain lead worth following up with light-curve and image inspection; an empty list means Fink currently has no alert at this position and is a common, honest outcome.
@@ -399,9 +453,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Cone", "format": "json", "params": {"ra": 217.3266477, "dec": -3.4444994, "radius": 0.005555555555555556}}`
-- **Retrieved (UTC):** 2026-12-21T10:12:54Z
+- **Retrieved (UTC):** 2026-12-21T20:08:49Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0006_invoke.bin` · 830,173 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0006_invoke.bin` · 830,173 bytes · `unknown`
 - **SHA-256:** `bef73ebe2b151ff03ec0b12a9317751aca630431ee50fa7a293dda77cb6a5dbf`
 - **Excerpt from the raw response:** `{"n_observations": 777, "by_collection": [["HST", 501], ["HLA", 228], ["JWST", 24], ["HLSP", 8], ["TESS", 6], ["PS1", 5], ["GALEX", 2], ["SDSS", 2], ["OPO", 1]], "examples": [{"obs_id": "hlsp_tars_tess_ffi_s0051-0000000181949561_tess", "obs_collection": "HLSP", "target_name": "181949561", "instrument_name": "Photometer", "proposal_id": "N/A", "t_exptime": 600, "dataproduct_type": "timeseries", "t_min": 59692.46053295139, "t_max": 59717.036694027775, "dataURL": "mast:HLSP/tars/sec_51_cam_1_ccd_3/hlsp_tars_tess_ffi_s0051-0000000181949561_tess_v01_lc.fits", "s_ra": 217.32664509187305, "s_dec": -3.4444993012145813, "separation_arcsec": 0.009}, {"obs_id": "hlsp_tars_tess_ffi_s0091-0000000181949561_tess", "obs_collection": "HLSP", "target_name": "181949561", "instrument_name": "Photometer", "proposal_id": "N/A", "t_exptime": 200, "dataproduct_type": "timeseries", "t_min": 60774.79893443287, "t_max": 60802.261818680556, "dataURL": "mast:HLSP/tars/sec_91_cam_2_ccd_3/hlsp_tars_tess_ffi_s0091-0000000181949561_tess_v01_lc.fits", "s_ra": 217.32664509187305, "s_dec": -3.4444993012145813, "separation_arcsec": 0.009}, {"obs_id": "hst_14169_01_wfc3_ir_f139m_icyd01", "obs_collection": "HST", "target_name": "GSC-04980-00761", "instrument_name": "WFC3/IR", "proposal_id": "14169", "t_exptime": 0.833445, "dataproduct_type": "image", "t_min": 57576.73573046, "t_max": 57576.73574009, "dataURL": "mast:HST/product/hst_14169_01_wfc3_ir_f139m_icyd01_drz.fits", "s_ra": 217.3266411676, "s_dec": -3.444481`
 - **Interpretation (why this is evidence):** The MAST CAOM cone query lists every archival observation whose sky footprint overlaps this position, grouped by mission (TESS, Kepler, JWST, HST, GALEX, SDSS, Pan-STARRS, ...). It tells an astronomer which facilities have data on this field or target; it is a data-availability summary, not a detection.
@@ -415,11 +469,11 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "433", "phys-par": 1, "ca-data": 1}`
-- **Retrieved (UTC):** 2026-12-21T10:12:55Z
+- **Retrieved (UTC):** 2026-12-21T20:08:50Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0007_sbdb.api` · 12,074 bytes · `unknown`
-- **SHA-256:** `5766bb53fb3c55e2110a6742a00dfaa406c278e675713e2f0c54d10a6ffd0689`
-- **Excerpt from the raw response:** `{"object": {"prefix": null, "pha": false, "des": "433", "orbit_id": "659", "kind": "an", "neo": true, "spkid": "20000433", "fullname": "433 Eros (A898 PA)", "orbit_class": {"code": "AMO", "name": "Amor"}, "shortname": "433 Eros"}, "orbit": {"epoch": "2461200.5", "elements": [{"label": "e", "title": "eccentricity", "value": "0.223", "units": null, "name": "e", "sigma": "9.4e-09"}, {"title": "semi-major axis", "label": "a", "sigma": "1.5e-10", "name": "a", "units": "au", "value": "1.46"}, {"label": "q", "title": "perihelion distance", "name": "q", "value": "1.13", "units": "au", "sigma": "1.4e-08"}, {"name": "i", "units": "deg", "value": "10.8", "sigma": "1.2e-06", "label": "i", "title": "inclination; angle with respect to x-y ecliptic plane"}, {"units": "deg", "value": "304", "name": "om", "sigma": "3.6e-06", "label": "node", "title": "longitude of the ascending node"}, {"name": "w", "value": "179", "units": "deg", "sigma": "4e-06", "label": "peri", "title": "argument of perihelion"}, {"title": "mean anomaly", "label": "M", "sigma": "1.5e-06", "units": "deg", "value": "62.5", "name": "ma"}, {"sigma": "2.6e-06", "units": "TDB", "value": "2461088.813", "name": "tp", "title": "time of perihelion passage", "label": "tp"}, {"units": "d", "value": "643", "name": "per", "sigma": "1e-07", "label": "period", "title": "sidereal orbital period"}, {"label": "n", "title": "mean motion", "na…`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0007_sbdb.api` · 12,074 bytes · `unknown`
+- **SHA-256:** `9d3edf4eaaa4d05974e064a579cf4f94c35f9e7f942da6a536603e08d52ad40e`
+- **Excerpt from the raw response:** `{"object": {"kind": "an", "pha": false, "fullname": "433 Eros (A898 PA)", "shortname": "433 Eros", "spkid": "20000433", "prefix": null, "orbit_class": {"code": "AMO", "name": "Amor"}, "des": "433", "neo": true, "orbit_id": "659"}, "orbit": {"epoch": "2461200.5", "elements": [{"sigma": "9.4e-09", "units": null, "name": "e", "value": "0.223", "label": "e", "title": "eccentricity"}, {"label": "a", "value": "1.46", "title": "semi-major axis", "name": "a", "sigma": "1.5e-10", "units": "au"}, {"title": "perihelion distance", "value": "1.13", "label": "q", "name": "q", "units": "au", "sigma": "1.4e-08"}, {"name": "i", "sigma": "1.2e-06", "units": "deg", "value": "10.8", "label": "i", "title": "inclination; angle with respect to x-y ecliptic plane"}, {"sigma": "3.6e-06", "units": "deg", "name": "om", "value": "304", "label": "node", "title": "longitude of the ascending node"}, {"value": "179", "label": "peri", "title": "argument of perihelion", "sigma": "4e-06", "units": "deg", "name": "w"}, {"sigma": "1.5e-06", "units": "deg", "name": "ma", "label": "M", "value": "62.5", "title": "mean anomaly"}, {"label": "tp", "value": "2461088.813", "title": "time of perihelion passage", "name": "tp", "sigma": "2.6e-06", "units": "TDB"}, {"label": "period", "value": "643", "title": "sidereal orbital period", "sigma": "1e-07", "units": "d", "name": "per"}, {"value": "0.56", "label": "n", "title": "…`
 - **Interpretation (why this is evidence):** JPL SBDB is the authoritative reference for the object's identity, orbit class and physical parameters. It confirms what the designation refers to (e.g. 433 Eros, an Amor-class near-Earth asteroid) and gives H, diameter and rotation period for the dossier; it does not give a sky position, which is obtained from Horizons.
 - **Caveats:** Physical parameters (diameter, albedo) are model-dependent and carry the references stored in SBDB; orbital elements refer to the epoch recorded in the response.
 - **Links:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1> · <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433>
@@ -431,10 +485,10 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272026-12-01%27&STOP_TIME=%272026-12-02%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "START_TIME": "2026-12-01", "STOP_TIME": "2026-12-02", "STEP_SIZE": "1d", "QUANTITIES": "1,20,24", "CENTER": "500@399"}`
-- **Retrieved (UTC):** 2026-12-21T10:12:55Z
+- **Retrieved (UTC):** 2026-12-21T20:08:51Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0008_horizons.api` · 7,515 bytes · `unknown`
-- **SHA-256:** `de96258475b3b4b893e09615f6b70350f4fbe49d31453927ee37c9ea84e4ef33`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0008_horizons.api` · 7,515 bytes · `unknown`
+- **SHA-256:** `ab6fe4e958c6cf75989373c365e2f2da8e98b748f91523089e0aa5fd6a395e64`
 - **Excerpt from the raw response:** `[{"Date__(UT)__HR:MN": "2026-Dec-01 00:00", "col1": "", "col2": "", "R.A._(ICRF)": "18 25 30.51", "DEC__(ICRF)": "-25 04 42.1", "delta": "2.58689075145468", "deldot": "9.8973961", "S-T-O": "14.8585", "col8": ""}, {"Date__(UT)__HR:MN": "2026-Dec-02 00:00", "col1": "", "col2": "", "R.A._(ICRF)": "18 28 06.03", "DEC__(ICRF)": "-25 00 06.2", "delta": "2.59256479088301", "deldot": "9.7507988", "S-T-O": "14.6324", "col8": ""}]`
 - **Interpretation (why this is evidence):** Horizons integrates the asteroid's orbit to the stated epoch and gives the predicted astrometric RA/Dec, geocentric distance and Sun-target-observer phase angle. This fixes the sky position at which the generic archives are queried for an asteroid dossier, and provides the reference ephemeris needed to interpret any actual detection as an O-C residual.
 - **Caveats:** The ephemeris is for a fixed reproducible epoch (2026-12-01 to 2026-12-02, geocentric), not for today; the asteroid moves quickly, so the position is not valid at other epochs.
@@ -447,9 +501,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["433"], "output_format": ["OBS80"]}`
-- **Retrieved (UTC):** 2026-12-21T10:13:00Z
+- **Retrieved (UTC):** 2026-12-21T20:08:55Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0009_get-obs.bin` · 1,746,932 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0009_get-obs.bin` · 1,746,932 bytes · `unknown`
 - **SHA-256:** `c688da69568413c541fb619e546009b92a98c7aca18578a399210db35a9599ac`
 - **Excerpt from the raw response:** `{"n_observations": 21303, "first_date": "1893 10 29.4132", "last_date": "2026 09 19.038792", "first_line": "00433         A1893 10 29.4132  06 08 59.32 +53 39 04.2                 HA053802", "last_line": "00433        0C2026 09 19.03879215 11 44.232-24 08 04.16         13.74oVES080W68"}`
 - **Interpretation (why this is evidence):** The Minor Planet Center archive holds the astrometric observations from which asteroid orbits are determined. A large number of OBS80 lines spanning more than a century shows that the object is very well observed and its orbit is secure; the count and date range are recorded without echoing the full observation list.
@@ -463,9 +517,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=433&output-format=json>
 - **Query parameters:** `{"n_or_d": "433", "output-format": "json"}`
-- **Retrieved (UTC):** 2026-12-21T10:13:01Z
+- **Retrieved (UTC):** 2026-12-21T20:08:56Z
 - **HTTP status:** 400
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0010_sso.bin` · 122 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0010_sso.bin` · 122 bytes · `unknown`
 - **SHA-256:** `e40e926f0dd98c5a9f61047bc731f52ddf349fc270059ad5fab3bf5c68ffdae5`
 - **Excerpt from the raw response:** `{'status': 'error', 'text': 'We have found 0 packed designation in the aliases for the object 433 according to quaero.\n'}`
 - **Interpretation (why this is evidence):** Fink's quaero resolver rejected or failed to answer this designation; the raw HTTP error response is preserved and a fallback designation is tried if one is available.
@@ -479,9 +533,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=Eros&output-format=json>
 - **Query parameters:** `{"n_or_d": "Eros", "output-format": "json"}`
-- **Retrieved (UTC):** 2026-12-21T10:13:02Z
+- **Retrieved (UTC):** 2026-12-21T20:08:56Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0011_sso.bin` · 2 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0011_sso.bin` · 2 bytes · `unknown`
 - **SHA-256:** `4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945`
 - **Excerpt from the raw response:** `[]`
 - **Interpretation (why this is evidence):** Fink's /api/v1/sso endpoint returns Rubin difference-imaging detections linked by Solar System Processing to a known designation. Detections would be direct Rubin observations of the asteroid that could be compared with the Horizons ephemeris as O-C residuals; an empty list means Fink currently holds no Rubin SSO detections for this designation.
@@ -495,27 +549,27 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))"}`
-- **Retrieved (UTC):** 2026-12-21T10:13:03Z
+- **Retrieved (UTC):** 2026-12-21T20:08:58Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0012_sync.bin` · 4 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0012_sync.bin` · 4 bytes · `unknown`
 - **SHA-256:** `3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865`
 - **Excerpt from the raw response:** `[]`
 - **Interpretation (why this is evidence):** pscomppars holds one composite row per confirmed planet with host-star coordinates and literature-composite parameters. A positional match identifies the system and supplies planet parameters for the dossier; it is a cross-reference, not a new detection. Because this dossier is centred on an asteroid's predicted epoch position, any planet row found here would be a chance line-of-sight coincidence rather than a property of the asteroid.
 - **Caveats:** Coordinates in pscomppars are the host star's position, not the planet's; parameters are literature composites and change as new analyses appear.
 - **Links:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29&format=json> · <https://exoplanetarchive.ipac.caltech.edu/>
 
-### EV-HUB-0013 — Gaia DR3 returns 10 source(s) within 20 arcsec of 433 Eros (RA 276.377125, Dec -25.078361); nearest source_id 4077169233883044864 at 1.746 arcsec (G = 20.32, RUWE = n/a, parallax = n/a mas).
+### EV-HUB-0013 — Gaia DR3 returns 10 source(s) within 20 arcsec of 433 Eros (RA 276.377125, Dec -25.078361); nearest source_id 4077169233930859008 at 3.833 arcsec (G = 19.79, RUWE = 0.9391, parallax = 0.2728 mas).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
 - **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+10+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+ruwe%2C+phot_g_mean_mag%2C+bp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29>
 - **Query parameters:** `{"ADQL": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))"}`
-- **Retrieved (UTC):** 2026-12-21T10:13:06Z
+- **Retrieved (UTC):** 2026-12-21T20:09:05Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0013_sync.bin` · 3,403 bytes · `unknown`
-- **SHA-256:** `139b7882bd7641cf85c2ec5b794645c266ccc0c831d0ea050fbe0170a2900d7f`
-- **Excerpt from the raw response:** `[{"source_id": 4077168855924124544, "ra": 276.37740113180075, "dec": -25.083655081666368, "parallax": 0.6183546729721725, "parallax_error": 0.6240049, "pmra": -2.144527128208286, "pmdec": -2.9903770455479215, "ruwe": 2.1576838, "phot_g_mean_mag": 18.980078, "bp_rp": 2.271284}, {"source_id": 4077169229589136512, "ra": 276.3791901931034, "dec": -25.079042360562845, "parallax": 0.24907233212658006, "parallax_error": 0.562051, "pmra": -1.5033591026600759, "pmdec": -7.3695640847734, "ruwe": 1.0551099, "phot_g_mean_mag": 19.843035, "bp_rp": 2.212469}, {"source_id": 4077169229589137920, "ra": 276.3802511687174, "dec": -25.08289282161829, "parallax": null, "parallax_error": null, "pmra": null, "pmdec": null, "ruwe": null, "phot_g_mean_mag": 19.97065, "bp_rp": null}]`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0013_sync.bin` · 3,415 bytes · `unknown`
+- **SHA-256:** `176fb75e5e79e02ea736ec088e58756e489f65ed972110e0cb9b61612c4b9d15`
+- **Excerpt from the raw response:** `[{"source_id": 4077169229546562176, "ra": 276.3819110918494, "dec": -25.080013581046696, "parallax": 0.14057557081626926, "parallax_error": 0.038712338, "pmra": 0.05362206118450521, "pmdec": -1.2580911299576727, "ruwe": 0.9474473, "phot_g_mean_mag": 15.3644905, "bp_rp": 1.8266401}, {"source_id": 4077168855882096512, "ra": 276.37255950634295, "dec": -25.081671346758487, "parallax": 0.14478585772219837, "parallax_error": 0.055512574, "pmra": -3.837939516645509, "pmdec": -7.0672944505085376, "ruwe": 0.9321644, "phot_g_mean_mag": 15.296846, "bp_rp": 2.1342268}, {"source_id": 4077169229589131008, "ra": 276.37620269309986, "dec": -25.07651082460472, "parallax": 1.0770166101891445, "parallax_error": 0.57021064, "pmra": -1.161771904917021, "pmdec": -6.7166029462474865, "ruwe": 1.1031774, "phot_g_mean_mag": 19.595701, "bp_rp": 1.3396587}]`
 - **Interpretation (why this is evidence):** Gaia DR3 supplies sub-milliarcsecond optical astrometry and quality indicators (RUWE, parallax, proper motion) for the nearest star(s). For an exoplanet host the nearest Gaia source should be the host star itself; RUWE > 1.4 would flag a poor single-star astrometric fit worth follow-up. For an asteroid cone the Gaia stars are line-of-sight field stars.
 - **Caveats:** Gaia positions are at epoch J2016.0 and are not propagated to other epochs here. The query is capped at TOP 10 rows and is not ordered by distance, so in crowded fields the returned rows are an arbitrary subset: the count is a lower limit and the 'nearest' is the nearest among the returned rows.
 - **Links:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+10+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+ruwe%2C+phot_g_mean_mag%2C+bp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29> · <https://gea.esac.esa.int/archive/>
@@ -528,10 +582,10 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=276.377125+-25.078361&-c.rs=20&-out=HIP%2CRArad%2CDErad%2CPlx%2CpmRA%2CpmDE%2CHpmag&-out.max=5>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "276.377125 -25.078361", "-c.rs": "20", "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag", "-out.max": "5"}`
-- **Retrieved (UTC):** 2026-12-21T10:13:07Z
+- **Retrieved (UTC):** 2026-12-21T20:09:05Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0014_asu-tsv.bin` · 2,132 bytes · `unknown`
-- **SHA-256:** `dd9e8c1efc84b75ceb025a97e1113916b481c07e511a00f60215cc2b374eac9c`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0014_asu-tsv.bin` · 2,132 bytes · `unknown`
+- **SHA-256:** `0128b4585cb8d5b34b77b35c62872b2f1acd00b73b4f32a9e4339581c92e59ab`
 - **Excerpt from the raw response:** `VizieR ASU response with header comments only: zero data rows.`
 - **Interpretation (why this is evidence):** Hipparcos-2 is the historical space-astrometry catalogue (epoch J1991.25, 117,955 stars, complete to about V ~ 7-9). An empty result for a V ~ 12 exoplanet host is expected and is recorded as an honest non-match; it means the star is too faint for Hipparcos, not that the query failed.
 - **Caveats:** Hipparcos is magnitude-limited and its positions refer to J1991.25; without proper-motion propagation the separation from a J2000 position grows with the star's motion.
@@ -544,9 +598,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+200+brickid%2Cbrickname%2Cobjid%2Cls_id%2Cra%2Cdec%2Ctype%2Cmag_g%2Cmag_r%2Cmag_i%2Cmag_z%2Cflux_r%2Cref_cat%2Cref_id%2Cmjd_min%2Cmjd_max+from+ls_dr10.tractor+where+%28%28ra+between+276.370991+and+276.383259%29%29+and+dec+between+-25.083917+and+-25.072806>
 - **Query parameters:** `{"ADQL": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 276.370991 and 276.383259)) and dec between -25.083917 and -25.072806"}`
-- **Retrieved (UTC):** 2026-12-21T10:14:03Z
+- **Retrieved (UTC):** 2026-12-21T20:09:08Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0015_sync.bin` · 3,266 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0015_sync.bin` · 3,266 bytes · `unknown`
 - **SHA-256:** `45908416c88e2e7d714fc8586df121e104861f7a71776a75a40ce396f1282e33`
 - **Excerpt from the raw response:** `VOTable with zero rows.`
 - **Interpretation (why this is evidence):** The Legacy Survey DR10 Tractor catalogue gives deep griz optical imaging sources near the position. For a stellar target the nearest Tractor source is the optical counterpart of the star and its magnitudes and type (PSF/REX/DEV/EXP) describe the light; for an asteroid cone the Tractor sources are static field stars/galaxies at that epoch, not the moving object.
@@ -561,9 +615,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://api.lsst.fink-portal.org/>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/conesearch?ra=276.37712500000004&dec=-25.07836111111111&radius=60.0&n=20&output-format=json>
 - **Query parameters:** `{"ra": 276.37712500000004, "dec": -25.07836111111111, "radius": 60.0, "n": 20, "output-format": "json"}`
-- **Retrieved (UTC):** 2026-12-21T10:14:04Z
+- **Retrieved (UTC):** 2026-12-21T20:09:08Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0016_conesearch.bin` · 2 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0016_conesearch.bin` · 2 bytes · `unknown`
 - **SHA-256:** `4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945`
 - **Excerpt from the raw response:** `[]`
 - **Interpretation (why this is evidence):** Fink serves Rubin/LSST difference-imaging alerts (transients, variables and moving objects). A cone match would be a time-domain lead worth following up with light-curve and image inspection; an empty list means Fink currently has no alert at this position and is a common, honest outcome.
@@ -577,9 +631,9 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Cone", "format": "json", "params": {"ra": 276.37712500000004, "dec": -25.07836111111111, "radius": 0.005555555555555556}}`
-- **Retrieved (UTC):** 2026-12-21T10:16:46Z
+- **Retrieved (UTC):** 2026-12-21T20:13:29Z
 - **HTTP status:** 200
-- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T101856Z/evidence_raw/EV-HUB-0017_invoke.bin` · 10,724 bytes · `unknown`
+- **Raw response (byte-exact copy):** `runs/crossmatch_hub/20261221T200334Z/evidence_raw/EV-HUB-0017_invoke.bin` · 10,724 bytes · `unknown`
 - **SHA-256:** `3fbd68490e2965ac26f41fdedfd07655652b61fe6126abc5117c0f5d1803b89c`
 - **Excerpt from the raw response:** `{"n_observations": 9, "by_collection": [["PS1", 5], ["HLSP", 2], ["TESS", 2]], "examples": [{"obs_id": "rings.v3.skycell.0777.075.stk.g", "obs_collection": "PS1", "target_name": "0777.075", "instrument_name": "GPC1", "proposal_id": null, "t_exptime": 1100, "dataproduct_type": "image", "t_min": 55007.4837057, "t_max": 56479.403628085165, "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.g.unconv.fits", "s_ra": 276.3641915277178, "s_dec": -24.995579596652668, "separation_arcsec": 300.984}, {"obs_id": "rings.v3.skycell.0777.075.stk.i", "obs_collection": "PS1", "target_name": "0777.075", "instrument_name": "GPC1", "proposal_id": null, "t_exptime": 855, "dataproduct_type": "image", "t_min": 55367.4790319, "t_max": 56528.29332213336, "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.i.unconv.fits", "s_ra": 276.3641915277178, "s_dec": -24.995579596652668, "separation_arcsec": 300.984}, {"obs_id": "rings.v3.skycell.0777.075.stk.r", "obs_collection": "PS1", "target_name": "0777.075", "instrument_name": "GPC1", "proposal_id": null, "t_exptime": 672, "dataproduct_type": "image", "t_min": 54998.5470015, "t_max": 56488.40399756296, "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.r.unconv.fits", "s_ra": 276.3641915277178, "s_dec": -24.995579596652668, "separation_arcsec": 300.984}]}`
 - **Interpretation (why this is evidence):** The MAST CAOM cone query lists every archival observation whose sky footprint overlaps this position, grouped by mission (TESS, Kepler, JWST, HST, GALEX, SDSS, Pan-STARRS, ...). It tells an astronomer which facilities have data on this field or target; it is a data-availability summary, not a detection.

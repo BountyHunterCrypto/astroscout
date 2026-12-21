@@ -1,7 +1,7 @@
 {
   "project": "kepler_exoplanets",
   "prefix": "KEPLER",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 6,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27HAT-P-7+b%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27HAT-P-7+b%27&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='HAT-P-7 b'"
@@ -50,6 +51,7 @@
       "source_name": "Kepler cumulative KOI table (Thompson et al. 2018, DR25)",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepler_name%3D%27HAT-P-7+b%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepler_name%3D%27HAT-P-7+b%27&format=json",
       "query": {
         "table": "CUMULATIVE",
         "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepler_name='HAT-P-7 b'"
@@ -87,6 +89,7 @@
       "source_name": "Kepler cumulative KOI table (Thompson et al. 2018, DR25)",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+ra+between+292.22719+and+292.26719+and+dec+between+47.94954+and+47.98954&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+ra+between+292.22719+and+292.26719+and+dec+between+47.94954+and+47.98954&format=json",
       "query": {
         "table": "CUMULATIVE",
         "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where ra between 292.22719 and 292.26719 and dec between 47.94954 and 47.98954"
@@ -126,6 +129,7 @@
       "source_name": "Kepler cumulative KOI table (Thompson et al. 2018, DR25)",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepoi_name%3D%27K00255.01%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepoi_name%3D%27K00255.01%27&format=json",
       "query": {
         "table": "CUMULATIVE",
         "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepoi_name='K00255.01'"
@@ -163,6 +167,7 @@
       "source_name": "Mikulski Archive for Space Telescopes (MAST)",
       "source_url": "https://mast.stsci.edu/",
       "query_url": "https://mast.stsci.edu/api/v0/invoke",
+      "request_url": "https://mast.stsci.edu/api/v0/invoke",
       "query": {
         "service": "Mast.Caom.Filtered",
         "format": "json",
@@ -224,6 +229,7 @@
       "source_name": "Mikulski Archive for Space Telescopes (MAST)",
       "source_url": "https://mast.stsci.edu/",
       "query_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AKepler%2Furl%2Fmissions%2Fkepler%2Flightcurves%2F0106%2F010666592%2Fkplr010666592-2009259160929_llc.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
       "query": {
         "uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
         "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",

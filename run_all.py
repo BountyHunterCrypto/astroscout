@@ -39,6 +39,11 @@ PROJECTS = [
     "desi_spectra",
     "gaia_astrometry",
     "hipparcos_astrometry",
+    "host_catalog",
+    "injection_recovery",
+    "time_audit",
+    "alert_dossier",
+    "literature_prior",
     "crossmatch_hub",
 ]
 
@@ -51,6 +56,11 @@ TITLES = {
     "desi_spectra": "DESI — spectra, redshifts & cross-match",
     "gaia_astrometry": "Gaia — astrometric companion indicators & asteroid astrometry",
     "hipparcos_astrometry": "Hipparcos–Gaia — proper-motion anomalies",
+    "host_catalog": "Host Dossier Catalog — cross-facility exoplanet-host dossiers & negative evidence",
+    "injection_recovery": "Injection–recovery — calibrated transit-search sensitivity for pi Men c",
+    "time_audit": "Time-standard audit — TAI/UTC/TDB/BTJD/BKJD/epochs and their impact",
+    "alert_dossier": "Alert-to-dossier — Rubin/Fink alert cross-match service",
+    "literature_prior": "Literature-prior check — is this object already known? (grounded snippets)",
     "crossmatch_hub": "Cross-match hub — object dossiers & candidate ledger",
 }
 
@@ -262,12 +272,30 @@ def main(argv: list[str] | None = None) -> int:
             lines.append(f"- `{a}`")
     if not any_art:
         lines.append("- none recorded")
+    # aggregate the negative-evidence registry and note replay status (both are local, fast)
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from build_negative_registry import build as _build_negatives  # type: ignore
+        neg_payload = _build_negatives(ROOT)
+    except Exception as exc:  # noqa: BLE001
+        neg_payload = {"n_negatives": "error", "n_runs": 0, "error": str(exc)}
+    try:
+        replay_idx = json.loads((REPORTS_DIR / "replay_index.json").read_text(encoding="utf-8"))
+        n_rep = sum(1 for r in replay_idx.get("projects", []) if r.get("status") == "reproduced")
+        n_tot = len(replay_idx.get("projects", []))
+    except Exception:
+        n_rep, n_tot = 0, 0
     lines += [
         "",
-        "## Verification",
+        "## Verification, replay and negative evidence",
         "",
-        "`python scripts/verify_evidence.py` re-hashes every evidence file in every run. The table above reports the "
-        "verification of each project's latest run.",
+        "- `python scripts/verify_evidence.py` re-hashes every evidence file (and every negative-evidence raw file) in "
+        "every run. The table above reports the verification of each project's latest run.",
+        f"- **Negative-evidence registry:** [`reports/negative_evidence_registry.md`](negative_evidence_registry.md) — "
+        f"{neg_payload.get('n_negatives', 0)} non-detection(s) across {neg_payload.get('n_runs', 0)} run(s), each with its "
+        "search footprint, query URL, raw empty response and completeness note.",
+        f"- **Replay receipts:** [`reports/replay_index.md`](replay_index.md) — {n_rep}/{n_tot} replayed project(s) "
+        "reproduced their committed `results.json` offline from `evidence_raw/` (run `python scripts/replay_run.py --all`).",
         "",
         "## Reproduction",
         "",
@@ -276,6 +304,9 @@ def main(argv: list[str] | None = None) -> int:
         "python run_all.py              # run every project live",
         "python run_all.py --offline    # rerun everything from the HTTP cache",
         "python scripts/verify_evidence.py",
+        "python scripts/verify_citations.py",
+        "python scripts/replay_run.py --all",
+        "python scripts/build_negative_registry.py",
         "python -m pytest tests projects -q",
         "```",
         "",

@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gEzmy2L2DkBNVk+p9ukoYlnzA8A</id>
+  <title>arXiv Query: search_query=all:"pi Men c"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-21T18:49:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22pi+Men+c%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2108.09109v2</id>
+    <title>A 20-Second Cadence View of Solar-Type Stars and Their Planets with TESS: Asteroseismology of Solar Analogs and a Re-characterization of pi Men c</title>
+    <updated>2021-10-13T19:22:33Z</updated>
+    <link href="https://arxiv.org/abs/2108.09109v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.09109v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present an analysis of the first 20-second cadence light curves obtained by the TESS space telescope during its extended mission. We find a precision improvement of 20-second data compared to 2-minute data for bright stars when binned to the same cadence (~10-25% better for T&lt;~8 mag, reaching equal precision at T~13 mag), consistent with pre-flight expectations based on differences in cosmic ray mitigation algorithms. We present two results enabled by this improvement. First, we use 20-second data to detect oscillations in three solar analogs (gamma Pav, zeta Tuc and pi Men) and use asteroseismology to measure their radii, masses, densities and ages to ~1%, ~3%, ~1% and ~20% respectively, including systematic errors. Combining our asteroseismic ages with chromospheric activity measurements we find evidence that the spread in the activity-age relation is linked to stellar mass and thus convection-zone depth. Second, we combine 20-second data and published radial velocities to re-characterize pi Men c, which is now the closest transiting exoplanet for which detailed asteroseismology of the host star is possible. We show that pi Men c is located at the upper edge of the planet radius valley for its orbital period, confirming that it has likely retained a volatile atmosphere and that the "asteroseismic radius valley" remains devoid of planets. Our analysis favors a low eccentricity for pi Men c (&lt;0.1 at 68% confidence), suggesting efficient tidal dissipation (Q/k &lt;~ 2400) if it formed via high-eccentricity migration. Combined, these early results demonstrate the strong potential of TESS 20-second cadence data for stellar astrophysics and exoplanet science.</summary>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-20T11:08:50Z</published>
+    <arxiv:comment>17 pages (excluding references), 13 figures, 6 tables; accepted for publication in AJ. Data and scripts to reproduce results are archived at https://zenodo.org/record/5555456</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.SR"/>
+    <author>
+      <name>Daniel Huber</name>
+    </author>
+    <author>
+      <name>Timothy R. White</name>
+    </author>
+    <author>
+      <name>Travis S. Metcalfe</name>
+    </author>
+    <author>
+      <name>Ashley Chontos</name>
+    </author>
+    <author>
+      <name>Michael M. Fausnaugh</name>
+    </author>
+    <author>
+      <name>Cynthia S. K. Ho</name>
+    </author>
+    <author>
+      <name>Vincent Van Eylen</name>
+    </author>
+    <author>
+      <name>Warrick Ball</name>
+    </author>
+    <author>
+      <name>Sarbani Basu</name>
+    </author>
+    <author>
+      <name>Timothy R. Bedding</name>
+    </author>
+    <author>
+      <name>Othman Benomar</name>
+    </author>
+    <author>
+      <name>Diego Bossini</name>
+    </author>
+    <author>
+      <name>Sylvain Breton</name>
+    </author>
+    <author>
+      <name>Derek L. Buzasi</name>
+    </author>
+    <author>
+      <name>Tiago L. Campante</name>
+    </author>
+    <author>
+      <name>William J. Chaplin</name>
+    </author>
+    <author>
+      <name>Joergen Christensen-Dalsgaard</name>
+    </author>
+    <author>
+      <name>Margarida S. Cunha</name>
+    </author>
+    <author>
+      <name>Morgan Deal</name>
+    </author>
+    <author>
+      <name>Rafael A. Garcia</name>
+    </author>
+    <author>
+      <name>Antonio Garcia Munoz</name>
+    </author>
+    <author>
+      <name>Charlotte Gehan</name>
+    </author>
+    <author>
+      <name>Lucia Gonzalez-Cuesta</name>
+    </author>
+    <author>
+      <name>Chen Jiang</name>
+    </author>
+    <author>
+      <name>Cenk Kayhan</name>
+    </author>
+    <author>
+      <name>Hans Kjeldsen</name>
+    </author>
+    <author>
+      <name>Mia S. Lundkvist</name>
+    </author>
+    <author>
+      <name>Stephane Mathis</name>
+    </author>
+    <author>
+      <name>Savita Mathur</name>
+    </author>
+    <author>
+      <name>Mario J. P. F. G. Monteiro</name>
+    </author>
+    <author>
+      <name>Benard Nsamba</name>
+    </author>
+    <author>
+      <name>Jia Mian Joel Ong</name>
+    </author>
+    <author>
+      <name>Erika Pakstiene</name>
+    </author>
+    <author>
+      <name>Aldo M. Serenelli</name>
+    </author>
+    <author>
+      <name>Victor Silva Aguirre</name>
+    </author>
+    <author>
+      <name>Keivan G. Stassun</name>
+    </author>
+    <author>
+      <name>Dennis Stello</name>
+    </author>
+    <author>
+      <name>Sissel Norgaard Stilling</name>
+    </author>
+    <author>
+      <name>Mark Lykke Winther</name>
+    </author>
+    <author>
+      <name>Tao Wu</name>
+    </author>
+    <author>
+      <name>Thomas Barclay</name>
+    </author>
+    <author>
+      <name>Tansu Daylan</name>
+    </author>
+    <author>
+      <name>Maximilian N. Guenther</name>
+    </author>
+    <author>
+      <name>J. J. Hermes</name>
+    </author>
+    <author>
+      <name>Jon M. Jenkins</name>
+    </author>
+    <author>
+      <name>David W. Latham</name>
+    </author>
+    <author>
+      <name>Alan M. Levine</name>
+    </author>
+    <author>
+      <name>George R. Ricker</name>
+    </author>
+    <author>
+      <name>Sara Seager</name>
+    </author>
+    <author>
+      <name>Avi Shporer</name>
+    </author>
+    <author>
+      <name>Joseph D. Twicken</name>
+    </author>
+    <author>
+      <name>Roland K. Vanderspek</name>
+    </author>
+    <author>
+      <name>Joshua N. Winn</name>
+    </author>
+    <arxiv:doi>10.3847/1538-3881/ac3000</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/1538-3881/ac3000" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.06913v1</id>
+    <title>Is pi Men c's atmosphere hydrogen-dominated? Insights from a non-detecton of Hy Ly-alpha absorption</title>
+    <updated>2019-12-14T20:02:46Z</updated>
+    <link href="https://arxiv.org/abs/1912.06913v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.06913v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Constraining the composition of super-Earth-to-sub-Neptune-size planets is a priority to understand the processes of planetary formation and evolution. pi Men c represents a unique target for the atmospheric and compositional characterization of such planets because it is strongly irradiated and its bulk density is consistent with abundant H2O. We searched for hydrogen from photodissociating H2/H2O in pi Men c's upper atmosphere through H i Ly-alpha transmission spectroscopy with the Hubble Space Telescope's STIS instrument, but did not detect it. We set 1 (3) upper limits for the effective planet-to-star size ratio RLy-alpha/Rearth=0.13 (0.24) and 0.12 (0.20) at velocities [-215,-91] km/s and [+57,+180] km/s, respectively. We reconstructed the stellar spectrum, and estimate that Men c receives about 1350 erg cm-2 s-1 of 5-912-Angstroms-energy, enough to cause rapid atmospheric escape. An interesting scenario to explain the non-detection is that Men c's atmosphere is dominated by H2O or other heavy molecules rather than H2/He. According to our models, abundant oxygen results in less extended atmospheres, which transition from neutral to ionized hydrogen closer to the planet. We compare our non-detection to other detection attempts, and tentatively identify two behaviors: planets with densities &lt;2 g cm-3 (and likely hydrogen-dominated atmospheres) result in H i Ly-alpha absorption, whereas planets with densities &gt;3 g cm-3 (and plausibly non-hydrogen-dominated atmospheres) do not result in measurable absorption. Investigating a sample of strongly-irradiated sub-Neptunes may provide some statistical confirmation if it is shown that they do not generally develop extended atmospheres.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-14T20:02:46Z</published>
+    <arxiv:comment>Accepted for publication in the Astrophysical Journal Letters. 30 pages, 6+2 figures, 1+1 tables</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Antonio García Muñoz</name>
+    </author>
+    <author>
+      <name>Allison Youngblood</name>
+    </author>
+    <author>
+      <name>Luca Fossati</name>
+    </author>
+    <author>
+      <name>Davide Gandolfi</name>
+    </author>
+    <author>
+      <name>Juan Cabrera</name>
+    </author>
+    <author>
+      <name>Heike Rauer</name>
+    </author>
+    <arxiv:doi>10.3847/2041-8213/ab61ff</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/2041-8213/ab61ff" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.07573v2</id>
+    <title>TESS's first planet: a super-Earth transiting the naked-eye star $π$ Mensae</title>
+    <updated>2018-11-08T15:45:19Z</updated>
+    <link href="https://arxiv.org/abs/1809.07573v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.07573v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We report on the confirmation and mass determination of Pi Men c, the first transiting planet discovered by NASA's TESS space mission. Pi Men is a naked-eye (V=5.65 mag), quiet G0 V star that was previously known to host a sub-stellar companion (Pi Men b) on a long-period (Porb = 2091 days), eccentric (e = 0.64) orbit. Using TESS time-series photometry, combined with Gaia data, published UCLES@AAT Doppler measurements, and archival HARPS@ESO-3.6m radial velocities, we found that Pi Men c is a close-in planet with an orbital period of Porb = 6.27 days, a mass of Mc = 4.52 +/- 0.81 MEarth, and a radius of Rc = 2.06 +/- 0.03 REarth. Based on the planet's orbital period and size, Pi Men c is a super-Earth located at, or close to, the radius gap, while its mass and bulk density suggest it may have held on to a significant atmosphere. Because of the brightness of the host star, this system is highly suitable for a wide range of further studies to characterize the planetary atmosphere and dynamical properties. We also performed an asteroseismic analysis of the TESS data and detected a hint of power excess consistent with the seismic values expected for this star, although this result depends on the photometric aperture used to extract the light curve. This marginal detection is expected from pre-launch simulations hinting at the asteroseismic potential of the TESS mission for longer, multi-sector observations and/or for more evolved bright stars.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-20T11:12:11Z</published>
+    <arxiv:comment>Accepted for publication in A&amp;A. Eleven pages, 5 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>A&amp;A 619, L10 (2018)</arxiv:journal_ref>
+    <author>
+      <name>D. Gandolfi</name>
+    </author>
+    <author>
+      <name>O. Barragan</name>
+    </author>
+    <author>
+      <name>J. Livingston</name>
+    </author>
+    <author>
+      <name>M. Fridlund</name>
+    </author>
+    <author>
+      <name>A. B. Justesen</name>
+    </author>
+    <author>
+      <name>S. Redfield</name>
+    </author>
+    <author>
+      <name>L. Fossati</name>
+    </author>
+    <author>
+      <name>S. Mathur</name>
+    </author>
+    <author>
+      <name>S. Grziwa</name>
+    </author>
+    <author>
+      <name>J. Cabrera</name>
+    </author>
+    <author>
+      <name>R. A. Garcia</name>
+    </author>
+    <author>
+      <name>C. M. Persson</name>
+    </author>
+    <author>
+      <name>V. Van Eylen</name>
+    </author>
+    <author>
+      <name>A. P. Hatzes</name>
+    </author>
+    <author>
+      <name>D. Hidalgo</name>
+    </author>
+    <author>
+      <name>S. Albrecht</name>
+    </author>
+    <author>
+      <name>L. Bugnet</name>
+    </author>
+    <author>
+      <name>W. D. Cochran</name>
+    </author>
+    <author>
+      <name>Sz. Csizmadia</name>
+    </author>
+    <author>
+      <name>H. Deeg.</name>
+    </author>
+    <author>
+      <name>Ph. Eigmuller</name>
+    </author>
+    <author>
+      <name>M. Endl</name>
+    </author>
+    <author>
+      <name>A. Erikson</name>
+    </author>
+    <author>
+      <name>M. Esposito</name>
+    </author>
+    <author>
+      <name>E. Guenther</name>
+    </author>
+    <author>
+      <name>J. Korth</name>
+    </author>
+    <author>
+      <name>R. Luque</name>
+    </author>
+    <author>
+      <name>P. Montanes Rodriguez</name>
+    </author>
+    <author>
+      <name>D. Nespral</name>
+    </author>
+    <author>
+      <name>G. Nowak</name>
+    </author>
+    <author>
+      <name>M. Patzold</name>
+    </author>
+    <author>
+      <name>J. Prieto-Arranz</name>
+    </author>
+    <arxiv:doi>10.1051/0004-6361/201834289</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1051/0004-6361/201834289" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.01018v2</id>
+    <title>A Radial Velocity Study of the Planetary System of Pi Mensae: Improved Planet Parameters for PI Mensae c and a Third Planet on a 125-d Orbit</title>
+    <updated>2022-03-03T16:22:07Z</updated>
+    <link href="https://arxiv.org/abs/2203.01018v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.01018v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pi Men hosts a transiting planet detected by the TESS space mission and an outer planet in a 5.7-yr orbit discovered by RV surveys. We studied this system using new radial velocity (RV) measurements taken with the HARPS spectrograph on ESO's 3.6-m telescope as well as archival data. We constrain the stellar RV semi-amplitude due to the transiting planet, Pi Men c, as K_c = 1.21 +/- 0.12 m/s resulting in a planet mass of M_c = 3.63 +/- 0.38 M_Earth. A planet radius of R_c= 2.145 +/- 0.015 R_Earth yields a bulk density of rho = 2.03 +/- 0.22 g/cm^{-3}. The precisely determined density of this planet and the brightness of the host star make Pi Men c an excellent laboratory for internal structure and atmospheric characterization studies. Our HARPS RV measurements also reveal compelling evidence for a third body, PI Men d, with a minimum mass M sin i = 13.38 +/- 1.35 M_Earth orbiting with a period of P_d = 125 d on an eccentric orbit (e = 0.22). A simple dynamical analysis indicates that the orbit of Pi Men d is stable on timescales of at least 20 Myrs. Given the mutual inclination between the outer gaseous giant and the inner rocky planet and the presence of a third body at 125 d, Pi Men is an important planetary system for dynamical and formation studies.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-02T10:48:03Z</published>
+    <arxiv:comment>Accepted for publication in the Astronomical Journal. 40 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Artie P. Hatzes</name>
+    </author>
+    <author>
+      <name>Davide Gandolfi</name>
+    </author>
+    <author>
+      <name>Judith Korth</name>
+    </author>
+    <author>
+      <name>Florian Rodler</name>
+    </author>
+    <author>
+      <name>Silvia Sabotta</name>
+    </author>
+    <author>
+      <name>Massimiliano Esposito</name>
+    </author>
+    <author>
+      <name>Oscar Barragan</name>
+    </author>
+    <author>
+      <name>Vincent Van Eylen John H. Livingston</name>
+    </author>
+    <author>
+      <name>Luisa Maria Serrano</name>
+    </author>
+    <author>
+      <name>Rafael Luque</name>
+    </author>
+    <author>
+      <name>Alexis M. S. Smith</name>
+    </author>
+    <author>
+      <name>Seth Redfield</name>
+    </author>
+    <author>
+      <name>Carina M. Persson</name>
+    </author>
+    <author>
+      <name>Martin Paetzold</name>
+    </author>
+    <author>
+      <name>Enric Palle</name>
+    </author>
+    <author>
+      <name>Grzegorz Nowak</name>
+    </author>
+    <author>
+      <name>Hannah L. M. Osborne</name>
+    </author>
+    <author>
+      <name>Norio Narita</name>
+    </author>
+    <author>
+      <name>Savita Mathur</name>
+    </author>
+    <author>
+      <name>Kristine W. F. Lam</name>
+    </author>
+    <author>
+      <name>Petr Kabath</name>
+    </author>
+    <author>
+      <name>Marshall C. Johnson</name>
+    </author>
+    <author>
+      <name>Eike W. Guenther</name>
+    </author>
+    <author>
+      <name>Sascha Grziwa</name>
+    </author>
+    <author>
+      <name>Elisa Goffo</name>
+    </author>
+    <author>
+      <name>Malcolm Fridlund</name>
+    </author>
+    <author>
+      <name>Michael Endl</name>
+    </author>
+    <author>
+      <name>Hans J. Deeg</name>
+    </author>
+    <author>
+      <name>Szilard Csizmadia</name>
+    </author>
+    <author>
+      <name>William D. Cochran</name>
+    </author>
+    <author>
+      <name>Lucia Gonzalez Cuesta</name>
+    </author>
+    <author>
+      <name>Priyanka Chaturvedi</name>
+    </author>
+    <author>
+      <name>Ilaria Carleo</name>
+    </author>
+    <author>
+      <name>Juan Cabrera</name>
+    </author>
+    <author>
+      <name>Paul G. Beck</name>
+    </author>
+    <author>
+      <name>Simon Albrecht</name>
+    </author>
+    <arxiv:doi>10.3847/1538-3881/ac5dcb</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/1538-3881/ac5dcb" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.10272v1</id>
+    <title>Stellar wind effects on the atmospheres of close-in giants: a possible reduction in escape instead of increased erosion</title>
+    <updated>2020-03-23T13:27:43Z</updated>
+    <link href="https://arxiv.org/abs/2003.10272v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.10272v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The atmospheres of highly irradiated exoplanets are observed to undergo hydrodynamic escape. However, due to strong pressures, stellar winds can confine planetary atmospheres, reducing their escape. Here, we investigate under which conditions atmospheric escape of close-in giants could be confined by the large pressure of their host star's winds. For that, we simulate escape in planets at a range of orbital distances ([0.04, 0.14] au), planetary gravities ([36%, 87%] of Jupiter's gravity), and ages ([1, 6.9] Gyr). For each of these simulations, we calculate the ram pressure of these escaping atmospheres and compare them to the expected stellar wind external pressure to determine whether a given atmosphere is confined or not. We show that, although younger close-in giants should experience higher levels of atmospheric escape, due to higher stellar irradiation, stellar winds are also stronger at young ages, potentially reducing escape of young exoplanets. Regardless of the age, we also find that there is always a region in our parameter space where atmospheric escape is confined, preferably occurring at higher planetary gravities and orbital distances. We investigate confinement of some known exoplanets and find that the atmosphere of several of them, including pi Men c, should be confined by the winds of their host stars, thus potentially preventing escape in highly irradiated planets. Thus, the lack of hydrogen escape recently reported for pi Men c could be caused by the stellar wind.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-23T13:27:43Z</published>
+    <arxiv:comment>13 pages, MNRAS in press</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>A. A. Vidotto</name>
+      <arxiv:affiliation>Trinity College Dublin, the University of Dublin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Cleary</name>
+      <arxiv:affiliation>Trinity College Dublin, the University of Dublin</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1093/mnras/staa852</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/staa852" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.08785v2</id>
+    <title>Caught in the Act: Core-powered Mass-loss Predictions for Observing Atmospheric Escape</title>
+    <updated>2021-04-17T01:44:20Z</updated>
+    <link href="https://arxiv.org/abs/2103.08785v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.08785v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Past studies have demonstrated that atmospheric escape by the core-powered mass-loss mechanism can explain a multitude of observations associated with the radius valley that separates the super-Earth and sub-Neptune planet populations. Complementing such studies, in this work, we present a shortlist of planets that could be losing their atmospheres today if their evolution is indeed primarily dictated by core-powered mass-loss. We use Bayesian inference analysis on our planet evolution and mass-loss model to estimate the posteriors of the parameters that encapsulate the current state of a given planet, given their published masses, radii and host star properties. Our models predict that the following planets could be losing their atmospheres today at a rate $\gtrsim 10^7$ g/s at 50\% confidence level: pi Men c, Kepler-60 d, Kepler-60 b, HD 86226 c, EPIC 249893012 b, Kepler-107 c, HD 219134 b, Kepler-80 e, Kepler-138 d and GJ 9827 d. As a by-product of our Bayesian inference analysis, we were also able to identify planets that most-likely harbor either secondary atmospheres abundant with high mean-molecular weight species, low-density interiors abundant with ices, or both. The planets belonging to this second category are WASP-47 e, Kepler-78 b, Kepler-10 b, CoRoT-7 b, HD 80653 b, 55 Cnc e and Kepler-36 b. While the aforementioned lists are by no means exhaustive, we believe that candidates presented here can serve as useful input for target selection for future surveys and for testing the importance of core-powered mass-loss in individual planetary systems.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-16T00:39:42Z</published>
+    <arxiv:comment>16 pages, 7 figures, and 3 tables. Accepted to MNRAS</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Akash Gupta</name>
+    </author>
+    <author>
+      <name>Hilke E. Schlichting</name>
+    </author>
+    <arxiv:doi>10.1093/mnras/stab1128</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/stab1128" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.15891v2</id>
+    <title>Beyond the mass-radius plane: Integrated radiative-convective and interior structure simulations of the exoplanet continuum</title>
+    <updated>2026-08-04T16:03:32Z</updated>
+    <link href="https://arxiv.org/abs/2604.15891v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15891v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Static structure models, which map mass-radius constraints to bulk planet composition, are frequently used to categorise exoplanets due to their computational efficiency and the high-level insight they offer into planetary properties. However, static structure models typically have simplified atmospheric treatments, which may introduce systematic biases when interpreting the structures - and therefore the climates - of sub-Neptunes and super-Earths. We present a framework for recovering exoplanet properties using static structure models that accounts for necessary physical-chemical complexity in their atmospheres. We produce a comprehensive library of 504,000 exoplanet simulations that unify deep planetary interior structure with radiative-convective-chemical climate calculations. From these models we demonstrate that a planet's envelope mass fraction - a critical parameter to infer - is frequently degenerate with its instellation flux and atmospheric metallicity, and sensitive to the treatment of gravitational acceleration at the mbar level. Such uncertainties have significant implications for inferring planetary processes, as our modelling shows that habitable-zone sub-Neptunes readily host supercritical surfaces or deep magma oceans, despite their temperate irradiation regime. To marginalise over these uncertainties, we introduce a Bayesian retrieval tool that uses our library of self-consistent models. By applying this Bayesian approach to case-studies of pi Men c and TOI-421 b, we show that robust physical interpretations are achievable through whole-planet mass-radius retrievals. While new data from JWST, Ariel, and PLATO will expand our observational horizon, physically-consistent modelling provides the means to transition from categorical interpretations toward a comprehensive picture of the exoplanet continuum.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T09:41:13Z</published>
+    <arxiv:comment>Accepted for publication in MNRAS. 25 pages and 13 figures in total</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>Mon Not R Astron Soc (2026)</arxiv:journal_ref>
+    <author>
+      <name>Harrison Nicholls</name>
+    </author>
+    <author>
+      <name>Oliver Shorttle</name>
+    </author>
+    <author>
+      <name>Tim Lichtenberg</name>
+    </author>
+    <author>
+      <name>Flavia Pascal</name>
+    </author>
+    <arxiv:doi>10.1093/mnras/stag1489</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/stag1489" title="doi"/>
+  </entry>
+</feed>

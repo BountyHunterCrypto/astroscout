@@ -1,0 +1,49 @@
+{
+  "project": "time_audit",
+  "run_id": "20261221T190935Z",
+  "run_dir": "runs/time_audit/20261221T190935Z",
+  "replayed_at_utc": "2026-12-21T20:16:41Z",
+  "code_commit": "57854f4bfe2c3cfc289483fbfccbd2cb9517b72a",
+  "packages": {
+    "python": "3.15.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "pyarrow": "26.0.1",
+    "fsspec": "2026.9.0"
+  },
+  "status": "reproduced",
+  "evidence_items": 26,
+  "evidence_hashes_verified": 26,
+  "evidence_hashes_ok": true,
+  "requests_served_from_evidence": 22,
+  "fields_compared": 824,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "ignored_keys": [
+    "artifacts_dir",
+    "created_at",
+    "elapsed_s",
+    "from_local_cache",
+    "generated_at",
+    "generated_at_utc",
+    "recorded_at_utc",
+    "replay",
+    "retrieved_at",
+    "retrieved_at_utc",
+    "run_dir",
+    "run_id",
+    "timestamp"
+  ],
+  "notes": [
+    "evidence records not requested during replay: ['EV-TIME-0001', 'EV-TIME-0022', 'EV-TIME-0025', 'EV-TIME-0026']"
+  ],
+  "runtime_s": 5.63,
+  "replay_results_sha256": "cc9485357d323747c9a428695e245ef21a94fefee5321c072c0013392d2f14ab",
+  "original_results_sha256": "54aac5274ff5110f7406f6f540b934dbd4df71c05bab2a94736d0e9f9e987094",
+  "replay_evidence_items": 26
+}

@@ -66,6 +66,9 @@ Generated from `astroscout_core/citations.py`. Every DOI below was resolved agai
 - **Minor Planet Center** — Minor Planet Center (IAU) (2026). *Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)*. Service: https://www.minorplanetcenter.net/. [link](https://www.minorplanetcenter.net/) *[archive; official service (no DOI)]*
 - **JPL Small-Body Database** — JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches*. Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html. [link](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) *[archive; official service (no DOI)]*
 - **JPL Horizons** — JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Horizons ephemeris system and API*. Service: https://ssd.jpl.nasa.gov/horizons/. [link](https://ssd.jpl.nasa.gov/horizons/) *[archive; official service (no DOI)]*
+- **arXiv API** — arXiv (Cornell University) (2026). *arXiv API: search of preprint metadata (title, abstract, authors) and full-text PDFs*. Service: https://info.arxiv.org/help/api/index.html. [link](https://export.arxiv.org/api/query) *[archive; official service (no DOI)]*
+- **OpenAlex** — OpenAlex (OurResearch) (2026). *OpenAlex API: scholarly works, authors, venues, DOIs and abstracts*. Service: https://docs.openalex.org/. [link](https://api.openalex.org/works) *[archive; official service (no DOI)]*
+- **Crossref REST API** — Crossref (2026). *Crossref REST API: DOI metadata and bibliographic search*. Service: https://api.crossref.org/works. [link](https://api.crossref.org/works) *[archive; official service (no DOI)]*
 
 ## Preprints
 

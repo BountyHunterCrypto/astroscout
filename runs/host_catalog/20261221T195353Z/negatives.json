@@ -1,0 +1,596 @@
+{
+  "project": "host_catalog",
+  "prefix": "HOST",
+  "generated_at_utc": "2026-12-21T19:57:12Z",
+  "count": 12,
+  "records": [
+    {
+      "id": "NEG-HOST-0001",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HD 39091 (source_id 4623036865373793408)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 4623036865373793408
+      },
+      "search_center": {
+        "ra": 84.2992798,
+        "dec": -80.4646041,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0001_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 4623036865373793408, the Gaia counterpart of HD 39091 at 0.547 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0002",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HR 858 (source_id 5064574724769475968)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 5064574724769475968
+      },
+      "search_center": {
+        "ra": 42.9849779,
+        "dec": -30.8140609,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0002_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 5064574724769475968, the Gaia counterpart of HR 858 at 0.081 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0003",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HD 50554 (source_id 3380479015342121600)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 3380479015342121600
+      },
+      "search_center": {
+        "ra": 103.678273,
+        "dec": 24.2451409,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0003_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 3380479015342121600, the Gaia counterpart of HD 50554 at 0.051 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0004",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HD 73344 (source_id 666427539629086976)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 666427539629086976
+      },
+      "search_center": {
+        "ra": 129.6894456,
+        "dec": 23.6852651,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0004_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 666427539629086976, the Gaia counterpart of HD 73344 at 0.078 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0005",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HD 25463 (source_id 3301771025223950336)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 3301771025223950336
+      },
+      "search_center": {
+        "ra": 60.7483361,
+        "dec": 9.2077676,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0005_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 3301771025223950336, the Gaia counterpart of HD 25463 at 0.094 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0006",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for HD 63433 (source_id 875071278432954240)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 875071278432954240
+      },
+      "search_center": {
+        "ra": 117.4793699,
+        "dec": 27.3631342,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0006_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 875071278432954240, the Gaia counterpart of HD 63433 at 0.008 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0007",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for TOI-4307 (source_id 4648266774581927296)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 4648266774581927296
+      },
+      "search_center": {
+        "ra": 81.3274982,
+        "dec": -75.6937336,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0007_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 4648266774581927296, the Gaia counterpart of TOI-4307 at 0.163 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0008",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for TOI-2128 (source_id 1334288219648212352)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 1334288219648212352
+      },
+      "search_center": {
+        "ra": 256.9817998,
+        "dec": 32.1053027,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0008_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 1334288219648212352, the Gaia counterpart of TOI-2128 at 0.084 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0009",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for TOI-480 (source_id 2992025233741516928)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 2992025233741516928
+      },
+      "search_center": {
+        "ra": 88.3784618,
+        "dec": -16.2653974,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0009_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 2992025233741516928, the Gaia counterpart of TOI-480 at 0.050 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0010",
+      "project": "host_catalog",
+      "question": "Gaia DR3 NSS two-body/acceleration solution for TOI-5807 (source_id 2069743094972936832)",
+      "catalogue": "Gaia DR3 non-single-star (nss_two_body_orbit)",
+      "source_key": "gaia_archive",
+      "source_name": "Gaia Archive (ESA/DPAC)",
+      "source_url": "https://gea.esac.esa.int/archive/",
+      "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+nss_solution_type%2C+period%2C+eccentricity%2C+mass_ratio%2C+significance+FROM+gaiadr3.nss_two_body_orbit+WHERE+source_id+IN+%28666427539629086976%2C875071278432954240%2C1334288219648212352%2C2069743094972936832%2C2992025233741516928%2C3301771025223950336%2C3380479015342121600%2C4623036865373793408%2C4648266774581927296%2C5064574724769475968%29",
+      "query": {
+        "table": "gaiadr3.nss_two_body_orbit",
+        "ADQL": "SELECT source_id, nss_solution_type, period, eccentricity, mass_ratio, significance FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (666427539629086976,875071278432954240,1334288219648212352,2069743094972936832,2992025233741516928,3301771025223950336,3380479015342121600,4623036865373793408,4648266774581927296,5064574724769475968)",
+        "source_id": 2069743094972936832
+      },
+      "search_center": {
+        "ra": 308.5672242,
+        "dec": 43.3606897,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 3.0,
+      "epoch_or_date": "Gaia DR3 (epoch J2016.0)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:55:28Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0010_sync.bin",
+      "sha256": "3098124df2a7003031e7b319d88f8279377ab0dbf1f8575dffcc81eb73f69013",
+      "bytes": 1101,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No NSS orbital/acceleration solution in Gaia DR3 for this source; DR3 NSS completeness is limited to companions producing astrometric/spectroscopic non-single-star signatures (mostly stellar binaries and brown dwarfs at appropriate periods/separations); absence does not rule out planets.",
+      "interpretation": "Gaia DR3 publishes no non-single-star two-body orbital solution for source_id 2069743094972936832, the Gaia counterpart of TOI-5807 at 0.040 arcsec. The host is absent from the NSS table, so no astrometric/spectroscopic orbital companion was characterised by Gaia DR3 for it.",
+      "caveats": "NSS table completeness and selection function apply; only sources with an NSS solution appear in the table.",
+      "links": [
+        "https://gea.esac.esa.int/archive/",
+        "https://doi.org/10.1051/0004-6361/202243934"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
+      "tags": [
+        "gaia",
+        "nss",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:28Z"
+    },
+    {
+      "id": "NEG-HOST-0011",
+      "project": "host_catalog",
+      "question": "Legacy Survey DR10 Tractor counterpart within 15 arcsec of HD 50554",
+      "catalogue": "Legacy Survey DR10 Tractor (ls_dr10.tractor)",
+      "source_key": "datalab",
+      "source_name": "NOIRLab Astro Data Lab",
+      "source_url": "https://datalab.noirlab.edu/",
+      "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+500+brickid%2C+brickname%2C+objid%2C+ls_id%2C+ra%2C+dec%2C+type%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+fracmasked_r%2C+rchisq_r%2C+psfdepth_r%2C+mjd_min%2C+mjd_max+from+ls_dr10.tractor+where+%28ra+between+103.672273+and+103.684273%29+and+dec+between+24.239141+and+24.251141",
+      "query": {
+        "table": "ls_dr10.tractor",
+        "ADQL": "select top 500 brickid, brickname, objid, ls_id, ra, dec, type, mag_g, mag_r, mag_i, mag_z, flux_g, flux_r, flux_i, flux_z, fracmasked_r, rchisq_r, psfdepth_r, mjd_min, mjd_max from ls_dr10.tractor where (ra between 103.672273 and 103.684273) and dec between 24.239141 and 24.251141",
+        "radius_arcsec": 15.0,
+        "box_half_deg": 0.006
+      },
+      "search_center": {
+        "ra": 103.678273,
+        "dec": 24.2451409,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 15.0,
+      "epoch_or_date": "Legacy Survey DR10 coadds (static imaging; mjd_min/mjd_max per source)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:54:01Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0011_sync.bin",
+      "sha256": "7a625a79826a1b1ebb62d9aa3fdfbc09c09a57ef7b207e0fa8d44249b2daf152",
+      "bytes": 3931,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No DR10 Tractor source within 15 arcsec: either the position is outside the Legacy Survey DR10 footprint (~20,000 deg^2, mostly northern sky) or no source was catalogued there; absence is not evidence about the host's nature.",
+      "interpretation": "No Legacy Survey DR10 Tractor source lies within 15 arcsec of HD 50554 (RA 103.67827, Dec +24.24514). This is a footprint/cataloguing non-detection and says nothing about the host's nature.",
+      "caveats": "Legacy Survey DR10 is static imaging over ~20,000 deg^2 (mostly northern sky); a zero result reflects footprint coverage or cataloguing, not the nature of the host. Tractor flux_r is in nanomaggies and bright stars are saturated.",
+      "links": [
+        "https://www.legacysurvey.org/viewer?ra=103.6782730&dec=24.2451409&layer=ls-dr10&zoom=15"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
+      "tags": [
+        "legacysurvey",
+        "datalab",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:31Z"
+    },
+    {
+      "id": "NEG-HOST-0012",
+      "project": "host_catalog",
+      "question": "Legacy Survey DR10 Tractor counterpart within 15 arcsec of TOI-5807",
+      "catalogue": "Legacy Survey DR10 Tractor (ls_dr10.tractor)",
+      "source_key": "datalab",
+      "source_name": "NOIRLab Astro Data Lab",
+      "source_url": "https://datalab.noirlab.edu/",
+      "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+500+brickid%2C+brickname%2C+objid%2C+ls_id%2C+ra%2C+dec%2C+type%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+fracmasked_r%2C+rchisq_r%2C+psfdepth_r%2C+mjd_min%2C+mjd_max+from+ls_dr10.tractor+where+%28ra+between+308.561224+and+308.573224%29+and+dec+between+43.354690+and+43.366690",
+      "query": {
+        "table": "ls_dr10.tractor",
+        "ADQL": "select top 500 brickid, brickname, objid, ls_id, ra, dec, type, mag_g, mag_r, mag_i, mag_z, flux_g, flux_r, flux_i, flux_z, fracmasked_r, rchisq_r, psfdepth_r, mjd_min, mjd_max from ls_dr10.tractor where (ra between 308.561224 and 308.573224) and dec between 43.354690 and 43.366690",
+        "radius_arcsec": 15.0,
+        "box_half_deg": 0.006
+      },
+      "search_center": {
+        "ra": 308.5672242,
+        "dec": 43.3606897,
+        "frame": "ICRS"
+      },
+      "search_radius_arcsec": 15.0,
+      "epoch_or_date": "Legacy Survey DR10 coadds (static imaging; mjd_min/mjd_max per source)",
+      "n_results": 0,
+      "retrieved_at_utc": "2026-12-21T19:54:07Z",
+      "status_code": 200,
+      "from_cache": false,
+      "stale_reason": null,
+      "raw_file": "runs/host_catalog/20261221T195353Z/negatives_raw/NEG-HOST-0012_sync.bin",
+      "sha256": "bb8f454769e2e36694d04a843c6d41d199a59eefcf64b0e8604166036580a9f3",
+      "bytes": 3931,
+      "content_type": null,
+      "excerpt": null,
+      "completeness_note": "No DR10 Tractor source within 15 arcsec: either the position is outside the Legacy Survey DR10 footprint (~20,000 deg^2, mostly northern sky) or no source was catalogued there; absence is not evidence about the host's nature.",
+      "interpretation": "No Legacy Survey DR10 Tractor source lies within 15 arcsec of TOI-5807 (RA 308.56722, Dec +43.36069). This is a footprint/cataloguing non-detection and says nothing about the host's nature.",
+      "caveats": "Legacy Survey DR10 is static imaging over ~20,000 deg^2 (mostly northern sky); a zero result reflects footprint coverage or cataloguing, not the nature of the host. Tractor flux_r is in nanomaggies and bright stars are saturated.",
+      "links": [
+        "https://www.legacysurvey.org/viewer?ra=308.5672242&dec=43.3606897&layer=ls-dr10&zoom=15"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
+      "tags": [
+        "legacysurvey",
+        "datalab",
+        "negative"
+      ],
+      "recorded_at_utc": "2026-12-21T19:55:31Z"
+    }
+  ]
+}

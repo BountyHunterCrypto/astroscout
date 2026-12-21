@@ -1,0 +1,2786 @@
+{
+  "project": "crossmatch_hub",
+  "run_id": "20261221T200334Z",
+  "mode": "demo",
+  "verdict": "dossiers_built_and_ledger_aggregated",
+  "targets": [
+    {
+      "name": "WASP-39 b",
+      "host": "WASP-39",
+      "kind": "exoplanet_host",
+      "ra": 217.3266477,
+      "dec": -3.4444994,
+      "ra_hms": "14h29m18.40s",
+      "dec_dms": "-03d26m40.2s",
+      "ra_hms_colon": "14:29:18.40",
+      "radius_arcsec": 20.0,
+      "resolved_by": "demo target coordinates (NASA Exoplanet Archive pscomppars values)",
+      "position_note": "Cone centre is the host-star position reported by the NASA Exoplanet Archive (pscomppars)."
+    },
+    {
+      "name": "433 Eros",
+      "designation": "433",
+      "kind": "asteroid",
+      "ra": 276.37712500000004,
+      "dec": -25.07836111111111,
+      "ra_hms": "18h25m30.51s",
+      "dec_dms": "-25d04m42.1s",
+      "ra_hms_colon": "18:25:30.51",
+      "radius_arcsec": 20.0,
+      "epoch": "2026-12-01T00:00 UTC",
+      "resolved_by": "JPL SBDB + JPL Horizons position",
+      "position_note": "Cone centre is the JPL Horizons geocentric astrometric position at 2026-12-01T00:00 UTC (RA 18 25 30.51, Dec -25 04 42.1); the asteroid moves, so generic-archive matches are field context at that epoch, not identifications of the asteroid."
+    }
+  ],
+  "dossiers": [
+    {
+      "target": {
+        "name": "WASP-39 b",
+        "host": "WASP-39",
+        "kind": "exoplanet_host",
+        "ra": 217.3266477,
+        "dec": -3.4444994,
+        "ra_hms": "14h29m18.40s",
+        "dec_dms": "-03d26m40.2s",
+        "ra_hms_colon": "14:29:18.40",
+        "radius_arcsec": 20.0,
+        "resolved_by": "demo target coordinates (NASA Exoplanet Archive pscomppars values)",
+        "position_note": "Cone centre is the host-star position reported by the NASA Exoplanet Archive (pscomppars)."
+      },
+      "services": [
+        {
+          "service": "exoplanet_archive",
+          "label": "NASA Exoplanet Archive (pscomppars)",
+          "source_key": "exoplanet_archive",
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "WASP-39 b",
+            "name": "WASP-39 b",
+            "ra": 217.3266477,
+            "dec": -3.4444994,
+            "separation_arcsec": 0.0,
+            "properties": {
+              "hostname": "WASP-39",
+              "pl_orbper": 4.0552941,
+              "pl_trandep": 2.34348052,
+              "pl_trandur": 2.8032,
+              "pl_rade": 14.336311,
+              "discoverymethod": "Transit",
+              "sy_vmag": 12.095
+            },
+            "link": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-39%20b"
+          },
+          "matches": [
+            {
+              "id": "WASP-39 b",
+              "name": "WASP-39 b",
+              "ra": 217.3266477,
+              "dec": -3.4444994,
+              "separation_arcsec": 0.0,
+              "properties": {
+                "hostname": "WASP-39",
+                "pl_orbper": 4.0552941,
+                "pl_trandep": 2.34348052,
+                "pl_trandur": 2.8032,
+                "pl_rade": 14.336311,
+                "discoverymethod": "Transit",
+                "sy_vmag": 12.095
+              },
+              "link": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-39%20b"
+            }
+          ],
+          "link": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-39%20b",
+          "query": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))",
+          "notes": "",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0001"
+          ]
+        },
+        {
+          "service": "gaia_archive",
+          "label": "Gaia DR3 (gaiadr3.gaia_source)",
+          "source_key": "gaia_archive",
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "3643098875168270592",
+            "name": "3643098875168270592",
+            "ra": 217.32664509187305,
+            "dec": -3.4444993012145813,
+            "separation_arcsec": 0.0094,
+            "properties": {
+              "parallax": 4.643469078192418,
+              "parallax_error": 0.014352859,
+              "pmra": -19.040859819447252,
+              "pmdec": 0.4372539555508002,
+              "ruwe": 1.0594568,
+              "phot_g_mean_mag": 11.880778,
+              "bp_rp": 0.9642458
+            },
+            "link": null
+          },
+          "matches": [
+            {
+              "id": "3643098875168270592",
+              "name": "3643098875168270592",
+              "ra": 217.32664509187305,
+              "dec": -3.4444993012145813,
+              "separation_arcsec": 0.0094,
+              "properties": {
+                "parallax": 4.643469078192418,
+                "parallax_error": 0.014352859,
+                "pmra": -19.040859819447252,
+                "pmdec": 0.4372539555508002,
+                "ruwe": 1.0594568,
+                "phot_g_mean_mag": 11.880778,
+                "bp_rp": 0.9642458
+              },
+              "link": null
+            }
+          ],
+          "link": "https://gea.esac.esa.int/archive/",
+          "query": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))",
+          "notes": "TOP 10 rows returned by the TAP cone query, filtered to the cone radius in Python and sorted by separation.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0002"
+          ]
+        },
+        {
+          "service": "hip2_catalog",
+          "label": "Hipparcos-2 (VizieR I/311/hip2)",
+          "source_key": "hip2_catalog",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 20.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2",
+          "query": {
+            "-source": "I/311/hip2",
+            "-c": "217.326648 -3.444499",
+            "-c.rs": "20",
+            "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag",
+            "-out.max": "5"
+          },
+          "notes": "VizieR ASU TSV query on the Harvard mirror (I/311/hip2), position at epoch J1991.25; at most 5 rows.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0003"
+          ]
+        },
+        {
+          "service": "datalab",
+          "label": "Legacy Survey DR10 (Data Lab Tractor)",
+          "source_key": "datalab",
+          "status": "ok",
+          "n_results": 18,
+          "n_matches": 15,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "10995442468783549",
+            "name": "10995442468783549",
+            "ra": 217.326645091873,
+            "dec": -3.444499301214581,
+            "separation_arcsec": 0.0094,
+            "properties": {
+              "brickname": "2174m035",
+              "objid": 1469,
+              "type": "PSF",
+              "mag_g": 12.489228248596191,
+              "mag_r": 12.00993537902832,
+              "mag_i": 11.889395713806152,
+              "mag_z": 11.887442588806152,
+              "ref_cat": "GE",
+              "mjd_min": 57123.24507838259,
+              "mjd_max": 59352.28944749074
+            },
+            "link": "https://www.legacysurvey.org/viewer?ra=217.3266451&dec=-3.4444993&layer=ls-dr10&zoom=15"
+          },
+          "matches": [
+            {
+              "id": "10995442468783549",
+              "name": "10995442468783549",
+              "ra": 217.326645091873,
+              "dec": -3.444499301214581,
+              "separation_arcsec": 0.0094,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1469,
+                "type": "PSF",
+                "mag_g": 12.489228248596191,
+                "mag_r": 12.00993537902832,
+                "mag_i": 11.889395713806152,
+                "mag_z": 11.887442588806152,
+                "ref_cat": "GE",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3266451&dec=-3.4444993&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783634",
+              "name": "10995442468783634",
+              "ra": 217.3281523205152,
+              "dec": -3.445812140242245,
+              "separation_arcsec": 7.1811,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1554,
+                "type": "PSF",
+                "mag_g": 22.61137580871582,
+                "mag_r": 21.78066635131836,
+                "mag_i": 20.33504295349121,
+                "mag_z": 19.657686233520508,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3281523&dec=-3.4458121&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783754",
+              "name": "10995442468783754",
+              "ra": 217.3301909766832,
+              "dec": -3.445829085421829,
+              "separation_arcsec": 13.6028,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1674,
+                "type": "PSF",
+                "mag_g": 24.854299545288086,
+                "mag_r": 24.23221206665039,
+                "mag_i": 24.267608642578125,
+                "mag_z": 23.954830169677734,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3301910&dec=-3.4458291&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783740",
+              "name": "10995442468783740",
+              "ra": 217.3299140343489,
+              "dec": -3.44676876225981,
+              "separation_arcsec": 14.3008,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1660,
+                "type": "PSF",
+                "mag_g": 26.023927688598633,
+                "mag_r": 25.158565521240234,
+                "mag_i": 24.2586669921875,
+                "mag_z": 23.800687789916992,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3299140&dec=-3.4467688&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783599",
+              "name": "10995442468783599",
+              "ra": 217.3275047710403,
+              "dec": -3.448414619964075,
+              "separation_arcsec": 14.4274,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1519,
+                "type": "PSF",
+                "mag_g": 25.101123809814453,
+                "mag_r": 24.88091278076172,
+                "mag_i": 24.990678787231445,
+                "mag_z": 24.89122200012207,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3275048&dec=-3.4484146&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783648",
+              "name": "10995442468783648",
+              "ra": 217.3284476010911,
+              "dec": -3.440724834514148,
+              "separation_arcsec": 15.0493,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1568,
+                "type": "PSF",
+                "mag_g": 24.901628494262695,
+                "mag_r": 23.987667083740234,
+                "mag_i": 23.128568649291992,
+                "mag_z": 22.98739242553711,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3284476&dec=-3.4407248&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783771",
+              "name": "10995442468783771",
+              "ra": 217.3304033358044,
+              "dec": -3.442562724793041,
+              "separation_arcsec": 15.1904,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1691,
+                "type": "PSF",
+                "mag_g": 25.164291381835938,
+                "mag_r": 24.440662384033203,
+                "mag_i": 24.136322021484375,
+                "mag_z": 23.65498161315918,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3304033&dec=-3.4425627&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783504",
+              "name": "10995442468783504",
+              "ra": 217.325784929884,
+              "dec": -3.440128115986607,
+              "separation_arcsec": 16.0391,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1424,
+                "type": "REX",
+                "mag_g": 25.45096206665039,
+                "mag_r": 24.52655792236328,
+                "mag_i": 23.548871994018555,
+                "mag_z": 22.590116500854492,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3257849&dec=-3.4401281&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783353",
+              "name": "10995442468783353",
+              "ra": 217.3230381997234,
+              "dec": -3.441555466422864,
+              "separation_arcsec": 16.75,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1273,
+                "type": "PSF",
+                "mag_g": 25.001821517944336,
+                "mag_r": 23.54562759399414,
+                "mag_i": 21.73368263244629,
+                "mag_z": 20.997238159179688,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3230382&dec=-3.4415555&layer=ls-dr10&zoom=15"
+            },
+            {
+              "id": "10995442468783606",
+              "name": "10995442468783606",
+              "ra": 217.3276518440388,
+              "dec": -3.44920854450254,
+              "separation_arcsec": 17.3327,
+              "properties": {
+                "brickname": "2174m035",
+                "objid": 1526,
+                "type": "PSF",
+                "mag_g": 25.083139419555664,
+                "mag_r": 24.401519775390625,
+                "mag_i": 23.951833724975586,
+                "mag_z": 24.18784523010254,
+                "ref_cat": "",
+                "mjd_min": 57123.24507838259,
+                "mjd_max": 59352.28944749074
+              },
+              "link": "https://www.legacysurvey.org/viewer?ra=217.3276518&dec=-3.4492085&layer=ls-dr10&zoom=15"
+            }
+          ],
+          "link": "https://www.legacysurvey.org/viewer?ra=217.3266451&dec=-3.4444993&layer=ls-dr10&zoom=15",
+          "query": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 217.321082 and 217.332213)) and dec between -3.450055 and -3.438944",
+          "notes": "RA/Dec box with 1/cos(dec) margin, filtered by angular separation in Python; capped at TOP 200 rows (n_results = rows returned in the box, n_matches = rows within 20 arcsec).",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0004"
+          ]
+        },
+        {
+          "service": "fink_lsst",
+          "label": "Fink/LSST alert conesearch",
+          "source_key": "fink_lsst",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 60.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://lsst.fink-portal.org/",
+          "query": {
+            "ra": 217.3266477,
+            "dec": -3.4444994,
+            "radius": 60.0,
+            "n": 20,
+            "output-format": "json"
+          },
+          "notes": "Fink /api/v1/conesearch (radius 60 arcsec, n=20); rows are Rubin/LSST alert diaSources/diaObjects at their own epochs.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0005"
+          ]
+        },
+        {
+          "service": "mast",
+          "label": "MAST observations (CAOM cone)",
+          "source_key": "mast",
+          "status": "ok",
+          "n_results": 777,
+          "n_matches": 777,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+            "name": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+            "ra": 217.3266477212,
+            "dec": -3.4444993597,
+            "separation_arcsec": 0.0002,
+            "properties": {
+              "obs_collection": "HLSP",
+              "instrument_name": "Photometer",
+              "target_name": "181949561",
+              "t_exptime": 1800,
+              "proposal_id": "N/A",
+              "dataproduct_type": "timeseries"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          "matches": [
+            {
+              "id": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+              "name": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+              "ra": 217.3266477212,
+              "dec": -3.4444993597,
+              "separation_arcsec": 0.0002,
+              "properties": {
+                "obs_collection": "HLSP",
+                "instrument_name": "Photometer",
+                "target_name": "181949561",
+                "t_exptime": 1800,
+                "proposal_id": "N/A",
+                "dataproduct_type": "timeseries"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "hlsp_tars_tess_ffi_s0051-0000000181949561_tess",
+              "name": "hlsp_tars_tess_ffi_s0051-0000000181949561_tess",
+              "ra": 217.32664509187305,
+              "dec": -3.4444993012145813,
+              "separation_arcsec": 0.0094,
+              "properties": {
+                "obs_collection": "HLSP",
+                "instrument_name": "Photometer",
+                "target_name": "181949561",
+                "t_exptime": 600,
+                "proposal_id": "N/A",
+                "dataproduct_type": "timeseries"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "hlsp_tars_tess_ffi_s0091-0000000181949561_tess",
+              "name": "hlsp_tars_tess_ffi_s0091-0000000181949561_tess",
+              "ra": 217.32664509187305,
+              "dec": -3.4444993012145813,
+              "separation_arcsec": 0.0094,
+              "properties": {
+                "obs_collection": "HLSP",
+                "instrument_name": "Photometer",
+                "target_name": "181949561",
+                "t_exptime": 200,
+                "proposal_id": "N/A",
+                "dataproduct_type": "timeseries"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23070",
+              "name": "obri23070",
+              "ra": 217.326654789,
+              "dec": -3.444481393315,
+              "separation_arcsec": 0.0696,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 1,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23080",
+              "name": "obri23080",
+              "ra": 217.326654789,
+              "dec": -3.444481393314,
+              "separation_arcsec": 0.0696,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 2493,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23090",
+              "name": "obri23090",
+              "ra": 217.3266547883,
+              "dec": -3.444481393173,
+              "separation_arcsec": 0.0696,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 1,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri230a0",
+              "name": "obri230a0",
+              "ra": 217.3266547883,
+              "dec": -3.444481393173,
+              "separation_arcsec": 0.0696,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 2493,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23010",
+              "name": "obri23010",
+              "ra": 217.3266547908,
+              "dec": -3.444481393724,
+              "separation_arcsec": 0.0697,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 101,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23020",
+              "name": "obri23020",
+              "ra": 217.3266547907,
+              "dec": -3.444481393718,
+              "separation_arcsec": 0.0697,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 1939,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "obri23030",
+              "name": "obri23030",
+              "ra": 217.3266547902,
+              "dec": -3.444481393598,
+              "separation_arcsec": 0.0697,
+              "properties": {
+                "obs_collection": "HST",
+                "instrument_name": "STIS/CCD",
+                "target_name": "WASP-39",
+                "t_exptime": 1,
+                "proposal_id": "12473",
+                "dataproduct_type": "spectrum"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            }
+          ],
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html",
+          "query": {
+            "service": "Mast.Caom.Cone",
+            "format": "json",
+            "params": {
+              "ra": 217.3266477,
+              "dec": -3.4444994,
+              "radius": 0.005555555555555556
+            }
+          },
+          "notes": "Service used: Mast.Caom.Cone. Rows are CAOM observations whose footprint overlaps the cone; 'n_results'/'n_matches' count every row returned. 'nearest' is the observation whose field centre (s_ra/s_dec) lies closest to the cone centre; wide-field images can have centres far away. 'examples' lists the nearest distinct observations.",
+          "error": null,
+          "properties_line": "collections: HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5, GALEX 2",
+          "evidence_ids": [
+            "EV-HUB-0006"
+          ],
+          "mast": {
+            "n_observations": 777,
+            "n_collections": 9,
+            "by_collection": [
+              [
+                "HST",
+                501
+              ],
+              [
+                "HLA",
+                228
+              ],
+              [
+                "JWST",
+                24
+              ],
+              [
+                "HLSP",
+                8
+              ],
+              [
+                "TESS",
+                6
+              ],
+              [
+                "PS1",
+                5
+              ],
+              [
+                "GALEX",
+                2
+              ],
+              [
+                "SDSS",
+                2
+              ],
+              [
+                "OPO",
+                1
+              ]
+            ],
+            "nearest": {
+              "obs_id": "hlsp_tars_tess_ffi_s0051-0000000181949561_tess",
+              "obs_collection": "HLSP",
+              "target_name": "181949561",
+              "instrument_name": "Photometer",
+              "proposal_id": "N/A",
+              "t_exptime": 600,
+              "dataproduct_type": "timeseries",
+              "t_min": 59692.46053295139,
+              "t_max": 59717.036694027775,
+              "dataURL": "mast:HLSP/tars/sec_51_cam_1_ccd_3/hlsp_tars_tess_ffi_s0051-0000000181949561_tess_v01_lc.fits",
+              "s_ra": 217.32664509187305,
+              "s_dec": -3.4444993012145813,
+              "separation_arcsec": 0.009
+            },
+            "examples": [
+              {
+                "obs_id": "hlsp_tars_tess_ffi_s0051-0000000181949561_tess",
+                "obs_collection": "HLSP",
+                "target_name": "181949561",
+                "instrument_name": "Photometer",
+                "proposal_id": "N/A",
+                "t_exptime": 600,
+                "dataproduct_type": "timeseries",
+                "t_min": 59692.46053295139,
+                "t_max": 59717.036694027775,
+                "dataURL": "mast:HLSP/tars/sec_51_cam_1_ccd_3/hlsp_tars_tess_ffi_s0051-0000000181949561_tess_v01_lc.fits",
+                "s_ra": 217.32664509187305,
+                "s_dec": -3.4444993012145813,
+                "separation_arcsec": 0.009
+              },
+              {
+                "obs_id": "hlsp_tars_tess_ffi_s0091-0000000181949561_tess",
+                "obs_collection": "HLSP",
+                "target_name": "181949561",
+                "instrument_name": "Photometer",
+                "proposal_id": "N/A",
+                "t_exptime": 200,
+                "dataproduct_type": "timeseries",
+                "t_min": 60774.79893443287,
+                "t_max": 60802.261818680556,
+                "dataURL": "mast:HLSP/tars/sec_91_cam_2_ccd_3/hlsp_tars_tess_ffi_s0091-0000000181949561_tess_v01_lc.fits",
+                "s_ra": 217.32664509187305,
+                "s_dec": -3.4444993012145813,
+                "separation_arcsec": 0.009
+              },
+              {
+                "obs_id": "hst_14169_01_wfc3_ir_f139m_icyd01",
+                "obs_collection": "HST",
+                "target_name": "GSC-04980-00761",
+                "instrument_name": "WFC3/IR",
+                "proposal_id": "14169",
+                "t_exptime": 0.833445,
+                "dataproduct_type": "image",
+                "t_min": 57576.73573046,
+                "t_max": 57576.73574009,
+                "dataURL": "mast:HST/product/hst_14169_01_wfc3_ir_f139m_icyd01_drz.fits",
+                "s_ra": 217.3266411676,
+                "s_dec": -3.44448111431,
+                "separation_arcsec": 0.07
+              },
+              {
+                "obs_id": "hst_14169_01_wfc3_ir_g102_icyd01aj",
+                "obs_collection": "HST",
+                "target_name": "GSC-04980-00761",
+                "instrument_name": "WFC3/IR",
+                "proposal_id": "14169",
+                "t_exptime": 112.007996,
+                "dataproduct_type": "image",
+                "t_min": 57576.73642491,
+                "t_max": 57576.7377212,
+                "dataURL": "mast:HST/product/hst_14169_01_wfc3_ir_g102_icyd01aj_flt.fits",
+                "s_ra": 217.3266411676,
+                "s_dec": -3.444481114309,
+                "separation_arcsec": 0.07
+              },
+              {
+                "obs_id": "hst_14169_01_wfc3_ir_g102_icyd01ak",
+                "obs_collection": "HST",
+                "target_name": "GSC-04980-00761",
+                "instrument_name": "WFC3/IR",
+                "proposal_id": "14169",
+                "t_exptime": 112.007996,
+                "dataproduct_type": "image",
+                "t_min": 57576.73845009,
+                "t_max": 57576.73974639,
+                "dataURL": "mast:HST/product/hst_14169_01_wfc3_ir_g102_icyd01ak_flt.fits",
+                "s_ra": 217.3266411675,
+                "s_dec": -3.444481114305,
+                "separation_arcsec": 0.07
+              },
+              {
+                "obs_id": "hst_14169_01_wfc3_ir_g102_icyd01al",
+                "obs_collection": "HST",
+                "target_name": "GSC-04980-00761",
+                "instrument_name": "WFC3/IR",
+                "proposal_id": "14169",
+                "t_exptime": 112.007996,
+                "dataproduct_type": "image",
+                "t_min": 57576.740475650004,
+                "t_max": 57576.74177232,
+                "dataURL": "mast:HST/product/hst_14169_01_wfc3_ir_g102_icyd01al_flt.fits",
+                "s_ra": 217.3266411675,
+                "s_dec": -3.444481114302,
+                "separation_arcsec": 0.07
+              }
+            ]
+          }
+        },
+        {
+          "service": "desi",
+          "label": "DESI DR1",
+          "source_key": "desi_dr1",
+          "status": "not_queried",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": null,
+          "nearest": null,
+          "matches": [],
+          "link": "https://data.desi.lbl.gov/public/dr1/",
+          "query": "",
+          "notes": "not queried: DESI DR1 is a spectroscopic survey with no public positional TAP cone service used here",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": []
+        }
+      ],
+      "counts": {
+        "ok": 4,
+        "empty": 2,
+        "failed": 0,
+        "not_queried": 1,
+        "total": 7
+      },
+      "nearest_matches": [
+        {
+          "service": "exoplanet_archive",
+          "id": "WASP-39 b",
+          "name": "WASP-39 b",
+          "separation_arcsec": 0.0
+        },
+        {
+          "service": "gaia_archive",
+          "id": "3643098875168270592",
+          "name": "3643098875168270592",
+          "separation_arcsec": 0.0094
+        },
+        {
+          "service": "datalab",
+          "id": "10995442468783549",
+          "name": "10995442468783549",
+          "separation_arcsec": 0.0094
+        },
+        {
+          "service": "mast",
+          "id": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+          "name": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+          "separation_arcsec": 0.0002
+        }
+      ],
+      "evidence_ids": [
+        "EV-HUB-0001",
+        "EV-HUB-0002",
+        "EV-HUB-0003",
+        "EV-HUB-0004",
+        "EV-HUB-0005",
+        "EV-HUB-0006"
+      ],
+      "notes": [
+        "Cone centre is the host star's position from the NASA Exoplanet Archive.",
+        "All positional matches are cross-references with quoted separations; no discovery is claimed."
+      ]
+    },
+    {
+      "target": {
+        "name": "433 Eros",
+        "designation": "433",
+        "kind": "asteroid",
+        "ra": 276.37712500000004,
+        "dec": -25.07836111111111,
+        "ra_hms": "18h25m30.51s",
+        "dec_dms": "-25d04m42.1s",
+        "ra_hms_colon": "18:25:30.51",
+        "radius_arcsec": 20.0,
+        "epoch": "2026-12-01T00:00 UTC",
+        "resolved_by": "JPL SBDB + JPL Horizons position",
+        "position_note": "Cone centre is the JPL Horizons geocentric astrometric position at 2026-12-01T00:00 UTC (RA 18 25 30.51, Dec -25 04 42.1); the asteroid moves, so generic-archive matches are field context at that epoch, not identifications of the asteroid."
+      },
+      "services": [
+        {
+          "service": "exoplanet_archive",
+          "label": "NASA Exoplanet Archive (pscomppars)",
+          "source_key": "exoplanet_archive",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 20.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://exoplanetarchive.ipac.caltech.edu/",
+          "query": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))",
+          "notes": "",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0012"
+          ]
+        },
+        {
+          "service": "gaia_archive",
+          "label": "Gaia DR3 (gaiadr3.gaia_source)",
+          "source_key": "gaia_archive",
+          "status": "ok",
+          "n_results": 10,
+          "n_matches": 10,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "4077169233930859008",
+            "name": "4077169233930859008",
+            "ra": 276.37750407908743,
+            "dec": -25.077353264996184,
+            "separation_arcsec": 3.833,
+            "properties": {
+              "parallax": 0.2728423961741796,
+              "parallax_error": 0.63709205,
+              "pmra": 4.030464842113469,
+              "pmdec": -4.008103332006744,
+              "ruwe": 0.9391087,
+              "phot_g_mean_mag": 19.788363,
+              "bp_rp": 1.7566185
+            },
+            "link": null
+          },
+          "matches": [
+            {
+              "id": "4077169233930859008",
+              "name": "4077169233930859008",
+              "ra": 276.37750407908743,
+              "dec": -25.077353264996184,
+              "separation_arcsec": 3.833,
+              "properties": {
+                "parallax": 0.2728423961741796,
+                "parallax_error": 0.63709205,
+                "pmra": 4.030464842113469,
+                "pmdec": -4.008103332006744,
+                "ruwe": 0.9391087,
+                "phot_g_mean_mag": 19.788363,
+                "bp_rp": 1.7566185
+              },
+              "link": null
+            },
+            {
+              "id": "4077169229589131008",
+              "name": "4077169229589131008",
+              "ra": 276.37620269309986,
+              "dec": -25.07651082460472,
+              "separation_arcsec": 7.3084,
+              "properties": {
+                "parallax": 1.0770166101891445,
+                "parallax_error": 0.57021064,
+                "pmra": -1.161771904917021,
+                "pmdec": -6.7166029462474865,
+                "ruwe": 1.1031774,
+                "phot_g_mean_mag": 19.595701,
+                "bp_rp": 1.3396587
+              },
+              "link": null
+            },
+            {
+              "id": "4077169233881260288",
+              "name": "4077169233881260288",
+              "ra": 276.3790380919877,
+              "dec": -25.076715218153414,
+              "separation_arcsec": 8.6035,
+              "properties": {
+                "parallax": -1.6965827158627576,
+                "parallax_error": 0.8498941,
+                "pmra": -4.96076045914771,
+                "pmdec": -6.177052926793815,
+                "ruwe": 0.79044867,
+                "phot_g_mean_mag": 19.770496,
+                "bp_rp": null
+              },
+              "link": null
+            },
+            {
+              "id": "4077169229589128064",
+              "name": "4077169229589128064",
+              "ra": 276.3746347103804,
+              "dec": -25.07666322484605,
+              "separation_arcsec": 10.1634,
+              "properties": {
+                "parallax": -0.14736881235345,
+                "parallax_error": 0.6686403,
+                "pmra": -5.501514513698182,
+                "pmdec": -1.9260032115985866,
+                "ruwe": 1.1249735,
+                "phot_g_mean_mag": 19.624483,
+                "bp_rp": 1.6210384
+              },
+              "link": null
+            },
+            {
+              "id": "4077168855924151168",
+              "name": "4077168855924151168",
+              "ra": 276.3733662991068,
+              "dec": -25.07786592094476,
+              "separation_arcsec": 12.3847,
+              "properties": {
+                "parallax": 0.028807741599492745,
+                "parallax_error": 0.046334885,
+                "pmra": -2.8919625431733547,
+                "pmdec": -4.593255505594657,
+                "ruwe": 0.8503828,
+                "phot_g_mean_mag": 15.562718,
+                "bp_rp": 2.0896206
+              },
+              "link": null
+            },
+            {
+              "id": "4077169233882769024",
+              "name": "4077169233882769024",
+              "ra": 276.38101779574276,
+              "dec": -25.07603168493127,
+              "separation_arcsec": 15.2131,
+              "properties": {
+                "parallax": null,
+                "parallax_error": null,
+                "pmra": null,
+                "pmdec": null,
+                "ruwe": null,
+                "phot_g_mean_mag": 20.609623,
+                "bp_rp": null
+              },
+              "link": null
+            },
+            {
+              "id": "4077169229589140224",
+              "name": "4077169229589140224",
+              "ra": 276.3812445184086,
+              "dec": -25.081004170195957,
+              "separation_arcsec": 16.4607,
+              "properties": {
+                "parallax": null,
+                "parallax_error": null,
+                "pmra": null,
+                "pmdec": null,
+                "ruwe": null,
+                "phot_g_mean_mag": 19.16682,
+                "bp_rp": 1.5475559
+              },
+              "link": null
+            },
+            {
+              "id": "4077169229546562176",
+              "name": "4077169229546562176",
+              "ra": 276.3819110918494,
+              "dec": -25.080013581046696,
+              "separation_arcsec": 16.701,
+              "properties": {
+                "parallax": 0.14057557081626926,
+                "parallax_error": 0.038712338,
+                "pmra": 0.05362206118450521,
+                "pmdec": -1.2580911299576727,
+                "ruwe": 0.9474473,
+                "phot_g_mean_mag": 15.3644905,
+                "bp_rp": 1.8266401
+              },
+              "link": null
+            },
+            {
+              "id": "4077168855882096512",
+              "name": "4077168855882096512",
+              "ra": 276.37255950634295,
+              "dec": -25.081671346758487,
+              "separation_arcsec": 19.0685,
+              "properties": {
+                "parallax": 0.14478585772219837,
+                "parallax_error": 0.055512574,
+                "pmra": -3.837939516645509,
+                "pmdec": -7.0672944505085376,
+                "ruwe": 0.9321644,
+                "phot_g_mean_mag": 15.296846,
+                "bp_rp": 2.1342268
+              },
+              "link": null
+            },
+            {
+              "id": "4077169233930848384",
+              "name": "4077169233930848384",
+              "ra": 276.3810778012225,
+              "dec": -25.082498977116874,
+              "separation_arcsec": 19.698,
+              "properties": {
+                "parallax": null,
+                "parallax_error": null,
+                "pmra": null,
+                "pmdec": null,
+                "ruwe": null,
+                "phot_g_mean_mag": 20.593563,
+                "bp_rp": null
+              },
+              "link": null
+            }
+          ],
+          "link": "https://gea.esac.esa.int/archive/",
+          "query": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))",
+          "notes": "TOP 10 rows returned by the TAP cone query, filtered to the cone radius in Python and sorted by separation.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0013"
+          ]
+        },
+        {
+          "service": "hip2_catalog",
+          "label": "Hipparcos-2 (VizieR I/311/hip2)",
+          "source_key": "hip2_catalog",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 20.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2",
+          "query": {
+            "-source": "I/311/hip2",
+            "-c": "276.377125 -25.078361",
+            "-c.rs": "20",
+            "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag",
+            "-out.max": "5"
+          },
+          "notes": "VizieR ASU TSV query on the Harvard mirror (I/311/hip2), position at epoch J1991.25; at most 5 rows.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0014"
+          ]
+        },
+        {
+          "service": "datalab",
+          "label": "Legacy Survey DR10 (Data Lab Tractor)",
+          "source_key": "datalab",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 20.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://www.legacysurvey.org/viewer?ra=276.3771250&dec=-25.0783611&layer=ls-dr10&zoom=15",
+          "query": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 276.370991 and 276.383259)) and dec between -25.083917 and -25.072806",
+          "notes": "RA/Dec box with 1/cos(dec) margin, filtered by angular separation in Python; capped at TOP 200 rows (n_results = rows returned in the box, n_matches = rows within 20 arcsec).",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0015"
+          ]
+        },
+        {
+          "service": "fink_lsst",
+          "label": "Fink/LSST alert conesearch",
+          "source_key": "fink_lsst",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": 60.0,
+          "nearest": null,
+          "matches": [],
+          "link": "https://lsst.fink-portal.org/",
+          "query": {
+            "ra": 276.37712500000004,
+            "dec": -25.07836111111111,
+            "radius": 60.0,
+            "n": 20,
+            "output-format": "json"
+          },
+          "notes": "Fink /api/v1/conesearch (radius 60 arcsec, n=20); rows are Rubin/LSST alert diaSources/diaObjects at their own epochs.",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0016"
+          ]
+        },
+        {
+          "service": "mast",
+          "label": "MAST observations (CAOM cone)",
+          "source_key": "mast",
+          "status": "ok",
+          "n_results": 9,
+          "n_matches": 9,
+          "radius_arcsec": 20.0,
+          "nearest": {
+            "id": "rings.v3.skycell.0777.075.stk.g",
+            "name": "rings.v3.skycell.0777.075.stk.g",
+            "ra": 276.3641915277178,
+            "dec": -24.995579596652668,
+            "separation_arcsec": 300.9844,
+            "properties": {
+              "obs_collection": "PS1",
+              "instrument_name": "GPC1",
+              "target_name": "0777.075",
+              "t_exptime": 1100,
+              "proposal_id": null,
+              "dataproduct_type": "image"
+            },
+            "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+          },
+          "matches": [
+            {
+              "id": "rings.v3.skycell.0777.075.stk.g",
+              "name": "rings.v3.skycell.0777.075.stk.g",
+              "ra": 276.3641915277178,
+              "dec": -24.995579596652668,
+              "separation_arcsec": 300.9844,
+              "properties": {
+                "obs_collection": "PS1",
+                "instrument_name": "GPC1",
+                "target_name": "0777.075",
+                "t_exptime": 1100,
+                "proposal_id": null,
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "rings.v3.skycell.0777.075.stk.i",
+              "name": "rings.v3.skycell.0777.075.stk.i",
+              "ra": 276.3641915277178,
+              "dec": -24.995579596652668,
+              "separation_arcsec": 300.9844,
+              "properties": {
+                "obs_collection": "PS1",
+                "instrument_name": "GPC1",
+                "target_name": "0777.075",
+                "t_exptime": 855,
+                "proposal_id": null,
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "rings.v3.skycell.0777.075.stk.r",
+              "name": "rings.v3.skycell.0777.075.stk.r",
+              "ra": 276.3641915277178,
+              "dec": -24.995579596652668,
+              "separation_arcsec": 300.9844,
+              "properties": {
+                "obs_collection": "PS1",
+                "instrument_name": "GPC1",
+                "target_name": "0777.075",
+                "t_exptime": 672,
+                "proposal_id": null,
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "rings.v3.skycell.0777.075.stk.y",
+              "name": "rings.v3.skycell.0777.075.stk.y",
+              "ra": 276.3641915277178,
+              "dec": -24.995579596652668,
+              "separation_arcsec": 300.9844,
+              "properties": {
+                "obs_collection": "PS1",
+                "instrument_name": "GPC1",
+                "target_name": "0777.075",
+                "t_exptime": 920,
+                "proposal_id": null,
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "rings.v3.skycell.0777.075.stk.z",
+              "name": "rings.v3.skycell.0777.075.stk.z",
+              "ra": 276.3641915277178,
+              "dec": -24.995579596652668,
+              "separation_arcsec": 300.9844,
+              "properties": {
+                "obs_collection": "PS1",
+                "instrument_name": "GPC1",
+                "target_name": "0777.075",
+                "t_exptime": 990,
+                "proposal_id": null,
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "tess-s0092-1-1",
+              "name": "tess-s0092-1-1",
+              "ra": 281.13719794881877,
+              "dec": -28.614739469258954,
+              "separation_arcsec": 19891.7432,
+              "properties": {
+                "obs_collection": "TESS",
+                "instrument_name": "Photometer",
+                "target_name": "TESS FFI",
+                "t_exptime": 158.399926,
+                "proposal_id": "N/A",
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "hlsp_tica_s0091-cam4-ccd3",
+              "name": "hlsp_tica_s0091-cam4-ccd3",
+              "ra": 271.8032178180996,
+              "dec": -29.16261199414356,
+              "separation_arcsec": 20755.4333,
+              "properties": {
+                "obs_collection": "HLSP",
+                "instrument_name": "Photometer",
+                "target_name": "TICA FFI",
+                "t_exptime": 158.4,
+                "proposal_id": "N/A",
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "hlsp_tica_s0092-cam1-ccd1",
+              "name": "hlsp_tica_s0092-cam1-ccd1",
+              "ra": 281.4099038046083,
+              "dec": -28.73623797082473,
+              "separation_arcsec": 20838.6181,
+              "properties": {
+                "obs_collection": "HLSP",
+                "instrument_name": "Photometer",
+                "target_name": "TICA FFI",
+                "t_exptime": 158.4,
+                "proposal_id": "N/A",
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            },
+            {
+              "id": "tess-s0091-4-3",
+              "name": "tess-s0091-4-3",
+              "ra": 271.5391592064469,
+              "dec": -29.022153079866772,
+              "separation_arcsec": 21023.2929,
+              "properties": {
+                "obs_collection": "TESS",
+                "instrument_name": "Photometer",
+                "target_name": "TESS FFI",
+                "t_exptime": 158.399927,
+                "proposal_id": "N/A",
+                "dataproduct_type": "image"
+              },
+              "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html"
+            }
+          ],
+          "link": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html",
+          "query": {
+            "service": "Mast.Caom.Cone",
+            "format": "json",
+            "params": {
+              "ra": 276.37712500000004,
+              "dec": -25.07836111111111,
+              "radius": 0.005555555555555556
+            }
+          },
+          "notes": "Service used: Mast.Caom.Cone. Rows are CAOM observations whose footprint overlaps the cone; 'n_results'/'n_matches' count every row returned. 'nearest' is the observation whose field centre (s_ra/s_dec) lies closest to the cone centre; wide-field images can have centres far away. 'examples' lists the nearest distinct observations.",
+          "error": null,
+          "properties_line": "collections: PS1 5, HLSP 2, TESS 2",
+          "evidence_ids": [
+            "EV-HUB-0017"
+          ],
+          "mast": {
+            "n_observations": 9,
+            "n_collections": 3,
+            "by_collection": [
+              [
+                "PS1",
+                5
+              ],
+              [
+                "HLSP",
+                2
+              ],
+              [
+                "TESS",
+                2
+              ]
+            ],
+            "nearest": {
+              "obs_id": "rings.v3.skycell.0777.075.stk.g",
+              "obs_collection": "PS1",
+              "target_name": "0777.075",
+              "instrument_name": "GPC1",
+              "proposal_id": null,
+              "t_exptime": 1100,
+              "dataproduct_type": "image",
+              "t_min": 55007.4837057,
+              "t_max": 56479.403628085165,
+              "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.g.unconv.fits",
+              "s_ra": 276.3641915277178,
+              "s_dec": -24.995579596652668,
+              "separation_arcsec": 300.984
+            },
+            "examples": [
+              {
+                "obs_id": "rings.v3.skycell.0777.075.stk.g",
+                "obs_collection": "PS1",
+                "target_name": "0777.075",
+                "instrument_name": "GPC1",
+                "proposal_id": null,
+                "t_exptime": 1100,
+                "dataproduct_type": "image",
+                "t_min": 55007.4837057,
+                "t_max": 56479.403628085165,
+                "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.g.unconv.fits",
+                "s_ra": 276.3641915277178,
+                "s_dec": -24.995579596652668,
+                "separation_arcsec": 300.984
+              },
+              {
+                "obs_id": "rings.v3.skycell.0777.075.stk.i",
+                "obs_collection": "PS1",
+                "target_name": "0777.075",
+                "instrument_name": "GPC1",
+                "proposal_id": null,
+                "t_exptime": 855,
+                "dataproduct_type": "image",
+                "t_min": 55367.4790319,
+                "t_max": 56528.29332213336,
+                "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.i.unconv.fits",
+                "s_ra": 276.3641915277178,
+                "s_dec": -24.995579596652668,
+                "separation_arcsec": 300.984
+              },
+              {
+                "obs_id": "rings.v3.skycell.0777.075.stk.r",
+                "obs_collection": "PS1",
+                "target_name": "0777.075",
+                "instrument_name": "GPC1",
+                "proposal_id": null,
+                "t_exptime": 672,
+                "dataproduct_type": "image",
+                "t_min": 54998.5470015,
+                "t_max": 56488.40399756296,
+                "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.r.unconv.fits",
+                "s_ra": 276.3641915277178,
+                "s_dec": -24.995579596652668,
+                "separation_arcsec": 300.984
+              },
+              {
+                "obs_id": "rings.v3.skycell.0777.075.stk.y",
+                "obs_collection": "PS1",
+                "target_name": "0777.075",
+                "instrument_name": "GPC1",
+                "proposal_id": null,
+                "t_exptime": 920,
+                "dataproduct_type": "image",
+                "t_min": 55283.6013633,
+                "t_max": 56919.22241102223,
+                "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.y.unconv.fits",
+                "s_ra": 276.3641915277178,
+                "s_dec": -24.995579596652668,
+                "separation_arcsec": 300.984
+              },
+              {
+                "obs_id": "rings.v3.skycell.0777.075.stk.z",
+                "obs_collection": "PS1",
+                "target_name": "0777.075",
+                "instrument_name": "GPC1",
+                "proposal_id": null,
+                "t_exptime": 990,
+                "dataproduct_type": "image",
+                "t_min": 55284.6359249,
+                "t_max": 56919.22475612223,
+                "dataURL": "http://ps1images.stsci.edu/rings.v3.skycell/0777/075/rings.v3.skycell.0777.075.stk.z.unconv.fits",
+                "s_ra": 276.3641915277178,
+                "s_dec": -24.995579596652668,
+                "separation_arcsec": 300.984
+              },
+              {
+                "obs_id": "tess-s0092-1-1",
+                "obs_collection": "TESS",
+                "target_name": "TESS FFI",
+                "instrument_name": "Photometer",
+                "proposal_id": "N/A",
+                "t_exptime": 158.399926,
+                "dataproduct_type": "image",
+                "t_min": 60802.468372118055,
+                "t_max": 60829.14598144676,
+                "dataURL": null,
+                "s_ra": 281.13719794881877,
+                "s_dec": -28.614739469258954,
+                "separation_arcsec": 19891.743
+              }
+            ]
+          }
+        },
+        {
+          "service": "jpl_sbdb",
+          "label": "JPL Small-Body Database",
+          "source_key": "jpl_sbdb",
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "radius_arcsec": null,
+          "nearest": {
+            "id": "433",
+            "name": "433 Eros",
+            "ra": null,
+            "dec": null,
+            "separation_arcsec": null,
+            "properties": {
+              "fullname": "433 Eros (A898 PA)",
+              "orbit_class": "Amor",
+              "neo": true,
+              "pha": false,
+              "H": "10.40",
+              "diameter_km": "16.84",
+              "albedo": "0.25",
+              "rot_per_h": "5.27",
+              "spec_B": "S",
+              "a_au": "1.46",
+              "e": "0.223",
+              "i_deg": "10.8",
+              "q_au": "1.13",
+              "period_d": "643"
+            },
+            "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433"
+          },
+          "matches": [
+            {
+              "id": "433",
+              "name": "433 Eros",
+              "ra": null,
+              "dec": null,
+              "separation_arcsec": null,
+              "properties": {
+                "fullname": "433 Eros (A898 PA)",
+                "orbit_class": "Amor",
+                "neo": true,
+                "pha": false,
+                "H": "10.40",
+                "diameter_km": "16.84",
+                "albedo": "0.25",
+                "rot_per_h": "5.27",
+                "spec_B": "S",
+                "a_au": "1.46",
+                "e": "0.223",
+                "i_deg": "10.8",
+                "q_au": "1.13",
+                "period_d": "643"
+              },
+              "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433"
+            }
+          ],
+          "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433",
+          "query": {
+            "sstr": "433",
+            "phys-par": 1,
+            "ca-data": 1
+          },
+          "notes": "Physical and orbital parameters from JPL SBDB; no sky position (SBDB is not a cone-search service).",
+          "error": null,
+          "properties_line": "433 Eros (Amor); H=10.40, D=16.84 km, a=1.46 au, e=0.223, i=10.8 deg, P=643 d",
+          "evidence_ids": [
+            "EV-HUB-0007"
+          ],
+          "sbdb": {
+            "designation": "433",
+            "shortname": "433 Eros",
+            "fullname": "433 Eros (A898 PA)",
+            "kind": "an",
+            "orbit_class": "Amor",
+            "orbit_class_code": "AMO",
+            "neo": true,
+            "pha": false,
+            "orbit_id": "659",
+            "epoch_jd": "2461200.5",
+            "elements": {
+              "e": "0.223",
+              "a": "1.46",
+              "q": "1.13",
+              "i": "10.8",
+              "om": "304",
+              "w": "179",
+              "ma": "62.5",
+              "tp": "2461088.813",
+              "per": "643",
+              "n": "0.56",
+              "ad": "1.78"
+            },
+            "physical": {
+              "H": "10.40",
+              "G": "0.46",
+              "diameter": "16.84",
+              "extent": "34.4x11.2x11.2",
+              "GM": "4.463e-04",
+              "density": "2.67",
+              "rot_per": "5.27",
+              "pole": "11.37/17.22",
+              "albedo": "0.25",
+              "BV": "0.921",
+              "UB": "0.531",
+              "spec_T": "S",
+              "spec_B": "S"
+            }
+          }
+        },
+        {
+          "service": "jpl_horizons",
+          "label": "JPL Horizons ephemeris",
+          "source_key": "jpl_horizons",
+          "status": "ok",
+          "n_results": 2,
+          "n_matches": 2,
+          "radius_arcsec": null,
+          "nearest": {
+            "id": "2026-Dec-01 00:00",
+            "name": "2026-Dec-01 00:00",
+            "ra": 276.37712500000004,
+            "dec": -25.07836111111111,
+            "separation_arcsec": 0.0,
+            "properties": {
+              "date_ut": "2026-Dec-01 00:00",
+              "delta_au": 2.58689075145468,
+              "deldot_km_s": 9.8973961,
+              "sto_angle_deg": 14.8585,
+              "ra_hms": "18 25 30.51",
+              "dec_dms": "-25 04 42.1"
+            },
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          },
+          "matches": [
+            {
+              "id": "2026-Dec-01 00:00",
+              "name": "2026-Dec-01 00:00",
+              "ra": 276.37712500000004,
+              "dec": -25.07836111111111,
+              "separation_arcsec": 0.0,
+              "properties": {
+                "date_ut": "2026-Dec-01 00:00",
+                "delta_au": 2.58689075145468,
+                "deldot_km_s": 9.8973961,
+                "sto_angle_deg": 14.8585,
+                "ra_hms": "18 25 30.51",
+                "dec_dms": "-25 04 42.1"
+              },
+              "link": "https://ssd.jpl.nasa.gov/horizons/"
+            },
+            {
+              "id": "2026-Dec-02 00:00",
+              "name": "2026-Dec-02 00:00",
+              "ra": 277.02512499999995,
+              "dec": -25.001722222222224,
+              "separation_arcsec": 2131.4748,
+              "properties": {
+                "date_ut": "2026-Dec-02 00:00",
+                "delta_au": 2.59256479088301,
+                "deldot_km_s": 9.7507988,
+                "sto_angle_deg": 14.6324,
+                "ra_hms": "18 28 06.03",
+                "dec_dms": "-25 00 06.2"
+              },
+              "link": "https://ssd.jpl.nasa.gov/horizons/"
+            }
+          ],
+          "link": "https://ssd.jpl.nasa.gov/horizons/",
+          "query": {
+            "COMMAND": "433",
+            "START_TIME": "2026-12-01",
+            "STOP_TIME": "2026-12-02",
+            "STEP_SIZE": "1d",
+            "QUANTITIES": "1,20,24",
+            "CENTER": "500@399"
+          },
+          "notes": "Geocentric (500@399) observer ephemeris, 2026-12-01 to 2026-12-02, step 1d, quantities 1,20,24 (astrometric ICRF RA/Dec, range and range-rate, S-T-O angle). Separations are measured from the first ephemeris position (or the supplied cone centre).",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0008"
+          ]
+        },
+        {
+          "service": "mpc",
+          "label": "Minor Planet Center observations",
+          "source_key": "mpc",
+          "status": "ok",
+          "n_results": 21303,
+          "n_matches": 0,
+          "radius_arcsec": null,
+          "nearest": null,
+          "matches": [],
+          "link": "https://www.minorplanetcenter.net/db_search/show_object?object_id=433",
+          "query": {
+            "desigs": [
+              "433"
+            ],
+            "output_format": [
+              "OBS80"
+            ]
+          },
+          "notes": "MPC get-obs API (GET with JSON body, OBS80 output). Only the count and date range are summarised; observations span the sky and are not positional matches to the cone.",
+          "error": null,
+          "properties_line": "21,303 OBS80 lines; 1893 10 29.4132 -> 2026 09 19.038792",
+          "evidence_ids": [
+            "EV-HUB-0009"
+          ],
+          "mpc": {
+            "n_observations": 21303,
+            "first_date": "1893 10 29.4132",
+            "last_date": "2026 09 19.038792",
+            "first_observatory": "802",
+            "last_observatory": "W68",
+            "first_line": "00433         A1893 10 29.4132  06 08 59.32 +53 39 04.2                 HA053802",
+            "last_line": "00433        0C2026 09 19.03879215 11 44.232-24 08 04.16         13.74oVES080W68",
+            "excerpt_lines": [
+              "00433         A1893 10 29.4132  06 08 59.32 +53 39 04.2                 HA053802",
+              "00433         A1893 10 31.3458  06 14 47.82 +54 04 39.4                 HA053802",
+              "00433        0C2026 09 19.02650415 11 42.290-24 08 00.17         13.82oVES080W68",
+              "00433        0C2026 09 19.03879215 11 44.232-24 08 04.16         13.74oVES080W68"
+            ]
+          }
+        },
+        {
+          "service": "fink_sso",
+          "label": "Fink/LSST Solar System detections",
+          "source_key": "fink_sso",
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": null,
+          "nearest": null,
+          "matches": [],
+          "link": "https://lsst.fink-portal.org/",
+          "query": {
+            "n_or_d": "Eros",
+            "output-format": "json"
+          },
+          "notes": "Fink /api/v1/sso with n_or_d='Eros'; detections are individual Rubin diaSources at their own epochs (no cone filter). Attempts: '433' -> failed (RuntimeError: Fink sso HTTP 400: {'status': 'error', 'text': 'We have found 0 packed desig); 'Eros' -> empty (0 detections)",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": [
+            "EV-HUB-0010",
+            "EV-HUB-0011"
+          ],
+          "fink_sso": {
+            "n_detections": 0,
+            "mjd_min": null,
+            "mjd_max": null,
+            "bands": []
+          },
+          "attempts": [
+            {
+              "designation": "433",
+              "status": "failed",
+              "n_detections": 0,
+              "error": "RuntimeError: Fink sso HTTP 400: {'status': 'error', 'text': 'We have found 0 packed designation in the aliases for the object 433 according to quaero.\\n'}",
+              "evidence": "EV-HUB-0010"
+            },
+            {
+              "designation": "Eros",
+              "status": "empty",
+              "n_detections": 0,
+              "evidence": "EV-HUB-0011"
+            }
+          ]
+        },
+        {
+          "service": "desi",
+          "label": "DESI DR1",
+          "source_key": "desi_dr1",
+          "status": "not_queried",
+          "n_results": 0,
+          "n_matches": 0,
+          "radius_arcsec": null,
+          "nearest": null,
+          "matches": [],
+          "link": "https://data.desi.lbl.gov/public/dr1/",
+          "query": "",
+          "notes": "not queried: DESI DR1 is a spectroscopic survey with no public positional TAP cone service used here",
+          "error": null,
+          "properties_line": null,
+          "evidence_ids": []
+        }
+      ],
+      "counts": {
+        "ok": 5,
+        "empty": 5,
+        "failed": 0,
+        "not_queried": 1,
+        "total": 11
+      },
+      "nearest_matches": [
+        {
+          "service": "gaia_archive",
+          "id": "4077169233930859008",
+          "name": "4077169233930859008",
+          "separation_arcsec": 3.833
+        },
+        {
+          "service": "mast",
+          "id": "rings.v3.skycell.0777.075.stk.g",
+          "name": "rings.v3.skycell.0777.075.stk.g",
+          "separation_arcsec": 300.9844
+        },
+        {
+          "service": "jpl_sbdb",
+          "id": "433",
+          "name": "433 Eros",
+          "separation_arcsec": null
+        },
+        {
+          "service": "jpl_horizons",
+          "id": "2026-Dec-01 00:00",
+          "name": "2026-Dec-01 00:00",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "evidence_ids": [
+        "EV-HUB-0012",
+        "EV-HUB-0013",
+        "EV-HUB-0014",
+        "EV-HUB-0015",
+        "EV-HUB-0016",
+        "EV-HUB-0017",
+        "EV-HUB-0007",
+        "EV-HUB-0008",
+        "EV-HUB-0009",
+        "EV-HUB-0010",
+        "EV-HUB-0011"
+      ],
+      "notes": [
+        "SBDB, Horizons, MPC and Fink SSO describe the asteroid 433 Eros.",
+        "Generic-archive cone services (Exoplanet Archive, Gaia, Hipparcos-2, Legacy Survey DR10, Fink conesearch, MAST) were queried at the Horizons-predicted position for 2026-12-01T00:00 UTC and are field context at that epoch, not identifications of the asteroid.",
+        "DESI DR1 is not queried (no public positional TAP cone service used here)."
+      ]
+    }
+  ],
+  "dossier_summaries": {
+    "WASP-39 b": {
+      "counts": {
+        "ok": 4,
+        "empty": 2,
+        "failed": 0,
+        "not_queried": 1,
+        "total": 7
+      },
+      "services": {
+        "exoplanet_archive": {
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "nearest": {
+            "id": "WASP-39 b",
+            "name": "WASP-39 b",
+            "ra": 217.3266477,
+            "dec": -3.4444994,
+            "separation_arcsec": 0.0
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0001"
+          ]
+        },
+        "gaia_archive": {
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "nearest": {
+            "id": "3643098875168270592",
+            "name": "3643098875168270592",
+            "ra": 217.32664509187305,
+            "dec": -3.4444993012145813,
+            "separation_arcsec": 0.0094
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0002"
+          ]
+        },
+        "hip2_catalog": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0003"
+          ]
+        },
+        "datalab": {
+          "status": "ok",
+          "n_results": 18,
+          "n_matches": 15,
+          "nearest": {
+            "id": "10995442468783549",
+            "name": "10995442468783549",
+            "ra": 217.326645091873,
+            "dec": -3.444499301214581,
+            "separation_arcsec": 0.0094
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0004"
+          ]
+        },
+        "fink_lsst": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0005"
+          ]
+        },
+        "mast": {
+          "status": "ok",
+          "n_results": 777,
+          "n_matches": 777,
+          "nearest": {
+            "id": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+            "name": "hlsp_cdips_tess_ffi_gaiatwo0003643098875168270592-s0051-cam1-ccd3_tess_v01_llc",
+            "ra": 217.3266477212,
+            "dec": -3.4444993597,
+            "separation_arcsec": 0.0002
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0006"
+          ]
+        },
+        "desi": {
+          "status": "not_queried",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": []
+        }
+      },
+      "mast_by_collection": [
+        [
+          "HST",
+          501
+        ],
+        [
+          "HLA",
+          228
+        ],
+        [
+          "JWST",
+          24
+        ],
+        [
+          "HLSP",
+          8
+        ],
+        [
+          "TESS",
+          6
+        ],
+        [
+          "PS1",
+          5
+        ],
+        [
+          "GALEX",
+          2
+        ],
+        [
+          "SDSS",
+          2
+        ],
+        [
+          "OPO",
+          1
+        ]
+      ]
+    },
+    "433 Eros": {
+      "counts": {
+        "ok": 5,
+        "empty": 5,
+        "failed": 0,
+        "not_queried": 1,
+        "total": 11
+      },
+      "services": {
+        "exoplanet_archive": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0012"
+          ]
+        },
+        "gaia_archive": {
+          "status": "ok",
+          "n_results": 10,
+          "n_matches": 10,
+          "nearest": {
+            "id": "4077169233930859008",
+            "name": "4077169233930859008",
+            "ra": 276.37750407908743,
+            "dec": -25.077353264996184,
+            "separation_arcsec": 3.833
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0013"
+          ]
+        },
+        "hip2_catalog": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0014"
+          ]
+        },
+        "datalab": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0015"
+          ]
+        },
+        "fink_lsst": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0016"
+          ]
+        },
+        "mast": {
+          "status": "ok",
+          "n_results": 9,
+          "n_matches": 9,
+          "nearest": {
+            "id": "rings.v3.skycell.0777.075.stk.g",
+            "name": "rings.v3.skycell.0777.075.stk.g",
+            "ra": 276.3641915277178,
+            "dec": -24.995579596652668,
+            "separation_arcsec": 300.9844
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0017"
+          ]
+        },
+        "jpl_sbdb": {
+          "status": "ok",
+          "n_results": 1,
+          "n_matches": 1,
+          "nearest": {
+            "id": "433",
+            "name": "433 Eros",
+            "ra": null,
+            "dec": null,
+            "separation_arcsec": null
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0007"
+          ]
+        },
+        "jpl_horizons": {
+          "status": "ok",
+          "n_results": 2,
+          "n_matches": 2,
+          "nearest": {
+            "id": "2026-Dec-01 00:00",
+            "name": "2026-Dec-01 00:00",
+            "ra": 276.37712500000004,
+            "dec": -25.07836111111111,
+            "separation_arcsec": 0.0
+          },
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0008"
+          ]
+        },
+        "mpc": {
+          "status": "ok",
+          "n_results": 21303,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0009"
+          ]
+        },
+        "fink_sso": {
+          "status": "empty",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": [
+            "EV-HUB-0010",
+            "EV-HUB-0011"
+          ]
+        },
+        "desi": {
+          "status": "not_queried",
+          "n_results": 0,
+          "n_matches": 0,
+          "nearest": null,
+          "error": null,
+          "evidence_ids": []
+        }
+      },
+      "mast_by_collection": [
+        [
+          "PS1",
+          5
+        ],
+        [
+          "HLSP",
+          2
+        ],
+        [
+          "TESS",
+          2
+        ]
+      ]
+    }
+  },
+  "ledger": {
+    "generated_at_utc": "2026-12-21T20:13:30Z",
+    "n_projects_with_results": 13,
+    "projects": [
+      {
+        "project": "alert_dossier",
+        "run_id": "20261221T190830Z",
+        "verdict": "alert_dossier_built",
+        "objects": [],
+        "target": "{\"ra\": 137.3145254741, \"dec\": 1.2995094105, \"frame\": \"ICRS\", \"radius_arcsec\": 15.0, \"ra_hms\": \"09h09m15.49s\", \"dec_dms\": \"+01d17m58.2s\", \"label\": \"RA 137.314525, Dec +1.299509 (ICRS)\"}",
+        "metrics": [
+          {
+            "metric": "snr",
+            "value": 7.1841574,
+            "path": "alert.snr"
+          },
+          {
+            "metric": "ruwe",
+            "value": 0.9806689,
+            "path": "services.gaia_archive.nearest.properties.ruwe"
+          },
+          {
+            "metric": "parallax_mas",
+            "value": 1.0884995189668178,
+            "path": "services.gaia_archive.nearest.properties.parallax"
+          },
+          {
+            "metric": "radius",
+            "value": 15.0,
+            "path": "target.radius_arcsec"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 7,
+        "links": {
+          "report": "runs/alert_dossier/20261221T190830Z/report.md",
+          "evidence": "runs/alert_dossier/20261221T190830Z/evidence.md",
+          "log": "runs/alert_dossier/20261221T190830Z/log.md",
+          "results": "runs/alert_dossier/20261221T190830Z/results.json"
+        },
+        "run_dir": "runs/alert_dossier/20261221T190830Z",
+        "title": ""
+      },
+      {
+        "project": "desi_spectra",
+        "run_id": "20261221T100714Z",
+        "verdict": "no_known_exoplanet_host_in_tile (exoplanet_hosts.verdict); consistent (targets.qso.verdict)",
+        "objects": [
+          "qso",
+          "galaxy",
+          "star"
+        ],
+        "target": "{\"qso\": {\"role\": \"qso\", \"TARGETID\": 39627805360656681, \"row\": 169, \"fibermap\": {\"row\": 169, \"TARGETID\": 39627805360656681, \"TARGET_RA\": 149.9451070506115, \"TARGET_DEC\": 0.8218520942100302, \"OBJTYPE\": \"TGT\", \"COADD_FIBERSTATUS\": 0, \"COADD_N…",
+        "metrics": [
+          {
+            "metric": "chi2",
+            "value": 31175.117302179337,
+            "path": "targets.qso.redrock.CHI2"
+          },
+          {
+            "metric": "redshift",
+            "value": 2.252412442865464,
+            "path": "targets.qso.redrock.Z"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 21,
+        "links": {
+          "report": "runs/desi_spectra/20261221T100714Z/report.md",
+          "evidence": "runs/desi_spectra/20261221T100714Z/evidence.md",
+          "log": "runs/desi_spectra/20261221T100714Z/log.md",
+          "results": "runs/desi_spectra/20261221T100714Z/results.json"
+        },
+        "run_dir": "runs/desi_spectra/20261221T100714Z",
+        "title": ""
+      },
+      {
+        "project": "gaia_astrometry",
+        "run_id": "20261221T100743Z",
+        "verdict": "n/a",
+        "objects": [
+          "51 Peg",
+          "55 Cnc",
+          "HD 142",
+          "HD 162020",
+          "HD 189733",
+          "HD 206893",
+          "HD 209458",
+          "HD 39091"
+        ],
+        "target": "",
+        "metrics": [
+          {
+            "metric": "residuals",
+            "value": 0.3487192108566733,
+            "path": "sso.residual_stats.rms_sep_arcsec"
+          },
+          {
+            "metric": "n_flagged",
+            "value": 7.0,
+            "path": "hosts.summary.n_ruwe_flagged"
+          },
+          {
+            "metric": "n_hosts",
+            "value": 16.0,
+            "path": "hosts.summary.n_hosts_requested"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 22,
+        "links": {
+          "report": "runs/gaia_astrometry/20261221T100743Z/report.md",
+          "evidence": "runs/gaia_astrometry/20261221T100743Z/evidence.md",
+          "log": "runs/gaia_astrometry/20261221T100743Z/log.md",
+          "results": "runs/gaia_astrometry/20261221T100743Z/results.json"
+        },
+        "run_dir": "runs/gaia_astrometry/20261221T100743Z",
+        "title": ""
+      },
+      {
+        "project": "hipparcos_astrometry",
+        "run_id": "20261221T100903Z",
+        "verdict": "screening_of_known_hosts_acceleration_candidates_no_new_discoveries",
+        "objects": [
+          "gam Cep",
+          "tau Boo",
+          "HD 206893",
+          "HD 39091",
+          "eps Eri",
+          "HR 8799",
+          "bet Pic",
+          "ups And"
+        ],
+        "target": "",
+        "metrics": [
+          {
+            "metric": "n_flagged",
+            "value": 8.0,
+            "path": "counts.n_flagged"
+          },
+          {
+            "metric": "n_hosts",
+            "value": 15.0,
+            "path": "counts.n_hosts_sample"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 22,
+        "links": {
+          "report": "runs/hipparcos_astrometry/20261221T100903Z/report.md",
+          "evidence": "runs/hipparcos_astrometry/20261221T100903Z/evidence.md",
+          "log": "runs/hipparcos_astrometry/20261221T100903Z/log.md",
+          "results": "runs/hipparcos_astrometry/20261221T100903Z/results.json"
+        },
+        "run_dir": "runs/hipparcos_astrometry/20261221T100903Z",
+        "title": ""
+      },
+      {
+        "project": "host_catalog",
+        "run_id": "20261221T195353Z",
+        "verdict": "host_catalog_built_with_negative_evidence",
+        "objects": [
+          "pi Men c",
+          "HD 39091",
+          "HR 858 b",
+          "HR 858",
+          "HD 50554 d",
+          "HD 50554",
+          "HD 73344 b",
+          "HD 73344"
+        ],
+        "target": "",
+        "metrics": [
+          {
+            "metric": "n_flagged",
+            "value": 0.0,
+            "path": "summary_stats.n_ruwe_flagged"
+          },
+          {
+            "metric": "n_hosts",
+            "value": 10.0,
+            "path": "sample.n_hosts"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 44,
+        "links": {
+          "report": "runs/host_catalog/20261221T195353Z/report.md",
+          "evidence": "runs/host_catalog/20261221T195353Z/evidence.md",
+          "log": "runs/host_catalog/20261221T195353Z/log.md",
+          "results": "runs/host_catalog/20261221T195353Z/results.json"
+        },
+        "run_dir": "runs/host_catalog/20261221T195353Z",
+        "title": "Cross-facility exoplanet-host dossier catalog and negative-evidence registry"
+      },
+      {
+        "project": "injection_recovery",
+        "run_id": "20261221T190251Z",
+        "verdict": "n/a",
+        "objects": [
+          "pi Men c",
+          "HD 39091"
+        ],
+        "target": "{\"planet\": \"pi Men c\", \"host\": \"HD 39091\", \"tic\": 261136679, \"sector\": 89}",
+        "metrics": [
+          {
+            "metric": "period",
+            "value": 6.267721575421127,
+            "path": "bls_baseline.period"
+          },
+          {
+            "metric": "depth",
+            "value": 269.3939040120838,
+            "path": "bls_baseline.depth_ppm"
+          },
+          {
+            "metric": "snr",
+            "value": 62.090618771670286,
+            "path": "bls_baseline.snr_depth"
+          },
+          {
+            "metric": "duration",
+            "value": 0.12,
+            "path": "bls_baseline.duration_days"
+          },
+          {
+            "metric": "radius",
+            "value": 2.10728837,
+            "path": "archive.planet.pl_rade"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 8,
+        "links": {
+          "report": "runs/injection_recovery/20261221T190251Z/report.md",
+          "evidence": "runs/injection_recovery/20261221T190251Z/evidence.md",
+          "log": "runs/injection_recovery/20261221T190251Z/log.md",
+          "results": "runs/injection_recovery/20261221T190251Z/results.json"
+        },
+        "run_dir": "runs/injection_recovery/20261221T190251Z",
+        "title": ""
+      },
+      {
+        "project": "jwst_followup",
+        "run_id": "20261221T095750Z",
+        "verdict": "co2_band_detected_characterisation_of_known_planet",
+        "objects": [
+          "WASP-39 b",
+          "WASP-39"
+        ],
+        "target": "{\"planet\": \"WASP-39 b\", \"host\": \"WASP-39\", \"programme\": \"JWST ERS 1366\", \"instrument\": \"NIRSpec PRISM\", \"zenodo_record\": \"6959427\"}",
+        "metrics": [
+          {
+            "metric": "period",
+            "value": 4.0552941,
+            "path": "archive.planet.pl_orbper"
+          },
+          {
+            "metric": "depth",
+            "value": 2.34348052,
+            "path": "archive.planet.pl_trandep"
+          },
+          {
+            "metric": "duration",
+            "value": 2.8032,
+            "path": "archive.planet.pl_trandur"
+          },
+          {
+            "metric": "radius",
+            "value": 14.336311,
+            "path": "archive.planet.pl_rade"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 24,
+        "links": {
+          "report": "runs/jwst_followup/20261221T095750Z/report.md",
+          "evidence": "runs/jwst_followup/20261221T095750Z/evidence.md",
+          "log": "runs/jwst_followup/20261221T095750Z/log.md",
+          "results": "runs/jwst_followup/20261221T095750Z/results.json"
+        },
+        "run_dir": "runs/jwst_followup/20261221T095750Z",
+        "title": ""
+      },
+      {
+        "project": "kepler_exoplanets",
+        "run_id": "20261221T095732Z",
+        "verdict": "recovered_known_planet",
+        "objects": [
+          "Kepler-2 b",
+          "HAT-P-7 b",
+          "HAT-P-7"
+        ],
+        "target": "{\"planet\": \"HAT-P-7 b\", \"host\": \"HAT-P-7\", \"kepler_name\": \"Kepler-2 b\", \"koi\": \"K00002.01\", \"kic\": 10666592, \"quarter\": 2, \"quarter_filename\": \"kplr010666592-2009259160929_llc.fits\", \"quarter_timestamp\": \"2009259160929\"}",
+        "metrics": [
+          {
+            "metric": "period",
+            "value": 2.2046038534201946,
+            "path": "bls.period"
+          },
+          {
+            "metric": "depth",
+            "value": 5902.862238359981,
+            "path": "bls.depth_ppm"
+          },
+          {
+            "metric": "snr",
+            "value": 2728.57660866366,
+            "path": "bls.snr_depth"
+          },
+          {
+            "metric": "residuals",
+            "value": 1528.666308601328,
+            "path": "lightcurve.rms_ppm_per_cadence"
+          },
+          {
+            "metric": "duration",
+            "value": 0.15,
+            "path": "bls.duration_days"
+          },
+          {
+            "metric": "radius",
+            "value": 16.92559,
+            "path": "archive.planet.pl_rade"
+          }
+        ],
+        "checks": [
+          {
+            "check": "Period alias (P/2 vs P vs 2P)",
+            "value": "depth SNR: P/2=1844, P=2729, 2P=1910",
+            "verdict": "P preferred (aliases have lower depth SNR)"
+          },
+          {
+            "check": "Odd vs even transit depth (central 50% flat-bottom window)",
+            "value": "odd=6619.0 +/- 4.2 ppm (n=35), even=6634.2 +/- 4.2 ppm (n=34); diff=-15.2 ppm (2.55 sigma)",
+            "verdict": "consistent with a planet-like constant depth"
+          },
+          {
+            "check": "Secondary eclipse at phase 0.5",
+            "value": "depth=50.3 +/- 2.0 ppm (24.56 sigma; 0.8% of primary depth)",
+            "verdict": "shallow dip (0.8% of the primary depth, 24.56 sigma): not a stellar eclipsing binary (whi…"
+          },
+          {
+            "check": "Transit depth vs archive",
+            "value": "measured 5947.5 +/- 2.1 ppm (direct) / 5902.9 ppm (BLS box) vs archive 6000.0 ppm (ratio 0.991)",
+            "verdict": "consistent"
+          },
+          {
+            "check": "Period vs archive",
+            "value": "measured 2.204604 d vs archive 2.204740 d (difference -62 ppm)",
+            "verdict": "consistent"
+          },
+          {
+            "check": "Mid-transit time vs archive ephemeris",
+            "value": "measured BKJD 174.2742 vs predicted 218.3671 (cycle 44); difference -0.02 h",
+            "verdict": "consistent with archive ephemeris"
+          },
+          {
+            "check": "Planet radius from depth",
+            "value": "Rp = 16.82 R_earth (direct depth) / 16.76 R_earth (BLS box depth) vs archive 16.93 R_earth",
+            "verdict": "consistent within limb-darkening/box-depth approximations"
+          }
+        ],
+        "n_checks": 7,
+        "evidence_count": 6,
+        "links": {
+          "report": "runs/kepler_exoplanets/20261221T095732Z/report.md",
+          "evidence": "runs/kepler_exoplanets/20261221T095732Z/evidence.md",
+          "log": "runs/kepler_exoplanets/20261221T095732Z/log.md",
+          "results": "runs/kepler_exoplanets/20261221T095732Z/results.json"
+        },
+        "run_dir": "runs/kepler_exoplanets/20261221T095732Z",
+        "title": ""
+      },
+      {
+        "project": "legacysurvey_asteroids",
+        "run_id": "20261221T095826Z",
+        "verdict": "host_identified_in_dr10_saturated_photometry_approximate_dilution_neg… (wasp39.verdict); non_detection_expected_no_cont…",
+        "objects": [],
+        "target": "",
+        "metrics": [
+          {
+            "metric": "period",
+            "value": 4.0552941,
+            "path": "wasp39.nea.pl_orbper"
+          },
+          {
+            "metric": "depth",
+            "value": 2.34348052,
+            "path": "wasp39.nea.pl_trandep"
+          },
+          {
+            "metric": "ruwe",
+            "value": 1.0594568,
+            "path": "wasp39.gaia.ruwe"
+          },
+          {
+            "metric": "redshift",
+            "value": 21.0,
+            "path": "wasp39.cutout.n_detections_per_band.z"
+          },
+          {
+            "metric": "parallax_mas",
+            "value": 4.643469078192418,
+            "path": "wasp39.gaia.parallax"
+          },
+          {
+            "metric": "duration",
+            "value": 2.8032,
+            "path": "wasp39.nea.pl_trandur"
+          },
+          {
+            "metric": "radius",
+            "value": 14.336311,
+            "path": "wasp39.nea.pl_rade"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 36,
+        "links": {
+          "report": "runs/legacysurvey_asteroids/20261221T095826Z/report.md",
+          "evidence": "runs/legacysurvey_asteroids/20261221T095826Z/evidence.md",
+          "log": "runs/legacysurvey_asteroids/20261221T095826Z/log.md",
+          "results": "runs/legacysurvey_asteroids/20261221T095826Z/results.json"
+        },
+        "run_dir": "runs/legacysurvey_asteroids/20261221T095826Z",
+        "title": ""
+      },
+      {
+        "project": "literature_prior",
+        "run_id": "20261221T190315Z",
+        "verdict": "literature_prior_check_completed",
+        "objects": [
+          "WASP-39 b",
+          "pi Men c",
+          "(433) Eros"
+        ],
+        "target": "[{\"name\": \"WASP-39 b\", \"kind\": \"planet\", \"aliases\": [\"WASP-39 b\", \"WASP-39b\"], \"sources_status\": {\"arxiv\": \"ok\", \"openalex\": \"ok\", \"crossref\": \"ok\"}, \"counts\": {\"arxiv\": 10, \"openalex\": 10, \"crossref\": 10, \"unique_works\": 25, \"matched_titl…",
+        "metrics": [],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 17,
+        "links": {
+          "report": "runs/literature_prior/20261221T190315Z/report.md",
+          "evidence": "runs/literature_prior/20261221T190315Z/evidence.md",
+          "log": "runs/literature_prior/20261221T190315Z/log.md",
+          "results": "runs/literature_prior/20261221T190315Z/results.json"
+        },
+        "run_dir": "runs/literature_prior/20261221T190315Z",
+        "title": ""
+      },
+      {
+        "project": "rubin_asteroids",
+        "run_id": "20261221T095757Z",
+        "verdict": "verified_known_solar_system_objects",
+        "objects": [
+          "2006 KC102",
+          "2003 BU55",
+          "2010 LD94",
+          "2001 ON57",
+          "2001 TB192"
+        ],
+        "target": "[{\"rank\": 1, \"sso_name\": \"2006 KC102\", \"sso_number\": 470000, \"status\": \"ok\", \"ssoft_table_row\": {\"sso_name\": \"2006 KC102\", \"sso_number\": 470000, \"last_jd\": 2461357.5292146197, \"H_r\": 18.4552156588, \"n_obs\": 53, \"min_phase\": 21.2235202789, …",
+        "metrics": [
+          {
+            "metric": "residuals",
+            "value": 0.2693716530487182,
+            "path": "aggregate.max_residual_arcsec_worst"
+          },
+          {
+            "metric": "n_targets",
+            "value": 5.0,
+            "path": "selection.criteria.n_targets"
+          },
+          {
+            "metric": "n_detections",
+            "value": 437.0,
+            "path": "aggregate.n_detections_total"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 32,
+        "links": {
+          "report": "runs/rubin_asteroids/20261221T095757Z/report.md",
+          "evidence": "runs/rubin_asteroids/20261221T095757Z/evidence.md",
+          "log": "runs/rubin_asteroids/20261221T095757Z/log.md",
+          "results": "runs/rubin_asteroids/20261221T095757Z/results.json"
+        },
+        "run_dir": "runs/rubin_asteroids/20261221T095757Z",
+        "title": ""
+      },
+      {
+        "project": "tess_exoplanets",
+        "run_id": "20261221T095710Z",
+        "verdict": "recovered_known_planet",
+        "objects": [
+          "pi Men c",
+          "HD 39091"
+        ],
+        "target": "{\"planet\": \"pi Men c\", \"host\": \"HD 39091\", \"tic\": 261136679, \"toi\": \"144.01\", \"sector\": 89}",
+        "metrics": [
+          {
+            "metric": "period",
+            "value": 6.26831518729262,
+            "path": "bls.period"
+          },
+          {
+            "metric": "depth",
+            "value": 270.2640537344296,
+            "path": "bls.depth_ppm"
+          },
+          {
+            "metric": "snr",
+            "value": 62.22026365057033,
+            "path": "bls.snr_depth"
+          },
+          {
+            "metric": "duration",
+            "value": 0.12,
+            "path": "bls.duration_days"
+          },
+          {
+            "metric": "radius",
+            "value": 2.10728837,
+            "path": "archive.planet.pl_rade"
+          }
+        ],
+        "checks": [
+          {
+            "check": "Period alias (P/2 vs P vs 2P)",
+            "value": "depth SNR: P/2=47.8, P=62.2, 2P=49.4",
+            "verdict": "P preferred"
+          },
+          {
+            "check": "Odd vs even transit depth",
+            "value": "odd=259.4 +/- 6.8 ppm, even=278.5 +/- 5.5 ppm; diff=-19.1 ppm (2.18 sigma)",
+            "verdict": "consistent with a planet-like constant depth"
+          },
+          {
+            "check": "Secondary eclipse at phase 0.5",
+            "value": "depth=14.7 +/- 4.8 ppm (3.08 sigma; 5.4% of primary depth)",
+            "verdict": "marginal shallow dip (5.4% of the primary depth, 3.08 sigma): not a stellar eclipsing bin…"
+          },
+          {
+            "check": "Transit depth vs archive",
+            "value": "measured 270.9 +/- 4.3 ppm vs archive 267.6 ppm (ratio 1.012)",
+            "verdict": "consistent"
+          },
+          {
+            "check": "Period vs archive",
+            "value": "measured 6.268315 d vs archive 6.267823 d (difference 79 ppm)",
+            "verdict": "consistent"
+          },
+          {
+            "check": "Mid-transit time vs archive ephemeris",
+            "value": "measured BTJD 3719.8117 vs predicted 3732.3481 (cycle 384); difference +0.01 h",
+            "verdict": "consistent with archive ephemeris"
+          },
+          {
+            "check": "Planet radius from depth",
+            "value": "Rp = 2.14 R_earth (direct depth) / 2.13 R_earth (BLS box depth) vs archive 2.11 R_earth",
+            "verdict": "consistent within limb-darkening/box-depth approximations"
+          }
+        ],
+        "n_checks": 7,
+        "evidence_count": 4,
+        "links": {
+          "report": "runs/tess_exoplanets/20261221T095710Z/report.md",
+          "evidence": "runs/tess_exoplanets/20261221T095710Z/evidence.md",
+          "log": "runs/tess_exoplanets/20261221T095710Z/log.md",
+          "results": "runs/tess_exoplanets/20261221T095710Z/results.json"
+        },
+        "run_dir": "runs/tess_exoplanets/20261221T095710Z",
+        "title": ""
+      },
+      {
+        "project": "time_audit",
+        "run_id": "20261221T190935Z",
+        "verdict": "time_standard_audit_completed",
+        "objects": [],
+        "target": "",
+        "metrics": [
+          {
+            "metric": "n_targets",
+            "value": 4.0,
+            "path": "rubin_fink.n_objects"
+          },
+          {
+            "metric": "n_detections",
+            "value": 253.0,
+            "path": "rubin_fink.n_detections_total"
+          }
+        ],
+        "checks": [],
+        "n_checks": 0,
+        "evidence_count": 26,
+        "links": {
+          "report": "runs/time_audit/20261221T190935Z/report.md",
+          "evidence": "runs/time_audit/20261221T190935Z/evidence.md",
+          "log": "runs/time_audit/20261221T190935Z/log.md",
+          "results": "runs/time_audit/20261221T190935Z/results.json"
+        },
+        "run_dir": "runs/time_audit/20261221T190935Z",
+        "title": ""
+      }
+    ],
+    "projects_without_results": [],
+    "skipped_runs": {},
+    "excluded": [
+      "crossmatch_hub"
+    ]
+  },
+  "artifacts": {
+    "report": "report.md",
+    "evidence": "evidence.md",
+    "log": "log.md",
+    "candidate_ledger": "candidate_ledger.md",
+    "reports_candidate_ledger": "reports/candidate_ledger.md"
+  },
+  "evidence_ids": [
+    "EV-HUB-0001",
+    "EV-HUB-0002",
+    "EV-HUB-0003",
+    "EV-HUB-0004",
+    "EV-HUB-0005",
+    "EV-HUB-0006",
+    "EV-HUB-0007",
+    "EV-HUB-0008",
+    "EV-HUB-0009",
+    "EV-HUB-0010",
+    "EV-HUB-0011",
+    "EV-HUB-0012",
+    "EV-HUB-0013",
+    "EV-HUB-0014",
+    "EV-HUB-0015",
+    "EV-HUB-0016",
+    "EV-HUB-0017"
+  ],
+  "source_keys": [
+    "datalab",
+    "desi_dr1",
+    "exoplanet_archive",
+    "fink_lsst",
+    "fink_sso",
+    "gaia_archive",
+    "hip2_catalog",
+    "jpl_horizons",
+    "jpl_sbdb",
+    "mast",
+    "mpc"
+  ]
+}

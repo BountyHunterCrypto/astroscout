@@ -1,0 +1,18 @@
+{
+  "input_scale": "MJD(TAI)",
+  "mjd_tai": 61395.3592153359,
+  "tai_jd": 2461395.859215336,
+  "utc_jd": 2461395.858787095,
+  "tdb_jd": 2461395.8595878314,
+  "utc_mjd": 61395.358787095174,
+  "tdb_mjd": 61395.35958783142,
+  "utc_iso": "2026-12-21 08:36:39.205",
+  "tdb_iso": "2026-12-21 08:37:48.389",
+  "tai_minus_utc_s": 37.0,
+  "tt_minus_utc_s": 69.184014,
+  "tdb_minus_utc_s": 69.183612,
+  "tdb_minus_tt_ms": -0.402331,
+  "utc_minus_tai_s": -37.0,
+  "mjd_tai_minus_mjd_utc": 0.00042824074625968933,
+  "conversion": "JD(TAI) = MJD(TAI) + 2400000.5; JD(UTC) = tai_to_utc_jd(JD TAI); JD(TDB) = utc_to_tdb_jd(JD UTC)  [astroscout_core.time_audit / astropy.time]"
+}

@@ -69,6 +69,37 @@ python scripts/verify_citations.py --online  # also resolve every DOI through th
 python scripts/verify_citations.py --json
 ```
 
+## Replay claims from stored evidence (no network)
+
+```bash
+python scripts/replay_run.py --project tess_exoplanets     # one project: re-execute from evidence_raw, compare results
+python scripts/replay_run.py --all                         # every project in a fresh subprocess + reports/replay_index.md
+python scripts/replay_run.py --index-only                  # rebuild the replay index from existing receipts
+```
+
+Each replay writes `replay_receipt.json` / `replay_receipt.md` into the run directory and prints
+`[reproduced]` (0 mismatches) or the mismatch paths. Exit code 0 only if every replayed project reproduced.
+See [`docs/REPLAY.md`](REPLAY.md).
+
+## Negative-evidence registry
+
+```bash
+python scripts/build_negative_registry.py   # aggregate runs/*/*/negatives.json -> reports/negative_evidence_registry.md/json
+python scripts/verify_evidence.py           # also re-hashes negatives_raw/
+```
+
+See [`docs/NEGATIVE_EVIDENCE.md`](NEGATIVE_EVIDENCE.md).
+
+## New cross-facility projects
+
+```bash
+python projects/host_catalog/run.py            # host dossiers + negative evidence (Gaia, NSS, Hipparcos, Legacy DR10, MAST)
+python projects/injection_recovery/run.py      # BLS injection-recovery completeness for the TESS pi Men c light curve
+python projects/time_audit/run.py              # time scales/epochs and the TAI->UTC impact on asteroid residuals
+python projects/alert_dossier/run.py           # Fink/Rubin alert -> cross-matched dossier; --serve PORT for local HTTP API
+python projects/literature_prior/run.py        # arXiv/OpenAlex/Crossref prior-work check with grounded snippets
+```
+
 ## Refresh reports after a core change (no network)
 
 ```bash
@@ -91,11 +122,14 @@ python scripts/build_docs.py     # writes docs/GLOSSARY.md, SOURCES.md, BIBLIOGR
 | Master dashboard | `reports/index.md` (machine-readable: `reports/index.json`) |
 | Latest report per project | `reports/<project>.md` |
 | Master candidate ledger (built by hub) | `reports/candidate_ledger.md` |
+| Replay index (reproducibility receipts) | `reports/replay_index.md` · `reports/replay_index.json` · run-level `replay_receipt.md` |
+| Negative-evidence registry (all runs) | `reports/negative_evidence_registry.md` · `.json` |
+| Host Dossier Catalog | `runs/host_catalog/<run>/artifacts/host_catalog.csv` / `.json` |
 | Full run outputs | `runs/<project>/<run_id>/{report.md,report.json,evidence.json,evidence.md,evidence_raw/,log.md,log.jsonl,results.json,artifacts/}` |
 | Glossary for astronomers | `docs/GLOSSARY.md` |
 | Source registry (archives, URLs, citations) | `docs/SOURCES.md` |
 | Verified bibliography for data and conclusions | `docs/BIBLIOGRAPHY.md` · `docs/references.bib` (BibTeX) · `docs/references.json` |
-| Evidence standard (incl. citations) | `docs/EVIDENCE_STANDARD.md` |
+| Evidence standard (incl. citations, negatives, replay) | `docs/EVIDENCE_STANDARD.md` · `docs/REPLAY.md` · `docs/NEGATIVE_EVIDENCE.md` |
 | Architecture | `docs/ARCHITECTURE.md` |
 
 ## Cache behaviour and offline mode

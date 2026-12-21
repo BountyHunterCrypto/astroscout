@@ -1,7 +1,7 @@
 {
   "project": "desi_spectra",
   "prefix": "DESI",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 21,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
         "file": "redrock-0-1-thru20210406.fits",
@@ -86,6 +87,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits",
         "file": "emline-0-1-thru20210406.fits",
@@ -144,6 +146,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits",
         "file": "tile-qa-1-thru20210406.fits",
@@ -209,6 +212,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv",
         "selected_tile": {
@@ -273,6 +277,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
         "hdu": "FIBERMAP",
@@ -331,6 +336,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
       "query": {
         "redrock_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits",
         "emline_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits",
@@ -377,6 +383,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
         "hdus": [
@@ -440,6 +447,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
         "hdus": [
@@ -503,6 +511,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
       "query": {
         "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits",
         "hdus": [
@@ -566,6 +575,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+148.5+and+152.0+and+dec+between+0.0+and+4.0&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+148.5+and+152.0+and+dec+between+0.0+and+4.0&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 148.5 and 152.0 and dec between 0.0 and 4.0",
@@ -605,6 +615,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+147.5+and+153.0+and+dec+between+-1.0+and+5.0&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+147.5+and+153.0+and+dec+between+-1.0+and+5.0&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 147.5 and 153.0 and dec between -1.0 and 5.0",
@@ -644,6 +655,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+140.0+and+160.0+and+dec+between+-5.0+and+10.0+and+sy_vmag+%3C+9&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+140.0+and+160.0+and+dec+between+-5.0+and+10.0+and+sy_vmag+%3C+9&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 140.0 and 160.0 and dec between -5.0 and 10.0 and sy_vmag < 9",
@@ -682,6 +694,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/",
       "query": {
         "directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/"
       },
@@ -722,6 +735,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/",
       "query": {
         "directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/"
       },
@@ -762,6 +776,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/",
       "query": {
         "directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/"
       },
@@ -802,6 +817,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/",
       "query": {
         "directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/"
       },
@@ -842,6 +858,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/",
       "query": {
         "directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/"
       },
@@ -882,6 +899,7 @@
       "source_name": "DESI Data Release 1 (DR1) public data portal",
       "source_url": "https://data.desi.lbl.gov/public/dr1/",
       "query_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/",
+      "request_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/",
       "query": {
         "tiles_probed": {
           "26245": {
@@ -985,6 +1003,7 @@
       "source_name": "Gaia Archive (ESA/DPAC)",
       "source_url": "https://gea.esac.esa.int/archive/",
       "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.94510705%2C+0.82185209%2C+0.0006%29%29",
+      "request_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.94510705%2C+0.82185209%2C+0.0006%29%29",
       "query": {
         "ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.94510705, 0.82185209, 0.0006))",
         "table": "gaiadr3.gaia_source",
@@ -1026,6 +1045,7 @@
       "source_name": "Gaia Archive (ESA/DPAC)",
       "source_url": "https://gea.esac.esa.int/archive/",
       "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.88161237%2C+1.16299787%2C+0.0006%29%29",
+      "request_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.88161237%2C+1.16299787%2C+0.0006%29%29",
       "query": {
         "ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.88161237, 1.16299787, 0.0006))",
         "table": "gaiadr3.gaia_source",
@@ -1067,6 +1087,7 @@
       "source_name": "Gaia Archive (ESA/DPAC)",
       "source_url": "https://gea.esac.esa.int/archive/",
       "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.83826500%2C+1.10957794%2C+0.0006%29%29",
+      "request_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.83826500%2C+1.10957794%2C+0.0006%29%29",
       "query": {
         "ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.83826500, 1.10957794, 0.0006))",
         "table": "gaiadr3.gaia_source",

@@ -1,7 +1,7 @@
 {
   "project": "legacysurvey_asteroids",
   "prefix": "LEGACY",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 36,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_ratror%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cst_rad%2Cst_teff%2Csy_vmag%2Csy_plx%2Csy_dist%2Csy_pmra%2Csy_pmdec%2Cdisc_facility%2Cdiscoverymethod%2Cpl_tranmid+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_ratror%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cst_rad%2Cst_teff%2Csy_vmag%2Csy_plx%2Csy_dist%2Csy_pmra%2Csy_pmdec%2Cdisc_facility%2Cdiscoverymethod%2Cpl_tranmid+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_ratror,pl_trandep,pl_trandur,pl_rade,st_rad,st_teff,sy_vmag,sy_plx,sy_dist,sy_pmra,sy_pmdec,disc_facility,discoverymethod,pl_tranmid from pscomppars where pl_name='WASP-39 b'"
@@ -49,6 +50,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+100+ra%2C+dec%2C+ls_id%2C+brickid%2C+brickname%2C+objid%2C+type%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+mjd_min%2C+mjd_max+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+100+ra%2C+dec%2C+ls_id%2C+brickid%2C+brickname%2C+objid%2C+type%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+mjd_min%2C+mjd_max+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003",
       "query": {
         "table": "ls_dr10.tractor",
         "ADQL": "select top 100 ra, dec, ls_id, brickid, brickname, objid, type, flux_g, flux_r, flux_i, flux_z, mag_g, mag_r, mag_i, mag_z, mjd_min, mjd_max from ls_dr10.tractor where ra between 217.3216477 and 217.3316477 and dec between -3.4494994 and -3.4394994000000003",
@@ -88,6 +90,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+50+%2A+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+50+%2A+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003",
       "query": {
         "table": "ls_dr10.tractor",
         "ADQL": "select top 50 * from ls_dr10.tractor where ra between 217.3216477 and 217.3316477 and dec between -3.4494994 and -3.4394994000000003"
@@ -127,6 +130,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+brickname%3D%272174m035%27",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+brickname%3D%272174m035%27",
       "query": {
         "table": "ls_dr10.bricks",
         "ADQL": "select ... from ls_dr10.bricks where brickname='2174m035'"
@@ -164,6 +168,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+id1%2C+ra1%2C+dec1%2C+id2%2C+ra2%2C+dec2%2C+distance+from+ls_dr10.x1p5__tractor__gaia_dr3__gaia_source+where+id1+%3D+10995442468783549",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+id1%2C+ra1%2C+dec1%2C+id2%2C+ra2%2C+dec2%2C+distance+from+ls_dr10.x1p5__tractor__gaia_dr3__gaia_source+where+id1+%3D+10995442468783549",
       "query": {
         "table": "ls_dr10.x1p5__tractor__gaia_dr3__gaia_source",
         "ADQL": "select id1, ra1, dec1, id2, ra2, dec2, distance from ls_dr10.x1p5__tractor__gaia_dr3__gaia_source where id1 = 10995442468783549"
@@ -202,6 +207,7 @@
       "source_name": "Gaia Archive (ESA/DPAC)",
       "source_url": "https://gea.esac.esa.int/archive/",
       "query_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=select+top+20+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+phot_g_mean_mag%2C+bp_rp%2C+ruwe%2C+astrometric_excess_noise%2C+astrometric_excess_noise_sig%2C+phot_variable_flag%2C+ref_epoch+from+gaiadr3.gaia_source+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.002%29%29",
+      "request_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=select+top+20+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+phot_g_mean_mag%2C+bp_rp%2C+ruwe%2C+astrometric_excess_noise%2C+astrometric_excess_noise_sig%2C+phot_variable_flag%2C+ref_epoch+from+gaiadr3.gaia_source+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.002%29%29",
       "query": {
         "table": "gaiadr3.gaia_source",
         "ADQL": "select top 20 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, phot_g_mean_mag, bp_rp, ruwe, astrometric_excess_noise, astrometric_excess_noise_sig, phot_variable_flag, ref_epoch from gaiadr3.gaia_source where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.002))"
@@ -240,6 +246,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=217.3266477&dec=-3.4444994&layer=ls-dr10&size=128",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=217.3266477&dec=-3.4444994&layer=ls-dr10&size=128",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 217.3266477,
@@ -281,6 +288,7 @@
       "source_name": "JPL Small-Body Database (SBDB) and API",
       "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
       "query_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1",
+      "request_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1",
       "query": {
         "sstr": "433",
         "phys-par": 1,
@@ -319,6 +327,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272014-01-01%27&STOP_TIME=%272019-12-31%27&STEP_SIZE=%2710d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272014-01-01%27&STOP_TIME=%272019-12-31%27&STEP_SIZE=%2710d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -360,6 +369,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+ra2%3E%3D16.465+and+ra1%3C%3D20.300+and+dec2%3E%3D-29.981+and+dec1%3C%3D-25.608",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+ra2%3E%3D16.465+and+ra1%3C%3D20.300+and+dec2%3E%3D-29.981+and+dec1%3C%3D-25.608",
       "query": {
         "table": "ls_dr10.bricks",
         "ADQL": "select brickname, brickid, ra, dec, ra1, ra2, dec1, dec2 from ls_dr10.bricks where ra2>=16.465 and ra1<=20.300 and dec2>=-29.981 and dec1<=-25.608"
@@ -397,6 +407,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+min%28mjd_min%29+as+mjd_min%2C+max%28mjd_max%29+as+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+169062%2C+167806%2C+166555%2C+166556%2C+167809%2C+169066%2C+170325%2C+171588%2C+172853%2C+175391%2C+176666%2C+177943%2C+180506%2C+183080%2C+184373%29+group+by+brickid",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+min%28mjd_min%29+as+mjd_min%2C+max%28mjd_max%29+as+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+169062%2C+167806%2C+166555%2C+166556%2C+167809%2C+169066%2C+170325%2C+171588%2C+172853%2C+175391%2C+176666%2C+177943%2C+180506%2C+183080%2C+184373%29+group+by+brickid",
       "query": {
         "table": "ls_dr10.tractor",
         "ADQL": "select brickid, min(mjd_min) as mjd_min, max(mjd_max) as mjd_max, count(*) as n from ls_dr10.tractor where brickid in (170319, 169062, 167806, 166555, 166556, 167809, 169066, 170325, 171588, 172853, 175391, 176666, 177943, 180506, 183080, 184373) group by brickid"
@@ -435,6 +446,7 @@
       "source_name": "NOIRLab Astro Data Lab",
       "source_url": "https://datalab.noirlab.edu/",
       "query_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+mjd_min%2C+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+167809%2C+175391%2C+184373%29+group+by+brickid%2C+mjd_min%2C+mjd_max+order+by+brickid%2C+n+desc",
+      "request_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+mjd_min%2C+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+167809%2C+175391%2C+184373%29+group+by+brickid%2C+mjd_min%2C+mjd_max+order+by+brickid%2C+n+desc",
       "query": {
         "table": "ls_dr10.tractor",
         "ADQL": "select brickid, mjd_min, mjd_max, count(*) as n from ls_dr10.tractor where brickid in (170319, 167809, 175391, 184373) group by brickid, mjd_min, mjd_max order by brickid, n desc"
@@ -473,6 +485,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -514,6 +527,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457389.81250%27&STOP_TIME=%27JD2457390.01250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457389.81250%27&STOP_TIME=%27JD2457390.01250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -555,6 +569,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69455%27&STOP_TIME=%27JD2458452.89455%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69455%27&STOP_TIME=%27JD2458452.89455%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -596,6 +611,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -637,6 +653,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457414.56250%27&STOP_TIME=%27JD2457414.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457414.56250%27&STOP_TIME=%27JD2457414.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -678,6 +695,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69729%27&STOP_TIME=%27JD2458452.89729%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69729%27&STOP_TIME=%27JD2458452.89729%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -719,6 +737,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456894.82610%27&STOP_TIME=%27JD2456895.02610%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456894.82610%27&STOP_TIME=%27JD2456895.02610%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -760,6 +779,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457439.56250%27&STOP_TIME=%27JD2457439.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457439.56250%27&STOP_TIME=%27JD2457439.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -801,6 +821,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69182%27&STOP_TIME=%27JD2458452.89182%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69182%27&STOP_TIME=%27JD2458452.89182%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -842,6 +863,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456907.77164%27&STOP_TIME=%27JD2456907.97164%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456907.77164%27&STOP_TIME=%27JD2456907.97164%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -883,6 +905,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457454.93750%27&STOP_TIME=%27JD2457455.13750%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457454.93750%27&STOP_TIME=%27JD2457455.13750%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -924,6 +947,7 @@
       "source_name": "JPL Horizons ephemeris system and API",
       "source_url": "https://ssd.jpl.nasa.gov/horizons/",
       "query_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458451.64439%27&STOP_TIME=%27JD2458451.84439%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
+      "request_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458451.64439%27&STOP_TIME=%27JD2458451.84439%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27",
       "query": {
         "COMMAND": "433",
         "CENTER": "500@399",
@@ -965,6 +989,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 18.485180555555555,
@@ -1006,6 +1031,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=16.832155555555556&dec=-29.00386111111111&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=16.832155555555556&dec=-29.00386111111111&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 16.832155555555556,
@@ -1047,6 +1073,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518988888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518988888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 4.518988888888889,
@@ -1088,6 +1115,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 18.485180555555555,
@@ -1129,6 +1157,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.06465&dec=-29.621805555555557&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=18.06465&dec=-29.621805555555557&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 18.06465,
@@ -1170,6 +1199,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518938888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518938888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 4.518938888888889,
@@ -1211,6 +1241,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=17.803755555555558&dec=-25.327194444444444&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=17.803755555555558&dec=-25.327194444444444&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 17.803755555555558,
@@ -1252,6 +1283,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=19.213980555555555&dec=-28.128055555555555&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=19.213980555555555&dec=-28.128055555555555&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 19.213980555555555,
@@ -1293,6 +1325,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.519038888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.519038888888889&dec=62.26197222222222&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 4.519038888888889,
@@ -1334,6 +1367,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=17.98511388888889&dec=-23.860361111111114&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=17.98511388888889&dec=-23.860361111111114&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 17.98511388888889,
@@ -1375,6 +1409,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=19.857950000000002&dec=-26.38363888888889&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=19.857950000000002&dec=-26.38363888888889&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 19.857950000000002,
@@ -1416,6 +1451,7 @@
       "source_name": "Legacy Survey viewer and cutout service",
       "source_url": "https://www.legacysurvey.org/viewer",
       "query_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.538266666666667&dec=62.25230555555556&layer=ls-dr10&size=64",
+      "request_url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=4.538266666666667&dec=62.25230555555556&layer=ls-dr10&size=64",
       "query": {
         "url": "https://www.legacysurvey.org/viewer/cutout.fits",
         "ra": 4.538266666666667,

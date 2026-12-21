@@ -1,0 +1,24 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Unique source identifier (unique within a particular Data Release)", "unit": null, "ucd": "meta.id", "utype": null},
+{"name": "ra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Right ascension", "unit": "deg", "ucd": "pos.eq.ra;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C1"},
+{"name": "dec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Declination", "unit": "deg", "ucd": "pos.eq.dec;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C2"},
+{"name": "parallax", "datatype": "double", "xtype": null, "arraysize": null, "description": "Parallax", "unit": "mas", "ucd": "pos.parallax.trig", "utype": null},
+{"name": "parallax_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of parallax", "unit": "mas", "ucd": "stat.error;pos.parallax.trig", "utype": null},
+{"name": "pmra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Value3.C1"},
+{"name": "pmra_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Error3.C1"},
+{"name": "pmdec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Value3.C2"},
+{"name": "pmdec_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Error3.C2"},
+{"name": "ruwe", "datatype": "float", "xtype": null, "arraysize": null, "description": "Renormalised unit weight error", "unit": null, "ucd": "stat.error", "utype": null},
+{"name": "astrometric_excess_noise", "datatype": "float", "xtype": null, "arraysize": null, "description": "Excess noise of the source", "unit": "mas", "ucd": "stat.value", "utype": null},
+{"name": "astrometric_excess_noise_sig", "datatype": "float", "xtype": null, "arraysize": null, "description": "Significance of excess noise", "unit": null, "ucd": "stat.value", "utype": null},
+{"name": "phot_g_mean_mag", "datatype": "float", "xtype": null, "arraysize": null, "description": "G-band mean magnitude", "unit": "mag", "ucd": "phot.mag;em.opt", "utype": null},
+{"name": "bp_rp", "datatype": "float", "xtype": null, "arraysize": null, "description": "BP - RP colour", "unit": "mag", "ucd": "phot.color;em.opt.B;em.opt.R", "utype": null},
+{"name": "non_single_star", "datatype": "short", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of additional information in the various Non-Single Star tables", "unit": null, "ucd": "meta.code.status", "utype": null},
+{"name": "radial_velocity", "datatype": "float", "xtype": null, "arraysize": null, "description": "Radial velocity", "unit": "km.s**-1", "ucd": "spect.dopplerVeloc.opt;em.opt.I", "utype": "stc:AstroCoords.Velocity3D.Value3.C3"}
+],
+"data":
+[
+[4648266774581927296,81.32744004329236,-75.69377655197798,27.6850515066893,0.012741704,-103.75636408960997,0.01610809,-309.2631296364548,0.018463518,0.93916845,0.11883178,13.7898445,7.035059,0.7106247,0,46.271923]
+]
+}

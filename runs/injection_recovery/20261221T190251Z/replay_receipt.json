@@ -1,0 +1,49 @@
+{
+  "project": "injection_recovery",
+  "run_id": "20261221T190251Z",
+  "run_dir": "runs/injection_recovery/20261221T190251Z",
+  "replayed_at_utc": "2026-12-21T20:16:20Z",
+  "code_commit": "57854f4bfe2c3cfc289483fbfccbd2cb9517b72a",
+  "packages": {
+    "python": "3.15.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "pyarrow": "26.0.1",
+    "fsspec": "2026.9.0"
+  },
+  "status": "reproduced",
+  "evidence_items": 8,
+  "evidence_hashes_verified": 8,
+  "evidence_hashes_ok": true,
+  "requests_served_from_evidence": 3,
+  "fields_compared": 2080,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "ignored_keys": [
+    "artifacts_dir",
+    "created_at",
+    "elapsed_s",
+    "from_local_cache",
+    "generated_at",
+    "generated_at_utc",
+    "recorded_at_utc",
+    "replay",
+    "retrieved_at",
+    "retrieved_at_utc",
+    "run_dir",
+    "run_id",
+    "timestamp"
+  ],
+  "notes": [
+    "evidence records not requested during replay: ['EV-INJ-0004', 'EV-INJ-0005', 'EV-INJ-0006', 'EV-INJ-0007', 'EV-INJ-0008']"
+  ],
+  "runtime_s": 19.01,
+  "replay_results_sha256": "799480bf56114ca8b535d1845cb7149def56bc847fab3ae5bffcfd94e4e76833",
+  "original_results_sha256": "f5661fe89e8dde8da2e9e5f2f6c954391835b1e7f8756c3fc918409b46436200",
+  "replay_evidence_items": 8
+}

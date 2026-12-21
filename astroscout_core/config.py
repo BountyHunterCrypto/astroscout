@@ -39,6 +39,11 @@ PROJECT_PREFIXES = {
     "gaia_astrometry": "GAIA",
     "hipparcos_astrometry": "HIP",
     "crossmatch_hub": "HUB",
+    "host_catalog": "HOST",
+    "injection_recovery": "INJ",
+    "time_audit": "TIME",
+    "alert_dossier": "ALERT",
+    "literature_prior": "LIT",
 }
 
 

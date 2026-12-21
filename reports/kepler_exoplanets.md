@@ -1,6 +1,6 @@
 # Kepler exoplanet transit search — recovery of HAT-P-7 b (Kepler-2 b, KIC 10666592)
 
-**Project:** `kepler_exoplanets` · **Run:** `runs/kepler_exoplanets/20261221T095732Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
+**Project:** `kepler_exoplanets` · **Run:** `runs/kepler_exoplanets/20261221T095732Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -296,6 +296,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
 - **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
+- **Request URL (before redirects):** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AKepler%2Furl%2Fmissions%2Fkepler%2Flightcurves%2F0106%2F010666592%2Fkplr010666592-2009259160929_llc.fits>
 - **Query parameters:** `{"uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "filename": "kplr010666592-2009259160929_llc.fits"}`
 - **Retrieved (UTC):** 2026-12-21T09:57:38Z

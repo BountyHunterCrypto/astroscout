@@ -1,6 +1,6 @@
 # Gaia DR3 astrometric companion indicators for exoplanet hosts and Gaia SSO astrometry cross-check with JPL Horizons
 
-**Project:** `gaia_astrometry` · **Run:** `runs/gaia_astrometry/20261221T100743Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
+**Project:** `gaia_astrometry` · **Run:** `runs/gaia_astrometry/20261221T100743Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

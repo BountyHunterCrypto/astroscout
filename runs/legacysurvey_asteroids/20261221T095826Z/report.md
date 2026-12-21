@@ -1,6 +1,6 @@
 # Legacy Survey DR10 known-object cross-match and imaging triage — WASP-39 host and (433) Eros archival search
 
-**Project:** `legacysurvey_asteroids` · **Run:** `runs/legacysurvey_asteroids/20261221T095826Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
+**Project:** `legacysurvey_asteroids` · **Run:** `runs/legacysurvey_asteroids/20261221T095826Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

@@ -1,7 +1,7 @@
 {
   "project": "tess_exoplanets",
   "prefix": "TESS",
-  "generated_at_utc": "2026-12-21T14:53:23Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "count": 4,
   "records": [
     {
@@ -12,6 +12,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27pi+Men+c%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27pi+Men+c%27&format=json",
       "query": {
         "table": "pscomppars",
         "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='pi Men c'"
@@ -48,6 +49,7 @@
       "source_name": "NASA Exoplanet Archive",
       "source_url": "https://exoplanetarchive.ipac.caltech.edu/",
       "query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Ctfopwg_disp%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandurh%2Cpl_trandep%2Cpl_rade%2Cst_tmag+from+toi+where+toi%3D%27144.01%27&format=json",
+      "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Ctfopwg_disp%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandurh%2Cpl_trandep%2Cpl_rade%2Cst_tmag+from+toi+where+toi%3D%27144.01%27&format=json",
       "query": {
         "table": "toi",
         "ADQL": "select toi,tid,tfopwg_disp,ra,dec,pl_orbper,pl_tranmid,pl_trandurh,pl_trandep,pl_rade,st_tmag from toi where toi='144.01'"
@@ -84,6 +86,7 @@
       "source_name": "Mikulski Archive for Space Telescopes (MAST)",
       "source_url": "https://mast.stsci.edu/",
       "query_url": "https://mast.stsci.edu/api/v0/invoke",
+      "request_url": "https://mast.stsci.edu/api/v0/invoke",
       "query": {
         "service": "Mast.Caom.Filtered",
         "format": "json",
@@ -145,6 +148,7 @@
       "source_name": "TESS Science Processing Operations Center (SPOC) light curves",
       "source_url": "https://archive.stsci.edu/missions-and-data/tess",
       "query_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0089/0000/0002/6113/6679/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
       "query": {
         "dataURL": "mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits",
         "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits"

@@ -1,6 +1,6 @@
 # Evidence register — kepler_exoplanets
 
-Run directory: `runs/kepler_exoplanets/20261221T095732Z` · 6 evidence items · generated 2026-12-21T14:53:24Z
+Run directory: `runs/kepler_exoplanets/20261221T095732Z` · 6 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -105,6 +105,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
 - **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
+- **Request URL (before redirects):** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AKepler%2Furl%2Fmissions%2Fkepler%2Flightcurves%2F0106%2F010666592%2Fkplr010666592-2009259160929_llc.fits>
 - **Query parameters:** `{"uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "filename": "kplr010666592-2009259160929_llc.fits"}`
 - **Retrieved (UTC):** 2026-12-21T09:57:38Z

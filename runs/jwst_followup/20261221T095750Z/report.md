@@ -1,6 +1,6 @@
 # JWST exoplanet atmosphere follow-up — the 4.3 μm CO2 band in the transmission spectrum of WASP-39 b (ERS programme 1366, NIRSpec PRISM)
 
-**Project:** `jwst_followup` · **Run:** `runs/jwst_followup/20261221T095750Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
+**Project:** `jwst_followup` · **Run:** `runs/jwst_followup/20261221T095750Z` · **Generated (UTC):** 2026-12-21T18:36:07Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 

@@ -1,0 +1,14 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Source Identifier", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "nss_solution_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "NSS model adopted", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "period", "datatype": "double", "xtype": null, "arraysize": null, "description": "Orbital Period", "unit": "d", "ucd": "time.period", "utype": null},
+{"name": "eccentricity", "datatype": "double", "xtype": null, "arraysize": null, "description": "eccentricity", "unit": null, "ucd": "src.orbital.eccentricity", "utype": null},
+{"name": "mass_ratio", "datatype": "double", "xtype": null, "arraysize": null, "description": "Mass ratio", "unit": null, "ucd": "phys.mass;arith.ratio", "utype": null},
+{"name": "significance", "datatype": "float", "xtype": null, "arraysize": null, "description": "The significance of the solution (i.e. how worth keeping a model is)", "unit": null, "ucd": "stat.fit.param", "utype": null}
+],
+"data":
+[
+
+]
+}

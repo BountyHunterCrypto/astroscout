@@ -26,3 +26,7 @@ jobs:
         run: python scripts/verify_evidence.py
       - name: Verify citation registry and report citations
         run: python scripts/verify_citations.py
+      - name: Replay every project from stored evidence (no network)
+        run: python scripts/replay_run.py --all
+      - name: Build negative-evidence registry
+        run: python scripts/build_negative_registry.py

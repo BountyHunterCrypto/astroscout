@@ -2,7 +2,7 @@
   "project": "rubin_asteroids",
   "title": "Rubin/LSST Solar System objects — Fink light curves, JPL/MPC cross-match, (O−C) astrometric residuals and H-G phase curves",
   "run_dir": "runs/rubin_asteroids/20261221T095757Z",
-  "generated_at_utc": "2026-12-21T14:53:24Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "summary": "We analysed **5 known Solar System objects** selected deterministically from the Fink/LSST SSoFT table (79,027 rows, SSoFT version 202612) using **437 real Rubin difference-image detections** from the public Fink SSO endpoint. Every object's identity was independently confirmed against JPL SBDB and the MPC archive (**5/5 fully verified**). Compared with JPL Horizons topocentric ephemerides at the exact exposure epochs (TAI→UTC 37 s applied), the astrometric O−C residuals have median separations of **0.051–0.084 arcsec** (per-target RMS 0.060–0.095 arcsec, worst single detection 0.269 arcsec). H-G phase curves were fitted for **5/5** targets. In each target's reference band (r, or the best-sampled band where r has too few points: i, r), the fitted LSST absolute magnitude agrees with Fink's SSoFT value within **0.037 mag** (joint multi-band fits with a shared G: within 0.330 mag; the largest joint-fit offsets occur where the shared G differs from the per-band G or the photometric scatter is large). JPL SBDB V-band H differs from the fitted H_ref by -0.80 to -0.21 mag, which includes the V−r colour term. **These are known objects already associated by Rubin Solar System Processing; no new object or discovery is claimed.**",
   "sections": [
     {

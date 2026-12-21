@@ -26,6 +26,10 @@ _spec = _ilu.spec_from_file_location("crossmatch_hub_pipeline", PROJECT_DIR / "p
 pl = _ilu.module_from_spec(_spec)
 sys.modules["crossmatch_hub_pipeline"] = pl
 _spec.loader.exec_module(pl)
+# hub run.py does `import pipeline as pl`; make sure it resolves to THIS project's pipeline even when
+# the whole test-suite runs in one process after another project's tests registered a 'pipeline' module
+sys.modules["pipeline"] = pl
+sys.modules.pop("run", None)
 import run as hub  # noqa: E402
 from astroscout_core import EvidenceStore, HttpResponse  # noqa: E402
 

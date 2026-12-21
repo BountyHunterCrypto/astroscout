@@ -1,6 +1,6 @@
 # Evidence register — desi_spectra
 
-Run directory: `runs/desi_spectra/20261221T100714Z` · 21 evidence items · generated 2026-12-21T14:53:24Z
+Run directory: `runs/desi_spectra/20261221T100714Z` · 21 evidence items · generated 2026-12-21T18:36:07Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 

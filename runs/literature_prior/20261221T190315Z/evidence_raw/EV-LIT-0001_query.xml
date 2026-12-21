@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/dCvW4TgtJeEpC0kaWvys/ZWkzUw</id>
+  <title>arXiv Query: search_query=all:"WASP-39 b"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-21T18:59:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22WASP-39+b%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>31</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2407.10294v1</id>
+    <title>Inhomogeneous terminators on the exoplanet WASP-39 b</title>
+    <updated>2024-07-14T18:59:36Z</updated>
+    <link href="https://arxiv.org/abs/2407.10294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.10294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transmission spectroscopy has been a workhorse technique over the past two decades to constrain the physical and chemical properties of exoplanet atmospheres. One of its classical key assumptions is that the portion of the atmosphere it probes -- the terminator region -- is homogeneous. Several works in the past decade, however, have put this into question for highly irradiated, hot ($T_{eq}\gtrsim 1000$ K) gas giant exoplanets both empirically and via 3-dimensional modelling. While models predict clear differences between the evening (day-to-night) and morning (night-to-day) terminators, direct morning/evening transmission spectra in a wide wavelength range has not been reported for an exoplanet to date. Under the assumption of precise and accurate orbital parameters on WASP-39 b, here we report the detection of inhomogeneous terminators on the exoplanet WASP-39 b, which allows us to retrieve its morning and evening transmission spectra in the near-infrared ($2-5\ μ$m) using JWST. We observe larger transit depths in the evening which are, on average, $405 \pm 88$ ppm larger than the morning ones, also having qualitatively larger features than the morning spectrum. The spectra are best explained by models in which the evening terminator is hotter than the morning terminator by $177^{+65}_{-57}$ K with both terminators having C/O ratios consistent with solar. General circulation models (GCMs) predict temperature differences broadly consistent with the above value and point towards a cloudy morning terminator and a clearer evening terminator.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-14T18:59:36Z</published>
+    <arxiv:comment>Published in Nature at https://www.nature.com/articles/s41586-024-07768-4. All code to produce plots (with data) can be found at https://github.com/nespinoza/wasp39-terminators</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Néstor Espinoza</name>
+    </author>
+    <author>
+      <name>Maria E. Steinrueck</name>
+    </author>
+    <author>
+      <name>James Kirk</name>
+    </author>
+    <author>
+      <name>Ryan J. MacDonald</name>
+    </author>
+    <author>
+      <name>Arjun B. Savel</name>
+    </author>
+    <author>
+      <name>Kenneth Arnold</name>
+    </author>
+    <author>
+      <name>Eliza M. -R. Kempton</name>
+    </author>
+    <author>
+      <name>Matthew M. Murphy</name>
+    </author>
+    <author>
+      <name>Ludmila Carone</name>
+    </author>
+    <author>
+      <name>Maria Zamyatina</name>
+    </author>
+    <author>
+      <name>David A. Lewis</name>
+    </author>
+    <author>
+      <name>Dominic Samra</name>
+    </author>
+    <author>
+      <name>Sven Kiefer</name>
+    </author>
+    <author>
+      <name>Emily Rauscher</name>
+    </author>
+    <author>
+      <name>Duncan Christie</name>
+    </author>
+    <author>
+      <name>Nathan Mayne</name>
+    </author>
+    <author>
+      <name>Christiane Helling</name>
+    </author>
+    <author>
+      <name>Zafar Rustamkulov</name>
+    </author>
+    <author>
+      <name>Vivien Parmentier</name>
+    </author>
+    <author>
+      <name>Erin M. May</name>
+    </author>
+    <author>
+      <name>Aarynn L. Carter</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Mercedes López-Morales</name>
+    </author>
+    <author>
+      <name>Natalie Allen</name>
+    </author>
+    <author>
+      <name>Jasmina Blecic</name>
+    </author>
+    <author>
+      <name>Leen Decin</name>
+    </author>
+    <author>
+      <name>Luigi Mancini</name>
+    </author>
+    <author>
+      <name>Karan Molaverdikhani</name>
+    </author>
+    <author>
+      <name>Benjamin V. Rackham</name>
+    </author>
+    <author>
+      <name>Enric Palle</name>
+    </author>
+    <author>
+      <name>Shang-Min Tsai</name>
+    </author>
+    <author>
+      <name>Eva-Maria Ahrer</name>
+    </author>
+    <author>
+      <name>Jacob L. Bean</name>
+    </author>
+    <author>
+      <name>Ian J. M. Crossfield</name>
+    </author>
+    <author>
+      <name>David Haegele</name>
+    </author>
+    <author>
+      <name>Eric Hébrard</name>
+    </author>
+    <author>
+      <name>Laura Kreidberg</name>
+    </author>
+    <author>
+      <name>Diana Powell</name>
+    </author>
+    <author>
+      <name>Aaron D. Schneider</name>
+    </author>
+    <author>
+      <name>Luis Welbanks</name>
+    </author>
+    <author>
+      <name>Peter Wheatley</name>
+    </author>
+    <author>
+      <name>Rafael Brahm</name>
+    </author>
+    <author>
+      <name>Nicolas Crouzet</name>
+    </author>
+    <arxiv:doi>10.1038/s41586-024-07768-4.</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41586-024-07768-4." title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07823v2</id>
+    <title>A new look into the atmospheric composition of WASP-39 b</title>
+    <updated>2026-05-07T15:09:10Z</updated>
+    <link href="https://arxiv.org/abs/2504.07823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Being one of the first exoplanets observed by the James Webb Space Telescope, WASP-39 b has become an iconic target and many transit spectra recorded with different instruments (NIRISS, NIRCAM, NIRSpec G395H, NIRSpec PRISM and MIRI) are currently available, allowing in-depth studies of its atmosphere. We present here a novel approach to interpret WASP-39 b's transit spectroscopic data, consisting of a multi-step process where ab initio equilibrium chemistry models and blind retrievals are used iteratively to find physically robust, optimal solutions. Following this approach, we have identified a new scenario to explain WASP-39 b's atmospheric composition, in which silicon-based chemistry plays a major role. In this scenario, SiO may explain the spectral absorption at 4.1 $μ$m, currently interpreted as being due to SO$_2$. SiO and the other gas species identified by the retrieval models, i.e. H$_2$O, CO$_2$, Na and K, are consistent with an atmosphere in chemical equilibrium with a temperature-pressure profile constrained by H$_2$O and CO$_2$ absorption bands. In addition, silicate clouds and hazes can produce the spectral features observed by MIRI in the spectral window 5-12 $μ$m. While we advocate the need for more data, possibly at higher spectral resolution, to confirm our results for WASP-39 b's atmospheric composition, we highlight a refined atmospheric retrieval strategy with pre-selection and post-reconstruction to guide the next generation of transit spectroscopy.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-10T15:01:28Z</published>
+    <arxiv:comment>32 pages, 22 figures, published in ApJ</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>ApJ 1002 208 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Sushuang Ma</name>
+    </author>
+    <author>
+      <name>Arianna Saba</name>
+    </author>
+    <author>
+      <name>Ahmed Faris Al-Refaie</name>
+    </author>
+    <author>
+      <name>Giovanna Tinetti</name>
+    </author>
+    <author>
+      <name>Sergei N. Yurchenko</name>
+    </author>
+    <author>
+      <name>Jonathan Tennyson</name>
+    </author>
+    <author>
+      <name>Cesare Cecchi Pestellini</name>
+    </author>
+    <arxiv:doi>10.3847/1538-4357/ae5620</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/1538-4357/ae5620" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.09605v1</id>
+    <title>Metallicity and Spectral Evolution of WASP-39 b: The Limited Role of Hydrodynamic Escape</title>
+    <updated>2023-09-18T09:22:14Z</updated>
+    <link href="https://arxiv.org/abs/2309.09605v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.09605v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent observations on WASP-39 b by JWST have revealed hints of high metallicity within the atmosphere compared to its host star (Feinstein et al. 2022; Ahrer et al. 2023; Alderson et al. 2023; Rustamkulov et al. 2023; Tsai et al. 2023). There are various theories on how these high metallic atmospheres emerge. In this study, we closely investigate the impact of extreme escape in the form of hydrodynamic escape to see its impact on atmospheric metallicity and spectral features such as CH$_4$, CO$_2$, and SO$_2$. We perform a grid simulation, with an adapted version of MESA that includes hydrodynamic escape (Kubyshkina et al. 2018; 2020), to fully evolve planets with similar masses and radii to the currently observed WASP-39 b estimates. By making use of (photo-)chemical kinetics and radiative transfer codes, we evaluate the transmission spectra at various time intervals throughout the simulation. Our results indicate that the massive size of WASP-39 b limits the metal enhancement to a maximum of ~1.23 the initial metallicity. When incorporating metal drag, this enhancement factor is repressed to an even greater degree, resulting in an enrichment of at most ~0.4%. As a consequence, when assuming an initial solar metallicity, metal-enriched spectral features like SO$_2$ are still missing after ~9 Gyr into the simulation. This paper, thus, demonstrates that hydrodynamic escape cannot be the primary process behind the high metallicity observed in the atmosphere of WASP-39 b, suggesting instead that a metal-enhanced atmosphere was established during its formation.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-18T09:22:14Z</published>
+    <arxiv:comment>11 pages, 3 figures, accepted for publication in ApJL</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Amy J. Louca</name>
+    </author>
+    <author>
+      <name>Yamila Miguel</name>
+    </author>
+    <author>
+      <name>Daria Kubyshkina</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.18409v1</id>
+    <title>Precise Determination of the Metallicity and C/O of WASP-39~b From a Single JWST Instrument Mode with Phase-Resolved Cross-Correlation Retrievals</title>
+    <updated>2026-07-20T18:01:12Z</updated>
+    <link href="https://arxiv.org/abs/2607.18409v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18409v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Measuring atmospheric metallicities and C/O ratios is a key goal of JWST exoplanet science, given their proposed link to planet formation. Achieving this goal has previously been shown to require broad wavelength coverage ($\sim$1--5 $μ$m), typically demanding multiple instrument modes to complete the molecular inventory. Here, we show that the multi-instrument requirement can be circumvented using phase-resolved cross-correlation retrievals at native pixel resolution -- an approach more typically applied to ground-based high-resolution spectroscopy. By applying this novel analysis technique to an archival single-mode transit of the hot Jupiter WASP-39~b obtained with NIRSpec/G395H, we detect and obtain bounded abundances for all of its major carbon- and oxygen-bearing molecules: H$_2$O ($Δ\ln(Z) = 67$), CO ($Δ\ln(Z) = 25$), CO$_2$ ($Δ\ln(Z) = 475$), and SO$_2$ ($Δ\ln(Z) = 10$). Notably, while standard retrieval methods fail to detect CO in these same data ($Δ\ln(Z) = 0.2$), our approach detects it decisively, confirming it as the dominant carbon carrier in WASP-39 b's atmosphere. From these abundances, we robustly derive a metallicity of $\rm [(C + O) / H] = 1.2 \pm 0.2$ and a C/O ratio of $0.68^{+0.10}_{-0.14} $, generally consistent with previous multi-instrument analyses. In comparison, traditional retrievals performed on the G395H data alone produce biased and inaccurate values of both parameters, driven primarily by the non-detection of CO as well as incomplete water band coverage. Our results establish phase-resolved cross-correlation retrievals as a powerful tool for extracting maximum atmospheric information from existing and future JWST data sets.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-20T18:01:12Z</published>
+    <arxiv:comment>Submitted to AAS Journals. 16 pages, 7 figures, 1 table. Comments welcome!</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Arjun B. Savel</name>
+    </author>
+    <author>
+      <name>Eliza M. -R. Kempton</name>
+    </author>
+    <author>
+      <name>Erin M. May</name>
+    </author>
+    <author>
+      <name>Matthew C. Nixon</name>
+    </author>
+    <author>
+      <name>Jegug Ih</name>
+    </author>
+    <author>
+      <name>Katherine A. Bennett</name>
+    </author>
+    <author>
+      <name>Joost P. Wardenier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.03383v2</id>
+    <title>Origin and extent of the opacity challenge for atmospheric retrievals of WASP-39 b</title>
+    <updated>2023-05-20T23:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2303.03383v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.03383v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As the James Webb Space Telescope (JWST) came online last summer, we entered a new era of astronomy. This new era is supported by data products of unprecedented information content that require novel reduction and analysis techniques. Recently, Niraula et al. 2022 (N22) highlighted the need for upgraded opacity models to prevent facing a model-driven accuracy wall when interpreting exoplanet transmission spectra. Here, we follow the same approach as N22 to explore the sensitivity of inferences on the atmospheric properties of WASP-39 b to the opacity models used. We find that the retrieval of the main atmospheric properties from this first JWST exoplanet spectrum is mostly unaffected by the current state of the community's opacity models. Abundances of strong opacity sources like water and carbon dioxide are reliably constrained within $\sim$0.30 dex, beyond the 0.50 dex accuracy wall reported in N22. Assuming the completeness and accuracy of line lists, N22's accuracy wall is primarily driven by model uncertainties on broadening coefficients and far-wing behaviors, which we find to have marginal consequences for interpreting the transmission spectra of large, hot, high-metallicity atmospheres such as WASP-39 b, in opposition to emission spectra and climate modeling which depend on deeper parts of a planetary atmosphere. The origin of the opacity challenge in the retrieval of metal-rich hot Jupiters via transmission spectroscopy will thus mostly stem from the incompleteness and inaccuracy of line lists.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-06T18:59:15Z</published>
+    <arxiv:comment>10 Pages, 6 Figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Prajwal Niraula</name>
+    </author>
+    <author>
+      <name>Julien de Wit</name>
+    </author>
+    <author>
+      <name>Iouli E. Gordon</name>
+    </author>
+    <author>
+      <name>Robert J. Hargreaves</name>
+    </author>
+    <author>
+      <name>Clara Sousa-Silva</name>
+    </author>
+    <arxiv:doi>10.3847/2041-8213/acd6f8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/2041-8213/acd6f8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.06737v1</id>
+    <title>Exoplanet Transit Spectroscopy with JWST NIRSpec: Diagnostics and Homogeneous Case Study of WASP-39 b</title>
+    <updated>2024-05-10T18:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2405.06737v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06737v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The JWST has ushered in a new era of exoplanet transit spectroscopy. Among the JWST instruments, the Near-Infrared Spectrograph (NIRSpec) has the most extensive set of configurations for exoplanet time series observations. The NIRSpec Prism and G395H grating represent two extremes in NIRSpec instrument modes, with the Prism spanning a wider spectral range (0.6-5.3 $μ$m at lower resolution (R$\sim$100) compared to G395H (2.87-5.14 $μ$m; R$\sim$2700). In this work, we develop a new data reduction framework, JexoPipe, to conduct a homogeneous assessment of the two NIRSpec modes for exoplanet spectroscopy. We use observations of the hot Saturn WASP-39 b obtained as part of the JWST Transiting Exoplanets ERS program to assess the spectral quality and stability between the two instrument modes at different epochs. We explore the noise sources, effect of saturation, and offsets in transmission spectra between the different instrument modes and also between the two G395H NRS detectors. We find an inter-detector offset in G395H of $\sim$ 40-50 ppm, consistent with recent studies. We find evidence for correlated noise in the Prism white light curve. We find the G395H spectrum to be of higher precision compared to the Prism at the same resolution. We also compare the JexoPipe spectra with those reported from other pipelines. Our work underscores the need for robust assessment of instrument performance and identification of optimal practices for JWST data reduction and analyses.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-10T18:00:00Z</published>
+    <arxiv:comment>27 pages, 23 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Subhajit Sarkar</name>
+    </author>
+    <author>
+      <name>Nikku Madhusudhan</name>
+    </author>
+    <author>
+      <name>Savvas Constantinou</name>
+    </author>
+    <author>
+      <name>Måns Holmberg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.00419v1</id>
+    <title>Asymmetry and Dynamical Constraints in 2-Limbs Retrieval of WASP-39 b Inferring from JWST Data</title>
+    <updated>2025-04-01T04:49:17Z</updated>
+    <link href="https://arxiv.org/abs/2504.00419v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.00419v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transmission spectroscopy has provided unprecedented insight into the makeup of exoplanet atmospheres. A transmission spectrum contains contributions from a planet's morning and evening limbs, which can differ in temperature, composition and aerosol properties due to atmospheric circulation. While high-resolution ground-based observations have identified limb asymmetry in several ultra-hot/hot exoplanets, space-based studies of limb asymmetry are still in their early stages. The prevalence of limb asymmetry across a broad range of exoplanets remains largely unexplored. We conduct a comparative analysis of retrievals on transmission spectra, including traditional 1D approaches and four 2D models that account for limb asymmetry. Two of these 2D models include our newly proposed dynamical constraints derived from shallow-water simulations to provide physically-motivated temperature differences between limbs. Our analysis of WASP-39 b using JWST observations and previous combined datasets (HST, VLT, and Spitzer) strongly favors 2D retrievals over traditional 1D approaches, confirming significant limb asymmetry in this hot Jupiter. Within our 2D framework, unconstrained models recover larger temperature contrasts than dynamically-constrained models, with improved fits to specific spectral features, although Bayesian evidence cannot definitively distinguish between these 2D approaches. Our results support the presence of homogeneous C/O in both the morning and evening atmospheres, but with temperature differences leading to variations in clouds and hazes. Using this treatment, we can study a larger sample of hot Jupiters to gain insights into atmospheric limb asymmetries on these planets.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ao-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.space-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-01T04:49:17Z</published>
+    <arxiv:comment>16 pages, 6 figures, accepted for publication in AJ</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Zixin Chen</name>
+    </author>
+    <author>
+      <name>Jianghui Ji</name>
+    </author>
+    <author>
+      <name>Guo Chen</name>
+    </author>
+    <author>
+      <name>Fei Yan</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.18815v2</id>
+    <title>A Next-Generation Exoplanet Atmospheric Retrieval Framework for Transmission Spectroscopy (NEXOTRANS): Comparative Characterization for WASP-39 b Using JWST NIRISS, NIRSpec PRISM, and MIRI Observations</title>
+    <updated>2025-06-13T12:15:17Z</updated>
+    <link href="https://arxiv.org/abs/2504.18815v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.18815v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advent of JWST has marked a new era in exoplanetary atmospheric studies, offering higher-resolution data and greater precision across a broader spectral range than previous space-based telescopes. Accurate analysis of these datasets requires advanced retrieval frameworks capable of navigating complex parameter spaces. We present NEXOTRANS, an atmospheric retrieval framework that integrates Bayesian inference using UltraNest/PyMultiNest with four machine learning algorithms: Random Forest, Gradient Boosting, K-Nearest Neighbor, and Stacking Regressor. This hybrid approach enables a comparison between traditional Bayesian methods and computationally efficient machine learning techniques. Additionally, NEXOTRANS incorporates NEXOCHEM, a module for solving equilibrium chemistry. We applied NEXOTRANS to JWST observations of the Saturn-mass exoplanet WASP-39 b, spanning wavelengths from 0.6 microns to 12.0 microns using NIRISS, NIRSpec PRISM, and MIRI. Four chemistry models - free, equilibrium, modified hybrid equilibrium, and modified equilibrium-offset chemistry - were explored to retrieve precise Volume Mixing Ratios (VMRs) for H2O, CO2, CO, H2S, and SO2. Absorption features in both NIRSpec PRISM and MIRI data constrained SO2 log VMRs to values between -6.25 and -5.73 for all models except equilibrium chemistry. High-altitude aerosols, including ZnS and MgSiO3, were inferred, with constraints on their VMRs, particle sizes, and terminator coverage fractions, providing insights into cloud composition. For the best-fit modified hybrid equilibrium model, we derived super-solar elemental abundances of O/H = 14.12 (+2.86/-1.82) x solar, C/H = 21.37 (+4.93/-3.18) x solar, and S/H = 5.37 (+0.79/-0.65) x solar, along with a C/O ratio of 1.35 (+0.05/-0.02) x solar, demonstrating NEXOTRANS's potential for atmospheric characterization in the JWST era and beyond.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-26T06:06:38Z</published>
+    <arxiv:comment>Accepted for publication in The Astrophysical Journal; 37 pages, 17 figures, and 5 tables. This is the final accepted version, incorporating minor revisions from Version 1. Please use this version for all future references</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Tonmoy Deka</name>
+    </author>
+    <author>
+      <name>Tasneem Basra Khan</name>
+    </author>
+    <author>
+      <name>Swastik Dewan</name>
+    </author>
+    <author>
+      <name>Priyankush Ghosh</name>
+    </author>
+    <author>
+      <name>Debayan Das</name>
+    </author>
+    <author>
+      <name>Liton Majumdar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.12152v1</id>
+    <title>Inclusion of sulfur chemistry in a validated C/H/O/N chemical network: identification of key C/S coupling pathways</title>
+    <updated>2025-05-17T22:01:03Z</updated>
+    <link href="https://arxiv.org/abs/2505.12152v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12152v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The detection of SO2 in both WASP-39 b and WASP-107 b recently brought more attention to the modeling of photochemistry in exoplanets. However, sulfur kinetics data is lacking in the literature for the full C/H/O/N/S system. The networks used to model this chemistry neglect the coupling between sulfur and other C/H/O/N species. We aimed to integrate sulfur kinetics to our previously developed C_0-C_2/H/O/N chemical network, with the inclusion of its coupling to carbon and nitrogen chemistry, for conditions between 500 - 2500 K and 100 - 10^-6 bar, and any atomic composition. To achieve this reliability, we used a dual approach, deriving the network from other available combustion networks and from original ab initio calculations where data was lacking. This was performed together with an extensive validation of the network on 1606 experimental measurements from the literature on the combustion and pyrolysis of multiple sulfur compounds such as H2S, CH3SH, CS2 and OCS. To examine the consequences of this new chemical network on exoplanets atmospheric studies, we generated abundance profiles for GJ 436 b, GJ 1214 b, HD 189733 b, HD 209458 b, WASP-39 b and WASP-107 b using the 1D kinetic model FRECKLL, calculated the corresponding transmission spectra using TauREx 3.1 and compared these results with other chemical networks used in exoplanet modeling with sulfur. The coupling between carbon and sulfur chemistry is found to be impactful on both abundance profiles and observables, with CH2S being its key species. CS2 abundance is found to be probably much higher than anticipated in current kinetic networks for exoplanets. The detection of CS2 in TOI-270 d highlights the importance of using validated chemical networks to improve the reliability of our models, particularly in the JWST era. Combustion and pyrolysis data are largely available tools that reveal to be very useful for this task.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-17T22:01:03Z</published>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>A&amp;A 706, A260 (2026)</arxiv:journal_ref>
+    <author>
+      <name>R. Veillet</name>
+    </author>
+    <author>
+      <name>O. Venot</name>
+    </author>
+    <author>
+      <name>B. Sirjean</name>
+    </author>
+    <author>
+      <name>F. Citrangolo Destro</name>
+    </author>
+    <author>
+      <name>R. Fournet</name>
+    </author>
+    <author>
+      <name>A. Al-Refaie</name>
+    </author>
+    <author>
+      <name>E. Hébrard</name>
+    </author>
+    <author>
+      <name>P-A. Glaude</name>
+    </author>
+    <author>
+      <name>R. Bounaceur</name>
+    </author>
+    <arxiv:doi>10.1051/0004-6361/202555595</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1051/0004-6361/202555595" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.20361v1</id>
+    <title>HST SHEL: Enabling Comparative Exoplanetology with HST/STIS</title>
+    <updated>2024-05-30T16:19:37Z</updated>
+    <link href="https://arxiv.org/abs/2405.20361v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.20361v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Hubble Space Telescope (HST) has been our most prolific tool to study exoplanet atmospheres. As the age of JWST begins, there is a wealth of HST archival data that is useful to strengthen our inferences from JWST. Notably, HST/STIS and its 0.3-1 $μ$m wavelength coverage extends past JWST's 0.6 $μ$m wavelength cutoff and holds an abundance of potential information: alkali (Na, K) and molecular (TiO, VO) species opacities, aerosol information, and the presence of stellar contamination. However, time series observations with HST suffer from significant instrumental systematics and can be highly dependent on choices made during the transit fitting process. This makes comparing transmission spectra of planets with different data reduction methodologies challenging, as it is difficult to discern if an observed trend is caused by differences in data reduction or underlying physical processes. Here, we present the Sculpting Hubble's Exoplanet Legacy (SHEL) program, which aims to build a consistent data reduction and light curve analysis methodology and associated database of transmission spectra from archival HST observations. In this paper, we present the SHEL analysis framework for HST/STIS and its low-resolution spectroscopy modes, G430L and G750L. We apply our methodology to four notable hot Jupiters: WASP-39 b, WASP-121 b, WASP-69 b, and WASP-17 b, and use these examples to discuss nuances behind analysis with HST/STIS. Our results for WASP-39 b, WASP-121 b, and WASP-17 b are consistent with past publications, but our analysis of WASP-69 b differs and shows evidence of either a strong scattering slope or stellar contamination. The data reduction pipeline and tutorials are available on Github.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-30T16:19:37Z</published>
+    <arxiv:comment>36 pages, 25 figures, 4 tables. Accepted for publication in the Astronomical Journal</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Natalie H. Allen</name>
+    </author>
+    <author>
+      <name>David K. Sing</name>
+    </author>
+    <author>
+      <name>Néstor Espinoza</name>
+    </author>
+    <author>
+      <name>Richard O'Steen</name>
+    </author>
+    <author>
+      <name>Nikolay K. Nikolov</name>
+    </author>
+    <author>
+      <name>Zafar Rustamkulov</name>
+    </author>
+    <author>
+      <name>Thomas M. Evans-Soma</name>
+    </author>
+    <author>
+      <name>Lakeisha M. Ramos Rosado</name>
+    </author>
+    <author>
+      <name>Munazza K. Alam</name>
+    </author>
+    <author>
+      <name>Mercedes López-Morales</name>
+    </author>
+    <author>
+      <name>Kevin B. Stevenson</name>
+    </author>
+    <author>
+      <name>Hannah R. Wakeford</name>
+    </author>
+    <author>
+      <name>Erin M. May</name>
+    </author>
+    <author>
+      <name>Rafael Brahm</name>
+    </author>
+    <author>
+      <name>Marcelo Tala Pinto</name>
+    </author>
+  </entry>
+</feed>

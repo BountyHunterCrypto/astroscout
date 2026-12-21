@@ -11,8 +11,11 @@ astroscout/
 │   ├── glossary.py             astronomer-facing explanations of every method/quantity/caveat
 │   ├── net.py                  cached, retrying HTTP client with provenance for every response
 │   ├── evidence.py             EvidenceStore: evidence records + byte-exact raw copies + SHA-256
+│   ├── negatives.py            NegativeStore: non-detections with search footprints & completeness notes
+│   ├── replay.py               ReplayClient + replay_run: re-execute a run from evidence_raw, compare results, receipt
+│   ├── time_audit.py           UTC/TAI/TT/TDB/TCB, BTJD/BKJD/MJD, Gaia/Hipparcos epochs & offsets
 │   ├── runlog.py               RunLogger: JSONL + Markdown log with why/result/interpretation/caveats
-│   ├── report.py               ReportBuilder: Markdown + JSON report with embedded evidence register
+│   ├── report.py               ReportBuilder: Markdown + JSON report with citations and embedded evidence register
 │   ├── crossmatch.py           TAP / VizieR / MAST / SBDB / Horizons / MPC / Fink query helpers
 │   ├── fits_http.py            HTTP-Range partial FITS reads (rows of huge DESI coadd files)
 │   └── util.py                 JSON sanitising, hashing, Markdown tables, angular separations
@@ -27,13 +30,15 @@ astroscout/
 │   ├── hipparcos_astrometry/
 │   └── crossmatch_hub/         unified object dossiers + master candidate ledger
 ├── scripts/
-│   ├── verify_evidence.py      re-hashes every evidence file in every run
+│   ├── verify_evidence.py      re-hashes every evidence file (and negatives_raw) in every run
 │   ├── verify_citations.py     validates the citation registry and its use (--online resolves DOIs)
+│   ├── replay_run.py           replays runs from evidence_raw (no network) and writes reproducibility receipts
+│   ├── build_negative_registry.py  aggregates negatives.json into reports/negative_evidence_registry.md
 │   ├── refresh_reports.py      re-renders evidence/reports of existing runs (no network) after core changes
 │   └── build_docs.py           regenerates GLOSSARY, SOURCES, BIBLIOGRAPHY, references.bib/json
 ├── tests/test_core.py          tests for the shared core (local HTTP server, no external network)
 ├── docs/                       ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES, BIBLIOGRAPHY,
-│                               references.bib, references.json
+│                               REPLAY, NEGATIVE_EVIDENCE, references.bib, references.json
 ├── run_all.py                  orchestrator: runs every project, verifies hashes, writes reports/index.md
 ├── data/cache/<project>/       HTTP cache (gitignored; rebuilt on demand, supports --offline)
 ├── runs/<project>/<run_id>/    run outputs (committed for the reference runs)
@@ -54,6 +59,9 @@ Every project produces the same structure:
 | `report.md` / `report.json` | Final report: summary, findings table, methods/data sections, comparison with known-object catalogues, interpretation, limitations, **citations for data used and conclusions made**, sources, reproduction, **full evidence register** |
 | `results.json` | All numeric results, checks, verdict, artifact list, evidence IDs, source keys |
 | `artifacts/` | Plots (PNG) and derived tables (CSV) referenced by the report |
+| `negatives.md` / `negatives.json` / `negatives.jsonl` | Negative-evidence registry (when the project records non-detections): zero-result searches with query URL, search centre/radius, raw empty response copy in `negatives_raw/`, SHA-256 and a completeness note |
+| `negatives_raw/` | Byte-exact copies of raw empty responses for negative-evidence records |
+| `replay_receipt.md` / `replay_receipt.json` | Reproducibility receipt written by `scripts/replay_run.py`: status, fields compared, mismatches, evidence hashes verified, requests served from evidence, code/package versions |
 
 A copy of the latest report is written to `reports/<project>.md`; `reports/index.md` is the master dashboard; `reports/candidate_ledger.md` is built by the hub from every project's latest `results.json`.
 
@@ -101,6 +109,11 @@ archive API  ──► HttpClient (retry, cache, sha256)  ──► HttpResponse
 | `gaia_astrometry` | Gaia TAP (`gaia_source`, `nss_two_body_orbit`, `sso_observation`, `hipparcos2_best_neighbour`), NASA Exoplanet Archive, Horizons | Known exoplanet hosts; asteroid 433/4/2 | RUWE/excess-noise/NSS table, asteroid residuals |
 | `hipparcos_astrometry` | VizieR I/311/hip2 (Harvard mirror), Gaia TAP, NASA Exoplanet Archive | Known exoplanet hosts with Hipparcos entries | Hipparcos-Gaia proper-motion anomaly significances |
 | `crossmatch_hub` | NEA, Gaia, VizieR, Data Lab, Fink, MAST cone, SBDB/MPC/Horizons | Object dossiers; aggregates all project results | Dossiers, `reports/candidate_ledger.md` |
+| `host_catalog` | NEA, Gaia DR3 (source + NSS), Hipparcos-2 (VizieR), Legacy Survey DR10 (Data Lab), MAST cone | ~10 bright confirmed transiting-planet hosts | Host Dossier Catalog CSV/JSON + negative-evidence registry (search footprints & completeness notes) |
+| `injection_recovery` | MAST (TESS SPOC light curve of pi Men c), NEA | Injects synthetic transits at known depths, re-runs the identical BLS search | Completeness curve, 50%/90% completeness depths and Rp, calibrated sensitivity |
+| `time_audit` | Astropy time scales, Fink/LSST SSO light curves, JPL Horizons, NEA ephemerides | Rubin/Fink TAI→UTC residuals before/after; BJD→BTJD/BKJD and epoch audits | Time-scale audit table, residuals before/after, epoch audit |
+| `alert_dossier` | Fink/LSST alerts, Gaia DR3, Legacy Survey DR10, NEA, MAST cone | Alert position → cross-matched dossier + time normalisation | Dossier report, negative records, optional local HTTP API (`--serve`) |
+| `literature_prior` | arXiv API, OpenAlex, Crossref, NEA, JPL SBDB, MPC | Named object prior-work search + catalogue prior check + negative control | Grounded digest with sentence-level citations, prior-work table, negative evidence |
 
 ## Adding a new project
 
@@ -108,5 +121,6 @@ archive API  ──► HttpClient (retry, cache, sha256)  ──► HttpResponse
 2. Put pure numerical/parsing code in `pipeline.py` so it can be unit-tested without network.
 3. In `run.py`: create `RunLogger`, `EvidenceStore`, `HttpClient(project=PROJECT)`, call `log.begin(...)`, then `log.step(...)` for every action with `why`/`result`/`interpretation`/`caveats`/`evidence`; pass every `HttpResponse` to `store.add(...)`.
 4. Finish with `ReportBuilder` and `write_json(run_dir / "results.json", results)`; wrap the body in `try/except` that logs the failure and finishes with status `failed`.
-5. Add `"<project>": "<PREFIX>"` to `PROJECT_PREFIXES` in `astroscout_core/config.py` and the project to `PROJECTS`/`TITLES` in `run_all.py`.
-6. Add tests, run live, run offline, run `python scripts/verify_evidence.py`.
+5. Add `"<project>": "<PREFIX>"` to `PROJECT_PREFIXES` in `astroscout_core/config.py`, the project to `PROJECTS`/`TITLES` in `run_all.py` (and `REPLAY_PROJECTS` in `astroscout_core/replay.py`), and an entry in `PROJECT_CITATIONS` in `astroscout_core/citations.py`.
+6. Record non-detections with `NegativeStore` (with a completeness note); keep `results.json` deterministic so `scripts/replay_run.py --project <name>` reports `reproduced`.
+7. Add tests, run live, run offline, run `python scripts/verify_evidence.py`, `python scripts/verify_citations.py`, `python scripts/replay_run.py --project <name>`.

@@ -796,5 +796,47 @@
     "verified_via": "official service (no DOI)",
     "note": null,
     "link": "https://ssd.jpl.nasa.gov/horizons/"
+  },
+  {
+    "key": "arxiv_api",
+    "short": "arXiv API",
+    "authors": "arXiv (Cornell University)",
+    "year": 2026,
+    "title": "arXiv API: search of preprint metadata (title, abstract, authors) and full-text PDFs",
+    "venue": "Service: https://info.arxiv.org/help/api/index.html",
+    "doi": null,
+    "url": "https://export.arxiv.org/api/query",
+    "type": "archive",
+    "verified_via": "official service (no DOI)",
+    "note": null,
+    "link": "https://export.arxiv.org/api/query"
+  },
+  {
+    "key": "openalex_api",
+    "short": "OpenAlex",
+    "authors": "OpenAlex (OurResearch)",
+    "year": 2026,
+    "title": "OpenAlex API: scholarly works, authors, venues, DOIs and abstracts",
+    "venue": "Service: https://docs.openalex.org/",
+    "doi": null,
+    "url": "https://api.openalex.org/works",
+    "type": "archive",
+    "verified_via": "official service (no DOI)",
+    "note": null,
+    "link": "https://api.openalex.org/works"
+  },
+  {
+    "key": "crossref_api",
+    "short": "Crossref REST API",
+    "authors": "Crossref",
+    "year": 2026,
+    "title": "Crossref REST API: DOI metadata and bibliographic search",
+    "venue": "Service: https://api.crossref.org/works",
+    "doi": null,
+    "url": "https://api.crossref.org/works",
+    "type": "archive",
+    "verified_via": "official service (no DOI)",
+    "note": null,
+    "link": "https://api.crossref.org/works"
   }
 ]

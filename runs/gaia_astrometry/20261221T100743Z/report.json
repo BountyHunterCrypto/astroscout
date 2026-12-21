@@ -2,7 +2,7 @@
   "project": "gaia_astrometry",
   "title": "Gaia DR3 astrometric companion indicators for exoplanet hosts and Gaia SSO astrometry cross-check with JPL Horizons",
   "run_dir": "runs/gaia_astrometry/20261221T100743Z",
-  "generated_at_utc": "2026-12-21T14:53:25Z",
+  "generated_at_utc": "2026-12-21T18:36:07Z",
   "summary": "We screened **16 of 16** bright known exoplanet hosts in Gaia DR3 and compared **128 Gaia observations of (433) Eros** with JPL Horizons. **Finding 1 (hosts):** 7 hosts have RUWE > 1.4 (HD 162020, HD 81040, HR 8799, bet Pic, gam Cep, iot Dra, ups And), 3 hosts have a Gaia DR3 non-single-star two-body solution (HD 142, HD 162020, HD 81040), and their union selects 8 hosts. All 16 hosts exceed the 5σ astrometric excess-noise threshold because bright stars have tiny formal errors; RUWE and NSS solutions are the discriminating indicators. The hot-Jupiter hosts 51 Peg, tau Boo, HD 209458 and HD 189733 have RUWE = 0.87-1.06 and no NSS solution, as expected because Gaia is insensitive to short-period low-mass planets. **Finding 2 (asteroid):** the Gaia-minus-Horizons angular separation for Eros has median **0.184 arcsec**, RMS **0.349 arcsec** and maximum **1.361 arcsec** over the 926-day baseline, confirming the cross-identification, epoch conversion and parallax correction at the sub-arcsecond level. All host indicators are screening flags on known planets, not discoveries; the asteroid residuals are a consistency check using a Horizons orbit that itself includes Gaia data.",
   "sections": [
     {

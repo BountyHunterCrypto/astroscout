@@ -1,0 +1,188 @@
+{
+  "curve": "planet_present",
+  "period_days": 6.267823,
+  "duration_days": 0.12370833333333332,
+  "stellar_radius_rsun": 1.19,
+  "seed": 42,
+  "n_injections": 10,
+  "depths_ppm": [
+    50.0,
+    75.0,
+    100.0,
+    150.0,
+    200.0,
+    270.0,
+    350.0,
+    450.0,
+    600.0
+  ],
+  "period_grid_days": [
+    5.5,
+    7.0
+  ],
+  "n_periods_searched": 405,
+  "durations_days": [
+    0.08,
+    0.1,
+    0.12,
+    0.15,
+    0.18
+  ],
+  "frequency_factor": 1.0,
+  "recovery_criterion": {
+    "period_tol_relative": 0.01,
+    "depth_tol_relative": 0.25,
+    "definition": "|P_rec - P_inj|/P_inj < 0.01 AND |depth_rec - depth_inj|/depth_inj < 0.25"
+  },
+  "bls": "astropy BoxLeastSquares likelihood objective, local period grid 5.5-7.0 d",
+  "completeness_table": [
+    {
+      "depth_inj_ppm": 50.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 268.436966428648,
+      "median_depth_rec_ppm": 268.4930790080892,
+      "mean_snr": 61.870061269082065,
+      "rp_over_rs": 0.007071067811865475,
+      "rp_rearth": 0.9178277132499758
+    },
+    {
+      "depth_inj_ppm": 75.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 267.9324829195063,
+      "median_depth_rec_ppm": 268.03517266977076,
+      "mean_snr": 61.753786576981724,
+      "rp_over_rs": 0.008660254037844387,
+      "rp_rearth": 1.124104784623978
+    },
+    {
+      "depth_inj_ppm": 100.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 267.4644716383632,
+      "median_depth_rec_ppm": 267.5945037969733,
+      "mean_snr": 61.64591810035505,
+      "rp_over_rs": 0.01,
+      "rp_rearth": 1.2980043999999997
+    },
+    {
+      "depth_inj_ppm": 150.0,
+      "n": 10,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 266.4403019387602,
+      "median_depth_rec_ppm": 266.5982750134505,
+      "mean_snr": 61.40986476199631,
+      "rp_over_rs": 0.01224744871391589,
+      "rp_rearth": 1.5897242319437164
+    },
+    {
+      "depth_inj_ppm": 200.0,
+      "n": 10,
+      "n_recovered": 1,
+      "completeness": 0.1,
+      "completeness_err": 0.09486832980505139,
+      "mean_depth_rec_ppm": 261.6349522004953,
+      "median_depth_rec_ppm": 265.77561763283495,
+      "mean_snr": 61.50264863645528,
+      "rp_over_rs": 0.01414213562373095,
+      "rp_rearth": 1.8356554264999516
+    },
+    {
+      "depth_inj_ppm": 270.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 274.1942863721832,
+      "median_depth_rec_ppm": 264.5512076436984,
+      "mean_snr": 63.26642735971742,
+      "rp_over_rs": 0.016431676725154984,
+      "rp_rearth": 2.132838868862876
+    },
+    {
+      "depth_inj_ppm": 350.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 327.6350910754052,
+      "median_depth_rec_ppm": 320.11134309470214,
+      "mean_snr": 72.5080033507571,
+      "rp_over_rs": 0.01870828693386971,
+      "rp_rearth": 2.428343875662539
+    },
+    {
+      "depth_inj_ppm": 450.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 436.7527135300917,
+      "median_depth_rec_ppm": 427.42295062912046,
+      "mean_snr": 99.40110740318225,
+      "rp_over_rs": 0.021213203435596427,
+      "rp_rearth": 2.7534831397499278
+    },
+    {
+      "depth_inj_ppm": 600.0,
+      "n": 10,
+      "n_recovered": 10,
+      "completeness": 1.0,
+      "completeness_err": 0.0,
+      "mean_depth_rec_ppm": 587.9990838224628,
+      "median_depth_rec_ppm": 582.5257896015357,
+      "mean_snr": 130.3627569767372,
+      "rp_over_rs": 0.02449489742783178,
+      "rp_rearth": 3.1794484638874327
+    }
+  ],
+  "threshold_50": {
+    "target": 0.5,
+    "reached": true,
+    "depth_ppm": 231.11111111111111,
+    "lower_limit_ppm": null,
+    "bracket_ppm": [
+      200.0,
+      270.0
+    ],
+    "censored": null,
+    "note": "linear interpolation between completeness 0.10 at 200 ppm and 1.00 at 270 ppm",
+    "rp_over_rs": 0.015202339001321839,
+    "rp_rearth": 1.973270291400735
+  },
+  "threshold_90": {
+    "target": 0.9,
+    "reached": true,
+    "depth_ppm": 262.22222222222223,
+    "lower_limit_ppm": null,
+    "bracket_ppm": [
+      200.0,
+      270.0
+    ],
+    "censored": null,
+    "note": "linear interpolation between completeness 0.10 at 200 ppm and 1.00 at 270 ppm",
+    "rp_over_rs": 0.016193277068654827,
+    "rp_rearth": 2.1018944885533064
+  },
+  "real_planet": {
+    "archive_depth_ppm": 267.59000000000003,
+    "bls_depth_ppm": 269.3939040120838,
+    "completeness_at_270ppm_bin": 1.0,
+    "n_recovered_at_270ppm_bin": 10,
+    "n_at_270ppm_bin": 10,
+    "completeness_at_archive_depth": 0.969014285714286,
+    "completeness_at_bls_depth": 0.9922073372982202,
+    "rp_rearth_from_archive_depth": 2.1232987516720216,
+    "rp_rearth_from_bls_depth": 2.1304436255984793,
+    "rp_archive_rearth": 2.10728837
+  }
+}

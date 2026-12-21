@@ -1,6 +1,6 @@
 # AstroScout — master index
 
-Generated (UTC): 2026-12-21T10:18:58Z · orchestrator run `20261221T101857Z` · mode: **live archives**
+Generated (UTC): 2026-12-21T20:22:09Z · orchestrator run `20261221T202209Z` · mode: **live archives**
 
 Every project below is an independent, runnable pipeline. Each latest report embeds its full evidence register (exact query URLs, retrieval timestamps, raw response copies and SHA-256 hashes). The `evidence` link opens the standalone register; the `log` link opens the astronomer-facing step-by-step log.
 
@@ -16,7 +16,12 @@ Every project below is an independent, runnable pipeline. Each latest report emb
 | **DESI — spectra, redshifts & cross-match** | desi_spectra | existing run | consistent; detected; broad (>=1000 km/s); star-forming-like (low [N II]/H-alpha); no strong emission; no_known_exoplanet_host_in_tile | 21 | OK (21/21 hashes) | [report](../runs/desi_spectra/20261221T100714Z/report.md) | [evidence](../runs/desi_spectra/20261221T100714Z/evidence.md) | [log](../runs/desi_spectra/20261221T100714Z/log.md) |
 | **Gaia — astrometric companion indicators & asteroid astrometry** | gaia_astrometry | existing run | — | 22 | OK (22/22 hashes) | [report](../runs/gaia_astrometry/20261221T100743Z/report.md) | [evidence](../runs/gaia_astrometry/20261221T100743Z/evidence.md) | [log](../runs/gaia_astrometry/20261221T100743Z/log.md) |
 | **Hipparcos–Gaia — proper-motion anomalies** | hipparcos_astrometry | existing run | screening_of_known_hosts_acceleration_candidates_no_new_discoveries | 22 | OK (22/22 hashes) | [report](../runs/hipparcos_astrometry/20261221T100903Z/report.md) | [evidence](../runs/hipparcos_astrometry/20261221T100903Z/evidence.md) | [log](../runs/hipparcos_astrometry/20261221T100903Z/log.md) |
-| **Cross-match hub — object dossiers & candidate ledger** | crossmatch_hub | existing run | dossiers_built_and_ledger_aggregated | 17 | OK (17/17 hashes) | [report](../runs/crossmatch_hub/20261221T101856Z/report.md) | [evidence](../runs/crossmatch_hub/20261221T101856Z/evidence.md) | [log](../runs/crossmatch_hub/20261221T101856Z/log.md) |
+| **Host Dossier Catalog — cross-facility exoplanet-host dossiers & negative evidence** | host_catalog | existing run | host_catalog_built_with_negative_evidence | 44 | OK (44/44 hashes) | [report](../runs/host_catalog/20261221T195353Z/report.md) | [evidence](../runs/host_catalog/20261221T195353Z/evidence.md) | [log](../runs/host_catalog/20261221T195353Z/log.md) |
+| **Injection–recovery — calibrated transit-search sensitivity for pi Men c** | injection_recovery | existing run | — | 8 | OK (8/8 hashes) | [report](../runs/injection_recovery/20261221T190251Z/report.md) | [evidence](../runs/injection_recovery/20261221T190251Z/evidence.md) | [log](../runs/injection_recovery/20261221T190251Z/log.md) |
+| **Time-standard audit — TAI/UTC/TDB/BTJD/BKJD/epochs and their impact** | time_audit | existing run | time_standard_audit_completed | 26 | OK (26/26 hashes) | [report](../runs/time_audit/20261221T190935Z/report.md) | [evidence](../runs/time_audit/20261221T190935Z/evidence.md) | [log](../runs/time_audit/20261221T190935Z/log.md) |
+| **Alert-to-dossier — Rubin/Fink alert cross-match service** | alert_dossier | existing run | alert_dossier_built | 7 | OK (7/7 hashes) | [report](../runs/alert_dossier/20261221T190830Z/report.md) | [evidence](../runs/alert_dossier/20261221T190830Z/evidence.md) | [log](../runs/alert_dossier/20261221T190830Z/log.md) |
+| **Literature-prior check — is this object already known? (grounded snippets)** | literature_prior | existing run | literature_prior_check_completed | 17 | OK (17/17 hashes) | [report](../runs/literature_prior/20261221T190315Z/report.md) | [evidence](../runs/literature_prior/20261221T190315Z/evidence.md) | [log](../runs/literature_prior/20261221T190315Z/log.md) |
+| **Cross-match hub — object dossiers & candidate ledger** | crossmatch_hub | existing run | dossiers_built_and_ledger_aggregated | 17 | OK (17/17 hashes) | [report](../runs/crossmatch_hub/20261221T200334Z/report.md) | [evidence](../runs/crossmatch_hub/20261221T200334Z/evidence.md) | [log](../runs/crossmatch_hub/20261221T200334Z/log.md) |
 
 ## One-line findings (from each latest report summary)
 
@@ -28,7 +33,12 @@ Every project below is an independent, runnable pipeline. Each latest report emb
 - **DESI — spectra, redshifts & cross-match** (`runs/desi_spectra/20261221T100714Z`): Extracted and independently checked the DESI DR1 spectra of three high-confidence tile-1 targets selected from Redrock (ZWARN=0, largest DELTACHI2): a QSO, a galaxy and a star. Line verification verdicts: QSO 39627805360656681 (QSO, z=2.2524): consistent; GALAXY 39627817440251136 (GALAXY, z=0.3700): consistent; STAR 39627811400452228 (STAR, z=-0.0002): consistent. **QSO** TARGETID 39627805360656681 (z=2.2524) shows the QSO diagnostic lines Ly-alpha 1216 at 3954 Å (SNR 20.6, FWHM≈593 km/s), C IV 1549 at 5040 Å (SNR 54.4, FWHM≈3112 km/s), C III] 1909 at 6208 Å (SNR 5.9, FWHM≈169 km/s), Mg II 2798 at 9103 Å (SNR 10.5, FWHM≈136 km/s). **GALAXY** TARGETID 39627817440251136 (z=0.3700) shows [O …
 - **Gaia — astrometric companion indicators & asteroid astrometry** (`runs/gaia_astrometry/20261221T100743Z`): We screened **16 of 16** bright known exoplanet hosts in Gaia DR3 and compared **128 Gaia observations of (433) Eros** with JPL Horizons. **Finding 1 (hosts):** 7 hosts have RUWE > 1.4 (HD 162020, HD 81040, HR 8799, bet Pic, gam Cep, iot Dra, ups And), 3 hosts have a Gaia DR3 non-single-star two-body solution (HD 142, HD 162020, HD 81040), and their union selects 8 hosts. All 16 hosts exceed the 5σ astrometric excess-noise threshold because bright stars have tiny formal errors; RUWE and NSS solutions are the discriminating indicators. The hot-Jupiter hosts 51 Peg, tau Boo, HD 209458 and HD 189733 have RUWE = 0.87-1.06 and no NSS solution, as expected because Gaia is insensitive to short-p…
 - **Hipparcos–Gaia — proper-motion anomalies** (`runs/hipparcos_astrometry/20261221T100903Z`): We paired Hipparcos-2 (J1991.25) with Gaia DR3 (J2016.0) astrometry for **15 bright, well-known exoplanet hosts**. **15** have a Hipparcos-2 counterpart and **14** have a usable Gaia DR3 five-parameter solution, giving a **24.75-yr** baseline. Using the simplified proper-motion-anomaly statistics defined below (flag threshold: 2D chi >= 4σ or any component >= 4σ), **8 of 14 hosts are flagged as acceleration candidates**: **gam Cep** (111.0σ), **tau Boo** (101.8σ), **HD 206893** (21.3σ), **HD 39091** (9.2σ), **eps Eri** (7.4σ), **HR 8799** (7.1σ), **bet Pic** (6.2σ), **ups And** (4.3σ). 7 reach the strong tier (>= 5σ). The strongest anomalies are tau Boo (consistent with its massive hot Ju…
-- **Cross-match hub — object dossiers & candidate ledger** (`runs/crossmatch_hub/20261221T101856Z`): The hub built **2 object dossiers** and the **master candidate ledger** in one run, recording **17 evidence items** across 10 sources.  **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000"). Gaia DR3: 3643098875168270592 (0.009"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.  **2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec…
+- **Host Dossier Catalog — cross-facility exoplanet-host dossiers & negative evidence** (`runs/host_catalog/20261221T195353Z`): This run builds a cross-facility dossier catalog for **10 bright confirmed transiting exoplanet hosts** (V = 5.65-7.29; NASA Exoplanet Archive pscomppars, deterministic selection) and records every empty cross-match in a negative-evidence registry. **10/10** hosts have a Gaia DR3 counterpart within 3 arcsec (max separation 0.547 arcsec); **0** exceed RUWE 1.4 (RUWE range 0.814-1.070); **0** have a Gaia DR3 NSS two-body solution; **10/10** have a Hipparcos-2 entry within 30 arcsec; **8/10** have a Legacy Survey DR10 Tractor counterpart within 15 arcsec (8 saturated, so the blend fractions are unreliable); and MAST CAOM lists observations for **10/10** hosts. The run records **12 negative-e…
+- **Injection–recovery — calibrated transit-search sensitivity for pi Men c** (`runs/injection_recovery/20261221T190251Z`): Two injection-recovery calibrations on the TESS SPOC 2-minute PDCSAP light curve of TIC 261136679 (sector 89, 20250 clean cadences, 28.81 d baseline) calibrate the same local BLS search that recovers **pi Men c** at **P = 6.267722 d** (archive 6.267823 d), box depth **269.4 +/- 4.3 ppm** and depth SNR **62.1**. **Planet present** (light curve as delivered, real pi Men c transits retained): 90 synthetic box transits (9 depths x 10 random epochs, seed 42) at P0 = 6.267823 d and duration 2.969 h give 50% completeness at **231.1 ppm (Rp = 1.97 R_earth)** and 90% completeness at **262.2 ppm (Rp = 2.10 R_earth)**; the real 270 ppm depth bin is recovered in **10/10 (100%)** of injections. **Plan…
+- **Time-standard audit — TAI/UTC/TDB/BTJD/BKJD/epochs and their impact** (`runs/time_audit/20261221T190935Z`): This audit quantifies the time scales and epochs used across the archives AstroScout cross-matches and measures their impact on real data. At **2026-12-21T00:00:00 UTC**: **TAI−UTC = 37.000 s**, **TT−UTC = 69.184 s**, **TDB−UTC = 69.184 s** (TDB−TT = -0.402 ms), and **TCB−UTC = 93.634 s** (TCB−TT = 24.450 s at this epoch). **Rubin/Fink TAI→UTC:** for 4 known Solar System objects (253 Fink detections, topocentric JPL Horizons predictions at Rubin X05), treating `midpointMjdTai` (MJD TAI) as UTC gives median (O−C) residuals of 0.144″ (2003 BU55); 0.204″ (2006 KC102); 0.136″ (2010 LD94); 0.114″ (2015 QM18); removing the 37 s offset reduces the median for **3 of 4 objects**: 2003 BU55 0.144″ …
+- **Alert-to-dossier — Rubin/Fink alert cross-match service** (`runs/alert_dossier/20261221T190830Z`): Built an evidence-backed dossier for the Rubin/LSST alert **diaSource 171369954921152518** (diaObject 171369954607628332) at 09h09m15.49s +01d17m58.2s (137.314525, +1.299509 deg), band **i**, PSF flux 30216.5 nJy (~20.2 AB mag), SNR 7.184. The alert epoch midpointMjdTai = 61395.359215 (MJD TAI) normalises to **2026-12-21 08:36:39.205 UTC** = 2026-12-21 08:37:48.389 TDB (TAI - UTC = 37.000 s; TDB - UTC = 69.184 s). **Archive answers:** Gaia DR3: 2 source(s) within 15 arcsec, nearest source_id 3843602001678679936 at 0.157 arcsec (G = 18.2 mag, RUWE = 0.9807); Legacy Survey DR10: 3 Tractor source(s) within 15 arcsec, nearest ls_id 10995470819133901 at 0.16 arcsec (type PSF, r = 18.24 mag); N…
+- **Literature-prior check — is this object already known? (grounded snippets)** (`runs/literature_prior/20261221T190315Z`): A literature-prior check was run for **WASP-39 b**, **pi Men c**, **(433) Eros** against arXiv, OpenAlex and Crossref (metadata search, max 10 results per source per object), with catalogue prior checks (NASA Exoplanet Archive `pscomppars` for planets; JPL SBDB and MPC for asteroids) and a negative control (`AstroScout-99999 b`). **WASP-39 b**: 25 unique works (arXiv 10, OpenAlex 10, Crossref 10), 15 mentioning the object; **pi Men c**: 27 unique works (arXiv 7, OpenAlex 10, Crossref 10), 11 mentioning the object; **(433) Eros**: 25 unique works (arXiv 10, OpenAlex 10, Crossref 10), 25 mentioning the object. Across the 3 object(s), 77 unique works were retrieved and 51 mention the object …
+- **Cross-match hub — object dossiers & candidate ledger** (`runs/crossmatch_hub/20261221T200334Z`): The hub built **2 object dossiers** and the **master candidate ledger** in one run, recording **17 evidence items** across 10 sources.  **1. WASP-39 b / WASP-39** (RA 217.3266477, Dec -3.4444994; 20 arcsec cone). NASA Exoplanet Archive: WASP-39 b (0.000"). Gaia DR3: 3643098875168270592 (0.009"). Hipparcos-2: empty. Legacy Survey DR10: 10995442468783549 (0.009"). Fink alerts: empty. MAST: 777 observations (HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5). DESI: not queried.  **2. (433) Eros** (Amor-class NEO; SBDB: 433 Eros). Horizons at 2026-12-01T00:00 UTC: 2026-Dec-01 00:00 (0.000"). MPC: 21,303 OBS80 observation lines. Fink SSO: empty. Field context at the Horizons position (20 arcsec…
 
 ## Artifacts (plots and derived tables)
 
@@ -42,15 +52,34 @@ Every project below is an independent, runnable pipeline. Each latest report emb
 - `runs/gaia_astrometry/20261221T100743Z/artifacts/gaia_sso_residuals.png`
 - `runs/hipparcos_astrometry/20261221T100903Z/artifacts/hipparcos_gaia_pma.png`
 - `runs/hipparcos_astrometry/20261221T100903Z/artifacts/hipparcos_gaia_pma.csv`
-- `runs/crossmatch_hub/20261221T101856Z/report.md`
-- `runs/crossmatch_hub/20261221T101856Z/evidence.md`
-- `runs/crossmatch_hub/20261221T101856Z/log.md`
-- `runs/crossmatch_hub/20261221T101856Z/candidate_ledger.md`
-- `runs/crossmatch_hub/20261221T101856Z/reports/candidate_ledger.md`
+- `runs/host_catalog/20261221T195353Z/artifacts/host_catalog.csv`
+- `runs/host_catalog/20261221T195353Z/artifacts/host_catalog.json`
+- `runs/injection_recovery/20261221T190251Z/artifacts/completeness_curve.png`
+- `runs/time_audit/20261221T190935Z/artifacts/time_offsets.png`
+- `runs/time_audit/20261221T190935Z/artifacts/rubin_residuals_before_after.png`
+- `runs/time_audit/20261221T190935Z/artifacts/rubin_residuals.csv`
+- `runs/alert_dossier/20261221T190830Z/report.md`
+- `runs/alert_dossier/20261221T190830Z/report.json`
+- `runs/alert_dossier/20261221T190830Z/evidence.md`
+- `runs/alert_dossier/20261221T190830Z/evidence.json`
+- `runs/alert_dossier/20261221T190830Z/negatives.md`
+- `runs/alert_dossier/20261221T190830Z/negatives.json`
+- `runs/alert_dossier/20261221T190830Z/log.md`
+- `runs/alert_dossier/20261221T190830Z/results.json`
+- `runs/literature_prior/20261221T190315Z/artifacts/prior_works.csv`
+- `runs/literature_prior/20261221T190315Z/artifacts/prior_works.json`
+- `runs/literature_prior/20261221T190315Z/artifacts/literature_prior.png`
+- `runs/crossmatch_hub/20261221T200334Z/report.md`
+- `runs/crossmatch_hub/20261221T200334Z/evidence.md`
+- `runs/crossmatch_hub/20261221T200334Z/log.md`
+- `runs/crossmatch_hub/20261221T200334Z/candidate_ledger.md`
+- `runs/crossmatch_hub/20261221T200334Z/reports/candidate_ledger.md`
 
-## Verification
+## Verification, replay and negative evidence
 
-`python scripts/verify_evidence.py` re-hashes every evidence file in every run. The table above reports the verification of each project's latest run.
+- `python scripts/verify_evidence.py` re-hashes every evidence file (and every negative-evidence raw file) in every run. The table above reports the verification of each project's latest run.
+- **Negative-evidence registry:** [`reports/negative_evidence_registry.md`](negative_evidence_registry.md) — 15 non-detection(s) across 3 run(s), each with its search footprint, query URL, raw empty response and completeness note.
+- **Replay receipts:** [`reports/replay_index.md`](replay_index.md) — 14/14 replayed project(s) reproduced their committed `results.json` offline from `evidence_raw/` (run `python scripts/replay_run.py --all`).
 
 ## Reproduction
 
@@ -59,5 +88,8 @@ pip install -r requirements.txt
 python run_all.py              # run every project live
 python run_all.py --offline    # rerun everything from the HTTP cache
 python scripts/verify_evidence.py
+python scripts/verify_citations.py
+python scripts/replay_run.py --all
+python scripts/build_negative_registry.py
 python -m pytest tests projects -q
 ```
