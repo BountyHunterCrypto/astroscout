@@ -2,7 +2,7 @@
   "project": "rubin_asteroids",
   "title": "Rubin/LSST Solar System objects — Fink light curves, JPL/MPC cross-match, (O−C) astrometric residuals and H-G phase curves",
   "run_dir": "runs/rubin_asteroids/20261221T095757Z",
-  "generated_at_utc": "2026-12-21T09:58:25Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "summary": "We analysed **5 known Solar System objects** selected deterministically from the Fink/LSST SSoFT table (79,027 rows, SSoFT version 202612) using **437 real Rubin difference-image detections** from the public Fink SSO endpoint. Every object's identity was independently confirmed against JPL SBDB and the MPC archive (**5/5 fully verified**). Compared with JPL Horizons topocentric ephemerides at the exact exposure epochs (TAI→UTC 37 s applied), the astrometric O−C residuals have median separations of **0.051–0.084 arcsec** (per-target RMS 0.060–0.095 arcsec, worst single detection 0.269 arcsec). H-G phase curves were fitted for **5/5** targets. In each target's reference band (r, or the best-sampled band where r has too few points: i, r), the fitted LSST absolute magnitude agrees with Fink's SSoFT value within **0.037 mag** (joint multi-band fits with a shared G: within 0.330 mag; the largest joint-fit offsets occur where the shared G differs from the per-band G or the photometric scatter is large). JPL SBDB V-band H differs from the fitted H_ref by -0.80 to -0.21 mag, which includes the V−r colour term. **These are known objects already associated by Rubin Solar System Processing; no new object or discovery is claimed.**",
   "sections": [
     {
@@ -152,6 +152,364 @@
     "**SSoFT is not independent.** Fink's SSoFT H values come from the same Rubin detections analysed here, so agreement between our fit and SSoFT validates the implementation and Fink's product but is not an independent measurement of H.",
     "**Skipped targets.** Any target that failed an external query would be logged and excluded; see `skipped_targets` in `results.json` for this run."
   ],
+  "reproduction": [
+    "`python -u projects/rubin_asteroids/run.py` (live run; uses the HTTP cache when a deterministic cache key is already present).",
+    "`python -u projects/rubin_asteroids/run.py --offline --run-id <id>` re-runs entirely from cached responses under `data/cache/rubin_asteroids/`.",
+    "`python -m pytest projects/rubin_asteroids/tests -q` runs synthetic unit tests (flux→mag, H-G fit, residuals, parsing) plus optional cached-real-data checks.",
+    "`python scripts/verify_evidence.py` (if present) re-hashes every stored raw evidence file; each evidence record stores the exact query URL, UTC retrieval time and SHA-256."
+  ],
+  "citations": {
+    "project": "rubin_asteroids",
+    "data": [
+      {
+        "key": "fink_moller2021",
+        "short": "Moller et al. 2021",
+        "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+        "year": 2021,
+        "title": "fink, a new generation of broker for the LSST community",
+        "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+        "doi": "10.1093/mnras/staa3602",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1093/mnras/staa3602"
+      },
+      {
+        "key": "fink_lsst_api",
+        "short": "Fink/LSST API",
+        "authors": "Fink broker collaboration",
+        "year": 2026,
+        "title": "Fink/LSST public REST API (objects, sources, conesearch, SSO, SSoFT)",
+        "venue": "API documentation: https://api.lsst.fink-portal.org/",
+        "doi": null,
+        "url": "https://api.lsst.fink-portal.org/",
+        "type": "archive",
+        "verified_via": "official API endpoint (no DOI)",
+        "note": null,
+        "link": "https://api.lsst.fink-portal.org/"
+      },
+      {
+        "key": "rubin_alert_packets_2026",
+        "short": "Rubin Observatory 2026 (alert packets)",
+        "authors": "NSF-DOE Vera C. Rubin Observatory",
+        "year": 2026,
+        "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+        "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+        "doi": "10.71929/rubin/3020139",
+        "url": null,
+        "type": "data",
+        "verified_via": "DataCite DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.71929/rubin/3020139"
+      },
+      {
+        "key": "lsst_ivezic2019",
+        "short": "Ivezic et al. 2019",
+        "authors": "Ivezic, Z., Kahn, S. M., Tyson, J. A., et al.",
+        "year": 2019,
+        "title": "LSST: From Science Drivers to Reference Design and Anticipated Data Products",
+        "venue": "The Astrophysical Journal 873, 111",
+        "doi": "10.3847/1538-4357/ab042c",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ab042c"
+      },
+      {
+        "key": "jpl_sbdb",
+        "short": "JPL Small-Body Database",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+        "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "key": "mpc",
+        "short": "Minor Planet Center",
+        "authors": "Minor Planet Center (IAU)",
+        "year": 2026,
+        "title": "Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)",
+        "venue": "Service: https://www.minorplanetcenter.net/",
+        "doi": null,
+        "url": "https://www.minorplanetcenter.net/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://www.minorplanetcenter.net/"
+      },
+      {
+        "key": "jpl_horizons",
+        "short": "JPL Horizons",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Horizons ephemeris system and API",
+        "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/horizons/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/horizons/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Rubin/LSST difference-image alerts and Solar System processing; Fink SSO and SSoFT products",
+        "refs": [
+          {
+            "key": "rubin_alert_packets_2026",
+            "short": "Rubin Observatory 2026 (alert packets)",
+            "authors": "NSF-DOE Vera C. Rubin Observatory",
+            "year": 2026,
+            "title": "Legacy Survey of Space and Time Prompt Products: alert packets",
+            "venue": "Rubin Observatory data release, DOI 10.71929/rubin/3020139",
+            "doi": "10.71929/rubin/3020139",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.71929/rubin/3020139"
+          },
+          {
+            "key": "fink_moller2021",
+            "short": "Moller et al. 2021",
+            "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+            "year": 2021,
+            "title": "fink, a new generation of broker for the LSST community",
+            "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+            "doi": "10.1093/mnras/staa3602",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1093/mnras/staa3602"
+          },
+          {
+            "key": "lsst_ivezic2019",
+            "short": "Ivezic et al. 2019",
+            "authors": "Ivezic, Z., Kahn, S. M., Tyson, J. A., et al.",
+            "year": 2019,
+            "title": "LSST: From Science Drivers to Reference Design and Anticipated Data Products",
+            "venue": "The Astrophysical Journal 873, 111",
+            "doi": "10.3847/1538-4357/ab042c",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4357/ab042c"
+          }
+        ]
+      },
+      {
+        "claim": "H-G phase-curve fitting of Rubin absolute magnitudes",
+        "refs": [
+          {
+            "key": "hg_bowell1989",
+            "short": "Bowell et al. 1989",
+            "authors": "Bowell, E., Hapke, B., Domingue, D., et al.",
+            "year": 1989,
+            "title": "Application of photometric models to asteroids",
+            "venue": "Asteroids II (eds. Binzel, Gehrels & Matthews), University of Arizona Press, pp. 524-556",
+            "doi": null,
+            "url": "https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B",
+            "type": "paper",
+            "verified_via": "ADS bibcode 1989aste.conf..524B (no DOI)",
+            "note": null,
+            "link": "https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B"
+          },
+          {
+            "key": "hg1g2_muinonen2010",
+            "short": "Muinonen et al. 2010",
+            "authors": "Muinonen, K., Belskaya, I. N., Cellino, A., et al.",
+            "year": 2010,
+            "title": "A three-parameter magnitude phase function for asteroids",
+            "venue": "Icarus 209, 542",
+            "doi": "10.1016/j.icarus.2010.04.003",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1016/j.icarus.2010.04.003"
+          }
+        ]
+      },
+      {
+        "claim": "Observed-minus-computed astrometric residuals against JPL Horizons ephemerides",
+        "refs": [
+          {
+            "key": "jpl_horizons",
+            "short": "JPL Horizons",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Horizons ephemeris system and API",
+            "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          },
+          {
+            "key": "mpc",
+            "short": "Minor Planet Center",
+            "authors": "Minor Planet Center (IAU)",
+            "year": 2026,
+            "title": "Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)",
+            "venue": "Service: https://www.minorplanetcenter.net/",
+            "doi": null,
+            "url": "https://www.minorplanetcenter.net/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://www.minorplanetcenter.net/"
+          },
+          {
+            "key": "jpl_sbdb",
+            "short": "JPL Small-Body Database",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+            "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+          }
+        ]
+      },
+      {
+        "claim": "Independent identity verification of Fink designations against JPL SBDB and MPC observations",
+        "refs": [
+          {
+            "key": "jpl_sbdb",
+            "short": "JPL Small-Body Database",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+            "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+          },
+          {
+            "key": "mpc",
+            "short": "Minor Planet Center",
+            "authors": "Minor Planet Center (IAU)",
+            "year": 2026,
+            "title": "Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)",
+            "venue": "Service: https://www.minorplanetcenter.net/",
+            "doi": null,
+            "url": "https://www.minorplanetcenter.net/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://www.minorplanetcenter.net/"
+          },
+          {
+            "key": "fink_moller2021",
+            "short": "Moller et al. 2021",
+            "authors": "Moller, A., Peloton, J., Ishida, E. E. O., et al.",
+            "year": 2021,
+            "title": "fink, a new generation of broker for the LSST community",
+            "venue": "Monthly Notices of the Royal Astronomical Society 501, 3272",
+            "doi": "10.1093/mnras/staa3602",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1093/mnras/staa3602"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "fink_moller2021",
+      "fink_lsst_api",
+      "rubin_alert_packets_2026",
+      "lsst_ivezic2019",
+      "jpl_sbdb",
+      "mpc",
+      "jpl_horizons",
+      "hg_bowell1989",
+      "hg1g2_muinonen2010",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "fink_lsst",

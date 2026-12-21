@@ -16,6 +16,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
+from .citations import citations_for_source, get_ref, refs_markdown
 from .config import PROJECT_PREFIXES, ROOT, ensure_dir, rel, slugify, utc_now
 from .net import HttpResponse
 from .provenance import SOURCES, source as get_source
@@ -47,6 +48,7 @@ class EvidenceRecord:
     caveats: str | None = None
     links: list[str] = field(default_factory=list)
     tags: list[str] = field(default_factory=list)
+    citations: list[str] = field(default_factory=list)   # citation keys from astroscout_core.citations
     recorded_at_utc: str = field(default_factory=utc_now)
 
     def as_dict(self) -> dict[str, Any]:
@@ -94,16 +96,24 @@ class EvidenceStore:
         citation: str | None = None,
         tags: list[str] | None = None,
         source_url: str | None = None,
+        citations: list[str] | None = None,
     ) -> EvidenceRecord:
         """Record an evidence item and return it.
 
         Provide exactly one of *response*, *raw_path*, *raw_bytes* (or none for
         a pure citation).  The raw bytes are copied into ``evidence_raw/`` and
-        hashed.
+        hashed.  ``citations`` defaults to the references registered for the
+        evidence source in ``astroscout_core.citations.SOURCE_CITATIONS``.
         """
         src = get_source(source)
         self._counter += 1
         evid = f"EV-{self.prefix}-{self._counter:04d}"
+        if citations is None:
+            cite_keys = citations_for_source(src.key)
+        else:
+            cite_keys = list(citations)
+        for _k in cite_keys:
+            get_ref(_k)  # validate citation keys early
 
         raw_file: str | None = None
         digest: str | None = None
@@ -177,6 +187,7 @@ class EvidenceStore:
             caveats=caveats,
             links=list(links or []),
             tags=list(tags or []),
+            citations=cite_keys,
         )
         self.records.append(rec)
         with open(self._jsonl_path, "a", encoding="utf-8") as fh:
@@ -194,6 +205,24 @@ class EvidenceStore:
     def ids(self) -> list[str]:
         return [r.id for r in self.records]
 
+    def ensure_citations(self) -> int:
+        """Attach the source's registered citations to any record that lacks them.
+
+        Used when loading evidence written before the citation registry existed
+        (e.g. by ``scripts/refresh_reports.py``). Returns the number of records
+        updated.
+        """
+        changed = 0
+        for r in self.records:
+            if not r.citations:
+                keys = citations_for_source(r.source_key)
+                for k in keys:
+                    get_ref(k)
+                if keys:
+                    r.citations = keys
+                    changed += 1
+        return changed
+
     # ------------------------------------------------------------------ rendering
     def markdown(self, detailed: bool = True) -> str:
         if not self.records:
@@ -209,6 +238,8 @@ class EvidenceStore:
             out.append(f"- **Source:** {r.source_name}" + (f" — {r.citation}" if r.citation else ""))
             if r.doi:
                 out.append(f"- **DOI:** [{r.doi}](https://doi.org/{r.doi})")
+            if r.citations:
+                out.append(f"- **Citations for this data/source:** {refs_markdown(r.citations)}")
             out.append(f"- **Landing page:** <{r.source_url}>")
             if r.query_url:
                 out.append(f"- **Exact query / download URL:** <{r.query_url}>")
@@ -238,6 +269,7 @@ class EvidenceStore:
 
     def save(self) -> dict[str, Any]:
         """Write evidence.json, evidence.md and return the summary dict."""
+        self.ensure_citations()
         payload = {
             "project": self.project,
             "prefix": self.prefix,
@@ -246,6 +278,10 @@ class EvidenceStore:
             "records": [to_jsonable(r.as_dict()) for r in self.records],
         }
         (self.run_dir / "evidence.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+        # keep the JSON-lines register in sync with the in-memory records
+        with open(self._jsonl_path, "w", encoding="utf-8") as fh:
+            for rec in self.records:
+                fh.write(json.dumps(to_jsonable(rec.as_dict()), ensure_ascii=False) + "\n")
         md = [
             f"# Evidence register — {self.project}",
             "",

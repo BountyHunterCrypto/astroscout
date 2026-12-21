@@ -1,6 +1,6 @@
 # TESS exoplanet transit search — recovery of pi Men c (TOI-144.01, TIC 261136679)
 
-**Project:** `tess_exoplanets` · **Run:** `runs/tess_exoplanets/20261221T095710Z` · **Generated (UTC):** 2026-12-21T09:57:31Z
+**Project:** `tess_exoplanets` · **Run:** `runs/tess_exoplanets/20261221T095710Z` · **Generated (UTC):** 2026-12-21T14:53:23Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -147,6 +147,38 @@ Selected: `mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.
 - The secondary-eclipse and odd-even uncertainties assume uncorrelated PDCSAP errors; correlated noise could inflate them.
 - Archive parameters are literature composites and change as new analyses are published; the retrieval timestamp is recorded with each evidence item.
 
+## Citations for data used and conclusions made
+
+This section ties the data used and the conclusions drawn in this report to the literature and data archives. Every evidence item in the register above also carries its own citations; DOIs were resolved against OpenAlex/DataCite on 2026-12-21 (entries without a DOI cite the official archive or record).
+
+### Data used
+
+| Reference | What it provides | DOI / URL |
+| --- | --- | --- |
+| Ricker, G. R., Winn, J. N., Vanderspek, R., et al. (2015). *Transiting Exoplanet Survey Satellite (TESS)*. Journal of Astronomical Telescopes, Instruments, and Systems 1, 014003 | paper | [10.1117/1.JATIS.1.1.014003](https://doi.org/10.1117/1.JATIS.1.1.014003) |
+| Jenkins, J. M., Twicken, J. D., McCauliff, S., et al. (2016). *The TESS science processing operations center*. Proceedings of SPIE 9913, 99133E | paper | [10.1117/12.2233418](https://doi.org/10.1117/12.2233418) |
+| Mikulski Archive for Space Telescopes (STScI) (2026). *Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products*. Archive: https://mast.stsci.edu/ | archive | [link](https://mast.stsci.edu/) |
+| NASA Exoplanet Archive (Caltech/IPAC) (2026). *NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)*. Archive: https://exoplanetarchive.ipac.caltech.edu/ | archive | [link](https://exoplanetarchive.ipac.caltech.edu/) |
+
+### Citations for conclusions and methods
+
+| Conclusion / method in this report | Supporting citation(s) |
+| --- | --- |
+| Blind transit detection and period/depth measurement with Box Least Squares (chosen over the Transit Least Squares alternative) | Kovacs et al. 2002 ([10.1051/0004-6361:20020802](https://doi.org/10.1051/0004-6361:20020802)); Hippke & Heller 2019 ([10.1051/0004-6361/201834672](https://doi.org/10.1051/0004-6361/201834672)); Ricker et al. 2015 ([10.1117/1.JATIS.1.1.014003](https://doi.org/10.1117/1.JATIS.1.1.014003)) |
+| Light-curve preparation: PDCSAP systematics correction and quality filtering | Jenkins et al. 2016 ([10.1117/12.2233418](https://doi.org/10.1117/12.2233418)); Stumpe et al. 2012 ([10.1086/667698](https://doi.org/10.1086/667698)); Stumpe et al. 2014 ([10.1086/674989](https://doi.org/10.1086/674989)) |
+| Transit depth converted to Rp/R* and planet radius; box-depth vs limb-darkened model caveat | Mandel & Agol 2002 ([10.1086/345520](https://doi.org/10.1086/345520)) |
+| Recovery validated against the confirmed planet pi Men c (TOI-144.01) | Huang et al. 2018 ([10.3847/2041-8213/aaef91](https://doi.org/10.3847/2041-8213/aaef91)); NASA Exoplanet Archive ([link](https://exoplanetarchive.ipac.caltech.edu/)) |
+| Odd-even and secondary-eclipse vetting interpreted as planet-like (no stellar-companion signature) | Kovacs et al. 2002 ([10.1051/0004-6361:20020802](https://doi.org/10.1051/0004-6361:20020802)); Mandel & Agol 2002 ([10.1086/345520](https://doi.org/10.1086/345520)) |
+
+### Software
+
+- Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. (2022). *The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*. The Astrophysical Journal 935, 167. [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. Nature 585, 357. [10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
+- Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). *SciPy 1.0: fundamental algorithms for scientific computing in Python*. Nature Methods 17, 261. [10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2)
+- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment*. Computing in Science & Engineering 9, 90. [10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+
+Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/references.bib`, `docs/references.json`.
+
 ## Sources and further reading
 
 - **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)** — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP) · API: `https://exoplanetarchive.ipac.caltech.edu/TAP/sync`
@@ -174,6 +206,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-TESS-0001 — NASA Exoplanet Archive (pscomppars) lists pi Men c around HD 39091 as a confirmed transiting planet: P = 6.267823 d, transit depth = 0.026759 %, duration = 2.969 h, Rp = 2.10728837 R_earth, discovered by Transiting Exoplanet Survey Satellite (TESS).
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27pi+Men+c%27&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='pi Men c'"}`
@@ -189,6 +222,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-TESS-0002 — NASA Exoplanet Archive TESS TOI table lists TOI 144.01 (TIC 261136679) as disposition 'CP' with P = 6.2678139 d and depth = 321.0 ppm.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Ctfopwg_disp%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandurh%2Cpl_trandep%2Cpl_rade%2Cst_tmag+from+toi+where+toi%3D%27144.01%27&format=json>
 - **Query parameters:** `{"table": "toi", "ADQL": "select toi,tid,tfopwg_disp,ra,dec,pl_orbper,pl_tranmid,pl_trandurh,pl_trandep,pl_rade,st_tmag from toi where toi='144.01'"}`
@@ -204,6 +238,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-TESS-0003 — MAST CAOM returns 50 TESS time-series products for TIC 261136679, of which 24 are SPOC 2-minute light curves; selected mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits (sector 89).
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Filtered", "format": "json", "params": {"columns": "obs_id,target_name,t_exptime,provenance_name,dataURL,obs_collection,dataproduct_type,t_min,t_max", "filters": [{"paramName": "obs_collection", "values": ["TESS"]}, {"paramName": "target_name", "values": ["261136679"]}, {"paramName": "dataproduct_type", "values": ["timeseries"]}]}}`
@@ -219,6 +254,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-TESS-0004 — Downloaded TESS SPOC 2-minute PDCSAP light curve for TIC 261136679, sector 89: 20745 cadences, TESSMAG=5.10540009, CROWDSAP=0.99960339, TIMEDEL=0.0013888888888889 d.
 
 - **Source:** TESS Science Processing Operations Center (SPOC) light curves — Jenkins, J. M. et al. 2016, SPIE 9913, 99133E (TESS Science Processing Operations Center)
+- **Citations for this data/source:** [Jenkins et al. 2016](https://doi.org/10.1117/12.2233418); [Stumpe et al. 2012](https://doi.org/10.1086/667698); [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://archive.stsci.edu/missions-and-data/tess>
 - **Exact query / download URL:** <https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0089/0000/0002/6113/6679/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits>
 - **Query parameters:** `{"dataURL": "mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2025042113628-s0089-0000000261136679-0286-s_lc.fits"}`

@@ -1,6 +1,6 @@
 # Crossmatch hub — object dossiers for WASP-39 b and (433) Eros, and the master candidate ledger
 
-**Project:** `crossmatch_hub` · **Run:** `runs/crossmatch_hub/20261221T101856Z` · **Generated (UTC):** 2026-12-21T10:18:57Z
+**Project:** `crossmatch_hub` · **Run:** `runs/crossmatch_hub/20261221T101856Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -234,6 +234,44 @@ This ledger is assembled automatically by `projects/crossmatch_hub` from the **l
 - SIMBAD/Sesame are not reachable from this environment; name resolution uses the NASA Exoplanet Archive (planets/hosts) and JPL SBDB (asteroids) only.
 - The master candidate ledger copies each project's own verdict and numbers from its latest results.json without re-validation; verdict labels are project-specific.
 
+## Citations for data used and conclusions made
+
+This section ties the data used and the conclusions drawn in this report to the literature and data archives. Every evidence item in the register above also carries its own citations; DOIs were resolved against OpenAlex/DataCite on 2026-12-21 (entries without a DOI cite the official archive or record).
+
+### Data used
+
+| Reference | What it provides | DOI / URL |
+| --- | --- | --- |
+| NASA Exoplanet Archive (Caltech/IPAC) (2026). *NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)*. Archive: https://exoplanetarchive.ipac.caltech.edu/ | archive | [link](https://exoplanetarchive.ipac.caltech.edu/) |
+| Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al. (2023). *Gaia Data Release 3: Summary of the content and survey properties*. Astronomy & Astrophysics 674, A1 | paper | [10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940) |
+| van Leeuwen, F. (2007). *Validation of the new Hipparcos reduction*. Astronomy & Astrophysics 474, 653 | paper | [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357) |
+| Dey, A., Schlegel, D. J., Lang, D., et al. (2019). *Overview of the DESI Legacy Imaging Surveys*. The Astronomical Journal 157, 168 | paper | [10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d) |
+| NOIRLab Astro Data Lab (2026). *NOIRLab Astro Data Lab TAP service (Legacy Survey DR10 tables and cross-matches)*. Service: https://datalab.noirlab.edu/ | archive | [link](https://datalab.noirlab.edu/) |
+| Moller, A., Peloton, J., Ishida, E. E. O., et al. (2021). *fink, a new generation of broker for the LSST community*. Monthly Notices of the Royal Astronomical Society 501, 3272 | paper | [10.1093/mnras/staa3602](https://doi.org/10.1093/mnras/staa3602) |
+| Mikulski Archive for Space Telescopes (STScI) (2026). *Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products*. Archive: https://mast.stsci.edu/ | archive | [link](https://mast.stsci.edu/) |
+| JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches*. Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html | archive | [link](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) |
+| Minor Planet Center (IAU) (2026). *Minor Planet Center: astrometric observations, orbits and designations of Solar System objects (get-obs API)*. Service: https://www.minorplanetcenter.net/ | archive | [link](https://www.minorplanetcenter.net/) |
+| JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Horizons ephemeris system and API*. Service: https://ssd.jpl.nasa.gov/horizons/ | archive | [link](https://ssd.jpl.nasa.gov/horizons/) |
+| Abdul-Karim, M., et al. (DESI Collaboration) (2026). *Data Release 1 of the Dark Energy Spectroscopic Instrument*. The Astronomical Journal 171, 285 | paper | [10.3847/1538-3881/ae4c43](https://doi.org/10.3847/1538-3881/ae4c43) |
+
+### Citations for conclusions and methods
+
+| Conclusion / method in this report | Supporting citation(s) |
+| --- | --- |
+| Positional cross-matching and object dossier assembly across archives | NASA Exoplanet Archive ([link](https://exoplanetarchive.ipac.caltech.edu/)); Gaia Collaboration 2023 (DR3) ([10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)); Dey et al. 2019 ([10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d)); van Leeuwen 2007 ([10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)) |
+| Solar System dossier: SBDB physical/orbital data, Horizons ephemeris, MPC observation archive | JPL Small-Body Database ([link](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html)); JPL Horizons ([link](https://ssd.jpl.nasa.gov/horizons/)); Minor Planet Center ([link](https://www.minorplanetcenter.net/)) |
+| Rubin/LSST alert and MAST observation context at a sky position | Moller et al. 2021 ([10.1093/mnras/staa3602](https://doi.org/10.1093/mnras/staa3602)); Rubin Observatory 2026 (alert packets) ([10.71929/rubin/3020139](https://doi.org/10.71929/rubin/3020139)); MAST ([link](https://mast.stsci.edu/)) |
+| Master candidate ledger aggregates the verdicts and evidence of the other AstroScout projects | NASA Exoplanet Archive ([link](https://exoplanetarchive.ipac.caltech.edu/)); Gaia Collaboration 2023 (DR3) ([10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)); DESI Collaboration 2026 (DR1) ([10.3847/1538-3881/ae4c43](https://doi.org/10.3847/1538-3881/ae4c43)) |
+
+### Software
+
+- Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. (2022). *The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*. The Astrophysical Journal 935, 167. [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. Nature 585, 357. [10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
+- Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). *SciPy 1.0: fundamental algorithms for scientific computing in Python*. Nature Methods 17, 261. [10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2)
+- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment*. Computing in Science & Engineering 9, 90. [10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+
+Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/references.bib`, `docs/references.json`.
+
 ## Sources and further reading
 
 - **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)** — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP) · API: `https://exoplanetarchive.ipac.caltech.edu/TAP/sync`
@@ -275,6 +313,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0001 — NASA Exoplanet Archive pscomppars returns 1 confirmed-planet row(s) within 20 arcsec of WASP-39 b (RA 217.326648, Dec -3.444499); nearest WASP-39 b (host WASP-39) at 0.000 arcsec.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.0055556%29%29&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))"}`
@@ -290,6 +329,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0002 — Gaia DR3 returns 1 source(s) within 20 arcsec of WASP-39 b (RA 217.326648, Dec -3.444499); nearest source_id 3643098875168270592 at 0.009 arcsec (G = 11.88, RUWE = 1.059, parallax = 4.643 mas).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+10+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+ruwe%2C+phot_g_mean_mag%2C+bp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.0055556%29%29>
 - **Query parameters:** `{"ADQL": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.0055556))"}`
@@ -306,6 +346,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=217.326648+-3.444499&-c.rs=20&-out=HIP%2CRArad%2CDErad%2CPlx%2CpmRA%2CpmDE%2CHpmag&-out.max=5>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "217.326648 -3.444499", "-c.rs": "20", "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag", "-out.max": "5"}`
@@ -321,6 +362,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0004 — Legacy Survey DR10 Tractor (Data Lab TAP) returns 18 source(s) in the box around WASP-39 b (RA 217.326648, Dec -3.444499); nearest within 20 arcsec is ls_id 10995442468783549 at 0.01 arcsec (type PSF, r = 12.01 mag, g = 12.49, ref_cat = GE).
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+200+brickid%2Cbrickname%2Cobjid%2Cls_id%2Cra%2Cdec%2Ctype%2Cmag_g%2Cmag_r%2Cmag_i%2Cmag_z%2Cflux_r%2Cref_cat%2Cref_id%2Cmjd_min%2Cmjd_max+from+ls_dr10.tractor+where+%28%28ra+between+217.321082+and+217.332213%29%29+and+dec+between+-3.450055+and+-3.438944>
 - **Query parameters:** `{"ADQL": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 217.321082 and 217.332213)) and dec between -3.450055 and -3.438944"}`
@@ -337,6 +379,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Fink/LSST public API — Fink broker (Moller et al. 2021, MNRAS 501, 3272) -- Fink/LSST API
 - **DOI:** [10.1093/mnras/staa3385](https://doi.org/10.1093/mnras/staa3385)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/conesearch?ra=217.3266477&dec=-3.4444994&radius=60.0&n=20&output-format=json>
 - **Query parameters:** `{"ra": 217.3266477, "dec": -3.4444994, "radius": 60.0, "n": 20, "output-format": "json"}`
@@ -352,6 +395,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0006 — MAST CAOM (Mast.Caom.Cone, radius 20 arcsec) returns 777 observation(s) whose footprint overlaps WASP-39 b (RA 217.326648, Dec -3.444499); collections: HST 501, HLA 228, JWST 24, HLSP 8, TESS 6, PS1 5, GALEX 2, SDSS 2. Nearest field centre: hlsp_tars_tess_ffi_s0051-0000000181949561_tess (HLSP, Photometer) with s_ra/s_dec 0.009 arcsec from the cone centre.
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Cone", "format": "json", "params": {"ra": 217.3266477, "dec": -3.4444994, "radius": 0.005555555555555556}}`
@@ -367,6 +411,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0007 — JPL SBDB resolves '433' to 433 Eros (A898 PA) (Amor-class, NEO=True, PHA=False): H = 10.40, diameter = 16.84 km, albedo = 0.25, rotation period = 5.27 h, a = 1.46 au, e = 0.223, i = 10.8 deg, orbital period = 643 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "433", "phys-par": 1, "ca-data": 1}`
@@ -382,6 +427,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0008 — JPL Horizons predicts 433 Eros at RA 18 25 30.51, Dec -25 04 42.1 (ICRF, geocentric) on 2026-Dec-01 00:00 UT: delta = 2.587 au, deldot = 9.897 km/s, S-T-O angle = 14.86 deg; 2 ephemeris row(s) returned.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272026-12-01%27&STOP_TIME=%272026-12-02%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "START_TIME": "2026-12-01", "STOP_TIME": "2026-12-02", "STEP_SIZE": "1d", "QUANTITIES": "1,20,24", "CENTER": "500@399"}`
@@ -397,6 +443,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0009 — MPC get-obs returns 21,303 OBS80 observation line(s) for 433 (433 Eros), spanning 1893 10 29.4132 to 2026 09 19.038792 (first observatory code 802, last W68).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["433"], "output_format": ["OBS80"]}`
@@ -412,6 +459,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0010 — Fink /api/v1/sso query for n_or_d='433' failed
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=433&output-format=json>
 - **Query parameters:** `{"n_or_d": "433", "output-format": "json"}`
@@ -427,6 +475,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0011 — Fink /api/v1/sso for n_or_d='Eros' returns an empty list (0 Rubin SSO detections) for 433 Eros.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=Eros&output-format=json>
 - **Query parameters:** `{"n_or_d": "Eros", "output-format": "json"}`
@@ -442,6 +491,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0012 — NASA Exoplanet Archive pscomppars returns no confirmed-planet row within 20 arcsec of 433 Eros (RA 276.377125, Dec -25.078361).
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,discoverymethod,sy_vmag from pscomppars where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))"}`
@@ -457,6 +507,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0013 — Gaia DR3 returns 10 source(s) within 20 arcsec of 433 Eros (RA 276.377125, Dec -25.078361); nearest source_id 4077169233883044864 at 1.746 arcsec (G = 20.32, RUWE = n/a, parallax = n/a mas).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+10+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+ruwe%2C+phot_g_mean_mag%2C+bp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+276.3771250%2C+-25.0783611%2C+0.0055556%29%29>
 - **Query parameters:** `{"ADQL": "SELECT TOP 10 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, ruwe, phot_g_mean_mag, bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 276.3771250, -25.0783611, 0.0055556))"}`
@@ -473,6 +524,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=276.377125+-25.078361&-c.rs=20&-out=HIP%2CRArad%2CDErad%2CPlx%2CpmRA%2CpmDE%2CHpmag&-out.max=5>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "276.377125 -25.078361", "-c.rs": "20", "-out": "HIP,RArad,DErad,Plx,pmRA,pmDE,Hpmag", "-out.max": "5"}`
@@ -488,6 +540,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0015 — Legacy Survey DR10 Tractor (Data Lab TAP) returns 0 source(s) in the box around 433 Eros (RA 276.377125, Dec -25.078361) and none within 20 arcsec (field may be outside the DR10 footprint or sources too faint).
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+200+brickid%2Cbrickname%2Cobjid%2Cls_id%2Cra%2Cdec%2Ctype%2Cmag_g%2Cmag_r%2Cmag_i%2Cmag_z%2Cflux_r%2Cref_cat%2Cref_id%2Cmjd_min%2Cmjd_max+from+ls_dr10.tractor+where+%28%28ra+between+276.370991+and+276.383259%29%29+and+dec+between+-25.083917+and+-25.072806>
 - **Query parameters:** `{"ADQL": "select top 200 brickid,brickname,objid,ls_id,ra,dec,type,mag_g,mag_r,mag_i,mag_z,flux_r,ref_cat,ref_id,mjd_min,mjd_max from ls_dr10.tractor where ((ra between 276.370991 and 276.383259)) and dec between -25.083917 and -25.072806"}`
@@ -504,6 +557,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Fink/LSST public API — Fink broker (Moller et al. 2021, MNRAS 501, 3272) -- Fink/LSST API
 - **DOI:** [10.1093/mnras/staa3385](https://doi.org/10.1093/mnras/staa3385)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/conesearch?ra=276.37712500000004&dec=-25.07836111111111&radius=60.0&n=20&output-format=json>
 - **Query parameters:** `{"ra": 276.37712500000004, "dec": -25.07836111111111, "radius": 60.0, "n": 20, "output-format": "json"}`
@@ -519,6 +573,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HUB-0017 — MAST CAOM (Mast.Caom.Cone, radius 20 arcsec) returns 9 observation(s) whose footprint overlaps 433 Eros (RA 276.377125, Dec -25.078361); collections: PS1 5, HLSP 2, TESS 2. Nearest field centre: rings.v3.skycell.0777.075.stk.g (PS1, GPC1) with s_ra/s_dec 300.984 arcsec from the cone centre.
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Cone", "format": "json", "params": {"ra": 276.37712500000004, "dec": -25.07836111111111, "radius": 0.005555555555555556}}`

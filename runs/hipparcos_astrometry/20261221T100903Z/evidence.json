@@ -1,7 +1,7 @@
 {
   "project": "hipparcos_astrometry",
   "prefix": "HIP",
-  "generated_at_utc": "2026-12-21T10:09:47Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "count": 22,
   "records": [
     {
@@ -36,6 +36,9 @@
         "exoplanet",
         "sample",
         "NASA Exoplanet Archive"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T10:09:05Z"
     },
@@ -74,6 +77,10 @@
         "VizieR",
         "51 Peg"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:05Z"
     },
     {
@@ -110,6 +117,10 @@
         "astrometry",
         "VizieR",
         "ups And"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:05Z"
     },
@@ -148,6 +159,10 @@
         "VizieR",
         "tau Boo"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:05Z"
     },
     {
@@ -184,6 +199,10 @@
         "astrometry",
         "VizieR",
         "55 Cnc"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:06Z"
     },
@@ -222,6 +241,10 @@
         "VizieR",
         "HD 209458"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:06Z"
     },
     {
@@ -258,6 +281,10 @@
         "astrometry",
         "VizieR",
         "HD 189733"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:06Z"
     },
@@ -296,6 +323,10 @@
         "VizieR",
         "gam Cep"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:06Z"
     },
     {
@@ -332,6 +363,10 @@
         "astrometry",
         "VizieR",
         "iot Dra"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:06Z"
     },
@@ -370,6 +405,10 @@
         "VizieR",
         "HD 39091"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:07Z"
     },
     {
@@ -406,6 +445,10 @@
         "astrometry",
         "VizieR",
         "HD 80606"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:07Z"
     },
@@ -444,6 +487,10 @@
         "VizieR",
         "HD 206893"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:07Z"
     },
     {
@@ -480,6 +527,10 @@
         "astrometry",
         "VizieR",
         "bet Pic"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:07Z"
     },
@@ -518,6 +569,10 @@
         "VizieR",
         "HR 8799"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:08Z"
     },
     {
@@ -554,6 +609,10 @@
         "astrometry",
         "VizieR",
         "eps Eri"
+      ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
       ],
       "recorded_at_utc": "2026-12-21T10:09:08Z"
     },
@@ -592,6 +651,10 @@
         "VizieR",
         "HD 62509"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:08Z"
     },
     {
@@ -624,6 +687,10 @@
         "Gaia DR3",
         "cross-match",
         "Hipparcos-2"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:09:13Z"
     },
@@ -660,6 +727,10 @@
         "fallback cone search",
         "gam Cep"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:23Z"
     },
     {
@@ -694,6 +765,10 @@
         "astrometry",
         "fallback cone search",
         "HR 8799"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:09:25Z"
     },
@@ -730,6 +805,10 @@
         "fallback cone search",
         "eps Eri"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:30Z"
     },
     {
@@ -765,6 +844,10 @@
         "fallback cone search",
         "HD 62509"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:09:33Z"
     },
     {
@@ -797,6 +880,10 @@
         "Gaia DR3",
         "astrometry",
         "RUWE"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:09:43Z"
     }

@@ -142,6 +142,8 @@ def test_evidence_store_roundtrip_and_tamper_detection(tmp_path, server):
     assert raw.exists() and raw.read_bytes() == resp.content
     assert ev.sha256 == sha256_bytes(resp.content) and ev.bytes == len(resp.content)
     assert ev.query_url == resp.url and ev.status_code == 200
+    # citations are attached automatically from the provenance source key ("mast" -> mast_archive)
+    assert ev.citations == ["mast_archive"]
 
     cite = store.add("A pure citation with no raw bytes", "gaia", raw_bytes=b"abc", raw_name="note.txt")
     assert cite.id == "EV-TEST-0002" and cite.sha256 == sha256_bytes(b"abc")
@@ -151,6 +153,7 @@ def test_evidence_store_roundtrip_and_tamper_detection(tmp_path, server):
     assert (run_dir / "evidence.json").exists()
     md = (run_dir / "evidence.md").read_text(encoding="utf-8")
     assert "EV-TEST-0001" in md and resp.url in md and ev.sha256 in md
+    assert "Citations for this data/source" in md and "Mikulski Archive for Space Telescopes" in md
     assert json.loads((run_dir / "evidence.jsonl").read_text(encoding="utf-8").splitlines()[0])["id"] == "EV-TEST-0001"
 
     results = store.verify(base_dir=tmp_path)
@@ -197,12 +200,73 @@ def test_run_logger_and_report_builder(tmp_path, monkeypatch, server):
     text = path.read_text(encoding="utf-8")
     assert "# Core test report" in text and "A short summary" in text and "EV-TEST-0001" in text
     assert "limitation one" in text and "Sources and further reading" in text
+    assert "## Citations for data used and conclusions made" in text
+    assert "Software" in text and "Astropy" in text
     rj = json.loads((run_dir / "report.json").read_text(encoding="utf-8"))
     assert rj["evidence_count"] == 1 and rj["results"]["verdict"] == "test"
+    assert rj["citations"]["software"] and rj["reproduction"] == ["python run.py"]
     assert (tmp_path / "reports" / "test_core.md").exists()
 
 
 # --------------------------------------------------------------------------- registry / glossary / helpers
+def test_citation_registry_integrity_and_rendering():
+    from astroscout_core.citations import (
+        PROJECT_CITATIONS, REFERENCES, SOFTWARE_CITATIONS, SOURCE_CITATIONS, all_citation_keys_used,
+        bibliography_markdown, bibtex_all, get_ref, project_citations, project_citations_markdown, refs_markdown,
+    )
+
+    assert len(REFERENCES) >= 45
+    for key, r in REFERENCES.items():
+        assert r.key == key and r.short and r.title and r.venue and r.authors
+        assert isinstance(r.year, int)
+        if r.doi:
+            assert r.doi.startswith("10.") and r.link() == f"https://doi.org/{r.doi}"
+        else:
+            assert r.url and r.link() == r.url
+        assert f"@{'article' if r.type == 'paper' else 'misc'}{{{key}," in r.bibtex()
+        assert r.title in r.citation()
+    # no duplicate DOIs
+    dois = [r.doi.lower() for r in REFERENCES.values() if r.doi]
+    assert len(dois) == len(set(dois))
+
+    # every mapped key exists; source mappings reference real provenance sources
+    for sk, keys in SOURCE_CITATIONS.items():
+        assert sk in SOURCES, sk
+        for k in keys:
+            get_ref(k)
+    projects = {"tess_exoplanets", "kepler_exoplanets", "jwst_followup", "rubin_asteroids", "legacysurvey_asteroids",
+                "desi_spectra", "gaia_astrometry", "hipparcos_astrometry", "crossmatch_hub"}
+    assert projects <= set(PROJECT_CITATIONS)
+    for p in projects:
+        spec = PROJECT_CITATIONS[p]
+        assert spec["data"] and spec["conclusions"], p
+        for k in spec["data"]:
+            get_ref(k)
+        for c in spec["conclusions"]:
+            assert c["claim"] and c["refs"], p
+            for k in c["refs"]:
+                get_ref(k)
+    for k in SOFTWARE_CITATIONS:
+        get_ref(k)
+    used = all_citation_keys_used()
+    assert projects and len(used) >= 40
+    assert set(used) <= set(REFERENCES)
+
+    md = project_citations_markdown("tess_exoplanets")
+    assert "### Data used" in md and "### Citations for conclusions and methods" in md
+    assert "Kovacs et al. 2002" in md and "Ricker et al. 2015" in md and "Huang et al. 2018" in md
+    assert "Kovacs et al. 2002" in refs_markdown(["bls_kovacs2002"])
+    assert "https://doi.org/10.1051/0004-6361:20020802" in refs_markdown(["bls_kovacs2002"])
+    pc = project_citations("jwst_followup")
+    assert any("CO2" in c["claim"] for c in pc["conclusions"])
+    bib = bibtex_all()
+    assert bib.count("@") == len(REFERENCES)
+    biblio = bibliography_markdown()
+    assert "AstroScout bibliography" in biblio and "Kovacs et al. 2002" in biblio
+    with pytest.raises(KeyError):
+        get_ref("no_such_reference")
+
+
 def test_provenance_registry_consistency():
     assert len(SOURCES) > 25
     for key, s in SOURCES.items():

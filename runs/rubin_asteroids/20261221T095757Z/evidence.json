@@ -1,7 +1,7 @@
 {
   "project": "rubin_asteroids",
   "prefix": "RUBIN",
-  "generated_at_utc": "2026-12-21T09:58:25Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "count": 32,
   "records": [
     {
@@ -37,6 +37,10 @@
         "ssoft",
         "schema"
       ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:58Z"
     },
     {
@@ -70,6 +74,10 @@
         "ssoft",
         "catalogue",
         "table"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T09:58:05Z"
     },
@@ -106,6 +114,10 @@
         "object",
         "2006 KC102"
       ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:05Z"
     },
     {
@@ -141,6 +153,11 @@
         "sso",
         "2006 KC102"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:06Z"
     },
     {
@@ -175,6 +192,10 @@
         "sbdb",
         "crossmatch",
         "2006 KC102"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T09:58:06Z"
     },
@@ -214,6 +235,9 @@
         "crossmatch",
         "2006 KC102"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:11Z"
     },
     {
@@ -250,6 +274,9 @@
         "horizons",
         "ephemeris",
         "2006 KC102"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T09:58:11Z"
     },
@@ -289,6 +316,9 @@
         "sensitivity",
         "2006 KC102"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:12Z"
     },
     {
@@ -323,6 +353,10 @@
         "ssoft",
         "object",
         "2003 BU55"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T09:58:12Z"
     },
@@ -359,6 +393,11 @@
         "sso",
         "2003 BU55"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:13Z"
     },
     {
@@ -393,6 +432,10 @@
         "sbdb",
         "crossmatch",
         "2003 BU55"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T09:58:13Z"
     },
@@ -432,6 +475,9 @@
         "crossmatch",
         "2003 BU55"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:14Z"
     },
     {
@@ -468,6 +514,9 @@
         "horizons",
         "ephemeris",
         "2003 BU55"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T09:58:14Z"
     },
@@ -506,6 +555,9 @@
         "ephemeris",
         "2003 BU55"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:14Z"
     },
     {
@@ -540,6 +592,10 @@
         "ssoft",
         "object",
         "2010 LD94"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T09:58:15Z"
     },
@@ -576,6 +632,11 @@
         "sso",
         "2010 LD94"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:15Z"
     },
     {
@@ -610,6 +671,10 @@
         "sbdb",
         "crossmatch",
         "2010 LD94"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T09:58:15Z"
     },
@@ -649,6 +714,9 @@
         "crossmatch",
         "2010 LD94"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:16Z"
     },
     {
@@ -685,6 +753,9 @@
         "horizons",
         "ephemeris",
         "2010 LD94"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T09:58:16Z"
     },
@@ -723,6 +794,9 @@
         "ephemeris",
         "2010 LD94"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:16Z"
     },
     {
@@ -757,6 +831,10 @@
         "ssoft",
         "object",
         "2001 ON57"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T09:58:16Z"
     },
@@ -793,6 +871,11 @@
         "sso",
         "2001 ON57"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:17Z"
     },
     {
@@ -827,6 +910,10 @@
         "sbdb",
         "crossmatch",
         "2001 ON57"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T09:58:17Z"
     },
@@ -866,6 +953,9 @@
         "crossmatch",
         "2001 ON57"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:18Z"
     },
     {
@@ -902,6 +992,9 @@
         "horizons",
         "ephemeris",
         "2001 ON57"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T09:58:18Z"
     },
@@ -940,6 +1033,9 @@
         "ephemeris",
         "2001 ON57"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:18Z"
     },
     {
@@ -974,6 +1070,10 @@
         "ssoft",
         "object",
         "2001 TB192"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T09:58:18Z"
     },
@@ -1010,6 +1110,11 @@
         "sso",
         "2001 TB192"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:19Z"
     },
     {
@@ -1044,6 +1149,10 @@
         "sbdb",
         "crossmatch",
         "2001 TB192"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T09:58:19Z"
     },
@@ -1083,6 +1192,9 @@
         "crossmatch",
         "2001 TB192"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:20Z"
     },
     {
@@ -1120,6 +1232,9 @@
         "ephemeris",
         "2001 TB192"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T09:58:20Z"
     },
     {
@@ -1156,6 +1271,9 @@
         "horizons",
         "ephemeris",
         "2001 TB192"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T09:58:20Z"
     }

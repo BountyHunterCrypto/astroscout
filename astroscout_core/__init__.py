@@ -3,6 +3,11 @@ from .config import (  # noqa: F401
     CACHE_DIR, DOCS_DIR, PROJECT_PREFIXES, PROJECTS_DIR, REPORTS_DIR, ROOT, RUNS_DIR, USER_AGENT,
     ensure_dir, new_run_dir, new_run_id, rel, slugify, utc_now,
 )
+from .citations import (  # noqa: F401
+    PROJECT_CITATIONS, REFERENCES, SOFTWARE_CITATIONS, SOURCE_CITATIONS, Reference, bibliography_markdown,
+    bibtex_all, citation_list, citations_for_source, get_ref, project_citations, project_citations_markdown,
+    references_json, refs_markdown,
+)
 from .evidence import EvidenceRecord, EvidenceStore  # noqa: F401
 from .glossary import GLOSSARY, Explanation, explain, explain_text, glossary_markdown  # noqa: F401
 from .net import CacheMissError, HttpClient, HttpError, HttpResponse  # noqa: F401

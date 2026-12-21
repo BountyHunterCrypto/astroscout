@@ -1,6 +1,6 @@
 # Evidence register — rubin_asteroids
 
-Run directory: `runs/rubin_asteroids/20261221T095757Z` · 32 evidence items · generated 2026-12-21T09:58:25Z
+Run directory: `runs/rubin_asteroids/20261221T095757Z` · 32 evidence items · generated 2026-12-21T14:53:24Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -46,6 +46,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0001 — Fink/LSST SSoFT schema lists 79 columns, including sso_name, sso_number, last_jd, per-band H (H_u..H_y) and G with uncertainties, n_obs/n_days, min/max phase, chi2red, fit/status flags, astrometry statistics and the SSoFT version string.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?schema=True>
 - **Query parameters:** `{"endpoint": "https://api.lsst.fink-portal.org/api/v1/ssoft", "params": {"schema": "True"}}`
@@ -61,6 +62,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0002 — Fink SSoFT selected-column extract: 79,027 objects (11.44 MB JSON) for columns sso_name,sso_number,last_jd,H_r,n_obs,min_phase,max_phase; 78,606 have an sso_name, 23,490 a non-null H_r and 61,880 an IAU number.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Clast_jd%2CH_r%2Cn_obs%2Cmin_phase%2Cmax_phase>
 - **Query parameters:** `{"columns": "sso_name,sso_number,last_jd,H_r,n_obs,min_phase,max_phase", "output-format": "json"}`
@@ -76,6 +78,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0003 — Fink SSoFT per-object row for 2006 KC102 (470000): H_r = 18.4552156588 ± 103124.5985617125, G_r = 0.1316251303, chi2red = 11.8373062994, n_obs = 53.0, phase 21.2235202789–32.8888130188 deg, mean_astrometry = 0.0714860871 arcsec, version 202612.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2006+KC102>
 - **Query parameters:** `{"sso_name": "2006 KC102", "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version", "output-format": "json"}`
@@ -91,6 +94,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0004 — Fink /api/v1/sso returns 53 Rubin difference-imaging detections for 2006 KC102 (470000) in bands {'i': 46, 'r': 2, 'z': 5} over MJD 61218.39–61357.03 (138.6 d); psfFlux used (r:psfFlux), median magnitude error 0.046 mag, phase angle 21.22–32.89 deg.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2006+KC102&output-format=json>
 - **Query parameters:** `{"n_or_d": "2006 KC102", "output-format": "json"}`
@@ -106,6 +110,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0005 — JPL SBDB: 470000 (2006 KC102) is a Main-belt Asteroid (orbit solution 21) with a = 2.2 au, e = 0.19, i = 7.02 deg, absolute magnitude H = 18.74 mag; 153 observations used, orbit RMS 0.6 arcsec, arc 6859.0 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=470000&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "470000", "phys-par": 1, "ca-data": 1}`
@@ -121,6 +126,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0006 — MPC get-obs returns 191 archived OBS80 observations for 470000 (2006 KC102) from 10 observatories spanning 2006 05 23.35399 to 2026 10 01.414282; 191 lines carry packed number 'l0000', 71 carry provisional stem 'K06K'; 0 lines are from Rubin (X05).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["470000"], "output_format": ["OBS80"]}`
@@ -136,6 +142,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0007 — JPL Horizons topocentric ephemeris for 470000 (2006 KC102) at 53 Rubin detection epochs (batch 1/1, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894338+2461218.894816+2461218.924265+2461218.924751+2461219.899273+2461219.912670+2461221.866591+2461221.896359+2461233.849339+2461233.849790+2461233.878449+2461233.878894+2461343.565512+2461350.546644+2461350.547099+2461350.547985+2461350.548432+2461354.520745+2461355.663047+2461356.523735+2461356.524589+2461356.525036+2461356.525464+2461356.525884+2461356.526350+2461356.526777+2461356.527198+2461356.527653+2461356.528091+2461356.528511+2461356.528949+2461356.529376+2461356.529798+2461356.530228+2461356.530655+2461356.531081+2461356.531523+2461356.535260+2461356.560825+2461357.523081+2461357.523979+2461357.524397+2461357.524826+2461357.525273+2461357.525699+2461357.526137+2461357.526586+2461357.527023+2461357.527456+2461357.527904+2461357.528325+2461357.528764+2461357.529215%27>
 - **Query parameters:** `{"COMMAND": "470000", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461218.894338 2461218.894816 2461218.924265 2461218.924751 2461219.899273 2461219.912670 2461221.866591 2461221.896359 2461233.849339 2461233.849790 2461233.878449 2461233.878894 2461343.565512 2461350.546644 2461350.547099 2461350.547985 2461350.548432 2461354.520745 2461355.663047 2461356.523735 2461356.524589 2461356.525036 2461356.525464 2461356.525884 2461356.526350 2461356.526777 2461356.527198 2461356.527653 2461356.528091 2461356.528511 2461356.528949 2461356.529376 2461356.529798 2461356.530228 2461356.530655 2461356.531081 2461356.531523 2461356.535260 2461356.560825 2461357.523081 2461357.523979 246…`
@@ -151,6 +158,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0008 — Time-scale sensitivity for 2006 KC102: the same 20 Rubin detections compared with Horizons when midpointMjdTai is treated as UTC give median O-C 0.303 arcsec, versus 0.080 arcsec after subtracting TAI-UTC = 37 s.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27470000%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-06-26%27&STOP_TIME=%272026-11-15%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461218.894766+2461218.895244+2461218.924693+2461218.925180+2461219.899701+2461219.913098+2461221.867019+2461221.896787+2461233.849767+2461233.850218+2461233.878877+2461233.879322+2461343.565941+2461350.547072+2461350.547527+2461350.548413+2461350.548860+2461354.521173+2461355.663475+2461356.524163%27>
 - **Query parameters:** `{"COMMAND": "470000", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461218.894766 2461218.895244 2461218.924693 2461218.925180 2461219.899701 2461219.913098 2461221.867019 2461221.896787 2461233.849767 2461233.850218 2461233.878877 2461233.879322 2461343.565941 2461350.547072 2461350.547527 2461350.548413 2461350.548860 2461354.521173 2461355.663475 2461356.524163'", "note": "deliberately unshifted JD = midpointMjdTai + 2400000.5 (TAI treated as UTC)"}`
@@ -166,6 +174,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0009 — Fink SSoFT per-object row for 2003 BU55 (174505): H_r = 13.953871944 ± 0.1054375739, G_r = 0.0, chi2red = 4.99722518, n_obs = 104.0, phase 12.5206651688–18.9856338501 deg, mean_astrometry = 0.0303597868 arcsec, version 202612.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2003+BU55>
 - **Query parameters:** `{"sso_name": "2003 BU55", "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version", "output-format": "json"}`
@@ -181,6 +190,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0010 — Fink /api/v1/sso returns 104 Rubin difference-imaging detections for 2003 BU55 (174505) in bands {'g': 12, 'i': 18, 'r': 21, 'u': 32, 'z': 21} over MJD 61135.00–61189.03 (54.0 d); psfFlux used (r:psfFlux), median magnitude error 0.009 mag, phase angle 12.52–18.99 deg.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2003+BU55&output-format=json>
 - **Query parameters:** `{"n_or_d": "2003 BU55", "output-format": "json"}`
@@ -196,6 +206,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0011 — JPL SBDB: 174505 (2003 BU55) is a Main-belt Asteroid (orbit solution 47) with a = 3.17 au, e = 0.26, i = 14.8 deg, absolute magnitude H = 14.35 mag, diameter = 4.636 km, albedo = 0.226; 1916 observations used, orbit RMS 0.54 arcsec, arc 9690.0 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=174505&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "174505", "phys-par": 1, "ca-data": 1}`
@@ -211,6 +222,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0012 — MPC get-obs returns 1581 archived OBS80 observations for 174505 (2003 BU55) from 32 observatories spanning 1999 09 08.34436 to 2026 05 14.171763; 1581 lines carry packed number 'H4505', 107 carry provisional stem 'K03B'; 0 lines are from Rubin (X05).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["174505"], "output_format": ["OBS80"]}`
@@ -226,6 +238,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0013 — JPL Horizons topocentric ephemeris for 174505 (2003 BU55) at 60 Rubin detection epochs (batch 1/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461138.575896+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461142.564715+2461142.565271+2461142.567251+2461142.569689+2461142.570154+2461143.502242+2461143.502800+2461143.503359+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.558773+2461143.559326+2461143.559883+2461144.560090+2461144.563106+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.626296+2461145.628231+2461145.628787+2461145.629345+2461145.630080+2461145.630639+2461146.580392+2461146.591951+2461160.505674+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461161.590614+2461161.591085+2461162.569513+2461172.502342+2461172.504223+2461172.504689%27>
 - **Query parameters:** `{"COMMAND": "174505", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461135.499106 2461135.499575 2461135.502393 2461136.519937 2461136.520405 2461136.522893 2461136.523360 2461138.575896 2461138.578782 2461138.579249 2461140.578608 2461140.579073 2461140.580841 2461140.581307 2461141.572401 2461141.574722 2461141.575195 2461141.624841 2461141.625313 2461141.671771 2461142.564715 2461142.565271 2461142.567251 2461142.569689 2461142.570154 2461143.502242 2461143.502800 2461143.503359 2461143.554201 2461143.554664 2461143.556432 2461143.556896 2461143.558773 2461143.559326 2461143.559883 2461144.560090 2461144.563106 2461144.565533 2461144.565999 2461144.567945 2461144.592619 246…`
@@ -241,6 +254,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0014 — JPL Horizons topocentric ephemeris for 174505 (2003 BU55) at 44 Rubin detection epochs (batch 2/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27174505%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-31%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461173.480362+2461173.480832+2461173.482697+2461173.483252+2461173.483812+2461173.484413+2461173.484978+2461173.485533+2461173.487902+2461177.486414+2461177.486894+2461177.489201+2461177.490119+2461178.495998+2461178.497838+2461178.498593+2461178.499166+2461178.499772+2461178.501735+2461178.504214+2461178.504696+2461179.480768+2461179.482788+2461179.483255+2461179.486467+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.493570+2461180.495643+2461180.496199+2461180.496783+2461180.498732+2461180.499208+2461186.476790+2461186.477257+2461186.479024+2461186.479491+2461187.463543+2461187.475145+2461187.480545+2461187.481023+2461189.533048%27>
 - **Query parameters:** `{"COMMAND": "174505", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461173.480362 2461173.480832 2461173.482697 2461173.483252 2461173.483812 2461173.484413 2461173.484978 2461173.485533 2461173.487902 2461177.486414 2461177.486894 2461177.489201 2461177.490119 2461178.495998 2461178.497838 2461178.498593 2461178.499166 2461178.499772 2461178.501735 2461178.504214 2461178.504696 2461179.480768 2461179.482788 2461179.483255 2461179.486467 2461180.469627 2461180.481979 2461180.491217 2461180.491683 2461180.493570 2461180.495643 2461180.496199 2461180.496783 2461180.498732 2461180.499208 2461186.476790 2461186.477257 2461186.479024 2461186.479491 2461187.463543 2461187.475145 246…`
@@ -256,6 +270,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0015 — Fink SSoFT per-object row for 2010 LD94 (833837): H_r = 16.2628921237 ± 0.2811176042, G_r = 4.314534465e-34, chi2red = 4.9890766191, n_obs = 84.0, phase 11.2055902481–16.9252967834 deg, mean_astrometry = 0.0621888124 arcsec, version 202612.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2010+LD94>
 - **Query parameters:** `{"sso_name": "2010 LD94", "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version", "output-format": "json"}`
@@ -271,6 +286,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0016 — Fink /api/v1/sso returns 84 Rubin difference-imaging detections for 2010 LD94 (833837) in bands {'g': 20, 'i': 25, 'r': 21, 'z': 18} over MJD 61135.00–61185.98 (51.0 d); psfFlux used (r:psfFlux), median magnitude error 0.068 mag, phase angle 11.21–16.93 deg.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2010+LD94&output-format=json>
 - **Query parameters:** `{"n_or_d": "2010 LD94", "output-format": "json"}`
@@ -286,6 +302,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0017 — JPL SBDB: 833837 (2010 LD94) is a Main-belt Asteroid (orbit solution 17) with a = 3.09 au, e = 0.231, i = 13.2 deg, absolute magnitude H = 16.62 mag; 93 observations used, orbit RMS 0.51 arcsec, arc 6237.0 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=833837&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "833837", "phys-par": 1, "ca-data": 1}`
@@ -301,6 +318,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0018 — MPC get-obs returns 108 archived OBS80 observations for 833837 (2010 LD94) from 10 observatories spanning 2009 01 26.47605 to 2026 03 15.583634; 0 lines carry packed number 'None', 64 carry provisional stem 'K10L'; 0 lines are from Rubin (X05).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["833837"], "output_format": ["OBS80"]}`
@@ -316,6 +334,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0019 — JPL Horizons topocentric ephemeris for 833837 (2010 LD94) at 60 Rubin detection epochs (batch 1/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542889+2461136.519937+2461136.520405+2461136.522893+2461136.559888+2461136.560330+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607620+2461137.610117+2461137.610584+2461137.665290+2461137.665759+2461137.668477+2461138.575896+2461138.578782+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461140.605541+2461140.629889+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.671771+2461141.685930+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.567945+2461144.568390+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.591951+2461151.527742+2461151.534926+2461151.535392+2461152.582715+2461152.585090+2461152.585562+2461160.505674+2461160.507963+2461160.508437+2461160.570261+2461160.572570%27>
 - **Query parameters:** `{"COMMAND": "833837", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461135.499106 2461135.499575 2461135.502393 2461135.502860 2461135.542889 2461136.519937 2461136.520405 2461136.522893 2461136.559888 2461136.560330 2461137.570352 2461137.570818 2461137.573307 2461137.573781 2461137.607620 2461137.610117 2461137.610584 2461137.665290 2461137.665759 2461137.668477 2461138.575896 2461138.578782 2461140.578608 2461140.579073 2461140.580841 2461140.581307 2461140.605541 2461140.629889 2461141.572401 2461141.574722 2461141.575195 2461141.624841 2461141.671771 2461141.685930 2461142.567251 2461142.570154 2461143.554201 2461143.554664 2461143.556432 2461143.556896 2461144.560090 246…`
@@ -331,6 +350,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0020 — JPL Horizons topocentric ephemeris for 833837 (2010 LD94) at 24 Rubin detection epochs (batch 2/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27833837%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-27%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461161.591085+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461186.479491%27>
 - **Query parameters:** `{"COMMAND": "833837", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461161.591085 2461162.565776 2461162.567634 2461162.569513 2461172.501880 2461172.502342 2461172.504223 2461172.504689 2461173.480362 2461173.487439 2461173.487902 2461177.486414 2461177.486894 2461178.504214 2461178.504696 2461179.480135 2461179.480768 2461179.482788 2461179.483255 2461180.469627 2461180.481979 2461180.491217 2461180.491683 2461186.479491'", "note": "JD_UTC = midpointMjdTai + 2400000.5 - 37/86400"}`
@@ -346,6 +366,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0021 — Fink SSoFT per-object row for 2001 ON57 (249834): H_r = 15.8777554653 ± 0.1987283789, G_r = 1.333120889e-24, chi2red = 10.1598914447, n_obs = 98.0, phase 13.4825553894–20.0669078827 deg, mean_astrometry = 0.0329162759 arcsec, version 202612.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+ON57>
 - **Query parameters:** `{"sso_name": "2001 ON57", "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version", "output-format": "json"}`
@@ -361,6 +382,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0022 — Fink /api/v1/sso returns 98 Rubin difference-imaging detections for 2001 ON57 (249834) in bands {'g': 24, 'i': 28, 'r': 19, 'u': 3, 'z': 24} over MJD 61135.00–61180.00 (45.0 d); psfFlux used (r:psfFlux), median magnitude error 0.027 mag, phase angle 13.48–20.07 deg.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+ON57&output-format=json>
 - **Query parameters:** `{"n_or_d": "2001 ON57", "output-format": "json"}`
@@ -376,6 +398,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0023 — JPL SBDB: 249834 (2001 ON57) is a Main-belt Asteroid (orbit solution 29) with a = 2.68 au, e = 0.18, i = 10.3 deg, absolute magnitude H = 16.26 mag; 515 observations used, orbit RMS 0.53 arcsec, arc 9005.0 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=249834&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "249834", "phys-par": 1, "ca-data": 1}`
@@ -391,6 +414,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0024 — MPC get-obs returns 518 archived OBS80 observations for 249834 (2001 ON57) from 23 observatories spanning 2001 07 16.42925 to 2026 03 12.236786; 518 lines carry packed number 'O9834', 58 carry provisional stem 'K01O'; 0 lines are from Rubin (X05).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["249834"], "output_format": ["OBS80"]}`
@@ -406,6 +430,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0025 — JPL Horizons topocentric ephemeris for 249834 (2001 ON57) at 60 Rubin detection epochs (batch 1/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.610584+2461137.643771+2461137.665759+2461137.668009+2461137.668477+2461138.578782+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.569689+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461143.562409+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.530153+2461151.530712+2461151.531271+2461151.534926%27>
 - **Query parameters:** `{"COMMAND": "249834", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461135.499106 2461135.499575 2461135.502393 2461135.502860 2461135.542007 2461136.519937 2461136.520405 2461136.522893 2461136.523360 2461136.655349 2461137.570352 2461137.570818 2461137.573307 2461137.573781 2461137.607132 2461137.607620 2461137.610117 2461137.610584 2461137.643771 2461137.665759 2461137.668009 2461137.668477 2461138.578782 2461138.579249 2461140.578608 2461140.579073 2461140.580841 2461140.581307 2461141.572401 2461141.574722 2461141.575195 2461141.624841 2461141.625313 2461141.671771 2461141.672242 2461142.567251 2461142.569689 2461142.570154 2461143.554201 2461143.554664 2461143.556432 246…`
@@ -421,6 +446,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0026 — JPL Horizons topocentric ephemeris for 249834 (2001 ON57) at 38 Rubin detection epochs (batch 2/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27249834%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461152.583180+2461152.585090+2461152.585562+2461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.565776+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461177.486894+2461178.501735+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.499208%27>
 - **Query parameters:** `{"COMMAND": "249834", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461152.583180 2461152.585090 2461152.585562 2461160.505674 2461160.506151 2461160.507963 2461160.508437 2461160.569792 2461160.570261 2461160.572103 2461160.572570 2461161.590614 2461161.591085 2461161.593001 2461161.593484 2461162.565776 2461162.569513 2461172.501880 2461172.502342 2461172.504223 2461172.504689 2461173.480362 2461173.480832 2461173.487439 2461173.487902 2461177.486414 2461177.486894 2461178.501735 2461178.504696 2461179.480135 2461179.480768 2461179.482788 2461179.483255 2461180.469627 2461180.481979 2461180.491217 2461180.491683 2461180.499208'", "note": "JD_UTC = midpointMjdTai + 2400000.5 …`
@@ -436,6 +462,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0027 — Fink SSoFT per-object row for 2001 TB192 (252444): H_r = 15.7617973884 ± 0.7413972003, G_r = 0.223095365, chi2red = 91.8784644633, n_obs = 98.0, phase 12.5784063339–18.1629981995 deg, mean_astrometry = 0.028237326 arcsec, version 202612.
 
 - **Source:** Fink/LSST Solar System Object Fink Table (SSoFT) — Fink/LSST SSoFT (Fink broker)
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/ssoft>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/ssoft?output-format=json&columns=sso_name%2Csso_number%2Cdesignation%2Clast_jd%2CH_u%2CH_g%2CH_r%2CH_i%2CH_z%2CH_y%2Cerr_H_r%2CG_r%2CG_g%2Cerr_G_r%2Cn_obs%2Cn_days%2Cmin_phase%2Cmax_phase%2Cchi2red%2Crms%2Cmedian_error_phot%2Cmean_astrometry%2Cstd_astrometry%2Cfit%2Cstatus%2Cversion&sso_name=2001+TB192>
 - **Query parameters:** `{"sso_name": "2001 TB192", "columns": "sso_name,sso_number,designation,last_jd,H_u,H_g,H_r,H_i,H_z,H_y,err_H_r,G_r,G_g,err_G_r,n_obs,n_days,min_phase,max_phase,chi2red,rms,median_error_phot,mean_astrometry,std_astrometry,fit,status,version", "output-format": "json"}`
@@ -451,6 +478,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0028 — Fink /api/v1/sso returns 98 Rubin difference-imaging detections for 2001 TB192 (252444) in bands {'g': 24, 'i': 25, 'r': 23, 'u': 2, 'z': 24} over MJD 61135.00–61180.00 (45.0 d); psfFlux used (r:psfFlux), median magnitude error 0.027 mag, phase angle 12.58–18.16 deg.
 
 - **Source:** Fink/LSST Solar System Object light curves — Fink/LSST SSO endpoint; Rubin Solar System Processing
+- **Citations for this data/source:** [Moller et al. 2021](https://doi.org/10.1093/mnras/staa3602); [Rubin Observatory 2026 (alert packets)](https://doi.org/10.71929/rubin/3020139); [Fink/LSST API](https://api.lsst.fink-portal.org/)
 - **Landing page:** <https://api.lsst.fink-portal.org/api/v1/sso>
 - **Exact query / download URL:** <https://api.lsst.fink-portal.org/api/v1/sso?n_or_d=2001+TB192&output-format=json>
 - **Query parameters:** `{"n_or_d": "2001 TB192", "output-format": "json"}`
@@ -466,6 +494,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0029 — JPL SBDB: 252444 (2001 TB192) is a Main-belt Asteroid (orbit solution 34) with a = 2.76 au, e = 0.181, i = 7.73 deg, absolute magnitude H = 15.88 mag, diameter = 2.002 km, albedo = 0.305; 830 observations used, orbit RMS 0.49 arcsec, arc 8922.0 d.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=252444&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "252444", "phys-par": 1, "ca-data": 1}`
@@ -481,6 +510,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0030 — MPC get-obs returns 850 archived OBS80 observations for 252444 (2001 TB192) from 23 observatories spanning 2001 10 14.32841 to 2026 04 19.311641; 850 lines carry packed number 'P2444', 162 carry provisional stem 'K01T'; 0 lines are from Rubin (X05).
 
 - **Source:** Minor Planet Center (IAU) — Minor Planet Center (IAU), https://www.minorplanetcenter.net/
+- **Citations for this data/source:** [Minor Planet Center](https://www.minorplanetcenter.net/)
 - **Landing page:** <https://www.minorplanetcenter.net/>
 - **Exact query / download URL:** <https://data.minorplanetcenter.net/api/get-obs>
 - **Query parameters:** `{"desigs": ["252444"], "output_format": ["OBS80"]}`
@@ -496,6 +526,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0031 — JPL Horizons topocentric ephemeris for 252444 (2001 TB192) at 60 Rubin detection epochs (batch 1/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461135.499106+2461135.499575+2461135.502393+2461135.502860+2461135.542007+2461136.519937+2461136.520405+2461136.522893+2461136.523360+2461136.655349+2461137.570352+2461137.570818+2461137.573307+2461137.573781+2461137.607132+2461137.607620+2461137.610117+2461137.665759+2461137.668009+2461137.668477+2461138.575896+2461138.579249+2461140.578608+2461140.579073+2461140.580841+2461140.581307+2461141.572401+2461141.574722+2461141.575195+2461141.624841+2461141.625313+2461141.671771+2461141.672242+2461142.567251+2461142.570154+2461143.554201+2461143.554664+2461143.556432+2461143.556896+2461144.560090+2461144.565533+2461144.565999+2461144.567945+2461144.592619+2461145.625832+2461145.626296+2461145.633209+2461145.633674+2461146.580392+2461146.591951+2461151.527742+2461151.528208+2461151.531830+2461151.532386+2461151.534926+2461151.535392+2461152.582715+2461152.583180+2461152.585090+2461152.585562%27>
 - **Query parameters:** `{"COMMAND": "252444", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461135.499106 2461135.499575 2461135.502393 2461135.502860 2461135.542007 2461136.519937 2461136.520405 2461136.522893 2461136.523360 2461136.655349 2461137.570352 2461137.570818 2461137.573307 2461137.573781 2461137.607132 2461137.607620 2461137.610117 2461137.665759 2461137.668009 2461137.668477 2461138.575896 2461138.579249 2461140.578608 2461140.579073 2461140.580841 2461140.581307 2461141.572401 2461141.574722 2461141.575195 2461141.624841 2461141.625313 2461141.671771 2461141.672242 2461142.567251 2461142.570154 2461143.554201 2461143.554664 2461143.556432 2461143.556896 2461144.560090 2461144.565533 246…`
@@ -511,6 +542,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-RUBIN-0032 — JPL Horizons topocentric ephemeris for 252444 (2001 TB192) at 38 Rubin detection epochs (batch 2/2, MJD_TAI→JD_UTC minus 37 s): RA/Dec (ICRF astrometric), observer range delta, and S-T-O phase angle, observed from site X05 (Simonyi Survey Telescope, Rubin Observatory).
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27252444%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27X05%40399%27&START_TIME=%272026-04-03%27&STOP_TIME=%272026-05-21%27&STEP_SIZE=%2710+d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27&TLIST=%272461160.505674+2461160.506151+2461160.507963+2461160.508437+2461160.569792+2461160.570261+2461160.572103+2461160.572570+2461161.590614+2461161.591085+2461161.593001+2461161.593484+2461162.563925+2461162.565776+2461162.567634+2461162.569513+2461172.501880+2461172.502342+2461172.504223+2461172.504689+2461173.480362+2461173.480832+2461173.487439+2461173.487902+2461177.486414+2461178.501735+2461178.504214+2461178.504696+2461179.480135+2461179.480768+2461179.482788+2461179.483255+2461180.469627+2461180.481979+2461180.491217+2461180.491683+2461180.498732+2461180.499208%27>
 - **Query parameters:** `{"COMMAND": "252444", "CENTER": "X05@399", "QUANTITIES": "1,20,24", "TLIST": "'2461160.505674 2461160.506151 2461160.507963 2461160.508437 2461160.569792 2461160.570261 2461160.572103 2461160.572570 2461161.590614 2461161.591085 2461161.593001 2461161.593484 2461162.563925 2461162.565776 2461162.567634 2461162.569513 2461172.501880 2461172.502342 2461172.504223 2461172.504689 2461173.480362 2461173.480832 2461173.487439 2461173.487902 2461177.486414 2461178.501735 2461178.504214 2461178.504696 2461179.480135 2461179.480768 2461179.482788 2461179.483255 2461180.469627 2461180.481979 2461180.491217 2461180.491683 2461180.498732 2461180.499208'", "note": "JD_UTC = midpointMjdTai + 2400000.5 …`

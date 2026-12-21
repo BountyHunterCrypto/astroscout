@@ -2,7 +2,7 @@
   "project": "legacysurvey_asteroids",
   "title": "Legacy Survey DR10 known-object cross-match and imaging triage — WASP-39 host and (433) Eros archival search",
   "run_dir": "runs/legacysurvey_asteroids/20261221T095826Z",
-  "generated_at_utc": "2026-12-21T10:07:12Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "summary": "**Part A - WASP-39.** The Legacy Survey DR10 Tractor catalog contains the host of WASP-39 b as ls_id 10995442468783549 in brick 2174m035, 0.009 arcsec from the NASA Exoplanet Archive position, with Tractor mag_g/r/i/z = 12.489/12.010/11.889/11.887. It is exactly Gaia DR3 source 3643098875168270592 (separation ~1e-10 arcsec in the x1p5 table; the Tractor row carries Gaia astrometry), Gaia G = 11.881, parallax 4.643 +/- 0.014 mas, RUWE 1.059. The host is saturated and mostly masked in the DR10 coadds (fracmasked_r = 0.96, rchisq_r = 28.7; the cutout's masked core is filled with 10 nanomaggies), so its Tractor magnitudes are approximate. Only 4 Tractor neighbours lie within 15 arcsec (closest at 7.18 arcsec, r = 21.78); their combined r-band flux is 1.49e-04 of the host's, so blend dilution of the 2.3435 % transit depth is negligible (correction factor 1.000149).\n\n**Part B - (433) Eros.** Horizons predicts that Eros crossed 30 DR10 bricks during the compact 2016-Jan-01 00:00 to 2016-Mar-11 00:00 window. Four crossed bricks with Tractor data were tested (0169m290, 0182m295, 0190m280, 0198m262): all four had coadd coverage bracketing the 2016 crossings, but reconstructing the actual contributing-exposure epochs from Tractor mjd_min/mjd_max values shows that the nearest visit was 145-547 days away from each crossing. Eros was predicted at V = 13.75-13.98 mag there, about 11.2 mag brighter than the DR10 r-band 5-sigma point-source depth (25.15-25.53 mag). Cutouts at all crossing positions show no source consistent with Eros (the nearest detections are faint background objects or none); the result is a **non-detection explained by the absence of contemporaneous exposures**. This is a known-object triage, not a discovery claim.",
   "sections": [
     {
@@ -117,6 +117,378 @@
     "Expected asteroid magnitudes use the rotation-averaged HG system with SBDB H = 10.4, G = 0.46 (V band); Eros's 5.27 h rotation, elongated shape (~0.5-1 mag) and the V-to-r colour term are not modelled. The ~11 mag gap to the survey depth makes these effects irrelevant to the verdicts.",
     "4 cutout requests (the mjd_max positions of all four bricks, near RA 4.5 deg, Dec +62.3 deg) have no DR10 coverage and return HTTP 500; they are recorded as 'cutout unavailable' with the raw error page as evidence. Data Lab TAP is intermittently overloaded (JDBC pool timeouts); a cached ERROR VOTable is purged before retrying, and if all live attempts fail the wrapper falls back to a previously cached valid VOTable (marked from_cache with the failure as stale_reason) or logs and skips the step."
   ],
+  "reproduction": [
+    "`python projects/legacysurvey_asteroids/run.py` (add `--offline` to reuse the HTTP cache without network access; `--run-id ID` to name the run).",
+    "`python -m pytest projects/legacysurvey_asteroids/tests -q` runs the synthetic unit tests (WCS round-trip, source detection, AB magnitudes, HG phase curve, separations, track/brick crossing, verdict logic) plus optional tests on cached real responses.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "legacysurvey_asteroids",
+    "data": [
+      {
+        "key": "legacy_dey2019",
+        "short": "Dey et al. 2019",
+        "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+        "year": 2019,
+        "title": "Overview of the DESI Legacy Imaging Surveys",
+        "venue": "The Astronomical Journal 157, 168",
+        "doi": "10.3847/1538-3881/ab089d",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-3881/ab089d"
+      },
+      {
+        "key": "legacysurvey_dr10",
+        "short": "Legacy Survey DR10",
+        "authors": "Legacy Surveys project",
+        "year": 2023,
+        "title": "DESI Legacy Imaging Surveys Data Release 10 (griz imaging, Tractor catalogs, viewer and cutout service)",
+        "venue": "Data release: https://www.legacysurvey.org/dr10/description/",
+        "doi": null,
+        "url": "https://www.legacysurvey.org/dr10/description/",
+        "type": "data",
+        "verified_via": "official data release page (no DOI)",
+        "note": null,
+        "link": "https://www.legacysurvey.org/dr10/description/"
+      },
+      {
+        "key": "datalab",
+        "short": "NOIRLab Astro Data Lab",
+        "authors": "NOIRLab Astro Data Lab",
+        "year": 2026,
+        "title": "NOIRLab Astro Data Lab TAP service (Legacy Survey DR10 tables and cross-matches)",
+        "venue": "Service: https://datalab.noirlab.edu/",
+        "doi": null,
+        "url": "https://datalab.noirlab.edu/",
+        "type": "archive",
+        "verified_via": "official service page (no DOI)",
+        "note": null,
+        "link": "https://datalab.noirlab.edu/"
+      },
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "key": "jpl_sbdb",
+        "short": "JPL Small-Body Database",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+        "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "key": "jpl_horizons",
+        "short": "JPL Horizons",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Horizons ephemeris system and API",
+        "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/horizons/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/horizons/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "WASP-39 host identified in Legacy Survey DR10 and cross-matched with Gaia DR3",
+        "refs": [
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "legacysurvey_dr10",
+            "short": "Legacy Survey DR10",
+            "authors": "Legacy Surveys project",
+            "year": 2023,
+            "title": "DESI Legacy Imaging Surveys Data Release 10 (griz imaging, Tractor catalogs, viewer and cutout service)",
+            "venue": "Data release: https://www.legacysurvey.org/dr10/description/",
+            "doi": null,
+            "url": "https://www.legacysurvey.org/dr10/description/",
+            "type": "data",
+            "verified_via": "official data release page (no DOI)",
+            "note": null,
+            "link": "https://www.legacysurvey.org/dr10/description/"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "wasp39b_faedi2011",
+            "short": "Faedi et al. 2011",
+            "authors": "Faedi, F., Barros, S. C. C., Anderson, D. R., et al.",
+            "year": 2011,
+            "title": "WASP-39b: a highly inflated Saturn-mass planet orbiting a late G-type star",
+            "venue": "Astronomy & Astrophysics 531, A40",
+            "doi": "10.1051/0004-6361/201116671",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/201116671"
+          }
+        ]
+      },
+      {
+        "claim": "Tractor photometry and blend/dilution analysis around the saturated host",
+        "refs": [
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "tractor_ascl",
+            "short": "Lang et al. 2016 (Tractor)",
+            "authors": "Lang, D., Hogg, D. W., & Mykytyn, D.",
+            "year": 2016,
+            "title": "The Tractor: Probabilistic astronomical source detection and measurement",
+            "venue": "Astrophysics Source Code Library, ascl:1604.008",
+            "doi": null,
+            "url": "https://ascl.net/1604.008",
+            "type": "software",
+            "verified_via": "ASCL record (no DOI)",
+            "note": null,
+            "link": "https://ascl.net/1604.008"
+          }
+        ]
+      },
+      {
+        "claim": "Asteroid ephemeris triage across DR10 bricks; coadd non-detection explained by exposure epochs",
+        "refs": [
+          {
+            "key": "jpl_horizons",
+            "short": "JPL Horizons",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Horizons ephemeris system and API",
+            "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          },
+          {
+            "key": "jpl_sbdb",
+            "short": "JPL Small-Body Database",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches",
+            "venue": "Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+          },
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "hg_bowell1989",
+            "short": "Bowell et al. 1989",
+            "authors": "Bowell, E., Hapke, B., Domingue, D., et al.",
+            "year": 1989,
+            "title": "Application of photometric models to asteroids",
+            "venue": "Asteroids II (eds. Binzel, Gehrels & Matthews), University of Arizona Press, pp. 524-556",
+            "doi": null,
+            "url": "https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B",
+            "type": "paper",
+            "verified_via": "ADS bibcode 1989aste.conf..524B (no DOI)",
+            "note": null,
+            "link": "https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B"
+          }
+        ]
+      },
+      {
+        "claim": "Saturation/masking caveat for bright stars in Tractor magnitudes",
+        "refs": [
+          {
+            "key": "legacy_dey2019",
+            "short": "Dey et al. 2019",
+            "authors": "Dey, A., Schlegel, D. J., Lang, D., et al.",
+            "year": 2019,
+            "title": "Overview of the DESI Legacy Imaging Surveys",
+            "venue": "The Astronomical Journal 157, 168",
+            "doi": "10.3847/1538-3881/ab089d",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ab089d"
+          },
+          {
+            "key": "legacysurvey_dr10",
+            "short": "Legacy Survey DR10",
+            "authors": "Legacy Surveys project",
+            "year": 2023,
+            "title": "DESI Legacy Imaging Surveys Data Release 10 (griz imaging, Tractor catalogs, viewer and cutout service)",
+            "venue": "Data release: https://www.legacysurvey.org/dr10/description/",
+            "doi": null,
+            "url": "https://www.legacysurvey.org/dr10/description/",
+            "type": "data",
+            "verified_via": "official data release page (no DOI)",
+            "note": null,
+            "link": "https://www.legacysurvey.org/dr10/description/"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "legacy_dey2019",
+      "legacysurvey_dr10",
+      "datalab",
+      "gaia_dr3_2023",
+      "nasa_exoplanet_archive",
+      "jpl_sbdb",
+      "jpl_horizons",
+      "wasp39b_faedi2011",
+      "tractor_ascl",
+      "hg_bowell1989",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "datalab",

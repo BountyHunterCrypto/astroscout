@@ -6,6 +6,7 @@ import shutil
 from pathlib import Path
 from typing import Any
 
+from .citations import project_citations, project_citations_markdown
 from .config import REPORTS_DIR, ROOT, ensure_dir, rel, utc_now
 from .evidence import EvidenceStore
 from .provenance import SOURCES, sources_markdown
@@ -86,6 +87,8 @@ class ReportBuilder:
             lines += ["## Limitations and caveats", ""]
             lines += [f"- {x}" for x in self.limitations_list]
             lines.append("")
+        pc = project_citations(self.project)
+        lines += ["## Citations for data used and conclusions made", "", project_citations_markdown(self.project), ""]
         lines += ["## Sources and further reading", "", sources_markdown(used_keys) or "_No external sources cited._", ""]
         lines += ["## Reproducibility", "",
                   "All raw responses are cached under `data/cache/<project>/` and copied byte-for-byte into "
@@ -112,6 +115,8 @@ class ReportBuilder:
             "sections": self.sections,
             "findings": {"headers": self.findings_headers, "rows": to_jsonable(self.findings_rows)},
             "limitations": self.limitations_list,
+            "reproduction": self.repro_steps,
+            "citations": pc,
             "sources": [SOURCES[k].as_dict() for k in sorted(used_keys) if k in SOURCES],
             "evidence_count": len(self.evidence.records),
             "results": to_jsonable(results or {}),

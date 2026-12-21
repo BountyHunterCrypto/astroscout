@@ -1,6 +1,6 @@
 # Hipparcos-Gaia proper-motion anomaly screening of known exoplanet hosts
 
-**Project:** `hipparcos_astrometry` · **Run:** `runs/hipparcos_astrometry/20261221T100903Z` · **Generated (UTC):** 2026-12-21T10:09:47Z
+**Project:** `hipparcos_astrometry` · **Run:** `runs/hipparcos_astrometry/20261221T100903Z` · **Generated (UTC):** 2026-12-21T14:53:25Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -181,6 +181,39 @@ Values are in mas/yr for proper motions and σ for significances; χ_2D columns 
 - NASA Exoplanet Archive parameters (masses, periods, eccentricities, semi-major axes, stellar masses) are literature composites and pl_bmasse is m sin i for RV planets; K and a_char estimates assume circular/edge-on orbits and are order-of-magnitude scales only.
 - No new planet or companion is discovered; all hosts are known exoplanet systems and every flagged acceleration is interpreted alongside the already-known companions.
 
+## Citations for data used and conclusions made
+
+This section ties the data used and the conclusions drawn in this report to the literature and data archives. Every evidence item in the register above also carries its own citations; DOIs were resolved against OpenAlex/DataCite on 2026-12-21 (entries without a DOI cite the official archive or record).
+
+### Data used
+
+| Reference | What it provides | DOI / URL |
+| --- | --- | --- |
+| van Leeuwen, F. (2007). *Validation of the new Hipparcos reduction*. Astronomy & Astrophysics 474, 653 | paper | [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357) |
+| ESA (1997). *The Hipparcos and Tycho Catalogues*. ESA Special Publication SP-1200 | data | [link](https://www.cosmos.esa.int/web/hipparcos) |
+| Ochsenbein, F., Bauer, P., & Marcout, J. (2000). *The VizieR database of astronomical catalogues*. Astronomy & Astrophysics Supplement Series 143, 23 | paper | [10.1051/aas:2000169](https://doi.org/10.1051/aas:2000169) |
+| Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al. (2023). *Gaia Data Release 3: Summary of the content and survey properties*. Astronomy & Astrophysics 674, A1 | paper | [10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940) |
+| Lindegren, L., Klioner, S. A., Hernandez, J., et al. (2021). *Gaia Early Data Release 3: The astrometric solution*. Astronomy & Astrophysics 649, A2 | paper | [10.1051/0004-6361/202039709](https://doi.org/10.1051/0004-6361/202039709) |
+| NASA Exoplanet Archive (Caltech/IPAC) (2026). *NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)*. Archive: https://exoplanetarchive.ipac.caltech.edu/ | archive | [link](https://exoplanetarchive.ipac.caltech.edu/) |
+
+### Citations for conclusions and methods
+
+| Conclusion / method in this report | Supporting citation(s) |
+| --- | --- |
+| Proper-motion anomaly method (Hipparcos-Gaia long baseline vs instantaneous proper motions) | Brandt 2021 ([10.3847/1538-4365/abf93c](https://doi.org/10.3847/1538-4365/abf93c)); Kervella et al. 2019 ([10.1051/0004-6361/201834371](https://doi.org/10.1051/0004-6361/201834371)) |
+| Hipparcos-2 / Gaia DR3 epoch propagation and cross-match via hipparcos2_best_neighbour | van Leeuwen 2007 ([10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)); Gaia Collaboration 2023 (DR3) ([10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)); Lindegren et al. 2021 ([10.1051/0004-6361/202039709](https://doi.org/10.1051/0004-6361/202039709)) |
+| Acceleration candidates interpreted alongside known companions (screening, not planet detection) | Brandt 2021 ([10.3847/1538-4365/abf93c](https://doi.org/10.3847/1538-4365/abf93c)); NASA Exoplanet Archive ([link](https://exoplanetarchive.ipac.caltech.edu/)) |
+| Catalogue access through VizieR (Hipparcos-2, I/311/hip2) | Ochsenbein et al. 2000 ([10.1051/aas:2000169](https://doi.org/10.1051/aas:2000169)); van Leeuwen 2007 ([10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)) |
+
+### Software
+
+- Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. (2022). *The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*. The Astrophysical Journal 935, 167. [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. Nature 585, 357. [10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
+- Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). *SciPy 1.0: fundamental algorithms for scientific computing in Python*. Nature Methods 17, 261. [10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2)
+- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment*. Computing in Science & Engineering 9, 90. [10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+
+Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/references.bib`, `docs/references.json`.
+
 ## Sources and further reading
 
 - **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)** — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP) · API: `https://exoplanetarchive.ipac.caltech.edu/TAP/sync`
@@ -210,6 +243,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0001 — NASA Exoplanet Archive pscomppars returns 932 confirmed-planet rows for 678 distinct hosts with sy_vmag < 9.5 and discoverymethod in (Radial Velocity, Imaging); all 15 pre-selected hosts are present, with V from 1.13 to 9.06 mag.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+hostname%2C+pl_name%2C+ra%2C+dec%2C+pl_orbper%2C+pl_orbeccen%2C+pl_rade%2C+pl_bmasse%2C+pl_orbsmax%2C+sy_vmag%2C+sy_pnum%2C+discoverymethod%2C+st_mass+from+pscomppars+where+sy_vmag+%3C+9.5+and+discoverymethod+in+%28%27Radial+Velocity%27%2C%27Imaging%27%29+order+by+sy_vmag+asc&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select hostname, pl_name, ra, dec, pl_orbper, pl_orbeccen, pl_rade, pl_bmasse, pl_orbsmax, sy_vmag, sy_pnum, discoverymethod, st_mass from pscomppars where sy_vmag < 9.5 and discoverymethod in ('Radial Velocity','Imaging') order by sy_vmag asc"}`
@@ -226,6 +260,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=344.367540+%2B20.769096&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "344.367540 +20.769096", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -242,6 +277,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=24.198353+%2B41.403815&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "24.198353 +41.403815", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -258,6 +294,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=206.813459+%2B17.457165&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "206.813459 +17.457165", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -274,6 +311,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=133.146837+%2B28.329815&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "133.146837 +28.329815", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -290,6 +328,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=330.795022+%2B18.884242&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "330.795022 +18.884242", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -306,6 +345,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=300.182122+%2B22.709776&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "300.182122 +22.709776", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -322,6 +362,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=354.835823+%2B77.633101&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "354.835823 +77.633101", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -338,6 +379,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=231.232323+%2B58.966140&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "231.232323 +58.966140", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -354,6 +396,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=84.299280+-80.464604&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "84.299280 -80.464604", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -370,6 +413,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=140.656950+%2B50.603776&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "140.656950 +50.603776", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -386,6 +430,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=326.341687+-12.783352&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "326.341687 -12.783352", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -402,6 +447,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=86.821234+-51.066148&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "86.821234 -51.066148", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -418,6 +464,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=346.870149+%2B21.134038&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "346.870149 +21.134038", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -434,6 +481,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=53.228431+-9.458172&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "53.228431 -9.458172", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -450,6 +498,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Hipparcos-2 catalogue (van Leeuwen 2007), VizieR I/311/hip2 — van Leeuwen, F. 2007, A&A 474, 653, 'Validation of the new Hipparcos reduction'
 - **DOI:** [10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+- **Citations for this data/source:** [van Leeuwen 2007](https://doi.org/10.1051/0004-6361:20078357); [Ochsenbein et al. 2000](https://doi.org/10.1051/aas:2000169)
 - **Landing page:** <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/311/hip2>
 - **Exact query / download URL:** <https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F311%2Fhip2&-c=116.328824+%2B28.026127&-c.rs=60&-out=HIP%2CRArad%2CDErad%2Ce_RArad%2Ce_DErad%2CPlx%2Ce_Plx%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CHpmag%2CB-V&-out.max=10>
 - **Query parameters:** `{"-source": "I/311/hip2", "-c": "116.328824 +28.026127", "-c.rs": "60", "-out": "HIP,RArad,DErad,e_RArad,e_DErad,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,Hpmag,B-V", "-out.max": "10"}`
@@ -465,6 +514,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0017 — Gaia DR3 gaiadr3.hipparcos2_best_neighbour returns 11 rows for 15 Hipparcos-2 stars (11 of 15 hosts linked canonically); no best-neighbour row exists for gam Cep (HIP 116727), HR 8799 (HIP 114189), eps Eri (HIP 16537), HD 62509 (HIP 37826).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+original_ext_source_id%2C+angular_distance%2C+number_of_neighbours%2C+xm_flag+FROM+gaiadr3.hipparcos2_best_neighbour+WHERE+original_ext_source_id+IN+%287513%2C16537%2C26394%2C27321%2C37826%2C43587%2C45982%2C67275%2C75458%2C98505%2C107412%2C108859%2C113357%2C114189%2C116727%29>
 - **Query parameters:** `{"table": "gaiadr3.hipparcos2_best_neighbour", "ADQL": "SELECT source_id, original_ext_source_id, angular_distance, number_of_neighbours, xm_flag FROM gaiadr3.hipparcos2_best_neighbour WHERE original_ext_source_id IN (7513,16537,26394,27321,37826,43587,45982,67275,75458,98505,107412,108859,113357,114189,116727)"}`
@@ -480,6 +530,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0018 — No hipparcos2_best_neighbour row for gam Cep (HIP 116727); a Gaia DR3 gaia_source cone search (radius 5 arcsec) at the Hipparcos position propagated to J2016.0 (RA 354.83589, Dec +77.63284 deg) returns 1 source(s), 1 with a five-parameter solution. The nearest is Gaia DR3 2281778105594488192 at 1.039 arcsec (G = 2.94, RUWE = 3.21); accepted as a fallback link (acceptance radius 2 arcsec).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+phot_g_mean_mag%2C+radial_velocity+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+354.835886%2C+77.632837%2C+0.001389%29%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 354.835886, 77.632837, 0.001389))", "purpose": "cone-search fallback for missing best-neighbour"}`
@@ -495,6 +546,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0019 — No hipparcos2_best_neighbour row for HR 8799 (HIP 114189); a Gaia DR3 gaia_source cone search (radius 5 arcsec) at the Hipparcos position propagated to J2016.0 (RA 346.87016, Dec +21.13403 deg) returns 1 source(s), 1 with a five-parameter solution. The nearest is Gaia DR3 2832463659640297472 at 0.015 arcsec (G = 5.91, RUWE = 1.47); accepted as a fallback link (acceptance radius 2 arcsec).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+phot_g_mean_mag%2C+radial_velocity+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+346.870160%2C+21.134031%2C+0.001389%29%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 346.870160, 21.134031, 0.001389))", "purpose": "cone-search fallback for missing best-neighbour"}`
@@ -510,6 +562,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0020 — No hipparcos2_best_neighbour row for eps Eri (HIP 16537); a Gaia DR3 gaia_source cone search (radius 5 arcsec) at the Hipparcos position propagated to J2016.0 (RA 53.22829, Dec -9.45817 deg) returns 1 source(s), 1 with a five-parameter solution. The nearest is Gaia DR3 5164707970261890560 at 0.014 arcsec (G = 3.47, RUWE = 2.72); accepted as a fallback link (acceptance radius 2 arcsec).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+phot_g_mean_mag%2C+radial_velocity+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+53.228294%2C+-9.458172%2C+0.001389%29%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 53.228294, -9.458172, 0.001389))", "purpose": "cone-search fallback for missing best-neighbour"}`
@@ -525,6 +578,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0021 — No hipparcos2_best_neighbour row for HD 62509 (HIP 37826); a Gaia DR3 gaia_source cone search (radius 5 arcsec) at the propagated Hipparcos position (RA 116.32580, Dec +28.02600 deg) returns 0 source(s), none with a five-parameter astrometric solution; no Gaia link is adopted.
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+phot_g_mean_mag%2C+radial_velocity+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+116.325803%2C+28.025995%2C+0.001389%29%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 116.325803, 28.025995, 0.001389))", "purpose": "cone-search fallback for missing best-neighbour"}`
@@ -540,6 +594,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-HIP-0022 — Gaia DR3 gaiadr3.gaia_source returns five-parameter astrometry, photometry and quality indicators for 14 of 14 linked sources (epoch J2016.0): positions, parallaxes, proper motions and their errors, RUWE, G magnitude and radial velocities where available.
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+phot_g_mean_mag%2C+radial_velocity+FROM+gaiadr3.gaia_source+WHERE+source_id+IN+%28348020482735930112%2C704967037090946688%2C1019003226022657920%2C1244571953471006720%2C1614731957531452544%2C1779546757669063552%2C1827242816201846144%2C2281778105594488192%2C2832463659640297472%2C2835207319109249920%2C4623036865373793408%2C4792774797545800832%2C5164707970261890560%2C6843672087120107264%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity FROM gaiadr3.gaia_source WHERE source_id IN (348020482735930112,704967037090946688,1019003226022657920,1244571953471006720,1614731957531452544,1779546757669063552,1827242816201846144,2281778105594488192,2832463659640297472,2835207319109249920,4623036865373793408,4792774797545800832,5164707970261890560,6843672087120107264)"}`

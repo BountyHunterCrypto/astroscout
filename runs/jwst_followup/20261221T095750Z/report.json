@@ -2,7 +2,7 @@
   "project": "jwst_followup",
   "title": "JWST exoplanet atmosphere follow-up — the 4.3 μm CO2 band in the transmission spectrum of WASP-39 b (ERS programme 1366, NIRSpec PRISM)",
   "run_dir": "runs/jwst_followup/20261221T095750Z",
-  "generated_at_utc": "2026-12-21T09:57:56Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "summary": "Four published reductions of the JWST NIRSpec PRISM transmission spectrum of the known hot Jupiter **WASP-39 b** (Zenodo 6959427; ERS programme 1366) all show a ~1,000 ppm absorption bump at **4.2-4.4 μm**. In the combined spectrum the CO2 band depth is **1,035 ± 61 ppm** above the adjacent continuum (3.9-4.1 + 4.5-4.7 μm), a **17.0σ** excess with the conservative correlated-reduction error; the individual reductions give 920-1052 ppm (14.3-19.7σ). A published remove-one-gas model comparison on the FIREFLY reduction over 3.7-4.9 μm gives **χ² = 85.02** for the full ScCHIMERA model versus **χ² = 873.24** for the same model without CO2 (N = 51): **Δχ² = 788.2 (≈28.1σ), ΔBIC = 788.2**, strongly preferring the model that contains CO2. Over the full PRISM range the full model has χ²/N = 1.29 (reproducing the published header value 1.29) versus χ² = 911.7 for no-CO2 (Δχ² = 789.1). Two negative-control windows show no comparable excess (-91 ± 98 ppm, -0.9σ at 4.95-5.15 μm; +62 ± 44 ppm, +1.4σ at 3.50-3.70 μm). This is **atmospheric characterisation of a known planet** (discovered by SuperWASP), not a planet discovery, and the band-depth/model-comparison diagnostic is **not a full atmospheric retrieval**.",
   "sections": [
     {
@@ -116,6 +116,428 @@
     "**Archive and literature limits.** NASA Exoplanet Archive parameters are literature composites; MAST CAOM lists observations only and no large x1dints FITS files were downloaded; literature citations were not downloaded as full texts.",
     "**Characterisation, not discovery.** WASP-39 b was discovered by SuperWASP. This run reproduces and diagnoses a known atmospheric feature in public JWST data; it is not a planet or atmosphere discovery claim."
   ],
+  "reproduction": [
+    "`python -u projects/jwst_followup/run.py` from the astroscout workspace root (live queries; HTTP responses are cached under `data/cache/jwst_followup/`).",
+    "`python -u projects/jwst_followup/run.py --offline` re-runs the full analysis from cached HTTP responses without network access.",
+    "`python -m pytest projects/jwst_followup/tests -q` runs parser unit tests, synthetic CO2-bump injection tests, chi-square/BIC model-comparison tests and an optional cached real-data test.",
+    "Re-hash the stored evidence files with `EvidenceStore.verify()` (or `python scripts/verify_evidence.py` when the workspace script is present)."
+  ],
+  "citations": {
+    "project": "jwst_followup",
+    "data": [
+      {
+        "key": "jwst_gardner2006",
+        "short": "Gardner et al. 2006",
+        "authors": "Gardner, J. P., Mather, J. C., Clampin, M., et al.",
+        "year": 2006,
+        "title": "The James Webb Space Telescope",
+        "venue": "Space Science Reviews 123, 485",
+        "doi": "10.1007/s11214-006-8315-7",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1007/s11214-006-8315-7"
+      },
+      {
+        "key": "jwst_ers_bean2018",
+        "short": "Bean et al. 2018",
+        "authors": "Bean, J. L., Stevenson, K. B., Batalha, N. M., et al.",
+        "year": 2018,
+        "title": "The Transiting Exoplanet Community Early Release Science Program for JWST",
+        "venue": "Publications of the Astronomical Society of the Pacific 130, 114402",
+        "doi": "10.1088/1538-3873/aadbf3",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1088/1538-3873/aadbf3"
+      },
+      {
+        "key": "zenodo_6959427",
+        "short": "JWST ERS Team 2022 (Zenodo 6959427)",
+        "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+        "year": 2022,
+        "title": "Data & model products from 'Identification of carbon dioxide in an exoplanet atmosphere'",
+        "venue": "Zenodo dataset, record 6959427",
+        "doi": "10.5281/zenodo.6959427",
+        "url": null,
+        "type": "data",
+        "verified_via": "DataCite DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.5281/zenodo.6959427"
+      },
+      {
+        "key": "wasp39b_co2_2023",
+        "short": "JWST Transiting Exoplanet Community ERS Team 2023",
+        "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+        "year": 2023,
+        "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+        "venue": "Nature 614, 649",
+        "doi": "10.1038/s41586-022-05269-w",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-022-05269-w"
+      },
+      {
+        "key": "wasp39b_benchmark_carter2024",
+        "short": "Carter et al. 2024",
+        "authors": "Carter, A. L., May, E. M., Espinoza, N., et al.",
+        "year": 2024,
+        "title": "A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b",
+        "venue": "Nature Astronomy 8, 1008",
+        "doi": "10.1038/s41550-024-02292-x",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41550-024-02292-x"
+      },
+      {
+        "key": "zenodo_10161743",
+        "short": "Carter et al. 2024 (Zenodo 10161743)",
+        "authors": "Carter, A. L., May, E. M., Espinoza, N., et al.",
+        "year": 2024,
+        "title": "Products and Models for 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b'",
+        "venue": "Zenodo dataset, record 10161743 (1.7 GB; cited, not downloaded)",
+        "doi": "10.5281/zenodo.10161743",
+        "url": null,
+        "type": "data",
+        "verified_via": "DataCite DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.5281/zenodo.10161743"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "4.2-4.4 micron CO2 absorption band detected in the WASP-39 b NIRSpec PRISM transmission spectrum",
+        "refs": [
+          {
+            "key": "wasp39b_co2_2023",
+            "short": "JWST Transiting Exoplanet Community ERS Team 2023",
+            "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+            "year": 2023,
+            "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+            "venue": "Nature 614, 649",
+            "doi": "10.1038/s41586-022-05269-w",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05269-w"
+          },
+          {
+            "key": "wasp39b_prism_rustamkulov2023",
+            "short": "Rustamkulov et al. 2023",
+            "authors": "Rustamkulov, Z., Sing, D. K., Mukherjee, S., et al.",
+            "year": 2023,
+            "title": "Early Release Science of the exoplanet WASP-39b with JWST NIRSpec PRISM",
+            "venue": "Nature 614, 659",
+            "doi": "10.1038/s41586-022-05677-y",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05677-y"
+          },
+          {
+            "key": "zenodo_6959427",
+            "short": "JWST ERS Team 2022 (Zenodo 6959427)",
+            "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+            "year": 2022,
+            "title": "Data & model products from 'Identification of carbon dioxide in an exoplanet atmosphere'",
+            "venue": "Zenodo dataset, record 6959427",
+            "doi": "10.5281/zenodo.6959427",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.5281/zenodo.6959427"
+          }
+        ]
+      },
+      {
+        "claim": "Full ScCHIMERA model preferred over the no-CO2 model (Delta chi2 / BIC)",
+        "refs": [
+          {
+            "key": "wasp39b_co2_2023",
+            "short": "JWST Transiting Exoplanet Community ERS Team 2023",
+            "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+            "year": 2023,
+            "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+            "venue": "Nature 614, 649",
+            "doi": "10.1038/s41586-022-05269-w",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05269-w"
+          },
+          {
+            "key": "zenodo_6959427",
+            "short": "JWST ERS Team 2022 (Zenodo 6959427)",
+            "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+            "year": 2022,
+            "title": "Data & model products from 'Identification of carbon dioxide in an exoplanet atmosphere'",
+            "venue": "Zenodo dataset, record 6959427",
+            "doi": "10.5281/zenodo.6959427",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.5281/zenodo.6959427"
+          }
+        ]
+      },
+      {
+        "claim": "Consistency across independent reductions and comparison with the four-instrument benchmark",
+        "refs": [
+          {
+            "key": "wasp39b_benchmark_carter2024",
+            "short": "Carter et al. 2024",
+            "authors": "Carter, A. L., May, E. M., Espinoza, N., et al.",
+            "year": 2024,
+            "title": "A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b",
+            "venue": "Nature Astronomy 8, 1008",
+            "doi": "10.1038/s41550-024-02292-x",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41550-024-02292-x"
+          },
+          {
+            "key": "wasp39b_niriss_feinstein2023",
+            "short": "Feinstein et al. 2023",
+            "authors": "Feinstein, A. D., Radica, M., Welbanks, L., et al.",
+            "year": 2023,
+            "title": "Early Release Science of the exoplanet WASP-39b with JWST NIRISS",
+            "venue": "Nature 614, 670",
+            "doi": "10.1038/s41586-022-05674-1",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05674-1"
+          },
+          {
+            "key": "wasp39b_g395h_alderson2023",
+            "short": "Alderson et al. 2023",
+            "authors": "Alderson, L., Wakeford, H. R., Alam, M. K., et al.",
+            "year": 2023,
+            "title": "Early Release Science of the exoplanet WASP-39b with JWST NIRSpec G395H",
+            "venue": "Nature 614, 664",
+            "doi": "10.1038/s41586-022-05591-3",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05591-3"
+          },
+          {
+            "key": "wasp39b_nircam_ahrer2023",
+            "short": "Ahrer et al. 2023",
+            "authors": "Ahrer, E.-M., Stevenson, K. B., Mansfield, M., et al.",
+            "year": 2023,
+            "title": "Early Release Science of the exoplanet WASP-39b with JWST NIRCam",
+            "venue": "Nature 614, 653",
+            "doi": "10.1038/s41586-022-05590-4",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05590-4"
+          },
+          {
+            "key": "zenodo_10161743",
+            "short": "Carter et al. 2024 (Zenodo 10161743)",
+            "authors": "Carter, A. L., May, E. M., Espinoza, N., et al.",
+            "year": 2024,
+            "title": "Products and Models for 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b'",
+            "venue": "Zenodo dataset, record 10161743 (1.7 GB; cited, not downloaded)",
+            "doi": "10.5281/zenodo.10161743",
+            "url": null,
+            "type": "data",
+            "verified_via": "DataCite DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.5281/zenodo.10161743"
+          }
+        ]
+      },
+      {
+        "claim": "Transmission spectroscopy method and (Rp/R*)^2 units; JWST as follow-up/characterisation",
+        "refs": [
+          {
+            "key": "jwst_ers_bean2018",
+            "short": "Bean et al. 2018",
+            "authors": "Bean, J. L., Stevenson, K. B., Batalha, N. M., et al.",
+            "year": 2018,
+            "title": "The Transiting Exoplanet Community Early Release Science Program for JWST",
+            "venue": "Publications of the Astronomical Society of the Pacific 130, 114402",
+            "doi": "10.1088/1538-3873/aadbf3",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1088/1538-3873/aadbf3"
+          },
+          {
+            "key": "jwst_gardner2006",
+            "short": "Gardner et al. 2006",
+            "authors": "Gardner, J. P., Mather, J. C., Clampin, M., et al.",
+            "year": 2006,
+            "title": "The James Webb Space Telescope",
+            "venue": "Space Science Reviews 123, 485",
+            "doi": "10.1007/s11214-006-8315-7",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1007/s11214-006-8315-7"
+          },
+          {
+            "key": "wasp39b_co2_2023",
+            "short": "JWST Transiting Exoplanet Community ERS Team 2023",
+            "authors": "JWST Transiting Exoplanet Community Early Release Science Team",
+            "year": 2023,
+            "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+            "venue": "Nature 614, 649",
+            "doi": "10.1038/s41586-022-05269-w",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1038/s41586-022-05269-w"
+          }
+        ]
+      },
+      {
+        "claim": "WASP-39 b is a known transiting planet (discovery reference)",
+        "refs": [
+          {
+            "key": "wasp39b_faedi2011",
+            "short": "Faedi et al. 2011",
+            "authors": "Faedi, F., Barros, S. C. C., Anderson, D. R., et al.",
+            "year": 2011,
+            "title": "WASP-39b: a highly inflated Saturn-mass planet orbiting a late G-type star",
+            "venue": "Astronomy & Astrophysics 531, A40",
+            "doi": "10.1051/0004-6361/201116671",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/201116671"
+          },
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "jwst_gardner2006",
+      "jwst_ers_bean2018",
+      "zenodo_6959427",
+      "wasp39b_co2_2023",
+      "wasp39b_benchmark_carter2024",
+      "zenodo_10161743",
+      "nasa_exoplanet_archive",
+      "wasp39b_prism_rustamkulov2023",
+      "wasp39b_niriss_feinstein2023",
+      "wasp39b_g395h_alderson2023",
+      "wasp39b_nircam_ahrer2023",
+      "wasp39b_faedi2011",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "exoplanet_archive",

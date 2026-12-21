@@ -1,7 +1,7 @@
 {
   "project": "desi_spectra",
   "prefix": "DESI",
-  "generated_at_utc": "2026-12-21T10:07:41Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "count": 21,
   "records": [
     {
@@ -70,6 +70,12 @@
         "redshift",
         "FITS"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:15Z"
     },
     {
@@ -121,6 +127,12 @@
         "emlinefit",
         "emission-lines",
         "FITS"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:16Z"
     },
@@ -181,6 +193,12 @@
         "quality",
         "FITS"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:19Z"
     },
     {
@@ -239,6 +257,12 @@
         "tile-list",
         "CSV"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:19Z"
     },
     {
@@ -291,6 +315,12 @@
         "range-read",
         "cross-match"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:19Z"
     },
     {
@@ -330,6 +360,12 @@
         "DR1",
         "selected-targets",
         "derived"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:19Z"
     },
@@ -388,6 +424,12 @@
         "csv",
         "qso"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:20Z"
     },
     {
@@ -444,6 +486,12 @@
         "range-read",
         "csv",
         "galaxy"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:20Z"
     },
@@ -502,6 +550,12 @@
         "csv",
         "star"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:21Z"
     },
     {
@@ -537,6 +591,9 @@
         "pscomppars",
         "cross-match",
         "negative-result"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T10:07:24Z"
     },
@@ -574,6 +631,9 @@
         "positive-control",
         "cross-match"
       ],
+      "citations": [
+        "nasa_exoplanet_archive"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:24Z"
     },
     {
@@ -609,6 +669,9 @@
         "pscomppars",
         "extra-tile-probe"
       ],
+      "citations": [
+        "nasa_exoplanet_archive"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:25Z"
     },
     {
@@ -642,6 +705,12 @@
         "tile",
         "directory-listing",
         "extra-tile-probe"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:26Z"
     },
@@ -677,6 +746,12 @@
         "directory-listing",
         "extra-tile-probe"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:26Z"
     },
     {
@@ -710,6 +785,12 @@
         "tile",
         "directory-listing",
         "extra-tile-probe"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:27Z"
     },
@@ -745,6 +826,12 @@
         "directory-listing",
         "extra-tile-probe"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:27Z"
     },
     {
@@ -778,6 +865,12 @@
         "tile",
         "directory-listing",
         "extra-tile-probe"
+      ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
       ],
       "recorded_at_utc": "2026-12-21T10:07:29Z"
     },
@@ -876,6 +969,12 @@
         "extra-tile-probe",
         "negative-result"
       ],
+      "citations": [
+        "desi_dr1_2026",
+        "desi_pipeline_guy2023",
+        "desi_redrock_bailey2026",
+        "desi_dr1_portal"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:29Z"
     },
     {
@@ -912,6 +1011,10 @@
         "cone-search",
         "cross-match",
         "qso"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:07:31Z"
     },
@@ -950,6 +1053,10 @@
         "cross-match",
         "galaxy"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:34Z"
     },
     {
@@ -986,6 +1093,10 @@
         "cone-search",
         "cross-match",
         "star"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:07:37Z"
     }

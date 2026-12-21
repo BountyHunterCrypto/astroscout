@@ -1,7 +1,7 @@
 {
   "project": "tess_exoplanets",
   "prefix": "TESS",
-  "generated_at_utc": "2026-12-21T09:57:31Z",
+  "generated_at_utc": "2026-12-21T14:53:23Z",
   "count": 4,
   "records": [
     {
@@ -35,6 +35,9 @@
         "confirmed",
         "ground-truth"
       ],
+      "citations": [
+        "nasa_exoplanet_archive"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:12Z"
     },
     {
@@ -67,6 +70,9 @@
         "exoplanet",
         "TOI",
         "TESS"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T09:57:12Z"
     },
@@ -126,6 +132,9 @@
         "MAST",
         "product-list"
       ],
+      "citations": [
+        "mast_archive"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:15Z"
     },
     {
@@ -161,6 +170,11 @@
         "TESS",
         "light-curve",
         "FITS"
+      ],
+      "citations": [
+        "tess_spoc_jenkins2016",
+        "kepler_pdc_stumpe2012",
+        "mast_archive"
       ],
       "recorded_at_utc": "2026-12-21T09:57:16Z"
     }

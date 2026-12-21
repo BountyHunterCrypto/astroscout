@@ -1,6 +1,6 @@
 # Evidence register — jwst_followup
 
-Run directory: `runs/jwst_followup/20261221T095750Z` · 24 evidence items · generated 2026-12-21T09:57:55Z
+Run directory: `runs/jwst_followup/20261221T095750Z` · 24 evidence items · generated 2026-12-21T14:53:24Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -38,6 +38,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-JWST-0001 — NASA Exoplanet Archive (pscomppars) lists WASP-39 b around WASP-39 as a confirmed transiting planet: P = 4.0552941 d, transit depth = 2.34348052 % (23434.8 ppm), Rp/R* = 0.1457, duration = 2.8032 h, Rp = 14.336311 R_earth, discovered by SuperWASP (Transit).
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='WASP-39 b'"}`
@@ -53,6 +54,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-JWST-0002 — MAST CAOM returns 20 JWST observations for ERS programme 1366: MIRI/SLITLESS (1), NIRCAM/GRISM (1), NIRCAM/IMAGE (8), NIRISS/SOSS (4), NIRSPEC/SLIT (6); targets: WASP-18 (2), WASP-39 (17), WASP-43 (1). The WASP-39 b NIRSpec PRISM observation is jw01366-o004_t001_nirspec_clear-prism-s1600a1-sub512 (t_exptime = 97248.8 s).
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Filtered", "format": "json", "params": {"columns": "obs_id,target_name,proposal_id,instrument_name,dataproduct_type,obs_collection,t_exptime,dataURL", "filters": [{"paramName": "obs_collection", "values": ["JWST"]}, {"paramName": "proposal_id", "values": ["1366"]}]}}`
@@ -69,6 +71,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427>
 - **Query parameters:** `{"record": "6959427", "api": "https://zenodo.org/api/records/6959427"}`
@@ -85,6 +88,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"record": "6959427", "file": "JWST_ERS_1st_LOOK_PAPER_DATA.zip", "url": "https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content"}`
@@ -101,6 +105,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/README"}`
@@ -127,6 +132,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/EUREKA_REDUCTION.txt"}`
@@ -142,6 +148,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/FIREFLY_REDUCTION.txt"}`
@@ -157,6 +164,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/TIBERIUS_REDUCTION.txt"}`
@@ -172,6 +180,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/TRANSMISSION_SPECTRA_DATA/TSHIRT_REDUCTION.txt"}`
@@ -187,6 +196,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL.txt"}`
@@ -202,6 +212,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO2.txt"}`
@@ -217,6 +228,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2O.txt"}`
@@ -232,6 +244,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCO.txt"}`
@@ -247,6 +260,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCH4.txt"}`
@@ -262,6 +276,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noH2S.txt"}`
@@ -277,6 +292,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ScCHIMERA_MODEL_noCloud.txt"}`
@@ -292,6 +308,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/PICASO_MODEL.txt"}`
@@ -307,6 +324,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/ATMO_MODEL.txt"}`
@@ -322,6 +340,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Data & model products for 'Identification of carbon dioxide in an exoplanet atmosphere' (WASP-39 b, JWST NIRSpec PRISM) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.6959427](https://doi.org/10.5281/zenodo.6959427)
+- **Citations for this data/source:** [JWST ERS Team 2022 (Zenodo 6959427)](https://doi.org/10.5281/zenodo.6959427); [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://zenodo.org/records/6959427>
 - **Exact query / download URL:** <https://zenodo.org/api/records/6959427/files/JWST_ERS_1st_LOOK_PAPER_DATA.zip/content>
 - **Query parameters:** `{"zip_entry": "ZENODO/MODEL_FITS/PHOENIX_MODEL.txt"}`
@@ -337,6 +356,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** 'Identification of carbon dioxide in an exoplanet atmosphere' (Nature, 2023) — JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649
 - **DOI:** [10.1038/s41586-022-05269-w](https://doi.org/10.1038/s41586-022-05269-w)
+- **Citations for this data/source:** [JWST Transiting Exoplanet Community ERS Team 2023](https://doi.org/10.1038/s41586-022-05269-w)
 - **Landing page:** <https://www.nature.com/articles/s41586-022-05269-w>
 - **Exact query / download URL:** <https://www.nature.com/articles/s41586-022-05269-w>
 - **Excerpt from the raw response:** `JWST Transiting Exoplanet Community Early Release Science Team 2023, Nature 614, 649`
@@ -348,6 +368,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b' (Nature Astronomy, 2024) — Carter, A. L. et al. 2024, Nature Astronomy 8, 1008
 - **DOI:** [10.1038/s41550-024-02292-x](https://doi.org/10.1038/s41550-024-02292-x)
+- **Citations for this data/source:** [Carter et al. 2024](https://doi.org/10.1038/s41550-024-02292-x)
 - **Landing page:** <https://www.nature.com/articles/s41550-024-02292-x>
 - **Exact query / download URL:** <https://www.nature.com/articles/s41550-024-02292-x>
 - **Excerpt from the raw response:** `Carter, A. L. et al. 2024, Nature Astronomy 8, 1008`
@@ -359,6 +380,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** Products and models for 'A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b' — Carter, A. L. et al. 2024, Nature Astronomy 8, 1008 -- data via Zenodo
 - **DOI:** [10.5281/zenodo.10161743](https://doi.org/10.5281/zenodo.10161743)
+- **Citations for this data/source:** [Carter et al. 2024 (Zenodo 10161743)](https://doi.org/10.5281/zenodo.10161743); [Carter et al. 2024](https://doi.org/10.1038/s41550-024-02292-x)
 - **Landing page:** <https://zenodo.org/records/10161743>
 - **Exact query / download URL:** <https://zenodo.org/records/10161743>
 - **Excerpt from the raw response:** `Zenodo record 10161743, DOI 10.5281/zenodo.10161743 (1.7 GB; cited only, not downloaded)`
@@ -370,6 +392,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 
 - **Source:** James Webb Space Telescope mission overview (Gardner et al. 2006) — Gardner, J. P. et al. 2006, Space Science Reviews 123, 485
 - **DOI:** [10.1007/s11214-006-8315-7](https://doi.org/10.1007/s11214-006-8315-7)
+- **Citations for this data/source:** [Gardner et al. 2006](https://doi.org/10.1007/s11214-006-8315-7)
 - **Landing page:** <https://doi.org/10.1007/s11214-006-8315-7>
 - **Exact query / download URL:** <https://doi.org/10.1007/s11214-006-8315-7>
 - **Excerpt from the raw response:** `Gardner, J. P. et al. 2006, Space Science Reviews 123, 485`
@@ -380,6 +403,7 @@ The CSV file contains the data necessary to reproduce the lightcurves shown in F
 ### EV-JWST-0024 — JWST Transiting Exoplanet Community Early Release Science programme 1366 (STScI): panchromatic transmission spectroscopy of WASP-39 b with NIRISS/SOSS, NIRCam/GRISM, NIRSpec/PRISM and NIRSpec/G395H, plus observations of other transiting planets; ERS data are public immediately.
 
 - **Source:** JWST Transiting Exoplanet Community ERS programme 1366 — JWST Transiting Exoplanet Community Early Release Science Team; STScI program 1366
+- **Citations for this data/source:** [Bean et al. 2018](https://doi.org/10.1088/1538-3873/aadbf3); [Gardner et al. 2006](https://doi.org/10.1007/s11214-006-8315-7)
 - **Landing page:** <https://www.stsci.edu/jwst/science-execution/program-information?id=1366>
 - **Exact query / download URL:** <https://www.stsci.edu/jwst/science-execution/program-information?id=1366>
 - **Excerpt from the raw response:** `JWST ERS programme 1366; STScI program information page`

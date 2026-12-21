@@ -36,6 +36,7 @@ The record contains:
 | `interpretation` | Why this is evidence and what it means |
 | `caveats` | Known limitations that affect how the evidence should be read |
 | `links`, `tags` | Additional reader links (archive portals, viewers) and searchable tags |
+| `citations` | Citation keys (from `astroscout_core/citations.py`) for the data/source, attached automatically from the evidence source key (e.g. `mast` → `mast_archive`, `zenodo_6959427` → `zenodo_6959427` + `wasp39b_co2_2023`) |
 | `recorded_at_utc` | When the record was written |
 
 ## 2. Where does the raw evidence live?
@@ -64,6 +65,20 @@ Every report and log entry ties back to sources at three levels:
 2. **Source landing page / citation / DOI** — from `astroscout_core/provenance.py`; `docs/SOURCES.md` is generated from the registry. DOIs are included only where a stable DOI was verified (mission papers, catalogue papers, Zenodo archives, data DOIs); otherwise the canonical archive URL is cited and no DOI is invented.
 3. **Reader links** — portal/viewer links where a human can inspect the object (NASA Exoplanet Archive overview, Gaia archive, VizieR, Legacy Survey viewer, Fink, SBDB, MPC, MAST portal, Zenodo records, Nature articles).
 
+## 4b. Citations for the data used and the conclusions made
+
+Citations are a first-class part of the evidence chain, in three layers (all defined in `astroscout_core/citations.py`):
+
+1. **Reference registry (`REFERENCES`).** 57 full bibliographic records: mission/survey papers (TESS, Kepler, JWST, LSST, Legacy Surveys, DESI, Gaia, Hipparcos), discovery papers (pi Men c, HAT-P-7 b, WASP-39 b), JWST ERS WASP-39 b papers (CO₂, PRISM, G395H, NIRISS, NIRCam, benchmark), method papers (BLS, TLS, Mandel & Agol, H–G phase curves, proper-motion anomaly/HGCA, VizieR), software (Astropy, NumPy, SciPy, Matplotlib, Tractor) and data records (Zenodo DOIs, Rubin alert-packet DOI, DESI DR1, NASA Exoplanet Archive, MAST, MPC, SBDB, Horizons). Every DOI (45 of them) was resolved against OpenAlex/DataCite and the doi.org handle API on 2026-12-21; entries without a DOI cite the official archive page, ADS bibcode, arXiv or ASCL record. No DOI or citation is invented.
+2. **Evidence-level citations (`SOURCE_CITATIONS`).** Every evidence record automatically receives the citation keys registered for its source key (`EvidenceStore.add` → `citations` field). `evidence.md` prints a **Citations for this data/source** line for each item, so a raw response from Zenodo 6959427 is tied to the Zenodo DOI and the Nature 2023 CO₂ paper, a MAST light curve to MAST and the SPOC/TESS papers, a VizieR Hipparcos query to van Leeuwen (2007) and VizieR, and so on.
+3. **Conclusion-level citations (`PROJECT_CITATIONS`).** Each project declares its data references and a list of `{claim, refs}` entries that tie specific conclusions or methods in the report (e.g. "Blind BLS detection", "PDCSAP systematics correction", "CO₂ band detected", "Full model preferred over no-CO₂", "H–G phase-curve fit", "O−C residuals against Horizons", "RUWE/NSS screening", "Hipparcos–Gaia proper-motion anomaly", "Line-based verification of Redrock redshifts", "TESS/Kepler transit depth → radius") to the supporting papers. `ReportBuilder` renders these automatically as the **Citations for data used and conclusions made** section of every report (data table, conclusion table, software list) and stores the resolved citations in `report.json`.
+
+**Generated artefacts and verification**
+
+- `docs/BIBLIOGRAPHY.md`, `docs/references.bib` (BibTeX) and `docs/references.json` are generated from the registry by `python scripts/build_docs.py`.
+- `python scripts/verify_citations.py` (run in CI) checks the registry offline: required fields, DOI format, duplicate DOIs, every key used exists, every source key is a real provenance source, every project has data and conclusion citations, and every committed report contains the citations section. `--online` additionally resolves every DOI through the doi.org handle API (45/45 resolved on 2026-12-21).
+- `python scripts/refresh_reports.py` re-renders the evidence registers and reports of existing runs (attaching source citations and adding the citations section) without re-querying archives; raw evidence files are untouched, so their SHA-256 hashes remain valid.
+
 ## 5. Astronomer-facing explanations
 
 - Every `log.step` requires a `why` written for an astronomer: what physical quantity or method is involved and why the step matters.
@@ -84,6 +99,8 @@ Every report and log entry ties back to sources at three levels:
 - [ ] Every HTTP call goes through `HttpClient(project=...)` with a deterministic `cache_key`.
 - [ ] Every external response used is passed to `store.add(...)` with claim, source key, query, excerpt, interpretation, caveats.
 - [ ] Derived evidence (extracted rows, computed tables) is stored with `raw_bytes`.
+- [ ] Every external source used has a `SOURCE_CITATIONS` mapping (data citations attach automatically to evidence).
+- [ ] Every project has `PROJECT_CITATIONS` with data references and conclusion/method citations; `python scripts/verify_citations.py` passes.
 - [ ] Every `log.step` has `why`, `result`, `interpretation`, and `caveats`.
 - [ ] `explanation_keys` only use valid glossary keys.
 - [ ] `ReportBuilder` summary, findings table, methods, comparison, interpretation, limitations, reproduction are filled in.

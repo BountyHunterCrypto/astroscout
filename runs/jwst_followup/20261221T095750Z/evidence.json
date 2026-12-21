@@ -1,7 +1,7 @@
 {
   "project": "jwst_followup",
   "prefix": "JWST",
-  "generated_at_utc": "2026-12-21T09:57:55Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "count": 24,
   "records": [
     {
@@ -35,6 +35,9 @@
         "confirmed",
         "ground-truth",
         "WASP-39 b"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T09:57:51Z"
     },
@@ -89,6 +92,9 @@
         "programme-1366",
         "observations"
       ],
+      "citations": [
+        "mast_archive"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:52Z"
     },
     {
@@ -124,6 +130,10 @@
         "metadata",
         "provenance",
         "checksum"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:53Z"
     },
@@ -164,6 +174,10 @@
         "NIRSpec PRISM",
         "WASP-39 b"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -195,6 +209,10 @@
         "Zenodo",
         "README",
         "units"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -229,6 +247,10 @@
         "NIRSpec PRISM",
         "EUREKA"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -261,6 +283,10 @@
         "transmission-spectrum",
         "NIRSpec PRISM",
         "FIREFLY"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -295,6 +321,10 @@
         "NIRSpec PRISM",
         "TIBERIUS"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -327,6 +357,10 @@
         "transmission-spectrum",
         "NIRSpec PRISM",
         "TSHIRT"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -361,6 +395,10 @@
         "model",
         "ScCHIMERA full"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -393,6 +431,10 @@
         "model spectrum",
         "remove-one-gas",
         "ScCHIMERA no-CO2"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -427,6 +469,10 @@
         "remove-one-gas",
         "ScCHIMERA no-H2O"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -459,6 +505,10 @@
         "model spectrum",
         "remove-one-gas",
         "ScCHIMERA no-CO"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -493,6 +543,10 @@
         "remove-one-gas",
         "ScCHIMERA no-CH4"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -525,6 +579,10 @@
         "model spectrum",
         "remove-one-gas",
         "ScCHIMERA no-H2S"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -559,6 +617,10 @@
         "remove-one-gas",
         "ScCHIMERA no-cloud"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -591,6 +653,10 @@
         "model spectrum",
         "model",
         "PICASO"
+      ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
@@ -625,6 +691,10 @@
         "model",
         "ATMO"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -658,6 +728,10 @@
         "model",
         "PHOENIX"
       ],
+      "citations": [
+        "zenodo_6959427",
+        "wasp39b_co2_2023"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:54Z"
     },
     {
@@ -688,6 +762,9 @@
         "literature",
         "Nature",
         "CO2"
+      ],
+      "citations": [
+        "wasp39b_co2_2023"
       ],
       "recorded_at_utc": "2026-12-21T09:57:55Z"
     },
@@ -720,6 +797,9 @@
         "benchmark",
         "Nature Astronomy"
       ],
+      "citations": [
+        "wasp39b_benchmark_carter2024"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:55Z"
     },
     {
@@ -751,6 +831,10 @@
         "benchmark",
         "not-downloaded"
       ],
+      "citations": [
+        "zenodo_10161743",
+        "wasp39b_benchmark_carter2024"
+      ],
       "recorded_at_utc": "2026-12-21T09:57:55Z"
     },
     {
@@ -780,6 +864,9 @@
         "citation",
         "JWST",
         "mission"
+      ],
+      "citations": [
+        "jwst_gardner2006"
       ],
       "recorded_at_utc": "2026-12-21T09:57:55Z"
     },
@@ -811,6 +898,10 @@
         "JWST",
         "ERS",
         "programme-1366"
+      ],
+      "citations": [
+        "jwst_ers_bean2018",
+        "jwst_gardner2006"
       ],
       "recorded_at_utc": "2026-12-21T09:57:55Z"
     }

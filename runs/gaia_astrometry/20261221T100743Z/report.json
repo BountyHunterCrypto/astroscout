@@ -2,7 +2,7 @@
   "project": "gaia_astrometry",
   "title": "Gaia DR3 astrometric companion indicators for exoplanet hosts and Gaia SSO astrometry cross-check with JPL Horizons",
   "run_dir": "runs/gaia_astrometry/20261221T100743Z",
-  "generated_at_utc": "2026-12-21T10:09:02Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "summary": "We screened **16 of 16** bright known exoplanet hosts in Gaia DR3 and compared **128 Gaia observations of (433) Eros** with JPL Horizons. **Finding 1 (hosts):** 7 hosts have RUWE > 1.4 (HD 162020, HD 81040, HR 8799, bet Pic, gam Cep, iot Dra, ups And), 3 hosts have a Gaia DR3 non-single-star two-body solution (HD 142, HD 162020, HD 81040), and their union selects 8 hosts. All 16 hosts exceed the 5σ astrometric excess-noise threshold because bright stars have tiny formal errors; RUWE and NSS solutions are the discriminating indicators. The hot-Jupiter hosts 51 Peg, tau Boo, HD 209458 and HD 189733 have RUWE = 0.87-1.06 and no NSS solution, as expected because Gaia is insensitive to short-period low-mass planets. **Finding 2 (asteroid):** the Gaia-minus-Horizons angular separation for Eros has median **0.184 arcsec**, RMS **0.349 arcsec** and maximum **1.361 arcsec** over the 926-day baseline, confirming the cross-identification, epoch conversion and parallax correction at the sub-arcsecond level. All host indicators are screening flags on known planets, not discoveries; the asteroid residuals are a consistency check using a Horizons orbit that itself includes Gaia data.",
   "sections": [
     {
@@ -83,6 +83,332 @@
     "Gaia SSO rows are individual CCD detections (several per transit) and are not statistically independent; no outlier clipping or quality-flag filtering was applied to the 128 Eros rows.",
     "Archive contents and planet parameters change over time; every external response is stored byte-for-byte with its retrieval timestamp and SHA-256 hash in the evidence register."
   ],
+  "reproduction": [
+    "`python projects/gaia_astrometry/run.py` from the astroscout root (add `--offline` to reuse the HTTP cache without network access).",
+    "`python -m pytest projects/gaia_astrometry/tests -q` runs synthetic unit tests for parsing, flagging, epoch conversion, prediction, residuals and plotting, plus optional cached-real-data checks.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "gaia_astrometry",
+    "data": [
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      },
+      {
+        "key": "gaia_astrometry_lindegren2021",
+        "short": "Lindegren et al. 2021",
+        "authors": "Lindegren, L., Klioner, S. A., Hernandez, J., et al.",
+        "year": 2021,
+        "title": "Gaia Early Data Release 3: The astrometric solution",
+        "venue": "Astronomy & Astrophysics 649, A2",
+        "doi": "10.1051/0004-6361/202039709",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": "Defines RUWE and astrometric excess noise; the DR3 astrometric solution is described in the DR3 documentation.",
+        "link": "https://doi.org/10.1051/0004-6361/202039709"
+      },
+      {
+        "key": "gaia_nss_halbwachs2023",
+        "short": "Halbwachs et al. 2023",
+        "authors": "Halbwachs, J.-L., Boffin, H. M. J., Worley, C., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Astrometric binary star processing",
+        "venue": "Astronomy & Astrophysics 674, A9",
+        "doi": "10.1051/0004-6361/202243969",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243969"
+      },
+      {
+        "key": "gaia_sso_tanga2023",
+        "short": "Tanga et al. 2023",
+        "authors": "Tanga, P., Pauwels, T., Mignard, F., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: The Solar System survey",
+        "venue": "Astronomy & Astrophysics 674, A12",
+        "doi": "10.1051/0004-6361/202243796",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243796"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "key": "jpl_horizons",
+        "short": "JPL Horizons",
+        "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+        "year": 2026,
+        "title": "JPL Horizons ephemeris system and API",
+        "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+        "doi": null,
+        "url": "https://ssd.jpl.nasa.gov/horizons/",
+        "type": "archive",
+        "verified_via": "official service (no DOI)",
+        "note": null,
+        "link": "https://ssd.jpl.nasa.gov/horizons/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "RUWE and astrometric excess-noise screening of known exoplanet hosts",
+        "refs": [
+          {
+            "key": "gaia_astrometry_lindegren2021",
+            "short": "Lindegren et al. 2021",
+            "authors": "Lindegren, L., Klioner, S. A., Hernandez, J., et al.",
+            "year": 2021,
+            "title": "Gaia Early Data Release 3: The astrometric solution",
+            "venue": "Astronomy & Astrophysics 649, A2",
+            "doi": "10.1051/0004-6361/202039709",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Defines RUWE and astrometric excess noise; the DR3 astrometric solution is described in the DR3 documentation.",
+            "link": "https://doi.org/10.1051/0004-6361/202039709"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          }
+        ]
+      },
+      {
+        "claim": "Gaia DR3 non-single-star (NSS) orbital solutions as companion indicators",
+        "refs": [
+          {
+            "key": "gaia_nss_halbwachs2023",
+            "short": "Halbwachs et al. 2023",
+            "authors": "Halbwachs, J.-L., Boffin, H. M. J., Worley, C., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Astrometric binary star processing",
+            "venue": "Astronomy & Astrophysics 674, A9",
+            "doi": "10.1051/0004-6361/202243969",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243969"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          }
+        ]
+      },
+      {
+        "claim": "Gaia Solar System astrometry of (433) Eros compared with Horizons (O-C residuals)",
+        "refs": [
+          {
+            "key": "gaia_sso_tanga2023",
+            "short": "Tanga et al. 2023",
+            "authors": "Tanga, P., Pauwels, T., Mignard, F., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: The Solar System survey",
+            "venue": "Astronomy & Astrophysics 674, A12",
+            "doi": "10.1051/0004-6361/202243796",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243796"
+          },
+          {
+            "key": "jpl_horizons",
+            "short": "JPL Horizons",
+            "authors": "JPL Solar System Dynamics (NASA/JPL-Caltech)",
+            "year": 2026,
+            "title": "JPL Horizons ephemeris system and API",
+            "venue": "Service: https://ssd.jpl.nasa.gov/horizons/",
+            "doi": null,
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "type": "archive",
+            "verified_via": "official service (no DOI)",
+            "note": null,
+            "link": "https://ssd.jpl.nasa.gov/horizons/"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          }
+        ]
+      },
+      {
+        "claim": "Interpretation of host flags alongside their known planets",
+        "refs": [
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "gaia_nss_halbwachs2023",
+            "short": "Halbwachs et al. 2023",
+            "authors": "Halbwachs, J.-L., Boffin, H. M. J., Worley, C., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Astrometric binary star processing",
+            "venue": "Astronomy & Astrophysics 674, A9",
+            "doi": "10.1051/0004-6361/202243969",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243969"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "gaia_dr3_2023",
+      "gaia_astrometry_lindegren2021",
+      "gaia_nss_halbwachs2023",
+      "gaia_sso_tanga2023",
+      "nasa_exoplanet_archive",
+      "jpl_horizons",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "exoplanet_archive",

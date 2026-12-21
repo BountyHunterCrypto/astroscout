@@ -1,7 +1,7 @@
 {
   "project": "legacysurvey_asteroids",
   "prefix": "LEGACY",
-  "generated_at_utc": "2026-12-21T10:07:12Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "count": 36,
   "records": [
     {
@@ -35,6 +35,9 @@
         "confirmed",
         "ground-truth",
         "host"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T09:58:28Z"
     },
@@ -71,6 +74,10 @@
         "Tractor",
         "counterpart"
       ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
       "recorded_at_utc": "2026-12-21T10:01:15Z"
     },
     {
@@ -106,6 +113,10 @@
         "flags",
         "saturation"
       ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
       "recorded_at_utc": "2026-12-21T10:01:15Z"
     },
     {
@@ -138,6 +149,10 @@
         "LegacySurvey",
         "DR10",
         "bricks"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
       ],
       "recorded_at_utc": "2026-12-21T10:01:15Z"
     },
@@ -173,6 +188,10 @@
         "Gaia",
         "cross-match"
       ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
       "recorded_at_utc": "2026-12-21T10:02:00Z"
     },
     {
@@ -206,6 +225,10 @@
         "DR3",
         "astrometry",
         "independent"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:02:06Z"
     },
@@ -244,6 +267,10 @@
         "FITS",
         "imaging"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:02:07Z"
     },
     {
@@ -277,6 +304,10 @@
         "asteroid",
         "SBDB",
         "physical-parameters"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T10:02:09Z"
     },
@@ -316,6 +347,9 @@
         "ephemeris",
         "track"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:02:10Z"
     },
     {
@@ -348,6 +382,10 @@
         "LegacySurvey",
         "DR10",
         "bricks"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
       ],
       "recorded_at_utc": "2026-12-21T10:03:26Z"
     },
@@ -383,6 +421,10 @@
         "Tractor",
         "MJD"
       ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
+      ],
       "recorded_at_utc": "2026-12-21T10:04:58Z"
     },
     {
@@ -416,6 +458,10 @@
         "DR10",
         "Tractor",
         "exposure-epochs"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
       ],
       "recorded_at_utc": "2026-12-21T10:06:14Z"
     },
@@ -455,6 +501,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
     {
@@ -492,6 +541,9 @@
         "Horizons",
         "ephemeris",
         "expected-magnitude"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
@@ -531,6 +583,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
     {
@@ -568,6 +623,9 @@
         "Horizons",
         "ephemeris",
         "expected-magnitude"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
@@ -607,6 +665,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
     {
@@ -644,6 +705,9 @@
         "Horizons",
         "ephemeris",
         "expected-magnitude"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:06:15Z"
     },
@@ -683,6 +747,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:16Z"
     },
     {
@@ -720,6 +787,9 @@
         "Horizons",
         "ephemeris",
         "expected-magnitude"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:06:16Z"
     },
@@ -759,6 +829,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:16Z"
     },
     {
@@ -796,6 +869,9 @@
         "Horizons",
         "ephemeris",
         "expected-magnitude"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:06:16Z"
     },
@@ -835,6 +911,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:16Z"
     },
     {
@@ -873,6 +952,9 @@
         "ephemeris",
         "expected-magnitude"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:17Z"
     },
     {
@@ -909,6 +991,10 @@
         "cutout",
         "asteroid",
         "triage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:06:17Z"
     },
@@ -947,6 +1033,10 @@
         "asteroid",
         "triage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:18Z"
     },
     {
@@ -983,6 +1073,10 @@
         "cutout",
         "asteroid",
         "no-coverage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:06:30Z"
     },
@@ -1021,6 +1115,10 @@
         "asteroid",
         "triage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:30Z"
     },
     {
@@ -1057,6 +1155,10 @@
         "cutout",
         "asteroid",
         "triage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:06:31Z"
     },
@@ -1095,6 +1197,10 @@
         "asteroid",
         "no-coverage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:43Z"
     },
     {
@@ -1131,6 +1237,10 @@
         "cutout",
         "asteroid",
         "triage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:06:44Z"
     },
@@ -1169,6 +1279,10 @@
         "asteroid",
         "triage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:45Z"
     },
     {
@@ -1205,6 +1319,10 @@
         "cutout",
         "asteroid",
         "no-coverage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:06:57Z"
     },
@@ -1243,6 +1361,10 @@
         "asteroid",
         "triage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:58Z"
     },
     {
@@ -1280,6 +1402,10 @@
         "asteroid",
         "triage"
       ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
+      ],
       "recorded_at_utc": "2026-12-21T10:06:59Z"
     },
     {
@@ -1316,6 +1442,10 @@
         "cutout",
         "asteroid",
         "no-coverage"
+      ],
+      "citations": [
+        "legacy_dey2019",
+        "legacysurvey_dr10"
       ],
       "recorded_at_utc": "2026-12-21T10:07:11Z"
     }

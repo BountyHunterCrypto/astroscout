@@ -1,6 +1,6 @@
 # Legacy Survey DR10 known-object cross-match and imaging triage — WASP-39 host and (433) Eros archival search
 
-**Project:** `legacysurvey_asteroids` · **Run:** `runs/legacysurvey_asteroids/20261221T095826Z` · **Generated (UTC):** 2026-12-21T10:07:12Z
+**Project:** `legacysurvey_asteroids` · **Run:** `runs/legacysurvey_asteroids/20261221T095826Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -187,6 +187,40 @@ Figure: `artifacts/eros_track_and_cutouts.png`. Evidence: [EV-LEGACY-0025](https
 - Expected asteroid magnitudes use the rotation-averaged HG system with SBDB H = 10.4, G = 0.46 (V band); Eros's 5.27 h rotation, elongated shape (~0.5-1 mag) and the V-to-r colour term are not modelled. The ~11 mag gap to the survey depth makes these effects irrelevant to the verdicts.
 - 4 cutout requests (the mjd_max positions of all four bricks, near RA 4.5 deg, Dec +62.3 deg) have no DR10 coverage and return HTTP 500; they are recorded as 'cutout unavailable' with the raw error page as evidence. Data Lab TAP is intermittently overloaded (JDBC pool timeouts); a cached ERROR VOTable is purged before retrying, and if all live attempts fail the wrapper falls back to a previously cached valid VOTable (marked from_cache with the failure as stale_reason) or logs and skips the step.
 
+## Citations for data used and conclusions made
+
+This section ties the data used and the conclusions drawn in this report to the literature and data archives. Every evidence item in the register above also carries its own citations; DOIs were resolved against OpenAlex/DataCite on 2026-12-21 (entries without a DOI cite the official archive or record).
+
+### Data used
+
+| Reference | What it provides | DOI / URL |
+| --- | --- | --- |
+| Dey, A., Schlegel, D. J., Lang, D., et al. (2019). *Overview of the DESI Legacy Imaging Surveys*. The Astronomical Journal 157, 168 | paper | [10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d) |
+| Legacy Surveys project (2023). *DESI Legacy Imaging Surveys Data Release 10 (griz imaging, Tractor catalogs, viewer and cutout service)*. Data release: https://www.legacysurvey.org/dr10/description/ | data | [link](https://www.legacysurvey.org/dr10/description/) |
+| NOIRLab Astro Data Lab (2026). *NOIRLab Astro Data Lab TAP service (Legacy Survey DR10 tables and cross-matches)*. Service: https://datalab.noirlab.edu/ | archive | [link](https://datalab.noirlab.edu/) |
+| Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al. (2023). *Gaia Data Release 3: Summary of the content and survey properties*. Astronomy & Astrophysics 674, A1 | paper | [10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940) |
+| NASA Exoplanet Archive (Caltech/IPAC) (2026). *NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)*. Archive: https://exoplanetarchive.ipac.caltech.edu/ | archive | [link](https://exoplanetarchive.ipac.caltech.edu/) |
+| JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Small-Body Database (SBDB) and API: orbits, physical parameters and close approaches*. Service: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html | archive | [link](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) |
+| JPL Solar System Dynamics (NASA/JPL-Caltech) (2026). *JPL Horizons ephemeris system and API*. Service: https://ssd.jpl.nasa.gov/horizons/ | archive | [link](https://ssd.jpl.nasa.gov/horizons/) |
+
+### Citations for conclusions and methods
+
+| Conclusion / method in this report | Supporting citation(s) |
+| --- | --- |
+| WASP-39 host identified in Legacy Survey DR10 and cross-matched with Gaia DR3 | Dey et al. 2019 ([10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d)); Legacy Survey DR10 ([link](https://www.legacysurvey.org/dr10/description/)); Gaia Collaboration 2023 (DR3) ([10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)); Faedi et al. 2011 ([10.1051/0004-6361/201116671](https://doi.org/10.1051/0004-6361/201116671)) |
+| Tractor photometry and blend/dilution analysis around the saturated host | Dey et al. 2019 ([10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d)); Lang et al. 2016 (Tractor) ([link](https://ascl.net/1604.008)) |
+| Asteroid ephemeris triage across DR10 bricks; coadd non-detection explained by exposure epochs | JPL Horizons ([link](https://ssd.jpl.nasa.gov/horizons/)); JPL Small-Body Database ([link](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html)); Dey et al. 2019 ([10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d)); Bowell et al. 1989 ([link](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)) |
+| Saturation/masking caveat for bright stars in Tractor magnitudes | Dey et al. 2019 ([10.3847/1538-3881/ab089d](https://doi.org/10.3847/1538-3881/ab089d)); Legacy Survey DR10 ([link](https://www.legacysurvey.org/dr10/description/)) |
+
+### Software
+
+- Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. (2022). *The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*. The Astrophysical Journal 935, 167. [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. Nature 585, 357. [10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
+- Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). *SciPy 1.0: fundamental algorithms for scientific computing in Python*. Nature Methods 17, 261. [10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2)
+- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment*. Computing in Science & Engineering 9, 90. [10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+
+Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/references.bib`, `docs/references.json`.
+
 ## Sources and further reading
 
 - **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)** — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP) · API: `https://exoplanetarchive.ipac.caltech.edu/TAP/sync`
@@ -217,6 +251,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0001 — NASA Exoplanet Archive (pscomppars) gives the confirmed transiting planet WASP-39 b around WASP-39 at RA = 217.3266477 deg, Dec = -3.4444994 deg; P = 4.0552941 d, transit depth = 2.34348052 %, duration = 2.8032 h, Rp = 14.336311 R_earth, V = 12.095.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_ratror%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cst_rad%2Cst_teff%2Csy_vmag%2Csy_plx%2Csy_dist%2Csy_pmra%2Csy_pmdec%2Cdisc_facility%2Cdiscoverymethod%2Cpl_tranmid+from+pscomppars+where+pl_name%3D%27WASP-39+b%27&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_ratror,pl_trandep,pl_trandur,pl_rade,st_rad,st_teff,sy_vmag,sy_plx,sy_dist,sy_pmra,sy_pmdec,disc_facility,discoverymethod,pl_tranmid from pscomppars where pl_name='WASP-39 b'"}`
@@ -232,6 +267,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0002 — NOIRLab Astro Data Lab TAP (ls_dr10.tractor) returns 15 Tractor sources in an 18-arcsec box around WASP-39; the nearest is ls_id 10995442468783549 at RA = 217.3266451, Dec = -3.4444993, 0.009 arcsec from the NASA Exoplanet Archive position, with mag_g/r/i/z = 12.489/12.010/11.889/11.887 (type PSF, brick 2174m035).
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+100+ra%2C+dec%2C+ls_id%2C+brickid%2C+brickname%2C+objid%2C+type%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+mjd_min%2C+mjd_max+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003>
 - **Query parameters:** `{"table": "ls_dr10.tractor", "ADQL": "select top 100 ra, dec, ls_id, brickid, brickname, objid, type, flux_g, flux_r, flux_i, flux_z, mag_g, mag_r, mag_i, mag_z, mjd_min, mjd_max from ls_dr10.tractor where ra between 217.3216477 and 217.3316477 and dec between -3.4494994 and -3.4394994000000003", "note": "Data Lab ADQL rejected CONTAINS(POINT('ICRS', ra, dec), CIRCLE(...)) with 'function point(...) does not exist'; an 18-arcsec RA/Dec box was queried and filtered to a 15-arcsec circle in Python."}`
@@ -247,6 +283,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0003 — Full ls_dr10.tractor rows for the 15 sources in the 18-arcsec WASP-39 box: the host ls_id 10995442468783549 has ref_cat = GE, ref_id = 3643098875168270592, fracmasked_g/r/i/z = 0.905/0.958/0.969/0.961, rchisq_g/r/i/z = 121.0/28.7/27.6/23.6, psfdepth_g/r/i/z = 0.0/0.0/0.0/0.0, mjd_min = 57123.25, mjd_max = 59352.29.
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+top+50+%2A+from+ls_dr10.tractor+where+ra+between+217.3216477+and+217.3316477+and+dec+between+-3.4494994+and+-3.4394994000000003>
 - **Query parameters:** `{"table": "ls_dr10.tractor", "ADQL": "select top 50 * from ls_dr10.tractor where ra between 217.3216477 and 217.3316477 and dec between -3.4494994 and -3.4394994000000003"}`
@@ -262,6 +299,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0004 — ls_dr10.bricks lists brick 2174m035 (brickid 311080): centre RA = 217.4270, Dec = -3.5000; bounds RA [217.3018, 217.5522], Dec [-3.6250, -3.3750].
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+brickname%3D%272174m035%27>
 - **Query parameters:** `{"table": "ls_dr10.bricks", "ADQL": "select ... from ls_dr10.bricks where brickname='2174m035'"}`
@@ -277,6 +315,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0005 — Data Lab pre-computed cross-match ls_dr10.x1p5__tractor__gaia_dr3__gaia_source: Tractor ls_id 10995442468783549 matches Gaia DR3 source_id 3643098875168270592 with distance = 2.043e-10 arcsec.
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+id1%2C+ra1%2C+dec1%2C+id2%2C+ra2%2C+dec2%2C+distance+from+ls_dr10.x1p5__tractor__gaia_dr3__gaia_source+where+id1+%3D+10995442468783549>
 - **Query parameters:** `{"table": "ls_dr10.x1p5__tractor__gaia_dr3__gaia_source", "ADQL": "select id1, ra1, dec1, id2, ra2, dec2, distance from ls_dr10.x1p5__tractor__gaia_dr3__gaia_source where id1 = 10995442468783549"}`
@@ -292,6 +331,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0006 — Gaia DR3 TAP cone search (radius 0.002 deg = 7.2 arcsec) around WASP-39 returns 1 source(s): source_id 3643098875168270592, RA = 217.32664509, Dec = -3.44449930, parallax = 4.6435 +/- 0.0144 mas, pmRA = -19.0409, pmDec = 0.4373 mas/yr, G = 11.8808, BP-RP = 0.9642, RUWE = 1.059.
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=select+top+20+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmdec%2C+phot_g_mean_mag%2C+bp_rp%2C+ruwe%2C+astrometric_excess_noise%2C+astrometric_excess_noise_sig%2C+phot_variable_flag%2C+ref_epoch+from+gaiadr3.gaia_source+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+217.3266477%2C+-3.4444994%2C+0.002%29%29>
 - **Query parameters:** `{"table": "gaiadr3.gaia_source", "ADQL": "select top 20 source_id, ra, dec, parallax, parallax_error, pmra, pmdec, phot_g_mean_mag, bp_rp, ruwe, astrometric_excess_noise, astrometric_excess_noise_sig, phot_variable_flag, ref_epoch from gaiadr3.gaia_source where 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 217.3266477, -3.4444994, 0.002))"}`
@@ -307,6 +347,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0007 — Legacy Survey viewer cutout FITS (layer ls-dr10, size 128x128, 4 bands) centred on WASP-39: 267840 bytes, LegacySurvey DR10, BANDS = griz, pixel scale 0.2620 arcsec/pix, field of view 33.54 x 33.54 arcsec, reference pixel RA = 217.3266477, Dec = -3.4444994.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=217.3266477&dec=-3.4444994&layer=ls-dr10&size=128>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 217.3266477, "dec": -3.4444994, "layer": "ls-dr10", "size": 128}`
@@ -322,6 +363,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0008 — JPL SBDB lookup for '433': 433 Eros (A898 PA) (Amor class, orbit solution 659), H = 10.4, G = 0.46, diameter = 16.84 km, albedo = 0.25, rotation period = 5.27 h, spectral type S.
 
 - **Source:** JPL Small-Body Database (SBDB) and API — JPL Solar System Dynamics, NASA/JPL-Caltech, SBDB API
+- **Citations for this data/source:** [JPL Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html); [Bowell et al. 1989](https://ui.adsabs.harvard.edu/abs/1989aste.conf..524B)
 - **Landing page:** <https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html>
 - **Exact query / download URL:** <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&ca-data=1>
 - **Query parameters:** `{"sstr": "433", "phys-par": 1, "ca-data": 1}`
@@ -337,6 +379,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0009 — JPL Horizons geocentric observer ephemeris for (433) Eros (COMMAND='433', CENTER='500@399'), 2014-01-01 to 2019-12-31 UT, step 10 d, QUANTITIES='1,20,24': 220 rows; RA spans 0.0-23.7 deg (wrapping through 0 h) and Dec spans -37.0 to 62.1 deg; maximum motion 23.81 deg per 10 d.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272014-01-01%27&STOP_TIME=%272019-12-31%27&STEP_SIZE=%2710d%27&QUANTITIES=%271%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "2014-01-01", "STOP_TIME": "2019-12-31", "STEP_SIZE": "10d", "QUANTITIES": "1,20,24"}`
@@ -352,6 +395,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0010 — NOIRLab Astro Data Lab TAP (ls_dr10.bricks) returns 276 DR10 bricks in the bounding box of the 2016-Jan-01 00:00 to 2016-Mar-11 00:00 segment of Eros's track (RA 16.47-20.30 deg, Dec -29.98 to -25.61 deg).
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickname%2C+brickid%2C+ra%2C+dec%2C+ra1%2C+ra2%2C+dec1%2C+dec2+from+ls_dr10.bricks+where+ra2%3E%3D16.465+and+ra1%3C%3D20.300+and+dec2%3E%3D-29.981+and+dec1%3C%3D-25.608>
 - **Query parameters:** `{"table": "ls_dr10.bricks", "ADQL": "select brickname, brickid, ra, dec, ra1, ra2, dec1, dec2 from ls_dr10.bricks where ra2>=16.465 and ra1<=20.300 and dec2>=-29.981 and dec1<=-25.608"}`
@@ -367,6 +411,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0011 — ls_dr10.tractor MJD coverage for 16 candidate bricks crossed by Eros (16 have Tractor rows): brick 166555: mjd_min = 56930.22, mjd_max = 58452.20, n = 9794; brick 166556: mjd_min = 56930.22, mjd_max = 58452.20, n = 11085; brick 167806: mjd_min = 56930.22, mjd_max = 58452.20, n = 8301; brick 167809: mjd_min = 56930.22, mjd_max = 58452.20, n = 10005; brick 169062: mjd_min = 56930.22, mjd_max = 58452.19, n = 9680; brick 169066: mjd_min = 56930.22, mjd_max = 58452.20, n = 9517; brick 170319: mjd_min = 56930.22, mjd_max = 58452.19, n = 9962; brick 170325: mjd_min = 56930.22, mjd_max = 58452.20, n = 9339; brick 171588: mjd_min = 56930.22, mjd_max = 58452.20, n = 9369; brick 172853: mjd_min = 56894.33, mjd_max = 58452.20, n = 10260; brick 175391: mjd_min = 56894.33, mjd_max = 58452.19, n = 10517; brick 176666: mjd_min = 56894.33, mjd_max = 58452.19, n = 10289; brick 177943: mjd_min = 56894.33, mjd_max = 58452.19, n = 10822; brick 180506: mjd_min = 56894.33, mjd_max = 58452.19, n = 11039; brick 183080: mjd_min = 56894.33, mjd_max = 58451.14, n = 10711; brick 184373: mjd_min = 56907.27, mjd_max = 58451.14, n = 10622
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+min%28mjd_min%29+as+mjd_min%2C+max%28mjd_max%29+as+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+169062%2C+167806%2C+166555%2C+166556%2C+167809%2C+169066%2C+170325%2C+171588%2C+172853%2C+175391%2C+176666%2C+177943%2C+180506%2C+183080%2C+184373%29+group+by+brickid>
 - **Query parameters:** `{"table": "ls_dr10.tractor", "ADQL": "select brickid, min(mjd_min) as mjd_min, max(mjd_max) as mjd_max, count(*) as n from ls_dr10.tractor where brickid in (170319, 169062, 167806, 166555, 166556, 167809, 169066, 170325, 171588, 172853, 175391, 176666, 177943, 180506, 183080, 184373) group by brickid"}`
@@ -382,6 +427,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0012 — ls_dr10.tractor distinct (mjd_min, mjd_max) pairs with source counts for the 4 selected bricks: 83 rows; distinct contributing-exposure epochs per brick: 0169m290: 10 visits; 0182m295: 13 visits; 0190m280: 9 visits; 0198m262: 6 visits
 
 - **Source:** NOIRLab Astro Data Lab — NOIRLab Astro Data Lab (Legacy Survey DR10 tables)
+- **Citations for this data/source:** [NOIRLab Astro Data Lab](https://datalab.noirlab.edu/); [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d)
 - **Landing page:** <https://datalab.noirlab.edu/>
 - **Exact query / download URL:** <https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=select+brickid%2C+mjd_min%2C+mjd_max%2C+count%28%2A%29+as+n+from+ls_dr10.tractor+where+brickid+in+%28170319%2C+167809%2C+175391%2C+184373%29+group+by+brickid%2C+mjd_min%2C+mjd_max+order+by+brickid%2C+n+desc>
 - **Query parameters:** `{"table": "ls_dr10.tractor", "ADQL": "select brickid, mjd_min, mjd_max, count(*) as n from ls_dr10.tractor where brickid in (170319, 167809, 175391, 184373) group by brickid, mjd_min, mjd_max order by brickid, n desc"}`
@@ -397,6 +443,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0013 — JPL Horizons observer ephemeris for (433) Eros at 2014-09-30 05:18 UTC (JD 2456930.72107, first contributing exposure (mjd_min) of brick 0169m290): RA = 18.48518 deg, Dec = -21.71389 deg, r = 1.7775 au, Delta = 1.4688 au, phase angle = 34.29 deg, expected V = 13.47 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2456930.72107", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2014-09-30 05:18:20"}`
@@ -412,6 +459,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0014 — JPL Horizons observer ephemeris for (433) Eros at 2016-01-02 07:30 UTC (JD 2457389.81250, interpolated brick crossing of brick 0169m290): RA = 16.83216 deg, Dec = -29.00386 deg, r = 1.5246 au, Delta = 2.3314 au, phase angle = 17.14 deg, expected V = 13.75 (G = 0.46); inside brick bounds: True.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457389.81250%27&STOP_TIME=%27JD2457390.01250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2457389.81250", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2016-01-02 07:30:00"}`
@@ -427,6 +475,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0015 — JPL Horizons observer ephemeris for (433) Eros at 2018-11-30 04:40 UTC (JD 2458452.69455, last contributing exposure (mjd_max) of brick 0169m290): RA = 4.51899 deg, Dec = 62.26197 deg, r = 1.2261 au, Delta = 0.2962 au, phase angle = 31.64 deg, expected V = 9.12 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69455%27&STOP_TIME=%27JD2458452.89455%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2458452.69455", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2018-11-30 04:40:08"}`
@@ -442,6 +491,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0016 — JPL Horizons observer ephemeris for (433) Eros at 2014-09-30 05:18 UTC (JD 2456930.72107, first contributing exposure (mjd_min) of brick 0182m295): RA = 18.48518 deg, Dec = -21.71389 deg, r = 1.7775 au, Delta = 1.4688 au, phase angle = 34.29 deg, expected V = 13.47 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456930.72107%27&STOP_TIME=%27JD2456930.92107%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2456930.72107", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2014-09-30 05:18:20"}`
@@ -457,6 +507,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0017 — JPL Horizons observer ephemeris for (433) Eros at 2016-01-27 01:30 UTC (JD 2457414.56250, interpolated brick crossing of brick 0182m295): RA = 18.06465 deg, Dec = -29.62181 deg, r = 1.5941 au, Delta = 2.2830 au, phase angle = 21.25 deg, expected V = 13.89 (G = 0.46); inside brick bounds: True.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457414.56250%27&STOP_TIME=%27JD2457414.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2457414.56250", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2016-01-27 01:30:00"}`
@@ -472,6 +523,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0018 — JPL Horizons observer ephemeris for (433) Eros at 2018-11-30 04:44 UTC (JD 2458452.69729, last contributing exposure (mjd_max) of brick 0182m295): RA = 4.51894 deg, Dec = 62.26197 deg, r = 1.2261 au, Delta = 0.2961 au, phase angle = 31.64 deg, expected V = 9.12 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69729%27&STOP_TIME=%27JD2458452.89729%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2458452.69729", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2018-11-30 04:44:06"}`
@@ -487,6 +539,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0019 — JPL Horizons observer ephemeris for (433) Eros at 2014-08-25 07:49 UTC (JD 2456894.82610, first contributing exposure (mjd_min) of brick 0190m280): RA = 17.80376 deg, Dec = -25.32719 deg, r = 1.7806 au, Delta = 1.0942 au, phase angle = 30.83 deg, expected V = 12.75 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456894.82610%27&STOP_TIME=%27JD2456895.02610%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2456894.82610", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2014-08-25 07:49:34"}`
@@ -502,6 +555,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0020 — JPL Horizons observer ephemeris for (433) Eros at 2016-02-21 01:30 UTC (JD 2457439.56250, interpolated brick crossing of brick 0190m280): RA = 19.21398 deg, Dec = -28.12806 deg, r = 1.6549 au, Delta = 2.1843 au, phase angle = 25.37 deg, expected V = 13.97 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457439.56250%27&STOP_TIME=%27JD2457439.76250%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2457439.56250", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2016-02-21 01:30:00"}`
@@ -517,6 +571,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0021 — JPL Horizons observer ephemeris for (433) Eros at 2018-11-30 04:36 UTC (JD 2458452.69182, last contributing exposure (mjd_max) of brick 0190m280): RA = 4.51904 deg, Dec = 62.26197 deg, r = 1.2261 au, Delta = 0.2962 au, phase angle = 31.64 deg, expected V = 9.12 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458452.69182%27&STOP_TIME=%27JD2458452.89182%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2458452.69182", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2018-11-30 04:36:13"}`
@@ -532,6 +587,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0022 — JPL Horizons observer ephemeris for (433) Eros at 2014-09-07 06:31 UTC (JD 2456907.77164, first contributing exposure (mjd_min) of brick 0198m262): RA = 17.98511 deg, Dec = -23.86036 deg, r = 1.7826 au, Delta = 1.2266 au, phase angle = 33.02 deg, expected V = 13.05 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2456907.77164%27&STOP_TIME=%27JD2456907.97164%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2456907.77164", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2014-09-07 06:31:09"}`
@@ -547,6 +603,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0023 — JPL Horizons observer ephemeris for (433) Eros at 2016-03-07 10:30 UTC (JD 2457454.93750, interpolated brick crossing of brick 0198m262): RA = 19.85795 deg, Dec = -26.38364 deg, r = 1.6869 au, Delta = 2.0983 au, phase angle = 27.78 deg, expected V = 13.98 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2457454.93750%27&STOP_TIME=%27JD2457455.13750%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2457454.93750", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2016-03-07 10:30:00"}`
@@ -562,6 +619,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0024 — JPL Horizons observer ephemeris for (433) Eros at 2018-11-29 03:27 UTC (JD 2458451.64439, last contributing exposure (mjd_max) of brick 0198m262): RA = 4.53827 deg, Dec = 62.25231 deg, r = 1.2289 au, Delta = 0.2999 au, phase angle = 31.71 deg, expected V = 9.16 (G = 0.46); inside brick bounds: False.
 
 - **Source:** JPL Horizons ephemeris system and API — JPL Solar System Dynamics, NASA/JPL-Caltech, Horizons API
+- **Citations for this data/source:** [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/)
 - **Landing page:** <https://ssd.jpl.nasa.gov/horizons/>
 - **Exact query / download URL:** <https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27433%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%27JD2458451.64439%27&STOP_TIME=%27JD2458451.84439%27&STEP_SIZE=%271d%27&QUANTITIES=%271%2C19%2C20%2C24%27&CSV_FORMAT=%27YES%27>
 - **Query parameters:** `{"COMMAND": "433", "CENTER": "500@399", "START_TIME": "JD2458451.64439", "STEP_SIZE": "1d", "QUANTITIES": "1,19,20,24", "epoch_utc": "2018-11-29 03:27:55"}`
@@ -577,6 +635,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0025 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0169m290 mjd_min epoch 2014-09-30 05:18:20 UTC: RA = 18.485181, Dec = -21.713889. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 18.485180555555555, "dec": -21.71388888888889, "layer": "ls-dr10", "size": 64}`
@@ -592,6 +651,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0026 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0169m290 cross epoch 2016-01-02 07:30:00 UTC: RA = 16.832156, Dec = -29.003861. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=16.832155555555556&dec=-29.00386111111111&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 16.832155555555556, "dec": -29.00386111111111, "layer": "ls-dr10", "size": 64}`
@@ -607,6 +667,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0027 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0169m290 mjd_max epoch 2018-11-30 04:40:08 UTC: RA = 4.518989, Dec = 62.261972. The cutout service returned HTTP 500 (145 bytes, unknown content type), i.e. no FITS image for this position.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518988888888889&dec=62.26197222222222&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 4.518988888888889, "dec": 62.26197222222222, "layer": "ls-dr10", "size": 64}`
@@ -632,6 +693,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0028 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0182m295 mjd_min epoch 2014-09-30 05:18:20 UTC: RA = 18.485181, Dec = -21.713889. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=18.485180555555555&dec=-21.71388888888889&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 18.485180555555555, "dec": -21.71388888888889, "layer": "ls-dr10", "size": 64}`
@@ -647,6 +709,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0029 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0182m295 cross epoch 2016-01-27 01:30:00 UTC: RA = 18.064650, Dec = -29.621806. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=18.06465&dec=-29.621805555555557&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 18.06465, "dec": -29.621805555555557, "layer": "ls-dr10", "size": 64}`
@@ -662,6 +725,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0030 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0182m295 mjd_max epoch 2018-11-30 04:44:06 UTC: RA = 4.518939, Dec = 62.261972. The cutout service returned HTTP 500 (145 bytes, unknown content type), i.e. no FITS image for this position.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=4.518938888888889&dec=62.26197222222222&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 4.518938888888889, "dec": 62.26197222222222, "layer": "ls-dr10", "size": 64}`
@@ -687,6 +751,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0031 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0190m280 mjd_min epoch 2014-08-25 07:49:34 UTC: RA = 17.803756, Dec = -25.327194. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=17.803755555555558&dec=-25.327194444444444&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 17.803755555555558, "dec": -25.327194444444444, "layer": "ls-dr10", "size": 64}`
@@ -702,6 +767,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0032 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0190m280 cross epoch 2016-02-21 01:30:00 UTC: RA = 19.213981, Dec = -28.128056. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=19.213980555555555&dec=-28.128055555555555&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 19.213980555555555, "dec": -28.128055555555555, "layer": "ls-dr10", "size": 64}`
@@ -717,6 +783,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0033 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0190m280 mjd_max epoch 2018-11-30 04:36:13 UTC: RA = 4.519039, Dec = 62.261972. The cutout service returned HTTP 500 (145 bytes, unknown content type), i.e. no FITS image for this position.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=4.519038888888889&dec=62.26197222222222&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 4.519038888888889, "dec": 62.26197222222222, "layer": "ls-dr10", "size": 64}`
@@ -742,6 +809,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0034 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0198m262 mjd_min epoch 2014-09-07 06:31:09 UTC: RA = 17.985114, Dec = -23.860361. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=17.98511388888889&dec=-23.860361111111114&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 17.98511388888889, "dec": -23.860361111111114, "layer": "ls-dr10", "size": 64}`
@@ -757,6 +825,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0035 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0198m262 cross epoch 2016-03-07 10:30:00 UTC: RA = 19.857950, Dec = -26.383639. 69120 bytes; LegacySurvey DR10, BANDS = griz.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=19.857950000000002&dec=-26.38363888888889&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 19.857950000000002, "dec": -26.38363888888889, "layer": "ls-dr10", "size": 64}`
@@ -772,6 +841,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-LEGACY-0036 — Legacy Survey DR10 cutout (layer ls-dr10, size 64) at the predicted position of (433) Eros for brick 0198m262 mjd_max epoch 2018-11-29 03:27:55 UTC: RA = 4.538267, Dec = 62.252306. The cutout service returned HTTP 500 (145 bytes, unknown content type), i.e. no FITS image for this position.
 
 - **Source:** Legacy Survey viewer and cutout service — Legacy Survey viewer (legacysurvey.org)
+- **Citations for this data/source:** [Dey et al. 2019](https://doi.org/10.3847/1538-3881/ab089d); [Legacy Survey DR10](https://www.legacysurvey.org/dr10/description/)
 - **Landing page:** <https://www.legacysurvey.org/viewer>
 - **Exact query / download URL:** <https://www.legacysurvey.org/viewer/cutout.fits?ra=4.538266666666667&dec=62.25230555555556&layer=ls-dr10&size=64>
 - **Query parameters:** `{"url": "https://www.legacysurvey.org/viewer/cutout.fits", "ra": 4.538266666666667, "dec": 62.25230555555556, "layer": "ls-dr10", "size": 64}`

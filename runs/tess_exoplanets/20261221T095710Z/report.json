@@ -2,7 +2,7 @@
   "project": "tess_exoplanets",
   "title": "TESS exoplanet transit search — recovery of pi Men c (TOI-144.01, TIC 261136679)",
   "run_dir": "runs/tess_exoplanets/20261221T095710Z",
-  "generated_at_utc": "2026-12-21T09:57:31Z",
+  "generated_at_utc": "2026-12-21T14:53:23Z",
   "summary": "A blind Box Least Squares search of the public TESS SPOC 2-minute light curve for TIC 261136679 (sector 89, 20250 clean cadences) recovers a periodic transit signal at **P = 6.268315 d** with depth **270.9 +/- 4.3 ppm** and duration **2.88 h**. This matches the NASA Exoplanet Archive entry for the confirmed planet **pi Men c** (P = 6.267823 d, depth = 267.6 ppm, TOI 144.01, disposition CP) to +79 ppm in period and the mid-transit epoch matches the archive ephemeris to +0.01 h. The odd-even depth difference is 2.18 sigma (no evidence for alternating depths), and the phase-0.5 secondary check gives 14.7 ppm at 3.08 sigma — marginal shallow dip (5.4% of primary, 3.08 sigma), i.e. no stellar-companion signature. This is a **validated recovery of a known planet**, not a new discovery.",
   "sections": [
     {
@@ -108,6 +108,327 @@
     "The secondary-eclipse and odd-even uncertainties assume uncorrelated PDCSAP errors; correlated noise could inflate them.",
     "Archive parameters are literature composites and change as new analyses are published; the retrieval timestamp is recorded with each evidence item."
   ],
+  "reproduction": [
+    "`python projects/tess_exoplanets/run.py` (add `--offline` to reuse the HTTP cache without network access).",
+    "`python -m pytest projects/tess_exoplanets/tests -q` runs synthetic transit-injection and vetting unit tests.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "tess_exoplanets",
+    "data": [
+      {
+        "key": "tess_ricker2015",
+        "short": "Ricker et al. 2015",
+        "authors": "Ricker, G. R., Winn, J. N., Vanderspek, R., et al.",
+        "year": 2015,
+        "title": "Transiting Exoplanet Survey Satellite (TESS)",
+        "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 1, 014003",
+        "doi": "10.1117/1.JATIS.1.1.014003",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1117/1.JATIS.1.1.014003"
+      },
+      {
+        "key": "tess_spoc_jenkins2016",
+        "short": "Jenkins et al. 2016",
+        "authors": "Jenkins, J. M., Twicken, J. D., McCauliff, S., et al.",
+        "year": 2016,
+        "title": "The TESS science processing operations center",
+        "venue": "Proceedings of SPIE 9913, 99133E",
+        "doi": "10.1117/12.2233418",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1117/12.2233418"
+      },
+      {
+        "key": "mast_archive",
+        "short": "MAST",
+        "authors": "Mikulski Archive for Space Telescopes (STScI)",
+        "year": 2026,
+        "title": "Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products",
+        "venue": "Archive: https://mast.stsci.edu/",
+        "doi": null,
+        "url": "https://mast.stsci.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI)",
+        "note": null,
+        "link": "https://mast.stsci.edu/"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Blind transit detection and period/depth measurement with Box Least Squares (chosen over the Transit Least Squares alternative)",
+        "refs": [
+          {
+            "key": "bls_kovacs2002",
+            "short": "Kovacs et al. 2002",
+            "authors": "Kovacs, G., Zucker, S., & Mazeh, T.",
+            "year": 2002,
+            "title": "A box-fitting algorithm in the search for periodic transits",
+            "venue": "Astronomy & Astrophysics 391, 369",
+            "doi": "10.1051/0004-6361:20020802",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361:20020802"
+          },
+          {
+            "key": "tls_hippke2019",
+            "short": "Hippke & Heller 2019",
+            "authors": "Hippke, M., & Heller, R.",
+            "year": 2019,
+            "title": "Optimized transit detection algorithm to search for periodic transits of small planets",
+            "venue": "Astronomy & Astrophysics 623, A39",
+            "doi": "10.1051/0004-6361/201834672",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/201834672"
+          },
+          {
+            "key": "tess_ricker2015",
+            "short": "Ricker et al. 2015",
+            "authors": "Ricker, G. R., Winn, J. N., Vanderspek, R., et al.",
+            "year": 2015,
+            "title": "Transiting Exoplanet Survey Satellite (TESS)",
+            "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 1, 014003",
+            "doi": "10.1117/1.JATIS.1.1.014003",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1117/1.JATIS.1.1.014003"
+          }
+        ]
+      },
+      {
+        "claim": "Light-curve preparation: PDCSAP systematics correction and quality filtering",
+        "refs": [
+          {
+            "key": "tess_spoc_jenkins2016",
+            "short": "Jenkins et al. 2016",
+            "authors": "Jenkins, J. M., Twicken, J. D., McCauliff, S., et al.",
+            "year": 2016,
+            "title": "The TESS science processing operations center",
+            "venue": "Proceedings of SPIE 9913, 99133E",
+            "doi": "10.1117/12.2233418",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1117/12.2233418"
+          },
+          {
+            "key": "kepler_pdc_stumpe2012",
+            "short": "Stumpe et al. 2012",
+            "authors": "Stumpe, M. C., Smith, J. C., Van Cleve, J. E., et al.",
+            "year": 2012,
+            "title": "Kepler Presearch Data Conditioning I. Architecture and Algorithms for Error Correction in Kepler Light Curves",
+            "venue": "Publications of the Astronomical Society of the Pacific 124, 985",
+            "doi": "10.1086/667698",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/667698"
+          },
+          {
+            "key": "kepler_pdc_stumpe2014",
+            "short": "Stumpe et al. 2014",
+            "authors": "Stumpe, M. C., Smith, J. C., Catanzarite, J. H., et al.",
+            "year": 2014,
+            "title": "Multiscale Systematic Error Correction via Wavelet-Based Bandsplitting in Kepler Data",
+            "venue": "Publications of the Astronomical Society of the Pacific 126, 100",
+            "doi": "10.1086/674989",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/674989"
+          }
+        ]
+      },
+      {
+        "claim": "Transit depth converted to Rp/R* and planet radius; box-depth vs limb-darkened model caveat",
+        "refs": [
+          {
+            "key": "transit_mandelagol2002",
+            "short": "Mandel & Agol 2002",
+            "authors": "Mandel, K., & Agol, E.",
+            "year": 2002,
+            "title": "Analytic Light Curves for Planetary Transit Searches",
+            "venue": "The Astrophysical Journal 580, L171",
+            "doi": "10.1086/345520",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/345520"
+          }
+        ]
+      },
+      {
+        "claim": "Recovery validated against the confirmed planet pi Men c (TOI-144.01)",
+        "refs": [
+          {
+            "key": "pimen_c_huang2018",
+            "short": "Huang et al. 2018",
+            "authors": "Huang, C. X., Burt, J., Vanderburg, A., et al.",
+            "year": 2018,
+            "title": "TESS Discovery of a Transiting Super-Earth in the pi Mensae System",
+            "venue": "The Astrophysical Journal Letters 868, L39",
+            "doi": "10.3847/2041-8213/aaef91",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/2041-8213/aaef91"
+          },
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        ]
+      },
+      {
+        "claim": "Odd-even and secondary-eclipse vetting interpreted as planet-like (no stellar-companion signature)",
+        "refs": [
+          {
+            "key": "bls_kovacs2002",
+            "short": "Kovacs et al. 2002",
+            "authors": "Kovacs, G., Zucker, S., & Mazeh, T.",
+            "year": 2002,
+            "title": "A box-fitting algorithm in the search for periodic transits",
+            "venue": "Astronomy & Astrophysics 391, 369",
+            "doi": "10.1051/0004-6361:20020802",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361:20020802"
+          },
+          {
+            "key": "transit_mandelagol2002",
+            "short": "Mandel & Agol 2002",
+            "authors": "Mandel, K., & Agol, E.",
+            "year": 2002,
+            "title": "Analytic Light Curves for Planetary Transit Searches",
+            "venue": "The Astrophysical Journal 580, L171",
+            "doi": "10.1086/345520",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/345520"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "tess_ricker2015",
+      "tess_spoc_jenkins2016",
+      "mast_archive",
+      "nasa_exoplanet_archive",
+      "bls_kovacs2002",
+      "tls_hippke2019",
+      "kepler_pdc_stumpe2012",
+      "kepler_pdc_stumpe2014",
+      "transit_mandelagol2002",
+      "pimen_c_huang2018",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "exoplanet_archive",

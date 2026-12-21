@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+import json  # noqa: E402
+
+from astroscout_core.citations import bibliography_markdown, bibtex_all, references_json  # noqa: E402
 from astroscout_core.config import DOCS_DIR, ensure_dir  # noqa: E402
 from astroscout_core.glossary import glossary_markdown  # noqa: E402
 from astroscout_core.provenance import SOURCES  # noqa: E402
@@ -49,7 +52,10 @@ def main() -> int:
     ensure_dir(DOCS_DIR)
     (DOCS_DIR / "GLOSSARY.md").write_text(glossary_markdown(), encoding="utf-8")
     (DOCS_DIR / "SOURCES.md").write_text(sources_markdown(), encoding="utf-8")
-    print(f"Wrote {DOCS_DIR / 'GLOSSARY.md'} and {DOCS_DIR / 'SOURCES.md'}")
+    (DOCS_DIR / "BIBLIOGRAPHY.md").write_text(bibliography_markdown(), encoding="utf-8")
+    (DOCS_DIR / "references.bib").write_text(bibtex_all(), encoding="utf-8")
+    (DOCS_DIR / "references.json").write_text(json.dumps(references_json(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("Wrote docs/GLOSSARY.md, docs/SOURCES.md, docs/BIBLIOGRAPHY.md, docs/references.bib, docs/references.json")
     return 0
 
 

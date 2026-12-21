@@ -2,7 +2,7 @@
   "project": "desi_spectra",
   "title": "DESI DR1 spectroscopic cross-match — tile 1 spectra, Redrock verification and exoplanet-host search",
   "run_dir": "runs/desi_spectra/20261221T100714Z",
-  "generated_at_utc": "2026-12-21T10:07:41Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "summary": "Extracted and independently checked the DESI DR1 spectra of three high-confidence tile-1 targets selected from Redrock (ZWARN=0, largest DELTACHI2): a QSO, a galaxy and a star. Line verification verdicts: QSO 39627805360656681 (QSO, z=2.2524): consistent; GALAXY 39627817440251136 (GALAXY, z=0.3700): consistent; STAR 39627811400452228 (STAR, z=-0.0002): consistent. **QSO** TARGETID 39627805360656681 (z=2.2524) shows the QSO diagnostic lines Ly-alpha 1216 at 3954 Å (SNR 20.6, FWHM≈593 km/s), C IV 1549 at 5040 Å (SNR 54.4, FWHM≈3112 km/s), C III] 1909 at 6208 Å (SNR 5.9, FWHM≈169 km/s), Mg II 2798 at 9103 Å (SNR 10.5, FWHM≈136 km/s). **GALAXY** TARGETID 39627817440251136 (z=0.3700) shows [O II] 3727 (SNR 19.1), H-beta 4863 (SNR 10.7), [O III] 5008 (SNR 25.3), H-alpha 6565 (SNR 15.7) (6 emission lines at SNR≥5 in total), with fluxes matching DESI's own emlinefit table. **STAR** TARGETID 39627811400452228 (z=-0.00017) shows strong Ca II H&K, Balmer, Mg I, Na D and Ca II IR absorption (e.g. Ca II K depth SNR 88.01), no significant emission, and a matched-filter radial velocity of -18.3 km/s consistent with the Redrock redshift. Cross-match: the NASA Exoplanet Archive returns **no confirmed exoplanet host** in the tile-1 box (0 planets; nearest known host HD 88072 is 2.23 deg from the nearest fibre) and an optional probe of the nearest DESI tiles to 24 Sex, HD 88072, HD 86081 found no fibre within 2 arcsec of any of them - a negative result reported honestly. Gaia DR3 has single sub-arcsecond counterparts for the QSO and star (RUWE≈1.0) and none for the galaxy, as expected. This is an independent verification of published DESI products, not a new discovery.",
   "sections": [
     {
@@ -105,6 +105,333 @@
     "Range-read evidence raw bytes are JSON/CSV serialisations of the parsed rows rather than single HTTP response bodies; the URL, HDUs, row indices, columns and byte-range method are recorded so every read can be repeated. The 223 MB coadd was never downloaded in full.",
     "Gaia DR3 positions are at epoch J2016.0 and are not propagated to the 2021 DESI epoch; a positional match is an association, not proof of physical identity for the QSO."
   ],
+  "reproduction": [
+    "`python projects/desi_spectra/run.py` (add `--offline` to reuse the HTTP cache and the locally cached Range-read extraction without network access).",
+    "`python -m pytest projects/desi_spectra/tests -q` runs synthetic line-detection, SNR-scaling, continuum, camera-combining, radial-velocity and classification-sanity tests plus optional cached real-data checks.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "desi_spectra",
+    "data": [
+      {
+        "key": "desi_abareshi2022",
+        "short": "Abareshi et al. 2022",
+        "authors": "Abareshi, B., Aguilar, J., Ahlen, S., et al.",
+        "year": 2022,
+        "title": "Overview of the Instrumentation for the Dark Energy Spectroscopic Instrument",
+        "venue": "The Astronomical Journal 164, 207",
+        "doi": "10.3847/1538-3881/ac882b",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-3881/ac882b"
+      },
+      {
+        "key": "desi_dr1_2026",
+        "short": "DESI Collaboration 2026 (DR1)",
+        "authors": "Abdul-Karim, M., et al. (DESI Collaboration)",
+        "year": 2026,
+        "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+        "venue": "The Astronomical Journal 171, 285",
+        "doi": "10.3847/1538-3881/ae4c43",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-3881/ae4c43"
+      },
+      {
+        "key": "desi_pipeline_guy2023",
+        "short": "Guy et al. 2023",
+        "authors": "Guy, J., Bailey, S., Balbinot, E., et al.",
+        "year": 2023,
+        "title": "The Spectroscopic Data Processing Pipeline for the Dark Energy Spectroscopic Instrument",
+        "venue": "The Astronomical Journal 165, 144",
+        "doi": "10.3847/1538-3881/acb212",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-3881/acb212"
+      },
+      {
+        "key": "desi_redrock_bailey2026",
+        "short": "Bailey et al. 2026 (Redrock)",
+        "authors": "Bailey, S., et al.",
+        "year": 2026,
+        "title": "Redrock: Spectroscopic Classification and Redshift Fitting for the Dark Energy Spectroscopic Instrument",
+        "venue": "arXiv:2611.23636",
+        "doi": "10.48550/arXiv.2611.23636",
+        "url": null,
+        "type": "preprint",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.48550/arXiv.2611.23636"
+      },
+      {
+        "key": "desi_dr1_portal",
+        "short": "DESI DR1 data portal",
+        "authors": "DESI Collaboration",
+        "year": 2025,
+        "title": "DESI Data Release 1 public data portal (spectra, Redrock fits, emission-line catalogs)",
+        "venue": "Data release: https://data.desi.lbl.gov/public/dr1/",
+        "doi": null,
+        "url": "https://data.desi.lbl.gov/public/dr1/",
+        "type": "data",
+        "verified_via": "official data release portal (no DOI)",
+        "note": null,
+        "link": "https://data.desi.lbl.gov/public/dr1/"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Independent line-based verification of Redrock redshifts and spectral classifications (QSO, galaxy, star)",
+        "refs": [
+          {
+            "key": "desi_redrock_bailey2026",
+            "short": "Bailey et al. 2026 (Redrock)",
+            "authors": "Bailey, S., et al.",
+            "year": 2026,
+            "title": "Redrock: Spectroscopic Classification and Redshift Fitting for the Dark Energy Spectroscopic Instrument",
+            "venue": "arXiv:2611.23636",
+            "doi": "10.48550/arXiv.2611.23636",
+            "url": null,
+            "type": "preprint",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.48550/arXiv.2611.23636"
+          },
+          {
+            "key": "desi_pipeline_guy2023",
+            "short": "Guy et al. 2023",
+            "authors": "Guy, J., Bailey, S., Balbinot, E., et al.",
+            "year": 2023,
+            "title": "The Spectroscopic Data Processing Pipeline for the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 165, 144",
+            "doi": "10.3847/1538-3881/acb212",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/acb212"
+          },
+          {
+            "key": "desi_dr1_2026",
+            "short": "DESI Collaboration 2026 (DR1)",
+            "authors": "Abdul-Karim, M., et al. (DESI Collaboration)",
+            "year": 2026,
+            "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 171, 285",
+            "doi": "10.3847/1538-3881/ae4c43",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ae4c43"
+          }
+        ]
+      },
+      {
+        "claim": "Emission and absorption line identification in DESI DR1 spectra",
+        "refs": [
+          {
+            "key": "desi_dr1_2026",
+            "short": "DESI Collaboration 2026 (DR1)",
+            "authors": "Abdul-Karim, M., et al. (DESI Collaboration)",
+            "year": 2026,
+            "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 171, 285",
+            "doi": "10.3847/1538-3881/ae4c43",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ae4c43"
+          },
+          {
+            "key": "desi_pipeline_guy2023",
+            "short": "Guy et al. 2023",
+            "authors": "Guy, J., Bailey, S., Balbinot, E., et al.",
+            "year": 2023,
+            "title": "The Spectroscopic Data Processing Pipeline for the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 165, 144",
+            "doi": "10.3847/1538-3881/acb212",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/acb212"
+          }
+        ]
+      },
+      {
+        "claim": "Gaia DR3 cross-match of DESI targets",
+        "refs": [
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "desi_dr1_2026",
+            "short": "DESI Collaboration 2026 (DR1)",
+            "authors": "Abdul-Karim, M., et al. (DESI Collaboration)",
+            "year": 2026,
+            "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 171, 285",
+            "doi": "10.3847/1538-3881/ae4c43",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ae4c43"
+          }
+        ]
+      },
+      {
+        "claim": "Negative result: no known exoplanet host within 2 arcsec of a DESI fibre in the searched tiles",
+        "refs": [
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          },
+          {
+            "key": "desi_dr1_2026",
+            "short": "DESI Collaboration 2026 (DR1)",
+            "authors": "Abdul-Karim, M., et al. (DESI Collaboration)",
+            "year": 2026,
+            "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+            "venue": "The Astronomical Journal 171, 285",
+            "doi": "10.3847/1538-3881/ae4c43",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-3881/ae4c43"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "desi_abareshi2022",
+      "desi_dr1_2026",
+      "desi_pipeline_guy2023",
+      "desi_redrock_bailey2026",
+      "desi_dr1_portal",
+      "nasa_exoplanet_archive",
+      "gaia_dr3_2023",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "desi",

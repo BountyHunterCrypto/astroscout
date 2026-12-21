@@ -24,3 +24,5 @@ jobs:
         run: python -m pytest projects -q
       - name: Verify evidence integrity (SHA-256 of every stored raw response)
         run: python scripts/verify_evidence.py
+      - name: Verify citation registry and report citations
+        run: python scripts/verify_citations.py

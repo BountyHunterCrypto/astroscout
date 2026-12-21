@@ -1,6 +1,6 @@
 # Evidence register — kepler_exoplanets
 
-Run directory: `runs/kepler_exoplanets/20261221T095732Z` · 6 evidence items · generated 2026-12-21T09:57:49Z
+Run directory: `runs/kepler_exoplanets/20261221T095732Z` · 6 evidence items · generated 2026-12-21T14:53:24Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -20,6 +20,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-KEPLER-0001 — NASA Exoplanet Archive (pscomppars) lists HAT-P-7 b around HAT-P-7 as a confirmed transiting planet: P = 2.20474 d, transit depth = 0.6 % (= 6000 ppm), duration = 3.88216 h, Rp = 16.92559 R_earth, R* = 2.0 R_sun, discovered by HATNet.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27HAT-P-7+b%27&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='HAT-P-7 b'"}`
@@ -36,6 +37,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepler_name%3D%27HAT-P-7+b%27&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepler_name='HAT-P-7 b'"}`
@@ -52,6 +54,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+ra+between+292.22719+and+292.26719+and+dec+between+47.94954+and+47.98954&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where ra between 292.22719 and 292.26719 and dec between 47.94954 and 47.98954"}`
@@ -68,6 +71,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepoi_name%3D%27K00255.01%27&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepoi_name='K00255.01'"}`
@@ -83,6 +87,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-KEPLER-0005 — MAST CAOM returns 2 Kepler time-series products for KIC 10666592 (kplr010666592): 1 long-cadence light-curve tar archive (t_exptime = 1800 s), dataURL http://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592_lc_Q111111111111111111.tar.
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Filtered", "format": "json", "params": {"columns": "obs_id,target_name,t_exptime,provenance_name,dataURL,obs_collection,dataproduct_type", "filters": [{"paramName": "obs_collection", "values": ["Kepler"]}, {"paramName": "target_name", "values": ["kplr010666592"]}, {"paramName": "dataproduct_type", "values": ["timeseries"]}]}}`
@@ -98,6 +103,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-KEPLER-0006 — Downloaded Kepler long-cadence PDCSAP light curve for KIC 10666592 from MAST: `kplr010666592-2009259160929_llc.fits` (header QUARTER = 2, 4354 cadences, KEPMAG = 9.71, RADIUS = 1.991 R_sun, CROWDSAP = 0.9979, TIMEDEL = 0.02043359821692 d).
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AKepler%2Furl%2Fmissions%2Fkepler%2Flightcurves%2F0106%2F010666592%2Fkplr010666592-2009259160929_llc.fits>
 - **Query parameters:** `{"uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "filename": "kplr010666592-2009259160929_llc.fits"}`

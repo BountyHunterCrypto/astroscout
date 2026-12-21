@@ -1,7 +1,7 @@
 {
   "project": "crossmatch_hub",
   "prefix": "HUB",
-  "generated_at_utc": "2026-12-21T10:18:57Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "count": 17,
   "records": [
     {
@@ -36,6 +36,9 @@
         "exoplanet",
         "cone-search"
       ],
+      "citations": [
+        "nasa_exoplanet_archive"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -69,6 +72,10 @@
         "gaia",
         "astrometry",
         "cone-search"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -108,6 +115,10 @@
         "astrometry",
         "cone-search"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -141,6 +152,10 @@
         "legacysurvey",
         "datalab",
         "cone-search"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -180,6 +195,10 @@
         "rubin",
         "alerts",
         "cone-search"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -221,6 +240,9 @@
         "observations",
         "cone-search"
       ],
+      "citations": [
+        "mast_archive"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -256,6 +278,10 @@
         "sbdb",
         "sso",
         "asteroid"
+      ],
+      "citations": [
+        "jpl_sbdb",
+        "hg_bowell1989"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -296,6 +322,9 @@
         "sso",
         "ephemeris"
       ],
+      "citations": [
+        "jpl_horizons"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -335,6 +364,9 @@
         "sso",
         "observations"
       ],
+      "citations": [
+        "mpc"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -367,6 +399,11 @@
         "fink",
         "sso",
         "failed"
+      ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -403,6 +440,11 @@
         "sso",
         "rubin"
       ],
+      "citations": [
+        "fink_moller2021",
+        "rubin_alert_packets_2026",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -437,6 +479,9 @@
         "exoplanet",
         "cone-search"
       ],
+      "citations": [
+        "nasa_exoplanet_archive"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -470,6 +515,10 @@
         "gaia",
         "astrometry",
         "cone-search"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -509,6 +558,10 @@
         "astrometry",
         "cone-search"
       ],
+      "citations": [
+        "hipparcos_vanleeuwen2007",
+        "vizier_ochsenbein2000"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -542,6 +595,10 @@
         "legacysurvey",
         "datalab",
         "cone-search"
+      ],
+      "citations": [
+        "datalab",
+        "legacy_dey2019"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
@@ -582,6 +639,10 @@
         "alerts",
         "cone-search"
       ],
+      "citations": [
+        "fink_moller2021",
+        "fink_lsst_api"
+      ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     },
     {
@@ -621,6 +682,9 @@
         "mast",
         "observations",
         "cone-search"
+      ],
+      "citations": [
+        "mast_archive"
       ],
       "recorded_at_utc": "2026-12-21T10:18:56Z"
     }

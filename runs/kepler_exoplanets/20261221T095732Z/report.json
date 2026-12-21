@@ -2,7 +2,7 @@
   "project": "kepler_exoplanets",
   "title": "Kepler exoplanet transit search — recovery of HAT-P-7 b (Kepler-2 b, KIC 10666592)",
   "run_dir": "runs/kepler_exoplanets/20261221T095732Z",
-  "generated_at_utc": "2026-12-21T09:57:49Z",
+  "generated_at_utc": "2026-12-21T14:53:24Z",
   "summary": "A blind Box Least Squares search of the public Kepler long-cadence PDCSAP light curve for KIC 10666592 (Quarter 2, 2037 clean cadences, baseline 84.2 d) recovers a periodic transit signal at **P = 2.204604 d** with a BLS box depth of **5902.9 ppm** (mean in-transit depth 5947.5 +/- 2.1 ppm), duration **3.60 h** and depth SNR **2729**. This matches the NASA Exoplanet Archive entry for the confirmed planet **HAT-P-7 b** (= Kepler-2 b, KOI K00002.01; P = 2.204740 d, depth = 6000.0 ppm, duration = 3.882 h): the period agrees to **-62 ppm**, the depth to **99.1%** of the archive value, the radius to **16.82 R_earth** (archive 16.92559 R_earth) and the mid-transit epoch matches the archive ephemeris extrapolated to this quarter to **-0.02 h**. Odd and even transits have consistent depths (difference -15.2 ppm, 2.55 sigma) and the phase-0.5 secondary check gives 50.3 +/- 2.0 ppm (24.6 sigma, 0.8% of the primary depth) — shallow dip (0.8% of primary, 24.56 sigma): not a stellar eclipsing binary. This is a **validated recovery of a known planet**, not a new discovery.",
   "sections": [
     {
@@ -117,6 +117,340 @@
     "The phase-0.5 dip of a few tens of ppm cannot be cleanly separated from the phase-curve slope and ellipsoidal variations of this ultra-hot Jupiter in a single-quarter box measurement; it is interpreted as consistent with a planetary occultation, not measured as one.",
     "Archive and KOI parameters are literature/pipeline composites that change over time; the retrieval timestamp is recorded with each evidence item, and the pscomppars depth (6000 ppm) differs from the KOI DR25 depth (6674.7 ppm)."
   ],
+  "reproduction": [
+    "`python projects/kepler_exoplanets/run.py` (add `--offline` to reuse the HTTP cache without network access).",
+    "`python -m pytest projects/kepler_exoplanets/tests -q` runs synthetic transit-injection and vetting unit tests.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file."
+  ],
+  "citations": {
+    "project": "kepler_exoplanets",
+    "data": [
+      {
+        "key": "kepler_borucki2010",
+        "short": "Borucki et al. 2010",
+        "authors": "Borucki, W. J., Koch, D., Basri, G., et al.",
+        "year": 2010,
+        "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+        "venue": "Science 327, 977",
+        "doi": "10.1126/science.1185402",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1126/science.1185402"
+      },
+      {
+        "key": "kepler_koi_thompson2018",
+        "short": "Thompson et al. 2018",
+        "authors": "Thompson, S. E., Coughlin, J. L., Hoffman, K., et al.",
+        "year": 2018,
+        "title": "Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog with Measured Completeness and Reliability Based on Analysis of the Q1-Q17 DR25 Data",
+        "venue": "The Astrophysical Journal Supplement Series 235, 38",
+        "doi": "10.3847/1538-4365/aab4f9",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4365/aab4f9"
+      },
+      {
+        "key": "kepler_pdc_stumpe2012",
+        "short": "Stumpe et al. 2012",
+        "authors": "Stumpe, M. C., Smith, J. C., Van Cleve, J. E., et al.",
+        "year": 2012,
+        "title": "Kepler Presearch Data Conditioning I. Architecture and Algorithms for Error Correction in Kepler Light Curves",
+        "venue": "Publications of the Astronomical Society of the Pacific 124, 985",
+        "doi": "10.1086/667698",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1086/667698"
+      },
+      {
+        "key": "mast_archive",
+        "short": "MAST",
+        "authors": "Mikulski Archive for Space Telescopes (STScI)",
+        "year": 2026,
+        "title": "Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products",
+        "venue": "Archive: https://mast.stsci.edu/",
+        "doi": null,
+        "url": "https://mast.stsci.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI)",
+        "note": null,
+        "link": "https://mast.stsci.edu/"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Blind BLS recovery of HAT-P-7 b (= Kepler-2 b) from a Kepler long-cadence quarter",
+        "refs": [
+          {
+            "key": "bls_kovacs2002",
+            "short": "Kovacs et al. 2002",
+            "authors": "Kovacs, G., Zucker, S., & Mazeh, T.",
+            "year": 2002,
+            "title": "A box-fitting algorithm in the search for periodic transits",
+            "venue": "Astronomy & Astrophysics 391, 369",
+            "doi": "10.1051/0004-6361:20020802",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361:20020802"
+          },
+          {
+            "key": "kepler_borucki2010",
+            "short": "Borucki et al. 2010",
+            "authors": "Borucki, W. J., Koch, D., Basri, G., et al.",
+            "year": 2010,
+            "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+            "venue": "Science 327, 977",
+            "doi": "10.1126/science.1185402",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1126/science.1185402"
+          },
+          {
+            "key": "hatp7b_pal2008",
+            "short": "Pal et al. 2008",
+            "authors": "Pal, A., Bakos, G. A., Torres, G., et al.",
+            "year": 2008,
+            "title": "HAT-P-7b: An Extremely Hot Massive Planet Transiting a Bright Star in the Kepler Field",
+            "venue": "The Astrophysical Journal 680, 1450",
+            "doi": "10.1086/588010",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/588010"
+          }
+        ]
+      },
+      {
+        "claim": "Long-cadence smearing and box-model depth/radius approximations",
+        "refs": [
+          {
+            "key": "kepler_borucki2010",
+            "short": "Borucki et al. 2010",
+            "authors": "Borucki, W. J., Koch, D., Basri, G., et al.",
+            "year": 2010,
+            "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+            "venue": "Science 327, 977",
+            "doi": "10.1126/science.1185402",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1126/science.1185402"
+          },
+          {
+            "key": "transit_mandelagol2002",
+            "short": "Mandel & Agol 2002",
+            "authors": "Mandel, K., & Agol, E.",
+            "year": 2002,
+            "title": "Analytic Light Curves for Planetary Transit Searches",
+            "venue": "The Astrophysical Journal 580, L171",
+            "doi": "10.1086/345520",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/345520"
+          }
+        ]
+      },
+      {
+        "claim": "Cross-match with the Kepler KOI catalog (K00002.01 = Kepler-2 b, confirmed)",
+        "refs": [
+          {
+            "key": "kepler_koi_thompson2018",
+            "short": "Thompson et al. 2018",
+            "authors": "Thompson, S. E., Coughlin, J. L., Hoffman, K., et al.",
+            "year": 2018,
+            "title": "Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog with Measured Completeness and Reliability Based on Analysis of the Q1-Q17 DR25 Data",
+            "venue": "The Astrophysical Journal Supplement Series 235, 38",
+            "doi": "10.3847/1538-4365/aab4f9",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4365/aab4f9"
+          },
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        ]
+      },
+      {
+        "claim": "Pre-search data conditioning (PDC) systematics treatment",
+        "refs": [
+          {
+            "key": "kepler_pdc_stumpe2012",
+            "short": "Stumpe et al. 2012",
+            "authors": "Stumpe, M. C., Smith, J. C., Van Cleve, J. E., et al.",
+            "year": 2012,
+            "title": "Kepler Presearch Data Conditioning I. Architecture and Algorithms for Error Correction in Kepler Light Curves",
+            "venue": "Publications of the Astronomical Society of the Pacific 124, 985",
+            "doi": "10.1086/667698",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/667698"
+          },
+          {
+            "key": "kepler_pdc_stumpe2014",
+            "short": "Stumpe et al. 2014",
+            "authors": "Stumpe, M. C., Smith, J. C., Catanzarite, J. H., et al.",
+            "year": 2014,
+            "title": "Multiscale Systematic Error Correction via Wavelet-Based Bandsplitting in Kepler Data",
+            "venue": "Publications of the Astronomical Society of the Pacific 126, 100",
+            "doi": "10.1086/674989",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/674989"
+          }
+        ]
+      },
+      {
+        "claim": "Shallow phase-0.5 dip interpreted as a planetary occultation / systematics, not a stellar secondary",
+        "refs": [
+          {
+            "key": "hatp7b_pal2008",
+            "short": "Pal et al. 2008",
+            "authors": "Pal, A., Bakos, G. A., Torres, G., et al.",
+            "year": 2008,
+            "title": "HAT-P-7b: An Extremely Hot Massive Planet Transiting a Bright Star in the Kepler Field",
+            "venue": "The Astrophysical Journal 680, 1450",
+            "doi": "10.1086/588010",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/588010"
+          },
+          {
+            "key": "transit_mandelagol2002",
+            "short": "Mandel & Agol 2002",
+            "authors": "Mandel, K., & Agol, E.",
+            "year": 2002,
+            "title": "Analytic Light Curves for Planetary Transit Searches",
+            "venue": "The Astrophysical Journal 580, L171",
+            "doi": "10.1086/345520",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1086/345520"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "kepler_borucki2010",
+      "kepler_koi_thompson2018",
+      "kepler_pdc_stumpe2012",
+      "mast_archive",
+      "nasa_exoplanet_archive",
+      "bls_kovacs2002",
+      "hatp7b_pal2008",
+      "transit_mandelagol2002",
+      "kepler_pdc_stumpe2014",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "exoplanet_archive",

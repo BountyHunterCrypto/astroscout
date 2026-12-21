@@ -1,7 +1,7 @@
 {
   "project": "gaia_astrometry",
   "prefix": "GAIA",
-  "generated_at_utc": "2026-12-21T10:09:02Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "count": 22,
   "records": [
     {
@@ -37,6 +37,9 @@
         "exoplanet",
         "host-sample",
         "ground-truth"
+      ],
+      "citations": [
+        "nasa_exoplanet_archive"
       ],
       "recorded_at_utc": "2026-12-21T10:07:44Z"
     },
@@ -77,6 +80,10 @@
         "host-astrometry",
         "51_Peg"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:07:48Z"
     },
     {
@@ -115,6 +122,10 @@
         "cone-search",
         "host-astrometry",
         "55_Cnc"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:07:59Z"
     },
@@ -155,6 +166,10 @@
         "host-astrometry",
         "HD_142"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:00Z"
     },
     {
@@ -193,6 +208,10 @@
         "cone-search",
         "host-astrometry",
         "HD_162020"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:01Z"
     },
@@ -233,6 +252,10 @@
         "host-astrometry",
         "HD_189733"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:02Z"
     },
     {
@@ -271,6 +294,10 @@
         "cone-search",
         "host-astrometry",
         "HD_206893"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:03Z"
     },
@@ -311,6 +338,10 @@
         "host-astrometry",
         "HD_209458"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:04Z"
     },
     {
@@ -349,6 +380,10 @@
         "cone-search",
         "host-astrometry",
         "HD_39091"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:06Z"
     },
@@ -389,6 +424,10 @@
         "host-astrometry",
         "HD_80606"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:09Z"
     },
     {
@@ -427,6 +466,10 @@
         "cone-search",
         "host-astrometry",
         "HD_81040"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:12Z"
     },
@@ -467,6 +510,10 @@
         "host-astrometry",
         "HR_8799"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:17Z"
     },
     {
@@ -505,6 +552,10 @@
         "cone-search",
         "host-astrometry",
         "bet_Pic"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:32Z"
     },
@@ -545,6 +596,10 @@
         "host-astrometry",
         "gam_Cep"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:33Z"
     },
     {
@@ -583,6 +638,10 @@
         "cone-search",
         "host-astrometry",
         "iot_Dra"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:34Z"
     },
@@ -623,6 +682,10 @@
         "host-astrometry",
         "tau_Boo"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:37Z"
     },
     {
@@ -661,6 +724,10 @@
         "cone-search",
         "host-astrometry",
         "ups_And"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:43Z"
     },
@@ -718,6 +785,10 @@
         "two-body-orbit",
         "host-astrometry"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:48Z"
     },
     {
@@ -773,6 +844,10 @@
         "NSS",
         "acceleration",
         "host-astrometry"
+      ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
       ],
       "recorded_at_utc": "2026-12-21T10:08:53Z"
     },
@@ -830,6 +905,10 @@
         "cross-match",
         "host-astrometry"
       ],
+      "citations": [
+        "gaia_dr3_2023",
+        "gaia_astrometry_lindegren2021"
+      ],
       "recorded_at_utc": "2026-12-21T10:08:55Z"
     },
     {
@@ -867,6 +946,9 @@
         "SSO",
         "asteroid",
         "astrometry"
+      ],
+      "citations": [
+        "gaia_sso_tanga2023"
       ],
       "recorded_at_utc": "2026-12-21T10:09:00Z"
     },
@@ -910,6 +992,9 @@
         "Horizons",
         "ephemeris",
         "asteroid"
+      ],
+      "citations": [
+        "jpl_horizons"
       ],
       "recorded_at_utc": "2026-12-21T10:09:00Z"
     }

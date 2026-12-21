@@ -59,6 +59,9 @@ python -m pytest tests projects -q
 
 # verify the SHA-256 of every stored raw evidence file
 python scripts/verify_evidence.py
+
+# verify the citation registry (add --online to resolve every DOI via doi.org)
+python scripts/verify_citations.py
 ```
 
 Requires Python 3.11+ (verified on Python 3.15 / Windows 11). See [`docs/RUNBOOK.md`](docs/RUNBOOK.md) for subcommands, cache behaviour and troubleshooting.
@@ -70,9 +73,9 @@ Every project writes a self-contained run directory `runs/<project>/<UTC timesta
 | File | What it contains |
 |---|---|
 | `log.md` / `log.jsonl` | Astronomer-facing run log: scientific question, numbered steps with **Why (for astronomers)**, **How**, inputs, result, interpretation, caveats and evidence links |
-| `evidence.md` / `evidence.json` / `evidence.jsonl` | Full evidence register: every external fact with exact query URL, source citation/DOI, retrieval time, HTTP status, raw file path, SHA-256, excerpt, interpretation and caveats |
+| `evidence.md` / `evidence.json` / `evidence.jsonl` | Full evidence register: every external fact with exact query URL, source citation/DOI, **citations for the data/source**, retrieval time, HTTP status, raw file path, SHA-256, excerpt, interpretation and caveats |
 | `evidence_raw/` | Byte-exact copies of every raw response (JSON, FITS, TSV, ZIP, extracted tables) |
-| `report.md` / `report.json` | Final report: summary, findings, methods, comparison with known-object catalogues, interpretation for astronomers, limitations, sources, reproduction, **full evidence register** |
+| `report.md` / `report.json` | Final report: summary, findings, methods, comparison with known-object catalogues, interpretation for astronomers, limitations, **citations for data used and conclusions made**, sources, reproduction, **full evidence register** |
 | `results.json` | Machine-readable results, vetting checks, verdict, artifact list, evidence IDs |
 | `artifacts/` | Plots and derived tables |
 
@@ -85,6 +88,7 @@ The latest report of each project is copied to `reports/<project>.md`; `reports/
 - **Links at three levels**: exact query/download URL · archive landing page + citation + DOI (only verified DOIs; see [`docs/SOURCES.md`](docs/SOURCES.md)) · reader links (NASA Exoplanet Archive overview, Gaia archive, VizieR, Legacy Survey viewer, Fink, JPL SBDB, MPC, MAST portal, Zenodo, Nature).
 - **Astronomer explanations everywhere**: each log step carries a physical/methodological `why`; ~45 glossary entries ([`docs/GLOSSARY.md`](docs/GLOSSARY.md), generated from `astroscout_core/glossary.py`) explain BLS, transit depth/SNR, limb darkening, odd–even tests, secondary eclipses, PDCSAP, transmission spectroscopy, the 4.3 µm CO₂ band, Δχ²/BIC, Rubin alerts, SSOs, H–G phase curves, ephemeris residuals, tracklets, precovery, Legacy Survey DR10, the Tractor, DESI redshifts/emission lines, HTTP Range reads, Gaia astrometry, RUWE, excess noise, NSS orbital solutions, proper-motion anomalies and Hipparcos–Gaia linking.
 - **Cached ≠ hidden**: live requests refresh the cache; if the network fails and a cached response is used, it is flagged `from_cache` with `stale_reason` while the original retrieval timestamp is preserved.
+- **Citations for data and conclusions**: every evidence item automatically carries the references registered for its source (e.g. MAST → MAST archive; Zenodo 6959427 → Zenodo DOI + the Nature 2023 CO₂ paper). Every report has a **Citations for data used and conclusions made** section that lists the data references, then maps each conclusion/method (e.g. "4.2–4.4 µm CO₂ band detected", "Blind BLS detection", "RUWE screening", "H–G phase-curve fit", "Hipparcos–Gaia proper-motion anomaly") to the papers that support it, plus software citations (Astropy, NumPy, SciPy, Matplotlib). The registry lives in `astroscout_core/citations.py`; all **45 DOIs were resolved via OpenAlex/DataCite and the doi.org handle API**, and entries without a DOI cite the official archive, ADS bibcode or arXiv/ASCL record. Machine-readable bibliography: [`docs/BIBLIOGRAPHY.md`](docs/BIBLIOGRAPHY.md), [`docs/references.bib`](docs/references.bib) (BibTeX), [`docs/references.json`](docs/references.json). `scripts/verify_citations.py` checks the registry offline (and with `--online` resolves every DOI); CI runs it.
 
 Read the full standard in [`docs/EVIDENCE_STANDARD.md`](docs/EVIDENCE_STANDARD.md) and the architecture in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
@@ -92,10 +96,11 @@ Read the full standard in [`docs/EVIDENCE_STANDARD.md`](docs/EVIDENCE_STANDARD.m
 
 ```
 astroscout_core/      shared library: HTTP cache, evidence store, run logger, report builder,
-                      provenance registry, glossary, archive query helpers, partial FITS reads
+                      provenance registry, citation registry, glossary, archive query helpers, partial FITS reads
 projects/             nine independent pipelines (each with run.py, pipeline.py, tests, README)
-scripts/              verify_evidence.py, build_docs.py
-docs/                 ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES
+scripts/              verify_evidence.py, verify_citations.py, refresh_reports.py, build_docs.py
+docs/                 ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES, BIBLIOGRAPHY,
+                      references.bib, references.json
 tests/                shared-core tests (local HTTP server; no external network)
 run_all.py            orchestrator + master index builder
 data/cache/           HTTP cache (gitignored, supports --offline)
@@ -105,7 +110,7 @@ reports/              latest reports, master index, candidate ledger
 
 ## Sources and attribution
 
-All data come from public archives and missions. The canonical links, citations and DOIs are listed in [`docs/SOURCES.md`](docs/SOURCES.md), generated from `astroscout_core/provenance.py`. Key sources include:
+All data come from public archives and missions. The canonical archive links, citations and DOIs are listed in [`docs/SOURCES.md`](docs/SOURCES.md) (generated from `astroscout_core/provenance.py`), and the full verified bibliography — mission and discovery papers, method papers, data releases and software — is in [`docs/BIBLIOGRAPHY.md`](docs/BIBLIOGRAPHY.md) with [`docs/references.bib`](docs/references.bib) and [`docs/references.json`](docs/references.json) (generated from `astroscout_core/citations.py`). Key sources include:
 
 - **NASA Exoplanet Archive** (Caltech/IPAC) — <https://exoplanetarchive.ipac.caltech.edu/>
 - **MAST** (TESS, Kepler, JWST) — <https://mast.stsci.edu/>

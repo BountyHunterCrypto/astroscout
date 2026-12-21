@@ -7,6 +7,7 @@ astroscout/
 ├── astroscout_core/            shared library (no astronomy-specific I/O assumptions)
 │   ├── config.py               paths, run ids, slugs, project prefixes
 │   ├── provenance.py           registry of archives/missions/papers (URLs, citations, DOIs)
+│   ├── citations.py            verified bibliography + source->citation + project->conclusion citations
 │   ├── glossary.py             astronomer-facing explanations of every method/quantity/caveat
 │   ├── net.py                  cached, retrying HTTP client with provenance for every response
 │   ├── evidence.py             EvidenceStore: evidence records + byte-exact raw copies + SHA-256
@@ -27,9 +28,12 @@ astroscout/
 │   └── crossmatch_hub/         unified object dossiers + master candidate ledger
 ├── scripts/
 │   ├── verify_evidence.py      re-hashes every evidence file in every run
-│   └── build_docs.py           regenerates docs/GLOSSARY.md and docs/SOURCES.md
+│   ├── verify_citations.py     validates the citation registry and its use (--online resolves DOIs)
+│   ├── refresh_reports.py      re-renders evidence/reports of existing runs (no network) after core changes
+│   └── build_docs.py           regenerates GLOSSARY, SOURCES, BIBLIOGRAPHY, references.bib/json
 ├── tests/test_core.py          tests for the shared core (local HTTP server, no external network)
-├── docs/                       ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES
+├── docs/                       ARCHITECTURE, EVIDENCE_STANDARD, RUNBOOK, GLOSSARY, SOURCES, BIBLIOGRAPHY,
+│                               references.bib, references.json
 ├── run_all.py                  orchestrator: runs every project, verifies hashes, writes reports/index.md
 ├── data/cache/<project>/       HTTP cache (gitignored; rebuilt on demand, supports --offline)
 ├── runs/<project>/<run_id>/    run outputs (committed for the reference runs)
@@ -44,10 +48,10 @@ Every project produces the same structure:
 |---|---|
 | `log.md` | Astronomer-facing run log: scientific question, numbered steps, **Why (for astronomers)**, **How**, inputs, outputs, result, interpretation, astronomer notes, caveats, evidence links |
 | `log.jsonl` | The same log as machine-readable JSON lines (one object per step) |
-| `evidence.json` / `evidence.jsonl` | Evidence register: one record per external fact, with exact query URL, source registry entry, retrieval timestamp, HTTP status, raw file path, SHA-256, excerpt, interpretation, caveats, links, tags |
-| `evidence.md` | Human-readable evidence register (summary table + full records) |
+| `evidence.json` / `evidence.jsonl` | Evidence register: one record per external fact, with exact query URL, source registry entry, citations for the data/source, retrieval timestamp, HTTP status, raw file path, SHA-256, excerpt, interpretation, caveats, links, tags |
+| `evidence.md` | Human-readable evidence register (summary table + full records incl. data citations) |
 | `evidence_raw/` | Byte-exact copies of every raw response, named `EV-<PREFIX>-NNNN_<name>.<ext>` |
-| `report.md` / `report.json` | Final report: summary, findings table, methods/data sections, comparison with known-object catalogues, interpretation, limitations, sources, reproduction, **full evidence register** |
+| `report.md` / `report.json` | Final report: summary, findings table, methods/data sections, comparison with known-object catalogues, interpretation, limitations, **citations for data used and conclusions made**, sources, reproduction, **full evidence register** |
 | `results.json` | All numeric results, checks, verdict, artifact list, evidence IDs, source keys |
 | `artifacts/` | Plots (PNG) and derived tables (CSV) referenced by the report |
 
@@ -65,9 +69,13 @@ archive API  ──► HttpClient (retry, cache, sha256)  ──► HttpResponse
                      │                                   │
                      ▼                                   ▼
               evidence.json/md                   results.json + artifacts/
+              (+ SOURCE_CITATIONS)                        │
                      │                                   │
                      └──────────────► ReportBuilder ◄────┘
-                                        report.md/json
+                                        │  (+ PROJECT_CITATIONS:
+                                        │   data + conclusion citations, software)
+                                        ▼
+                                   report.md/json
                      RunLogger.step(...) ──► log.md / log.jsonl
 ```
 

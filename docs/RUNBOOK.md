@@ -61,10 +61,27 @@ python scripts/verify_evidence.py --json
 
 Every `evidence.json` under `runs/` is checked: each raw file must exist and its SHA-256 must match the recorded hash. Exit code 1 on any mismatch.
 
+## Verify citations
+
+```bash
+python scripts/verify_citations.py           # offline: registry fields, key mappings, report sections (run in CI)
+python scripts/verify_citations.py --online  # also resolve every DOI through the doi.org handle API (45/45 resolved)
+python scripts/verify_citations.py --json
+```
+
+## Refresh reports after a core change (no network)
+
+```bash
+python scripts/refresh_reports.py                    # all projects' latest runs
+python scripts/refresh_reports.py --project jwst_followup
+```
+
+This re-renders `evidence.json`/`evidence.md` (attaching source citations) and `report.md`/`report.json` (adding the citations section) from the existing run data; raw evidence files are untouched, so SHA-256 hashes remain valid.
+
 ## Regenerate docs
 
 ```bash
-python scripts/build_docs.py     # writes docs/GLOSSARY.md and docs/SOURCES.md from the core registries
+python scripts/build_docs.py     # writes docs/GLOSSARY.md, SOURCES.md, BIBLIOGRAPHY.md, references.bib, references.json
 ```
 
 ## Where to look
@@ -76,8 +93,9 @@ python scripts/build_docs.py     # writes docs/GLOSSARY.md and docs/SOURCES.md f
 | Master candidate ledger (built by hub) | `reports/candidate_ledger.md` |
 | Full run outputs | `runs/<project>/<run_id>/{report.md,report.json,evidence.json,evidence.md,evidence_raw/,log.md,log.jsonl,results.json,artifacts/}` |
 | Glossary for astronomers | `docs/GLOSSARY.md` |
-| Source registry | `docs/SOURCES.md` |
-| Evidence standard | `docs/EVIDENCE_STANDARD.md` |
+| Source registry (archives, URLs, citations) | `docs/SOURCES.md` |
+| Verified bibliography for data and conclusions | `docs/BIBLIOGRAPHY.md` · `docs/references.bib` (BibTeX) · `docs/references.json` |
+| Evidence standard (incl. citations) | `docs/EVIDENCE_STANDARD.md` |
 | Architecture | `docs/ARCHITECTURE.md` |
 
 ## Cache behaviour and offline mode

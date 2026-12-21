@@ -1,6 +1,6 @@
 # Evidence register — desi_spectra
 
-Run directory: `runs/desi_spectra/20261221T100714Z` · 21 evidence items · generated 2026-12-21T10:07:41Z
+Run directory: `runs/desi_spectra/20261221T100714Z` · 21 evidence items · generated 2026-12-21T14:53:24Z
 
 Every item below points to a byte-exact copy of the raw response stored in `evidence_raw/`. The SHA-256 hash can be re-verified at any time with `python scripts/verify_evidence.py`.
 
@@ -35,6 +35,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0001 — DESI DR1 Redrock redshift fits for tile 1 petal 0 (cumulative thru20210406): 500 rows with columns TARGETID, Z, ZERR, ZWARN, CHI2, COEFF, NPIXELS, SPECTYPE, SUBTYPE, NCOEFF, DELTACHI2; types GALAXY=389, QSO=95, STAR=16; ZWARN==0 for 377 rows.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits", "file": "redrock-0-1-thru20210406.fits", "hdu": "REDSHIFTS (500 rows) + FIBERMAP", "columns": ["TARGETID", "Z", "ZERR", "ZWARN", "CHI2", "COEFF", "NPIXELS", "SPECTYPE", "SUBTYPE", "NCOEFF", "DELTACHI2"], "header": {"RRVER": "0.17.0", "SPGRP": "cumulative", "SPGRPVAL": 20210406, "TEMPLATES": ["GALAXY", "QSO:::HIZ", "QSO:::LOZ", "STAR:::A", "STAR:::B", "STAR:::CV", "STAR:::F", "STAR:::G", "STAR:::K", "STAR:::M"]}}`
@@ -50,6 +51,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0002 — DESI DR1 emission-line fits (emlinefit) for tile 1 petal 0 (cumulative thru20210406): 500 rows, 80 columns covering OII, HDELTA, HGAMMA, HBETA, OIII and HALPHA flux/ivar/sigma/EW/chi2.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits", "file": "emline-0-1-thru20210406.fits", "hdu": "EMLINEFIT (500 rows)", "columns_used": ["OII_FLUX", "OII_FLUX_IVAR", "OII_SIGMA", "OII_SIGMA_IVAR", "OII_CONT", "OII_CONT_IVAR", "OII_SHARE", "OII_SHARE_IVAR", "OII_EW", "OII_EW_IVAR", "OII_CHI2", "OII_NDOF"]}`
@@ -65,6 +67,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0003 — DESI DR1 tile QA for tile 1 (cumulative thru20210406): 5000 FIBERQA rows and 10 PETALQA rows; median effective time in spectroscopy 1627 s per petal.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/tile-qa-1-thru20210406.fits", "file": "tile-qa-1-thru20210406.fits", "hdus": ["FIBERQA", "PETALQA"], "columns_petalqa": ["PETAL_LOC", "WORSTREADNOISE", "NGOODPOS", "NSTDSTAR", "STARRMS", "NCFRAME", "BSKYTHRURMS", "BSKYCHI2PDF", "RSKYTHRURMS", "RSKYCHI2PDF", "ZSKYTHRURMS", "ZSKYCHI2PDF", "BTHRUFRAC", "RTHRUFRAC", "ZTHRUFRAC", "EFFTIME_SPEC"]}`
@@ -80,6 +83,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0004 — DESI DR1 tiles-iron.csv lists 6101 tiles with columns TILEID, SURVEY, PROGRAM, FAPRGRM, FAFLAVOR, NEXP, EXPTIME, TILERA, TILEDEC, EFFTIME_ETC, EFFTIME_SPEC, EFFTIME_GFA, GOALTIME, OBSSTATUS, LRG_EFFTIME_DARK, ELG_EFFTIME_DARK, BGS_EFFTIME_BRIGHT, LYA_EFFTIME_DARK, GOALTYPE, MINTFRAC, LASTNIGHT; tile 1 is sv3/dark at RA=150.04, Dec=2.286, LASTNIGHT=20210406, NEXP=3.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles-iron.csv", "selected_tile": {"TILEID": "1", "SURVEY": "sv3", "PROGRAM": "dark", "FAPRGRM": "dark", "FAFLAVOR": "sv3dark", "NEXP": "3", "EXPTIME": "2299.4", "TILERA": "150.04", "TILEDEC": "2.286", "EFFTIME_ETC": "1409.3", "EFFTIME_SPEC": "1616.7", "EFFTIME_GFA": "0.0", "GOALTIME": "1200.0", "OBSSTATUS": "obsend", "LRG_EFFTIME_DARK": "1569.5", "ELG_EFFTIME_DARK": "1616.7", "BGS_EFFTIME_BRIGHT": "1583.1", "LYA_EFFTIME_DARK": "1493.5", "GOALTYPE": "dark", "MINTFRAC": "0.9", "LASTNIGHT": "20210406"}}`
@@ -95,6 +99,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0005 — Coadd FIBERMAP for tile 1 petal 0 read by HTTP Range requests: 500 rows with TARGETID, TARGET_RA, TARGET_DEC, OBJTYPE, COADD_FIBERSTATUS, COADD_NUMEXP; RA range 149.648-150.505 deg, Dec range 0.683-2.173 deg; 499 rows with finite coordinates.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits", "hdu": "FIBERMAP", "rows": [0, 499], "columns": ["TARGETID", "TARGET_RA", "TARGET_DEC", "OBJTYPE", "COADD_FIBERSTATUS", "COADD_NUMEXP"], "access": "HTTP Range requests via astroscout_core.fits_http.read_bintable_rows", "local_cache": true, "retrieved_at_utc": "2026-12-21T08:48:28Z"}`
@@ -109,6 +114,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0006 — Redrock, emlinefit and FIBERMAP rows for the three selected tile-1 targets (QSO 39627805360656681, GALAXY 39627817440251136, STAR 39627811400452228).
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits>
 - **Query parameters:** `{"redrock_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/redrock-0-1-thru20210406.fits", "emline_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/emline-0-1-thru20210406.fits", "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits", "TARGETIDs": {"qso": 39627805360656681, "galaxy": 39627817440251136, "star": 39627811400452228}}`
@@ -123,6 +129,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0007 — Extracted B+R+Z spectrum of TARGETID 39627805360656681 (QSO, Redrock z=2.25241, row 169 of petal 0) from tile 1 coadd via HTTP Range requests: 7958 pixels (7958 good), 3600-9824 A; columns wavelength_A, flux, ivar, mask, camera, TARGETID.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits", "hdus": ["B_WAVELENGTH", "B_FLUX", "B_IVAR", "B_MASK", "R_WAVELENGTH", "R_FLUX", "R_IVAR", "R_MASK", "Z_WAVELENGTH", "Z_FLUX", "Z_IVAR", "Z_MASK"], "row_index": 169, "targetid": 39627805360656681, "access": "HTTP Range requests (fsspec + astropy lazy FITS); B/R/Z_WAVELENGTH full 1-D arrays, B/R/Z_FLUX/_IVAR/_MASK row 169 of the [500, npix] IMAGE HDUs", "byte_ranges": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IM…`
@@ -139,6 +146,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0008 — Extracted B+R+Z spectrum of TARGETID 39627817440251136 (GALAXY, Redrock z=0.36997, row 39 of petal 0) from tile 1 coadd via HTTP Range requests: 7958 pixels (7958 good), 3600-9824 A; columns wavelength_A, flux, ivar, mask, camera, TARGETID.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits", "hdus": ["B_WAVELENGTH", "B_FLUX", "B_IVAR", "B_MASK", "R_WAVELENGTH", "R_FLUX", "R_IVAR", "R_MASK", "Z_WAVELENGTH", "Z_FLUX", "Z_IVAR", "Z_MASK"], "row_index": 39, "targetid": 39627817440251136, "access": "HTTP Range requests (fsspec + astropy lazy FITS); B/R/Z_WAVELENGTH full 1-D arrays, B/R/Z_FLUX/_IVAR/_MASK row 39 of the [500, npix] IMAGE HDUs", "byte_ranges": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IMAG…`
@@ -155,6 +163,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0009 — Extracted B+R+Z spectrum of TARGETID 39627811400452228 (STAR, Redrock z=-0.00017, row 98 of petal 0) from tile 1 coadd via HTTP Range requests: 7958 pixels (7958 good), 3600-9824 A; columns wavelength_A, flux, ivar, mask, camera, TARGETID.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits>
 - **Query parameters:** `{"url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/1/20210406/coadd-0-1-thru20210406.fits", "hdus": ["B_WAVELENGTH", "B_FLUX", "B_IVAR", "B_MASK", "R_WAVELENGTH", "R_FLUX", "R_IVAR", "R_MASK", "Z_WAVELENGTH", "Z_FLUX", "Z_IVAR", "Z_MASK"], "row_index": 98, "targetid": 39627811400452228, "access": "HTTP Range requests (fsspec + astropy lazy FITS); B/R/Z_WAVELENGTH full 1-D arrays, B/R/Z_FLUX/_IVAR/_MASK row 98 of the [500, npix] IMAGE HDUs", "byte_ranges": "Remote FITS opened lazily with fsspec HTTP filesystem (block_size=2880*64) and astropy lazy_load_hdus; only FITS headers, the 1-D wavelength arrays and the single requested row of each 2-D [500, npix] IMAG…`
@@ -171,6 +180,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0010 — NASA Exoplanet Archive pscomppars query for confirmed planets in the box RA 148.5-152.0 deg, Dec 0.0-4.0 deg around DESI tile 1 (centre RA 150.04, Dec 2.286) returns 0 planets.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+148.5+and+152.0+and+dec+between+0.0+and+4.0&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 148.5 and 152.0 and dec between 0.0 and 4.0", "format": "json"}`
@@ -188,6 +198,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0011 — Wider NASA Exoplanet Archive pscomppars sanity query (RA 147.5-153.0, Dec -1.0-5.0) returns 1 confirmed planet(s): HD 88072 b around HD 88072 (RA 152.3467, Dec 2.3711, V=7.55); nearest tile-1 fibre is 8012 arcsec (2.23 deg) away.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+147.5+and+153.0+and+dec+between+-1.0+and+5.0&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 147.5 and 153.0 and dec between -1.0 and 5.0", "format": "json"}`
@@ -212,6 +223,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0012 — NASA Exoplanet Archive pscomppars query for bright (V<9) confirmed-planet hosts near tile 1 (RA 140-160, Dec -5-10) returns 4 planet rows: 24 Sex b around 24 Sex (V=6.4535, RA 155.868, Dec -0.902); HD 88072 b around HD 88072 (V=7.55, RA 152.347, Dec 2.371); 24 Sex c around 24 Sex (V=6.4535, RA 155.868, Dec -0.902); HD 86081 b around HD 86081 (V=8.73, RA 149.024, Dec -3.808).
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_rade%2Csy_vmag+from+pscomppars+where+ra+between+140.0+and+160.0+and+dec+between+-5.0+and+10.0+and+sy_vmag+%3C+9&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_rade,sy_vmag from pscomppars where ra between 140.0 and 160.0 and dec between -5.0 and 10.0 and sy_vmag < 9", "format": "json"}`
@@ -257,6 +269,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0013 — DESI DR1 cumulative tile directory for tile 26245 (night 20211217) lists coadd-<petal>-26245-thru20211217.fits for petals 0-9; program bright, host(s) 24 Sex.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/>
 - **Query parameters:** `{"directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/"}`
@@ -278,6 +291,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0014 — DESI DR1 cumulative tile directory for tile 11918 (night 20220226) lists coadd-<petal>-11918-thru20220226.fits for petals 0-9; program dark, host(s) HD 88072.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/>
 - **Query parameters:** `{"directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/"}`
@@ -299,6 +313,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0015 — DESI DR1 cumulative tile directory for tile 24634 (night 20211219) lists coadd-<petal>-24634-thru20211219.fits for petals 0-9; program bright, host(s) HD 88072.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/>
 - **Query parameters:** `{"directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/24634/20211219/"}`
@@ -320,6 +335,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0016 — DESI DR1 cumulative tile directory for tile 8778 (night 20220103) lists coadd-<petal>-8778-thru20220103.fits for petals 0-9; program dark, host(s) HD 86081.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/>
 - **Query parameters:** `{"directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/8778/20220103/"}`
@@ -341,6 +357,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0017 — DESI DR1 cumulative tile directory for tile 21558 (night 20220311) lists coadd-<petal>-21558-thru20220311.fits for petals 0-9; program bright, host(s) HD 86081.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/>
 - **Query parameters:** `{"directory": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/21558/20220311/"}`
@@ -362,6 +379,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0018 — Extra-tile FIBERMAP probe: for the nearest DESI tiles to bright exoplanet hosts 24 Sex, HD 86081 and HD 88072, all 10 petal FIBERMAPs were read with HTTP Range requests and every fibre position compared with the host coordinates. Result: any match within 2 arcsec = False.
 
 - **Source:** DESI Data Release 1 (DR1) public data portal — DESI Collaboration, DESI Data Release 1, https://data.desi.lbl.gov/public/dr1/
+- **Citations for this data/source:** [DESI Collaboration 2026 (DR1)](https://doi.org/10.3847/1538-3881/ae4c43); [Guy et al. 2023](https://doi.org/10.3847/1538-3881/acb212); [Bailey et al. 2026 (Redrock)](https://doi.org/10.48550/arXiv.2611.23636); [DESI DR1 data portal](https://data.desi.lbl.gov/public/dr1/)
 - **Landing page:** <https://data.desi.lbl.gov/public/dr1/>
 - **Exact query / download URL:** <https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/>
 - **Query parameters:** `{"tiles_probed": {"26245": {"night": "20211217", "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/26245/20211217/coadd-<petal>-26245-thru20211217.fits", "hdu": "FIBERMAP", "rows_per_petal": "0..499 (all 500 rows)", "columns": ["TARGETID", "TARGET_RA", "TARGET_DEC", "OBJTYPE"]}, "11918": {"night": "20220226", "url_pattern": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/11918/20220226/coadd-<petal>-11918-thru20220226.fits", "hdu": "FIBERMAP", "rows_per_petal": "0..499 (all 500 rows)", "columns": ["TARGETID", "TARGET_RA", "TARGET_DEC", "OBJTYPE"]}, "24634": {"night": "20211219", "url_pattern": "https://data.desi.lbl.gov/publ…`
@@ -376,6 +394,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0019 — Gaia DR3 cone search (radius 0.0006 deg = 2.16 arcsec) around TARGETID 39627805360656681 (qso, RA 149.945107, Dec 0.821852) returns 1 source(s): source_id 3834402559687256192 at 0.00 arcsec, G=18.08, RUWE=1.094.
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.94510705%2C+0.82185209%2C+0.0006%29%29>
 - **Query parameters:** `{"ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.94510705, 0.82185209, 0.0006))", "table": "gaiadr3.gaia_source", "radius_deg": 0.0006, "columns": "source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe"}`
@@ -391,6 +410,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0020 — Gaia DR3 cone search (radius 0.0006 deg = 2.16 arcsec) around TARGETID 39627817440251136 (galaxy, RA 149.881612, Dec 1.162998) returns 0 source(s) (no Gaia DR3 counterpart).
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.88161237%2C+1.16299787%2C+0.0006%29%29>
 - **Query parameters:** `{"ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.88161237, 1.16299787, 0.0006))", "table": "gaiadr3.gaia_source", "radius_deg": 0.0006, "columns": "source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe"}`
@@ -406,6 +426,7 @@ Every item below points to a byte-exact copy of the raw response stored in `evid
 ### EV-DESI-0021 — Gaia DR3 cone search (radius 0.0006 deg = 2.16 arcsec) around TARGETID 39627811400452228 (star, RA 149.838265, Dec 1.109578) returns 1 source(s): source_id 3834426547080039808 at 0.01 arcsec, G=16.43, RUWE=1.04.
 
 - **Source:** Gaia Archive (ESA/DPAC) — Gaia Collaboration (2023); Gaia DR3 archive, https://gea.esac.esa.int/archive/
+- **Citations for this data/source:** [Gaia Collaboration 2023 (DR3)](https://doi.org/10.1051/0004-6361/202243940); [Lindegren et al. 2021](https://doi.org/10.1051/0004-6361/202039709)
 - **Landing page:** <https://gea.esac.esa.int/archive/>
 - **Exact query / download URL:** <https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag%2C+parallax%2C+pmra%2C+pmdec%2C+ruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+149.83826500%2C+1.10957794%2C+0.0006%29%29>
 - **Query parameters:** `{"ADQL": "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 149.83826500, 1.10957794, 0.0006))", "table": "gaiadr3.gaia_source", "radius_deg": 0.0006, "columns": "source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmdec, ruwe"}`

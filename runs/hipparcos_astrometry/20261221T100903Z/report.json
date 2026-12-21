@@ -2,7 +2,7 @@
   "project": "hipparcos_astrometry",
   "title": "Hipparcos-Gaia proper-motion anomaly screening of known exoplanet hosts",
   "run_dir": "runs/hipparcos_astrometry/20261221T100903Z",
-  "generated_at_utc": "2026-12-21T10:09:47Z",
+  "generated_at_utc": "2026-12-21T14:53:25Z",
   "summary": "We paired Hipparcos-2 (J1991.25) with Gaia DR3 (J2016.0) astrometry for **15 bright, well-known exoplanet hosts**. **15** have a Hipparcos-2 counterpart and **14** have a usable Gaia DR3 five-parameter solution, giving a **24.75-yr** baseline. Using the simplified proper-motion-anomaly statistics defined below (flag threshold: 2D chi >= 4σ or any component >= 4σ), **8 of 14 hosts are flagged as acceleration candidates**: **gam Cep** (111.0σ), **tau Boo** (101.8σ), **HD 206893** (21.3σ), **HD 39091** (9.2σ), **eps Eri** (7.4σ), **HR 8799** (7.1σ), **bet Pic** (6.2σ), **ups And** (4.3σ). 7 reach the strong tier (>= 5σ). The strongest anomalies are tau Boo (consistent with its massive hot Jupiter, K ~ 9 mas/yr) and gam Cep (far too large for its planet; a known stellar binary companion and/or bright-star systematics are more plausible). HD 206893, HD 39091/pi Men, bet Pic, eps Eri and HR 8799 show anomalies consistent in order of magnitude with their known massive long-period or imaged companions; ups And is flagged only marginally and has RUWE = 7.25. Hot-Jupiter hosts with lower-mass planets (51 Peg, HD 209458, HD 189733, 55 Cnc, HD 80606) and iot Dra are not flagged (HD 189733 is borderline at ~4.0σ). **No new planet or companion is discovered here: every flag is a screening result, and a high significance can also come from a stellar companion or catalogue systematics.**",
   "sections": [
     {
@@ -280,6 +280,321 @@
     "NASA Exoplanet Archive parameters (masses, periods, eccentricities, semi-major axes, stellar masses) are literature composites and pl_bmasse is m sin i for RV planets; K and a_char estimates assume circular/edge-on orbits and are order-of-magnitude scales only.",
     "No new planet or companion is discovered; all hosts are known exoplanet systems and every flagged acceleration is interpreted alongside the already-known companions."
   ],
+  "reproduction": [
+    "`python projects/hipparcos_astrometry/run.py` from the astroscout root (add `--offline` to reuse the HTTP cache; `--run-id NAME` to name the run).",
+    "`python -m pytest projects/hipparcos_astrometry/tests -q` runs the synthetic PMa, epoch-propagation, error-propagation and plotting tests plus an optional cached-real-data test.",
+    "`python scripts/verify_evidence.py` re-hashes every stored raw evidence file.",
+    "Key outputs: `report.md`, `results.json`, `artifacts/hipparcos_gaia_pma.png`, `artifacts/hipparcos_gaia_pma.csv`, `evidence.md` and `log.md` in this run directory."
+  ],
+  "citations": {
+    "project": "hipparcos_astrometry",
+    "data": [
+      {
+        "key": "hipparcos_vanleeuwen2007",
+        "short": "van Leeuwen 2007",
+        "authors": "van Leeuwen, F.",
+        "year": 2007,
+        "title": "Validation of the new Hipparcos reduction",
+        "venue": "Astronomy & Astrophysics 474, 653",
+        "doi": "10.1051/0004-6361:20078357",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+        "link": "https://doi.org/10.1051/0004-6361:20078357"
+      },
+      {
+        "key": "hipparcos_esa1997",
+        "short": "ESA 1997 (Hipparcos)",
+        "authors": "ESA",
+        "year": 1997,
+        "title": "The Hipparcos and Tycho Catalogues",
+        "venue": "ESA Special Publication SP-1200",
+        "doi": null,
+        "url": "https://www.cosmos.esa.int/web/hipparcos",
+        "type": "data",
+        "verified_via": "official ESA mission page (no DOI)",
+        "note": null,
+        "link": "https://www.cosmos.esa.int/web/hipparcos"
+      },
+      {
+        "key": "vizier_ochsenbein2000",
+        "short": "Ochsenbein et al. 2000",
+        "authors": "Ochsenbein, F., Bauer, P., & Marcout, J.",
+        "year": 2000,
+        "title": "The VizieR database of astronomical catalogues",
+        "venue": "Astronomy & Astrophysics Supplement Series 143, 23",
+        "doi": "10.1051/aas:2000169",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/aas:2000169"
+      },
+      {
+        "key": "gaia_dr3_2023",
+        "short": "Gaia Collaboration 2023 (DR3)",
+        "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+        "year": 2023,
+        "title": "Gaia Data Release 3: Summary of the content and survey properties",
+        "venue": "Astronomy & Astrophysics 674, A1",
+        "doi": "10.1051/0004-6361/202243940",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1051/0004-6361/202243940"
+      },
+      {
+        "key": "gaia_astrometry_lindegren2021",
+        "short": "Lindegren et al. 2021",
+        "authors": "Lindegren, L., Klioner, S. A., Hernandez, J., et al.",
+        "year": 2021,
+        "title": "Gaia Early Data Release 3: The astrometric solution",
+        "venue": "Astronomy & Astrophysics 649, A2",
+        "doi": "10.1051/0004-6361/202039709",
+        "url": null,
+        "type": "paper",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": "Defines RUWE and astrometric excess noise; the DR3 astrometric solution is described in the DR3 documentation.",
+        "link": "https://doi.org/10.1051/0004-6361/202039709"
+      },
+      {
+        "key": "nasa_exoplanet_archive",
+        "short": "NASA Exoplanet Archive",
+        "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+        "year": 2026,
+        "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+        "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+        "doi": null,
+        "url": "https://exoplanetarchive.ipac.caltech.edu/",
+        "type": "archive",
+        "verified_via": "official archive (no single DOI; release DOIs vary)",
+        "note": null,
+        "link": "https://exoplanetarchive.ipac.caltech.edu/"
+      }
+    ],
+    "conclusions": [
+      {
+        "claim": "Proper-motion anomaly method (Hipparcos-Gaia long baseline vs instantaneous proper motions)",
+        "refs": [
+          {
+            "key": "hgca_brandt2021",
+            "short": "Brandt 2021",
+            "authors": "Brandt, T. D.",
+            "year": 2021,
+            "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 Edition",
+            "venue": "The Astrophysical Journal Supplement Series 254, 42",
+            "doi": "10.3847/1538-4365/abf93c",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4365/abf93c"
+          },
+          {
+            "key": "pma_kervella2019",
+            "short": "Kervella et al. 2019",
+            "authors": "Kervella, P., Arenou, F., Mignard, F., & Thevenin, F.",
+            "year": 2019,
+            "title": "Stellar and substellar companions of nearby stars from Gaia DR2: Binarity from proper motion anomaly",
+            "venue": "Astronomy & Astrophysics 623, A72",
+            "doi": "10.1051/0004-6361/201834371",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/201834371"
+          }
+        ]
+      },
+      {
+        "claim": "Hipparcos-2 / Gaia DR3 epoch propagation and cross-match via hipparcos2_best_neighbour",
+        "refs": [
+          {
+            "key": "hipparcos_vanleeuwen2007",
+            "short": "van Leeuwen 2007",
+            "authors": "van Leeuwen, F.",
+            "year": 2007,
+            "title": "Validation of the new Hipparcos reduction",
+            "venue": "Astronomy & Astrophysics 474, 653",
+            "doi": "10.1051/0004-6361:20078357",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+            "link": "https://doi.org/10.1051/0004-6361:20078357"
+          },
+          {
+            "key": "gaia_dr3_2023",
+            "short": "Gaia Collaboration 2023 (DR3)",
+            "authors": "Gaia Collaboration, Vallenari, A., Brown, A. G. A., et al.",
+            "year": 2023,
+            "title": "Gaia Data Release 3: Summary of the content and survey properties",
+            "venue": "Astronomy & Astrophysics 674, A1",
+            "doi": "10.1051/0004-6361/202243940",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/0004-6361/202243940"
+          },
+          {
+            "key": "gaia_astrometry_lindegren2021",
+            "short": "Lindegren et al. 2021",
+            "authors": "Lindegren, L., Klioner, S. A., Hernandez, J., et al.",
+            "year": 2021,
+            "title": "Gaia Early Data Release 3: The astrometric solution",
+            "venue": "Astronomy & Astrophysics 649, A2",
+            "doi": "10.1051/0004-6361/202039709",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Defines RUWE and astrometric excess noise; the DR3 astrometric solution is described in the DR3 documentation.",
+            "link": "https://doi.org/10.1051/0004-6361/202039709"
+          }
+        ]
+      },
+      {
+        "claim": "Acceleration candidates interpreted alongside known companions (screening, not planet detection)",
+        "refs": [
+          {
+            "key": "hgca_brandt2021",
+            "short": "Brandt 2021",
+            "authors": "Brandt, T. D.",
+            "year": 2021,
+            "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 Edition",
+            "venue": "The Astrophysical Journal Supplement Series 254, 42",
+            "doi": "10.3847/1538-4365/abf93c",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.3847/1538-4365/abf93c"
+          },
+          {
+            "key": "nasa_exoplanet_archive",
+            "short": "NASA Exoplanet Archive",
+            "authors": "NASA Exoplanet Archive (Caltech/IPAC)",
+            "year": 2026,
+            "title": "NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)",
+            "venue": "Archive: https://exoplanetarchive.ipac.caltech.edu/",
+            "doi": null,
+            "url": "https://exoplanetarchive.ipac.caltech.edu/",
+            "type": "archive",
+            "verified_via": "official archive (no single DOI; release DOIs vary)",
+            "note": null,
+            "link": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        ]
+      },
+      {
+        "claim": "Catalogue access through VizieR (Hipparcos-2, I/311/hip2)",
+        "refs": [
+          {
+            "key": "vizier_ochsenbein2000",
+            "short": "Ochsenbein et al. 2000",
+            "authors": "Ochsenbein, F., Bauer, P., & Marcout, J.",
+            "year": 2000,
+            "title": "The VizieR database of astronomical catalogues",
+            "venue": "Astronomy & Astrophysics Supplement Series 143, 23",
+            "doi": "10.1051/aas:2000169",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": null,
+            "link": "https://doi.org/10.1051/aas:2000169"
+          },
+          {
+            "key": "hipparcos_vanleeuwen2007",
+            "short": "van Leeuwen 2007",
+            "authors": "van Leeuwen, F.",
+            "year": 2007,
+            "title": "Validation of the new Hipparcos reduction",
+            "venue": "Astronomy & Astrophysics 474, 653",
+            "doi": "10.1051/0004-6361:20078357",
+            "url": null,
+            "type": "paper",
+            "verified_via": "OpenAlex DOI lookup",
+            "note": "Hipparcos-2 catalogue, VizieR I/311/hip2.",
+            "link": "https://doi.org/10.1051/0004-6361:20078357"
+          }
+        ]
+      }
+    ],
+    "software": [
+      {
+        "key": "astropy2022",
+        "short": "Astropy Collaboration 2022",
+        "authors": "Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al.",
+        "year": 2022,
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+        "venue": "The Astrophysical Journal 935, 167",
+        "doi": "10.3847/1538-4357/ac7c74",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.3847/1538-4357/ac7c74"
+      },
+      {
+        "key": "numpy_harris2020",
+        "short": "Harris et al. 2020",
+        "authors": "Harris, C. R., Millman, K. J., van der Walt, S. J., et al.",
+        "year": 2020,
+        "title": "Array programming with NumPy",
+        "venue": "Nature 585, 357",
+        "doi": "10.1038/s41586-020-2649-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      {
+        "key": "scipy_virtanen2020",
+        "short": "Virtanen et al. 2020",
+        "authors": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+        "year": 2020,
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "venue": "Nature Methods 17, 261",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      {
+        "key": "matplotlib_hunter2007",
+        "short": "Hunter 2007",
+        "authors": "Hunter, J. D.",
+        "year": 2007,
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "venue": "Computing in Science & Engineering 9, 90",
+        "doi": "10.1109/MCSE.2007.55",
+        "url": null,
+        "type": "software",
+        "verified_via": "OpenAlex DOI lookup",
+        "note": null,
+        "link": "https://doi.org/10.1109/MCSE.2007.55"
+      }
+    ],
+    "all_keys": [
+      "hipparcos_vanleeuwen2007",
+      "hipparcos_esa1997",
+      "vizier_ochsenbein2000",
+      "gaia_dr3_2023",
+      "gaia_astrometry_lindegren2021",
+      "nasa_exoplanet_archive",
+      "hgca_brandt2021",
+      "pma_kervella2019",
+      "astropy2022",
+      "numpy_harris2020",
+      "scipy_virtanen2020",
+      "matplotlib_hunter2007"
+    ]
+  },
   "sources": [
     {
       "key": "exoplanet_archive",

@@ -1,6 +1,6 @@
 # Kepler exoplanet transit search — recovery of HAT-P-7 b (Kepler-2 b, KIC 10666592)
 
-**Project:** `kepler_exoplanets` · **Run:** `runs/kepler_exoplanets/20261221T095732Z` · **Generated (UTC):** 2026-12-21T09:57:49Z
+**Project:** `kepler_exoplanets` · **Run:** `runs/kepler_exoplanets/20261221T095732Z` · **Generated (UTC):** 2026-12-21T14:53:24Z
 
 **Companion files:** [run log](log.md) · [full evidence register](evidence.md) · [machine-readable results](results.json)
 
@@ -152,6 +152,39 @@ Chosen: `kplr010666592-2009259160929_llc.fits` (header QUARTER = 2). Evidence: [
 - The phase-0.5 dip of a few tens of ppm cannot be cleanly separated from the phase-curve slope and ellipsoidal variations of this ultra-hot Jupiter in a single-quarter box measurement; it is interpreted as consistent with a planetary occultation, not measured as one.
 - Archive and KOI parameters are literature/pipeline composites that change over time; the retrieval timestamp is recorded with each evidence item, and the pscomppars depth (6000 ppm) differs from the KOI DR25 depth (6674.7 ppm).
 
+## Citations for data used and conclusions made
+
+This section ties the data used and the conclusions drawn in this report to the literature and data archives. Every evidence item in the register above also carries its own citations; DOIs were resolved against OpenAlex/DataCite on 2026-12-21 (entries without a DOI cite the official archive or record).
+
+### Data used
+
+| Reference | What it provides | DOI / URL |
+| --- | --- | --- |
+| Borucki, W. J., Koch, D., Basri, G., et al. (2010). *Kepler Planet-Detection Mission: Introduction and First Results*. Science 327, 977 | paper | [10.1126/science.1185402](https://doi.org/10.1126/science.1185402) |
+| Thompson, S. E., Coughlin, J. L., Hoffman, K., et al. (2018). *Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog with Measured Completeness and Reliability Based on Analysis of the Q1-Q17 DR25 Data*. The Astrophysical Journal Supplement Series 235, 38 | paper | [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9) |
+| Stumpe, M. C., Smith, J. C., Van Cleve, J. E., et al. (2012). *Kepler Presearch Data Conditioning I. Architecture and Algorithms for Error Correction in Kepler Light Curves*. Publications of the Astronomical Society of the Pacific 124, 985 | paper | [10.1086/667698](https://doi.org/10.1086/667698) |
+| Mikulski Archive for Space Telescopes (STScI) (2026). *Mikulski Archive for Space Telescopes: TESS, Kepler and JWST data products*. Archive: https://mast.stsci.edu/ | archive | [link](https://mast.stsci.edu/) |
+| NASA Exoplanet Archive (Caltech/IPAC) (2026). *NASA Exoplanet Archive: confirmed planets (pscomppars), TESS TOI and Kepler KOI tables (TAP service)*. Archive: https://exoplanetarchive.ipac.caltech.edu/ | archive | [link](https://exoplanetarchive.ipac.caltech.edu/) |
+
+### Citations for conclusions and methods
+
+| Conclusion / method in this report | Supporting citation(s) |
+| --- | --- |
+| Blind BLS recovery of HAT-P-7 b (= Kepler-2 b) from a Kepler long-cadence quarter | Kovacs et al. 2002 ([10.1051/0004-6361:20020802](https://doi.org/10.1051/0004-6361:20020802)); Borucki et al. 2010 ([10.1126/science.1185402](https://doi.org/10.1126/science.1185402)); Pal et al. 2008 ([10.1086/588010](https://doi.org/10.1086/588010)) |
+| Long-cadence smearing and box-model depth/radius approximations | Borucki et al. 2010 ([10.1126/science.1185402](https://doi.org/10.1126/science.1185402)); Mandel & Agol 2002 ([10.1086/345520](https://doi.org/10.1086/345520)) |
+| Cross-match with the Kepler KOI catalog (K00002.01 = Kepler-2 b, confirmed) | Thompson et al. 2018 ([10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)); NASA Exoplanet Archive ([link](https://exoplanetarchive.ipac.caltech.edu/)) |
+| Pre-search data conditioning (PDC) systematics treatment | Stumpe et al. 2012 ([10.1086/667698](https://doi.org/10.1086/667698)); Stumpe et al. 2014 ([10.1086/674989](https://doi.org/10.1086/674989)) |
+| Shallow phase-0.5 dip interpreted as a planetary occultation / systematics, not a stellar secondary | Pal et al. 2008 ([10.1086/588010](https://doi.org/10.1086/588010)); Mandel & Agol 2002 ([10.1086/345520](https://doi.org/10.1086/345520)) |
+
+### Software
+
+- Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. (2022). *The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*. The Astrophysical Journal 935, 167. [10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)
+- Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. Nature 585, 357. [10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
+- Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). *SciPy 1.0: fundamental algorithms for scientific computing in Python*. Nature Methods 17, 261. [10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2)
+- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment*. Computing in Science & Engineering 9, 90. [10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+
+Full bibliography for the whole workspace: `docs/BIBLIOGRAPHY.md`, `docs/references.bib`, `docs/references.json`.
+
 ## Sources and further reading
 
 - **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)** — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP) · API: `https://exoplanetarchive.ipac.caltech.edu/TAP/sync`
@@ -178,6 +211,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-KEPLER-0001 — NASA Exoplanet Archive (pscomppars) lists HAT-P-7 b around HAT-P-7 as a confirmed transiting planet: P = 2.20474 d, transit depth = 0.6 % (= 6000 ppm), duration = 3.88216 h, Rp = 16.92559 R_earth, R* = 2.0 R_sun, discovered by HATNet.
 
 - **Source:** NASA Exoplanet Archive — NASA Exoplanet Archive, Caltech/IPAC (accessed via TAP)
+- **Citations for this data/source:** [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_trandep%2Cpl_trandur%2Cpl_rade%2Cpl_ratror%2Cpl_tranmid%2Csy_pnum%2Cst_rad%2Cst_teff%2Cdisc_facility%2Cdiscoverymethod%2Csy_vmag+from+pscomppars+where+pl_name%3D%27HAT-P-7+b%27&format=json>
 - **Query parameters:** `{"table": "pscomppars", "ADQL": "select pl_name,hostname,ra,dec,pl_orbper,pl_trandep,pl_trandur,pl_rade,pl_ratror,pl_tranmid,sy_pnum,st_rad,st_teff,disc_facility,discoverymethod,sy_vmag from pscomppars where pl_name='HAT-P-7 b'"}`
@@ -194,6 +228,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepler_name%3D%27HAT-P-7+b%27&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepler_name='HAT-P-7 b'"}`
@@ -210,6 +245,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+ra+between+292.22719+and+292.26719+and+dec+between+47.94954+and+47.98954&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where ra between 292.22719 and 292.26719 and dec between 47.94954 and 47.98954"}`
@@ -226,6 +262,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 
 - **Source:** Kepler cumulative KOI table (Thompson et al. 2018, DR25) — Thompson, S. E. et al. 2018, ApJS 235, 38, 'Kepler Data Validation IV. A Catalog of Calibrated Light Curves and Transit Candidates'
 - **DOI:** [10.3847/1538-4365/aab4f9](https://doi.org/10.3847/1538-4365/aab4f9)
+- **Citations for this data/source:** [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9); [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - **Landing page:** <https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19116-001.pdf>
 - **Exact query / download URL:** <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_depth%2Ckoi_duration%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+%22CUMULATIVE%22+where+kepoi_name%3D%27K00255.01%27&format=json>
 - **Query parameters:** `{"table": "CUMULATIVE", "ADQL": "select kepoi_name,kepler_name,koi_disposition,koi_period,koi_depth,koi_duration,koi_time0bk,koi_model_snr,ra,dec from \"CUMULATIVE\" where kepoi_name='K00255.01'"}`
@@ -241,6 +278,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-KEPLER-0005 — MAST CAOM returns 2 Kepler time-series products for KIC 10666592 (kplr010666592): 1 long-cadence light-curve tar archive (t_exptime = 1800 s), dataURL http://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592_lc_Q111111111111111111.tar.
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0/invoke>
 - **Query parameters:** `{"service": "Mast.Caom.Filtered", "format": "json", "params": {"columns": "obs_id,target_name,t_exptime,provenance_name,dataURL,obs_collection,dataproduct_type", "filters": [{"paramName": "obs_collection", "values": ["Kepler"]}, {"paramName": "target_name", "values": ["kplr010666592"]}, {"paramName": "dataproduct_type", "values": ["timeseries"]}]}}`
@@ -256,6 +294,7 @@ Each item below was retrieved during this run. The linked URL is the exact query
 ### EV-KEPLER-0006 — Downloaded Kepler long-cadence PDCSAP light curve for KIC 10666592 from MAST: `kplr010666592-2009259160929_llc.fits` (header QUARTER = 2, 4354 cadences, KEPMAG = 9.71, RADIUS = 1.991 R_sun, CROWDSAP = 0.9979, TIMEDEL = 0.02043359821692 d).
 
 - **Source:** Mikulski Archive for Space Telescopes (MAST) — Mikulski Archive for Space Telescopes (MAST), Space Telescope Science Institute
+- **Citations for this data/source:** [MAST](https://mast.stsci.edu/)
 - **Landing page:** <https://mast.stsci.edu/>
 - **Exact query / download URL:** <https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AKepler%2Furl%2Fmissions%2Fkepler%2Flightcurves%2F0106%2F010666592%2Fkplr010666592-2009259160929_llc.fits>
 - **Query parameters:** `{"uri": "mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:Kepler/url/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits", "filename": "kplr010666592-2009259160929_llc.fits"}`
